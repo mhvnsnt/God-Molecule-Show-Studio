@@ -1,0 +1,12 @@
+16:11:54 | INFO: Data are loaded, start creating Blender stuff
+16:11:54 | INFO: Blender create Mesh node tripo_mesh_63779a1f-eb9a-4b4a-a12c-e90b88a426b1
+16:11:55 | INFO: glTF import finished in 1.05s
+GLB_CHECK MARS_LOD2_proper verts=189362 faces=322068 uv=['UVMap'] mats=['MARS_proper']
+/home/hatch/workspace/god-molecule/stream2/derived/proper_v1/check_glb.py:8: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  if m and m.use_nodes:
+GLB_CHECK tex node Image Texture image=proper_basecolor_2048 size=(2048, 2048)
+GLB_CHECK tex node Image Texture.001 image=proper_normal_2048 size=(2048, 2048)
+GLB_CHECK: DONE
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:31:47)
+
+Blender quit

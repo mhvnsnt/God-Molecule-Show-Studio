@@ -1,0 +1,17 @@
+IMPORTING SOURCE /home/hatch/workspace/god-molecule/stream2/show-studio/tools/character/Marshead_Tripo_63779a1f.glb
+15:51:45 | INFO: Data are loaded, start creating Blender stuff
+15:51:45 | INFO: Blender create Mesh node tripo_mesh_63779a1f-eb9a-4b4a-a12c-e90b88a426b1
+15:51:53 | INFO: glTF import finished in 8.09s
+RENDERING tripo_node_63779a1f-eb9a-4b4a-a12c-e90b88a426b1 verts=1114516 faces=1940858 mode=solidblue
+<string>:33: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+BOUNDS size=(0.9786, 0.9772, 0.8439) centre=(0.0001, 0.0001, 0.422)
+<string>:51: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+FRONT CAM (0.0, -2.2, 0.452)  3/4 CAM (-1.262, -1.802, 0.452)
+01:14.958  render           | Saved: '/home/hatch/workspace/god-molecule/stream2/derived/proper_v1/source_solidblue_front.png'
+RENDERED /home/hatch/workspace/god-molecule/stream2/derived/proper_v1/source_solidblue_front.png
+02:16.173  render           | Saved: '/home/hatch/workspace/god-molecule/stream2/derived/proper_v1/source_solidblue_threequarter.png'
+RENDERED /home/hatch/workspace/god-molecule/stream2/derived/proper_v1/source_solidblue_threequarter.png
+RENDER_AB: DONE
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:31:47)
+
+Blender quit

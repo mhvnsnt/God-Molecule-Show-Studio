@@ -1,0 +1,44 @@
+00:00.579  blend            | Read blend: "/home/hatch/workspace/god-molecule/stream2/derived/proper_v1/decimate_only.blend"
+WELDFILL OBJECT MARS_LOD2_v2 verts=128795 faces=112517
+WELDFILL [before] verts=128795 faces=112517 boundary=165361 nonmanifold=219912 signed_volume=0.2041
+Info: Removed 18999 vertices
+WELDFILL [after_merge_by_distance_1mm] verts=109796 faces=109493 boundary=146248 nonmanifold=186898 signed_volume=0.2047
+WELDFILL [after_fill_holes] verts=109796 faces=162448 boundary=25890 nonmanifold=42719 signed_volume=0.2356
+Info: Removed 800 vertices
+WELDFILL [after_merge2] verts=108996 faces=161538 boundary=25757 nonmanifold=42433 signed_volume=0.2356
+WELDFILL RESULTS {
+  "before": {
+    "verts": 128795,
+    "faces": 112517,
+    "boundary": 165361,
+    "nonmanifold": 219912,
+    "signed_volume_m3": 0.2041
+  },
+  "after_merge_1mm": {
+    "verts": 109796,
+    "faces": 109493,
+    "boundary": 146248,
+    "nonmanifold": 186898,
+    "signed_volume_m3": 0.2047
+  },
+  "after_fill_holes": {
+    "verts": 109796,
+    "faces": 162448,
+    "boundary": 25890,
+    "nonmanifold": 42719,
+    "signed_volume_m3": 0.2356
+  },
+  "after_merge2": {
+    "verts": 108996,
+    "faces": 161538,
+    "boundary": 25757,
+    "nonmanifold": 42433,
+    "signed_volume_m3": 0.2356
+  }
+}
+Info: Saved as "weld_fill_attempt.blend"
+SAVED /home/hatch/workspace/god-molecule/stream2/derived/proper_v1/weld_fill_attempt.blend
+WELDFILL: DONE
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:31:47)
+
+Blender quit

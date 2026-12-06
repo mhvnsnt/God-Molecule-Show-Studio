@@ -1,0 +1,14 @@
+00:00.591  blend            | Read blend: "/home/hatch/workspace/god-molecule/stream2/derived/proper_v1/MARS_LOD2_proper.blend"
+RENDERING MARS_LOD2_proper verts=161032 faces=161034 mode=textured
+BOUNDS size=(0.9778, 0.9761, 0.8434) centre=(0.0, 0.0003, 0.4218)
+/home/hatch/workspace/god-molecule/stream2/derived/proper_v1/render_ab.py:51: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  scene.world.use_nodes = True
+FRONT CAM (0.0, -2.2, 0.452)  3/4 CAM (-1.262, -1.802, 0.452)
+00:59.722  render           | Saved: '/home/hatch/workspace/god-molecule/stream2/derived/proper_v1/proper_textured_front.png'
+RENDERED /home/hatch/workspace/god-molecule/stream2/derived/proper_v1/proper_textured_front.png
+01:56.999  render           | Saved: '/home/hatch/workspace/god-molecule/stream2/derived/proper_v1/proper_textured_threequarter.png'
+RENDERED /home/hatch/workspace/god-molecule/stream2/derived/proper_v1/proper_textured_threequarter.png
+RENDER_AB: DONE
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:31:47)
+
+Blender quit

@@ -1,0 +1,12 @@
+00:01.855  blend            | Read blend: "/home/hatch/workspace/god-molecule/stream2/derived/proper_v1/_work_remeshed.blend"
+VARIANT B: importing source first
+16:01:11 | INFO: Data are loaded, start creating Blender stuff
+16:01:11 | INFO: Blender create Mesh node tripo_mesh_63779a1f-eb9a-4b4a-a12c-e90b88a426b1
+16:01:19 | INFO: glTF import finished in 8.06s
+VARIANT B: active_before=tripo_node_63779a1f-eb9a-4b4a-a12c-e90b88a426b1 selected=['tripo_node_63779a1f-eb9a-4b4a-a12c-e90b88a426b1']
+VARIANT B: active=MARS_LOD2_proper selected=['MARS_LOD2_proper']
+VARIANT B: UV LAYERS ['UVMap'] uv_area=0.0803
+UV_ISOLATE: DONE
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:31:47)
+
+Blender quit
