@@ -1,0 +1,110 @@
+{
+  "blend": "/home/hatch/workspace/god-molecule/stream2/show-studio/tools/character/Marshead_rigged_v1.blend",
+  "blender_version": "5.2.4",
+  "objects": [
+    {
+      "name": "MARS_head",
+      "type": "MESH",
+      "vertices": 58423,
+      "faces": 99994,
+      "materials": [],
+      "has_uv": false,
+      "shape_keys": [],
+      "vertex_groups": [
+        "root",
+        "neck",
+        "head",
+        "jaw"
+      ],
+      "dimensions": [
+        0.9793,
+        0.9765,
+        0.844
+      ]
+    },
+    {
+      "name": "MARS_rig",
+      "type": "ARMATURE",
+      "bones": [
+        "root",
+        "neck",
+        "head",
+        "jaw"
+      ]
+    },
+    {
+      "name": "proofcam",
+      "type": "CAMERA"
+    },
+    {
+      "name": "proofsun",
+      "type": "LIGHT"
+    }
+  ],
+  "materials": [
+    {
+      "name": "Dots Stroke",
+      "use_nodes": true,
+      "nodes": [
+        {
+          "type": "NodeFrame",
+          "name": "Frame"
+        },
+        {
+          "type": "ShaderNodeOutputMaterial",
+          "name": "Material Output"
+        },
+        {
+          "type": "ShaderNodeBsdfPrincipled",
+          "name": "Principled BSDF",
+          "base_color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ]
+        },
+        {
+          "type": "ShaderNodeOutputMaterial",
+          "name": "Material Output.001"
+        },
+        {
+          "type": "ShaderNodeBsdfDiffuse",
+          "name": "Diffuse BSDF"
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "name": "Render Result",
+      "filepath": "",
+      "size": [
+        0,
+        0
+      ],
+      "packed": false,
+      "source": "VIEWER"
+    }
+  ],
+  "armatures": [
+    {
+      "object": "MARS_rig",
+      "bones": [
+        "root",
+        "neck",
+        "head",
+        "jaw"
+      ],
+      "pose_bones": [
+        "root",
+        "neck",
+        "head",
+        "jaw"
+      ]
+    }
+  ],
+  "scenes": [
+    "Scene"
+  ]
+}

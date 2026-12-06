@@ -1,0 +1,12 @@
+{
+  "base": "/home/hatch/workspace/god-molecule/stream2/derived/MARS_LOD2_mouth_v3.blend",
+  "fixes": [
+    "jaw_weights_world_z_split",
+    "eyeballs_5mm_deeper"
+  ],
+  "eyeball_shift_m": 0.005,
+  "upper_lip_band_jaw_gt0.9": 0,
+  "upper_lip_band_n": 964,
+  "jaw_partial": 5930,
+  "time_s": 10.9
+}

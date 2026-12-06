@@ -1,0 +1,467 @@
+{
+  "landmark_count": 478,
+  "pixel_mm": 1.0041904296875002,
+  "eye_negX_outline": {
+    "n_hits": 16,
+    "hit_objects": {
+      "MARS_LOD2_proper": 10,
+      "MARS_SOCKET_CUP_L": 2,
+      "MARS_EYE_L": 4
+    },
+    "mean_3d": [
+      -0.1551,
+      -0.2416,
+      0.4347
+    ],
+    "bbox_x": [
+      -0.2072,
+      -0.0993
+    ],
+    "bbox_y": [
+      -0.2572,
+      -0.1881
+    ],
+    "bbox_z": [
+      0.4204,
+      0.4503
+    ],
+    "width_mm": 107.9,
+    "height_mm": 29.9,
+    "pixel_almond_centre": [
+      357.8,
+      499.6
+    ],
+    "pixel_iris_centre": [
+      354.5,
+      499.8
+    ],
+    "pixel_iris_minus_almond": [
+      -3.3,
+      0.2
+    ],
+    "pixel_iris_minus_almond_mm": [
+      -3.3,
+      0.2
+    ]
+  },
+  "eye_posX_outline": {
+    "n_hits": 16,
+    "hit_objects": {
+      "MARS_LOD2_proper": 11,
+      "MARS_EYE_R": 4,
+      "MARS_SOCKET_CUP_R": 1
+    },
+    "mean_3d": [
+      0.1098,
+      -0.2439,
+      0.4462
+    ],
+    "bbox_x": [
+      0.0551,
+      0.1616
+    ],
+    "bbox_y": [
+      -0.2638,
+      -0.1941
+    ],
+    "bbox_z": [
+      0.4336,
+      0.4607
+    ],
+    "width_mm": 106.5,
+    "height_mm": 27.1,
+    "pixel_almond_centre": [
+      621.5,
+      488.2
+    ],
+    "pixel_iris_centre": [
+      625.0,
+      488.5
+    ],
+    "pixel_iris_minus_almond": [
+      3.5,
+      0.4
+    ],
+    "pixel_iris_minus_almond_mm": [
+      3.5,
+      0.4
+    ]
+  },
+  "eye_negX_iris": {
+    "n_hits": 5,
+    "hit_objects": {
+      "MARS_EYE_L": 3,
+      "MARS_LOD2_proper": 2
+    },
+    "mean_3d": [
+      -0.1584,
+      -0.2554,
+      0.4345
+    ],
+    "bbox_x": [
+      -0.1824,
+      -0.1343
+    ],
+    "bbox_y": [
+      -0.2744,
+      -0.2392
+    ],
+    "bbox_z": [
+      0.4155,
+      0.4535
+    ],
+    "width_mm": 48.2,
+    "height_mm": 38.0
+  },
+  "eye_posX_iris": {
+    "n_hits": 5,
+    "hit_objects": {
+      "MARS_EYE_R": 3,
+      "MARS_LOD2_proper": 2
+    },
+    "mean_3d": [
+      0.1132,
+      -0.2523,
+      0.4458
+    ],
+    "bbox_x": [
+      0.0887,
+      0.1378
+    ],
+    "bbox_y": [
+      -0.2696,
+      -0.2373
+    ],
+    "bbox_z": [
+      0.4272,
+      0.4646
+    ],
+    "width_mm": 49.1,
+    "height_mm": 37.4
+  },
+  "eye_negX_corners_top_bottom": {
+    "outer": {
+      "px": [
+        305.9,
+        504.7
+      ],
+      "hit_3d": [
+        -0.2072,
+        -0.2358,
+        0.4295
+      ],
+      "hit_obj": "MARS_LOD2_proper"
+    },
+    "inner": {
+      "px": [
+        413.3,
+        496.7
+      ],
+      "hit_3d": [
+        -0.0993,
+        -0.2485,
+        0.4376
+      ],
+      "hit_obj": "MARS_LOD2_proper"
+    },
+    "top": {
+      "px": [
+        354.5,
+        484.1
+      ],
+      "hit_3d": [
+        -0.1583,
+        -0.2537,
+        0.4503
+      ],
+      "hit_obj": "MARS_LOD2_proper"
+    },
+    "bottom": {
+      "px": [
+        356.9,
+        513.3
+      ],
+      "hit_3d": [
+        -0.156,
+        -0.2545,
+        0.4209
+      ],
+      "hit_obj": "MARS_EYE_L"
+    }
+  },
+  "eye_posX_corners_top_bottom": {
+    "outer": {
+      "px": [
+        673.1,
+        489.8
+      ],
+      "hit_3d": [
+        0.1616,
+        -0.2371,
+        0.4446
+      ],
+      "hit_obj": "MARS_LOD2_proper"
+    },
+    "inner": {
+      "px": [
+        567.1,
+        488.8
+      ],
+      "hit_3d": [
+        0.0551,
+        -0.1941,
+        0.4456
+      ],
+      "hit_obj": "MARS_SOCKET_CUP_R"
+    },
+    "top": {
+      "px": [
+        623.7,
+        473.7
+      ],
+      "hit_3d": [
+        0.112,
+        -0.2543,
+        0.4607
+      ],
+      "hit_obj": "MARS_LOD2_proper"
+    },
+    "bottom": {
+      "px": [
+        622.6,
+        500.7
+      ],
+      "hit_3d": [
+        0.1109,
+        -0.2638,
+        0.4336
+      ],
+      "hit_obj": "MARS_LOD2_proper"
+    }
+  },
+  "brow_negX": {
+    "n_hits": 5,
+    "hit_objects": {
+      "MARS_LOD2_proper": 5
+    },
+    "mean_3d": [
+      -0.1834,
+      -0.2262,
+      0.5323
+    ],
+    "bbox_x": [
+      -0.2528,
+      -0.0883
+    ],
+    "bbox_y": [
+      -0.2786,
+      -0.1574
+    ],
+    "bbox_z": [
+      0.4932,
+      0.5496
+    ],
+    "width_mm": 164.5,
+    "height_mm": 56.4
+  },
+  "brow_posX": {
+    "n_hits": 5,
+    "hit_objects": {
+      "MARS_LOD2_proper": 5
+    },
+    "mean_3d": [
+      0.1305,
+      -0.2163,
+      0.5441
+    ],
+    "bbox_x": [
+      0.034,
+      0.2047
+    ],
+    "bbox_y": [
+      -0.2806,
+      -0.1049
+    ],
+    "bbox_z": [
+      0.5123,
+      0.5578
+    ],
+    "width_mm": 170.7,
+    "height_mm": 45.5
+  },
+  "mouth_left": {
+    "n_hits": 1,
+    "hit_objects": {
+      "MARS_LOD2_proper": 1
+    },
+    "mean_3d": [
+      -0.1319,
+      -0.3929,
+      0.2125
+    ],
+    "bbox_x": [
+      -0.1319,
+      -0.1319
+    ],
+    "bbox_y": [
+      -0.3929,
+      -0.3929
+    ],
+    "bbox_z": [
+      0.2125,
+      0.2125
+    ],
+    "width_mm": 0.0,
+    "height_mm": 0.0
+  },
+  "mouth_right": {
+    "n_hits": 1,
+    "hit_objects": {
+      "MARS_LOD2_proper": 1
+    },
+    "mean_3d": [
+      0.0999,
+      -0.3931,
+      0.2246
+    ],
+    "bbox_x": [
+      0.0999,
+      0.0999
+    ],
+    "bbox_y": [
+      -0.3931,
+      -0.3931
+    ],
+    "bbox_z": [
+      0.2246,
+      0.2246
+    ],
+    "width_mm": 0.0,
+    "height_mm": 0.0
+  },
+  "nose_tip": {
+    "n_hits": 1,
+    "hit_objects": {
+      "MARS_LOD2_proper": 1
+    },
+    "mean_3d": [
+      -0.0272,
+      -0.4635,
+      0.377
+    ],
+    "bbox_x": [
+      -0.0272,
+      -0.0272
+    ],
+    "bbox_y": [
+      -0.4635,
+      -0.4635
+    ],
+    "bbox_z": [
+      0.377,
+      0.377
+    ],
+    "width_mm": 0.0,
+    "height_mm": 0.0
+  },
+  "actual_negX_iris_disc": {
+    "centre_3d": [
+      -0.1496,
+      -0.2549,
+      0.431
+    ],
+    "bbox_z": [
+      0.4162,
+      0.4459
+    ],
+    "bbox_x": [
+      -0.1645,
+      -0.1348
+    ]
+  },
+  "actual_negX_pupil_disc": {
+    "centre_3d": [
+      -0.1496,
+      -0.2541,
+      0.4311
+    ],
+    "bbox_z": [
+      0.4212,
+      0.4409
+    ],
+    "bbox_x": [
+      -0.1594,
+      -0.1398
+    ]
+  },
+  "actual_negX_sclera_disc": {
+    "centre_3d": [
+      -0.1488,
+      -0.2272,
+      0.4312
+    ],
+    "bbox_z": [
+      0.3914,
+      0.4712
+    ],
+    "bbox_x": [
+      -0.1884,
+      -0.1087
+    ]
+  },
+  "actual_negX_bone_centre": [
+    -0.1485,
+    -0.2185,
+    0.4313
+  ],
+  "actual_posX_iris_disc": {
+    "centre_3d": [
+      0.1001,
+      -0.2507,
+      0.4472
+    ],
+    "bbox_z": [
+      0.4311,
+      0.4631
+    ],
+    "bbox_x": [
+      0.0842,
+      0.116
+    ]
+  },
+  "actual_posX_pupil_disc": {
+    "centre_3d": [
+      0.1002,
+      -0.2498,
+      0.4472
+    ],
+    "bbox_z": [
+      0.4366,
+      0.4578
+    ],
+    "bbox_x": [
+      0.0896,
+      0.1107
+    ]
+  },
+  "actual_posX_sclera_disc": {
+    "centre_3d": [
+      0.1027,
+      -0.2211,
+      0.4473
+    ],
+    "bbox_z": [
+      0.4046,
+      0.4903
+    ],
+    "bbox_x": [
+      0.0607,
+      0.1461
+    ]
+  },
+  "actual_posX_bone_centre": [
+    0.1035,
+    -0.2118,
+    0.4475
+  ]
+}

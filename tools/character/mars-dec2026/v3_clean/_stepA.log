@@ -1,0 +1,17 @@
+IMPORTING /home/hatch/workspace/god-molecule/stream2/show-studio/tools/character/Marshead_Tripo_63779a1f.glb
+15:17:26 | INFO: Data are loaded, start creating Blender stuff
+15:17:26 | INFO: Blender create Mesh node tripo_mesh_63779a1f-eb9a-4b4a-a12c-e90b88a426b1
+15:17:36 | INFO: glTF import finished in 9.13s
+MESH OBJECTS: [('Cube', 8, 6), ('tripo_node_63779a1f-eb9a-4b4a-a12c-e90b88a426b1', 1114516, 1940858)]
+OBJ Cube scale=(1.0, 1.0, 1.0) loc=(0.0, 0.0, 0.0)
+OBJ tripo_node_63779a1f-eb9a-4b4a-a12c-e90b88a426b1 scale=(1.0, 1.0, 1.0) loc=(0.0001, 0.0001, 0.0)
+MAIN MARS_SOURCE verts=1114516 faces=1940858
+BOUNDS min=(-0.4892, -0.4885, 0.0) max=(0.4894, 0.4887, 0.8439) size=(0.9786, 0.9772, 0.8439) centre=(0.0001, 0.0001, 0.422)
+SOURCE signed_volume=0.2566 m^3 boundary_edges=417564 nonmanifold=417564
+SOURCE has_uv=True uv_layers=['UVMap'] materials=['tripo_mat_63779a1f-eb9a-4b4a-a12c-e90b88a426b1']
+Info: Saved as "_work_source_import.blend"
+SAVED _work_source_import.blend
+STEP_A: DONE
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:31:47)
+
+Blender quit

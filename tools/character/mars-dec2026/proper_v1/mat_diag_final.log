@@ -1,0 +1,19 @@
+00:00.611  blend            | Read blend: "/home/hatch/workspace/god-molecule/stream2/derived/proper_v1/MARS_LOD2_proper.blend"
+OBJ MARS_LOD2_proper materials=['MARS_proper']
+/home/hatch/workspace/god-molecule/stream2/derived/proper_v1/mat_diag.py:8: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  if m is None or not m.use_nodes:
+MATERIAL MARS_proper
+  NODE BSDF_PRINCIPLED name=Principled BSDF
+  NODE OUTPUT_MATERIAL name=Material Output
+  NODE TEX_IMAGE name=Image Texture image=proper_basecolor_2048.001 filepath='/home/hatch/workspace/god-molecule/stream2/derived/proper_v1/proper_basecolor_2048.png' size=(2048, 2048) has_data=True packed=True source=FILE
+  NODE NORMAL_MAP name=Normal Map
+  NODE TEX_IMAGE name=Image Texture.001 image=proper_normal_2048.001 filepath='/home/hatch/workspace/god-molecule/stream2/derived/proper_v1/proper_normal_2048.png' size=(2048, 2048) has_data=True packed=True source=FILE
+  LINK Principled BSDF.BSDF -> Material Output.Surface
+  LINK Image Texture.Color -> Principled BSDF.Base Color
+  LINK Image Texture.001.Color -> Normal Map.Color
+  LINK Normal Map.Normal -> Principled BSDF.Normal
+ALL IMAGES: [('proper_basecolor_2048.001', '/home/hatch/workspace/god-molecule/stream2/derived/proper_v1/proper_basecolor_2048.png', (2048, 2048), True, True), ('proper_normal_2048.001', '/home/hatch/workspace/god-molecule/stream2/derived/proper_v1/proper_normal_2048.png', (2048, 2048), True, True)]
+MAT_DIAG: DONE
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:31:47)
+
+Blender quit

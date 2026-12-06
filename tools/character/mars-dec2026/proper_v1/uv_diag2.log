@@ -1,0 +1,8 @@
+00:00.732  blend            | Read blend: "/home/hatch/workspace/god-molecule/stream2/derived/proper_v1/MARS_LOD2_proper.blend"
+OBJ MARS_LOD2_proper verts=161032 faces=161034
+UV LAYERS ['UVMap'] active=UVMap
+UV BBOX U[0.0000,1.0000] V[0.0000,1.0000] total_uv_area=0.0803 (1.0 = full 0-1 square)
+UV_DIAG: DONE
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:31:47)
+
+Blender quit

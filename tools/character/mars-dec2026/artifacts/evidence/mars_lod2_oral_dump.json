@@ -1,0 +1,324 @@
+{
+  "blend": "/home/hatch/workspace/god-molecule/stream2/derived/MARS_LOD2_oral.blend",
+  "blender_version": "5.2.4",
+  "objects": [
+    {
+      "name": "MARS_LOD2",
+      "type": "MESH",
+      "vertices": 57779,
+      "faces": 99995,
+      "materials": [
+        "tripo_mat_63779a1f-eb9a-4b4a-a12c-e90b88a426b1"
+      ],
+      "has_uv": true,
+      "shape_keys": [],
+      "vertex_groups": [],
+      "dimensions": [
+        0.9793,
+        0.9765,
+        0.8445
+      ]
+    },
+    {
+      "name": "MARS_ORAL_GUMS",
+      "type": "MESH",
+      "vertices": 1404,
+      "faces": 2376,
+      "materials": [
+        "MARS_ORAL_GUMS"
+      ],
+      "has_uv": false,
+      "shape_keys": [
+        "Basis",
+        "jaw_open"
+      ],
+      "vertex_groups": [],
+      "dimensions": [
+        0.2411,
+        0.1138,
+        0.1853
+      ]
+    },
+    {
+      "name": "MARS_ORAL_REPAIRED_SURFACE",
+      "type": "MESH",
+      "vertices": 58591,
+      "faces": 101557,
+      "materials": [
+        "tripo_mat_63779a1f-eb9a-4b4a-a12c-e90b88a426b1",
+        "MARS_ORAL_CAVITY"
+      ],
+      "has_uv": true,
+      "shape_keys": [
+        "Basis",
+        "jaw_open",
+        "AA",
+        "OH",
+        "EE",
+        "MM"
+      ],
+      "vertex_groups": [],
+      "dimensions": [
+        0.9793,
+        0.9765,
+        0.8445
+      ]
+    },
+    {
+      "name": "MARS_ORAL_SOCK",
+      "type": "MESH",
+      "vertices": 406,
+      "faces": 752,
+      "materials": [
+        "MARS_ORAL_CAVITY"
+      ],
+      "has_uv": false,
+      "shape_keys": [
+        "Basis",
+        "jaw_open"
+      ],
+      "vertex_groups": [],
+      "dimensions": [
+        0.235,
+        0.1166,
+        0.2008
+      ]
+    },
+    {
+      "name": "MARS_ORAL_TEETH",
+      "type": "MESH",
+      "vertices": 1868,
+      "faces": 3280,
+      "materials": [
+        "MARS_ORAL_TEETH"
+      ],
+      "has_uv": false,
+      "shape_keys": [
+        "Basis",
+        "jaw_open"
+      ],
+      "vertex_groups": [],
+      "dimensions": [
+        0.1995,
+        0.0625,
+        0.1821
+      ]
+    },
+    {
+      "name": "MARS_ORAL_TONGUE",
+      "type": "MESH",
+      "vertices": 933,
+      "faces": 1824,
+      "materials": [
+        "MARS_ORAL_TONGUE"
+      ],
+      "has_uv": false,
+      "shape_keys": [
+        "Basis",
+        "jaw_open"
+      ],
+      "vertex_groups": [],
+      "dimensions": [
+        0.1314,
+        0.0651,
+        0.1974
+      ]
+    },
+    {
+      "name": "ProofCam",
+      "type": "CAMERA"
+    },
+    {
+      "name": "ProofFill",
+      "type": "LIGHT"
+    },
+    {
+      "name": "ProofKey",
+      "type": "LIGHT"
+    }
+  ],
+  "materials": [
+    {
+      "name": "MARS_ORAL_CAVITY",
+      "use_nodes": true,
+      "nodes": [
+        {
+          "type": "ShaderNodeBsdfPrincipled",
+          "name": "Principled BSDF",
+          "base_color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ]
+        },
+        {
+          "type": "ShaderNodeOutputMaterial",
+          "name": "Material Output"
+        }
+      ]
+    },
+    {
+      "name": "MARS_ORAL_GUMS",
+      "use_nodes": true,
+      "nodes": [
+        {
+          "type": "ShaderNodeBsdfPrincipled",
+          "name": "Principled BSDF",
+          "base_color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ]
+        },
+        {
+          "type": "ShaderNodeOutputMaterial",
+          "name": "Material Output"
+        }
+      ]
+    },
+    {
+      "name": "MARS_ORAL_TEETH",
+      "use_nodes": true,
+      "nodes": [
+        {
+          "type": "ShaderNodeBsdfPrincipled",
+          "name": "Principled BSDF",
+          "base_color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ]
+        },
+        {
+          "type": "ShaderNodeOutputMaterial",
+          "name": "Material Output"
+        }
+      ]
+    },
+    {
+      "name": "MARS_ORAL_TONGUE",
+      "use_nodes": true,
+      "nodes": [
+        {
+          "type": "ShaderNodeBsdfPrincipled",
+          "name": "Principled BSDF",
+          "base_color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ]
+        },
+        {
+          "type": "ShaderNodeOutputMaterial",
+          "name": "Material Output"
+        }
+      ]
+    },
+    {
+      "name": "tripo_mat_63779a1f-eb9a-4b4a-a12c-e90b88a426b1",
+      "use_nodes": true,
+      "nodes": [
+        {
+          "type": "ShaderNodeBsdfPrincipled",
+          "name": "Principled BSDF",
+          "base_color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ]
+        },
+        {
+          "type": "ShaderNodeOutputMaterial",
+          "name": "Material Output"
+        },
+        {
+          "type": "ShaderNodeTexImage",
+          "name": "Image Texture",
+          "image": "Image_0",
+          "filepath": ""
+        },
+        {
+          "type": "ShaderNodeSeparateColor",
+          "name": "Separate Color"
+        },
+        {
+          "type": "ShaderNodeTexImage",
+          "name": "Image Texture.001",
+          "image": "Image_2",
+          "filepath": ""
+        },
+        {
+          "type": "ShaderNodeNormalMap",
+          "name": "Normal Map"
+        },
+        {
+          "type": "ShaderNodeTexImage",
+          "name": "Image Texture.002",
+          "image": "Image_1",
+          "filepath": ""
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "name": "Image_0",
+      "filepath": "",
+      "size": [
+        4096,
+        4096
+      ],
+      "packed": true,
+      "source": "FILE"
+    },
+    {
+      "name": "Image_1",
+      "filepath": "",
+      "size": [
+        4096,
+        4096
+      ],
+      "packed": true,
+      "source": "FILE"
+    },
+    {
+      "name": "Image_2",
+      "filepath": "",
+      "size": [
+        4096,
+        4096
+      ],
+      "packed": true,
+      "source": "FILE"
+    },
+    {
+      "name": "Render Result",
+      "filepath": "",
+      "size": [
+        0,
+        0
+      ],
+      "packed": false,
+      "source": "VIEWER"
+    },
+    {
+      "name": "Viewer Node",
+      "filepath": "",
+      "size": [
+        256,
+        256
+      ],
+      "packed": false,
+      "source": "VIEWER"
+    }
+  ],
+  "armatures": [],
+  "scenes": [
+    "Scene"
+  ]
+}

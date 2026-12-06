@@ -1,0 +1,37 @@
+{
+  "schema": "god-molecule.mars-mouth-frame.v1",
+  "source": "ortho render + MediaPipe 478 + raycast onto MARS_LOD2",
+  "center": [
+    -0.03626,
+    -0.4323,
+    0.237145
+  ],
+  "left_corner": [
+    -0.14544,
+    -0.39279,
+    0.20468
+  ],
+  "right_corner": [
+    0.08887,
+    -0.39262,
+    0.22311
+  ],
+  "top_mid": [
+    -0.03559,
+    -0.43384,
+    0.23785
+  ],
+  "bottom_mid": [
+    -0.03693,
+    -0.43076,
+    0.23644
+  ],
+  "mouth_width": 0.235034,
+  "mouth_height": 0.003643,
+  "plane_y": -0.4323,
+  "outward_normal": [
+    0.0,
+    -1.0,
+    0.0
+  ]
+}

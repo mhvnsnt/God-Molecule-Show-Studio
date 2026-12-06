@@ -1,0 +1,52 @@
+{
+  "image": "/home/hatch/workspace/god-molecule/stream2/derived/eye_measurement/v2_ortho_front.png",
+  "width": 1024,
+  "height": 1024,
+  "faces_detected": 1,
+  "landmark_count": 478,
+  "status": "OK",
+  "eye_metrics_px": {
+    "left_aperture": 23.55193508542319,
+    "right_aperture": 22.796394932048216,
+    "left_eye_width": 99.57775887507476,
+    "right_eye_width": 102.72801851854857,
+    "left_iris_centre": [
+      359.22796630859375,
+      505.6200866699219
+    ],
+    "right_iris_centre": [
+      612.8077392578125,
+      486.55499267578125
+    ],
+    "brow_to_lid_left": 102.48247650712769,
+    "brow_to_lid_right": 112.77178705261021,
+    "mouth_width": 234.26487655517067,
+    "mouth_height": 102.7392814546098
+  },
+  "blendshapes": {
+    "browInnerUp": 0.2661,
+    "browOuterUpLeft": 0.5049,
+    "browOuterUpRight": 0.3866,
+    "eyeBlinkLeft": 0.3998,
+    "eyeBlinkRight": 0.2207,
+    "eyeLookDownLeft": 0.8397,
+    "eyeLookDownRight": 0.84,
+    "eyeLookInLeft": 0.0308,
+    "eyeLookInRight": 0.1707,
+    "eyeLookOutLeft": 0.1683,
+    "eyeLookOutRight": 0.0255,
+    "eyeSquintLeft": 0.1504,
+    "eyeSquintRight": 0.1245,
+    "mouthFrownLeft": 0.0485,
+    "mouthFrownRight": 0.0543,
+    "mouthPucker": 0.0876,
+    "mouthShrugLower": 0.033,
+    "mouthShrugUpper": 0.161,
+    "mouthSmileLeft": 0.0569,
+    "mouthSmileRight": 0.0577,
+    "mouthStretchLeft": 0.0654,
+    "mouthStretchRight": 0.125,
+    "mouthUpperUpLeft": 0.1344,
+    "mouthUpperUpRight": 0.1221
+  }
+}

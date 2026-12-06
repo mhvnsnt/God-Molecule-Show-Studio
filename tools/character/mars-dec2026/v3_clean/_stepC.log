@@ -1,0 +1,16 @@
+00:00.653  blend            | Read blend: "/home/hatch/workspace/god-molecule/stream2/derived/v3_clean/_work_remeshed.blend"
+RENDERING MARS_LOD2_v3clean verts=161032 faces=161034
+/home/hatch/workspace/god-molecule/stream2/derived/v3_clean/_stepC_solidblue.py:19: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+BOUNDS size=(0.9778, 0.9761, 0.8434) centre=(0.0, 0.0003, 0.4218)
+/home/hatch/workspace/god-molecule/stream2/derived/v3_clean/_stepC_solidblue.py:37: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  scene.world.use_nodes = True
+FRONT CAM (0.0, -2.2, 0.452)  3/4 CAM (-1.262, -1.802, 0.452)
+00:54.217  render           | Saved: '/home/hatch/workspace/god-molecule/stream2/derived/v3_clean/v3clean_solidblue_front.png'
+RENDERED /home/hatch/workspace/god-molecule/stream2/derived/v3_clean/v3clean_solidblue_front.png
+01:45.543  render           | Saved: '/home/hatch/workspace/god-molecule/stream2/derived/v3_clean/v3clean_solidblue_threequarter.png'
+RENDERED /home/hatch/workspace/god-molecule/stream2/derived/v3_clean/v3clean_solidblue_threequarter.png
+STEP_C: DONE
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:31:47)
+
+Blender quit

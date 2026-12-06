@@ -1,0 +1,15 @@
+{
+  "base": "/home/hatch/workspace/god-molecule/stream2/derived/proper_v2/MARS_proper_v2.blend",
+  "fixes": [
+    "drivers_removed",
+    "jaw_weights_crisp_3mm"
+  ],
+  "drivers_removed": 2,
+  "weight_stats": {
+    "jaw_gt0.5": 11260,
+    "jaw_partial_0.05_0.95": 5018,
+    "jaw_gt0": 14157,
+    "head_w0": 7664
+  },
+  "time_s": 1.0
+}

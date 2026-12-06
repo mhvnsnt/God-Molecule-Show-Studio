@@ -1,0 +1,62 @@
+{
+  "oral": {
+    "scale": 2.85,
+    "fitted_arch_m": 0.2007,
+    "mouth_centre": [
+      -0.0319,
+      -0.4095,
+      0.2291
+    ]
+  },
+  "MARS_TEETH_UPPER": {
+    "verts": 934,
+    "tris": 1640
+  },
+  "MARS_GUMS_UPPER": {
+    "verts": 702,
+    "tris": 1188
+  },
+  "MARS_TEETH_LOWER": {
+    "verts": 934,
+    "tris": 1640
+  },
+  "MARS_GUMS_LOWER": {
+    "verts": 702,
+    "tris": 1188
+  },
+  "MARS_TONGUE": {
+    "verts": 933,
+    "tris": 1824
+  },
+  "MARS_MOUTH_SOCK": {
+    "verts": 339,
+    "tris": 612,
+    "front_opening_depth_m": 0.02,
+    "note": "front cap removed; open pocket lining the cavity, NOT hidden"
+  },
+  "eye_negX": {
+    "eyeball_dia_m": 0.0795,
+    "iris_dia_m": 0.0288,
+    "pupil_dia_m": 0.0143,
+    "scale": 2.741,
+    "centre_depth_m": 0.0376,
+    "ball_centre": [
+      -0.1485,
+      -0.2185,
+      0.4313
+    ]
+  },
+  "eye_posX": {
+    "eyeball_dia_m": 0.0852,
+    "iris_dia_m": 0.0308,
+    "pupil_dia_m": 0.0153,
+    "scale": 2.936,
+    "centre_depth_m": 0.0414,
+    "ball_centre": [
+      0.1035,
+      -0.2118,
+      0.4475
+    ]
+  },
+  "time_s": 2.7
+}

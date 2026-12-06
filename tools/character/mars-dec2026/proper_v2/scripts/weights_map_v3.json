@@ -1,0 +1,35 @@
+{
+  "regions": {
+    "back_of_head": {
+      "n": 120795,
+      "partial": 0,
+      "w1": 0,
+      "w_mean": 0.0
+    },
+    "other_face": {
+      "n": 20675,
+      "partial": 6833,
+      "w1": 45,
+      "w_mean": 0.169
+    },
+    "eyes_brow": {
+      "n": 10055,
+      "partial": 0,
+      "w1": 0,
+      "w_mean": 0.0
+    },
+    "chin": {
+      "n": 5113,
+      "partial": 100,
+      "w1": 4998,
+      "w_mean": 0.988
+    },
+    "mouth_box": {
+      "n": 4920,
+      "partial": 282,
+      "w1": 2129,
+      "w_mean": 0.473
+    }
+  },
+  "mouth_box_partial_n": 282
+}

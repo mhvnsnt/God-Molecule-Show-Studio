@@ -1,0 +1,16 @@
+{
+  "schema": "god-molecule.mars-lod2-input-preflight.v1",
+  "asset_id": "MARS_LOD2",
+  "required_relative_path": "assets/source_models/MARS_LOD2.glb",
+  "requested_path": "/home/hatch/workspace/god-molecule/stream2/derived/assets/source_models/MARS_LOD2.glb",
+  "identity": "MARS_CANONICAL",
+  "substitution_allowed": false,
+  "status": "PASS",
+  "bytes": 5237888,
+  "sha256": "d4daab334fe6bc15463271791b965b2eea6f3cb0707f28665cdd6888e9566947",
+  "container": {
+    "glb_magic": "glTF",
+    "glb_version": 2,
+    "declared_bytes": 5237888
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "jaw000_front": 0.0,
+  "jaw000_threequarter": 0.0,
+  "jaw050_front": 39.3,
+  "jaw050_threequarter": 39.3,
+  "jaw100_front": 73.9,
+  "jaw100_threequarter": 73.9,
+  "jaw100_side": 73.9,
+  "blink_front": 0.0,
+  "look_left_front": 0.0,
+  "look_right_front": 0.0,
+  "headturn_left": 0.0,
+  "mouth_closeup_jaw100": 73.9,
+  "mouth_closeup_jaw000": 0.0,
+  "eyes_closeup_open": 0.0,
+  "eyes_closeup_blink": 0.0,
+  "aa_front": 39.3,
+  "oh_front": 39.3
+}

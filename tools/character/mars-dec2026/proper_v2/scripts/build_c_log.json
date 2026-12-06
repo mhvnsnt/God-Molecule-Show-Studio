@@ -1,0 +1,74 @@
+{
+  "jaw_hinge": [
+    -0.03,
+    -0.13,
+    0.35
+  ],
+  "jaw_drops_mm_rotation_only": {
+    "chin_7p5": 40.6,
+    "chin_15": 75.1,
+    "incisor_7p5": 34.0,
+    "incisor_15": 65.1,
+    "lip_7p5": 38.3,
+    "lip_15": 74.0
+  },
+  "jaw_max_deg": 15.0,
+  "jaw_slide_m": 0.045,
+  "bones": [
+    "root",
+    "neck",
+    "head",
+    "jaw",
+    "eye.L",
+    "eye.R",
+    "dread_T",
+    "dread_L",
+    "dread_R",
+    "dread_BL",
+    "dread_BR",
+    "dread_B"
+  ],
+  "shape_keys_head": [
+    "Basis",
+    "blink_L",
+    "blink_R",
+    "AA",
+    "OH",
+    "EE",
+    "MM",
+    "smile"
+  ],
+  "shape_keys_tongue": [
+    "Basis",
+    "tongue_up",
+    "tongue_out"
+  ],
+  "jaw_verify_open0.5": {
+    "chin_drop_mm": 40.7,
+    "chin_dy_mm": 21.8,
+    "lip_drop_mm": 34.5,
+    "teeth_z": [
+      0.1426,
+      0.2141
+    ]
+  },
+  "jaw_verify_open1.0": {
+    "chin_drop_mm": 75.3,
+    "chin_dy_mm": 48.5,
+    "lip_drop_mm": 66.6,
+    "teeth_z": [
+      0.1114,
+      0.2015
+    ]
+  },
+  "jaw_verify_open1": {
+    "chin_drop": 75.3,
+    "lip_drop": 66.6
+  },
+  "eye_look_iris_rest": [
+    -0.1496,
+    -0.2549,
+    0.431
+  ],
+  "time_s": 9.6
+}

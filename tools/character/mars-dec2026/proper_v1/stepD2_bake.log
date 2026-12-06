@@ -1,0 +1,24 @@
+00:00.633  blend            | Read blend: "/home/hatch/workspace/god-molecule/stream2/derived/proper_v1/_work_remeshed.blend"
+TARGET MARS_LOD2_proper verts=161032 faces=161034 uv_before=[]
+IMPORTING SOURCE FOR BAKE
+16:01:31 | INFO: Data are loaded, start creating Blender stuff
+16:01:31 | INFO: Blender create Mesh node tripo_mesh_63779a1f-eb9a-4b4a-a12c-e90b88a426b1
+16:01:39 | INFO: glTF import finished in 8.17s
+SOURCE MARS_SOURCE verts=1114516 faces=1940858
+UV LAYERS ['UVMap'] area_after_smart_project=0.0803
+/home/hatch/workspace/god-molecule/stream2/derived/proper_v1/stepD2_bake.py:62: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+BAKING DIFFUSE ...
+Info: Baking map saved to internal image, save it externally or pack it
+BAKED DIFFUSE -> /home/hatch/workspace/god-molecule/stream2/derived/proper_v1/proper_basecolor_2048.png uv_area_after_bake=0.0803
+BAKING NORMAL ...
+Info: Baking map saved to internal image, save it externally or pack it
+BAKED NORMAL -> /home/hatch/workspace/god-molecule/stream2/derived/proper_v1/proper_normal_2048.png uv_area_after_bake=0.0803
+FINAL MATERIAL BUILT uv_area=0.0803
+SOURCE REMOVED uv_area=0.0803
+Info: Saved as "MARS_LOD2_proper.blend"
+SAVED /home/hatch/workspace/god-molecule/stream2/derived/proper_v1/MARS_LOD2_proper.blend uv_area=0.0803
+STEP_D2: DONE
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:31:47)
+
+Blender quit

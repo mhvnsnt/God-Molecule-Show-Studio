@@ -1,0 +1,10 @@
+{
+  "uv_method": "smart_uv_project + cycles_selected_to_active_bake",
+  "bake_type": "DIFFUSE color-only + NORMAL tangent",
+  "bake_resolution": 2048,
+  "max_ray_distance_m": 0.005,
+  "cage": false,
+  "margin_px": 16,
+  "basecolor_png": "/home/hatch/workspace/god-molecule/stream2/derived/proper_v1/proper_basecolor_2048.png",
+  "normal_png": "/home/hatch/workspace/god-molecule/stream2/derived/proper_v1/proper_normal_2048.png"
+}

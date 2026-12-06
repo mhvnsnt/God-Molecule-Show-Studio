@@ -1,0 +1,26 @@
+[
+  {
+    "index": 0,
+    "name": "neon_blue_head_3d_model_normal",
+    "mimeType": "image/jpeg",
+    "file": "neon_blue_head_3d_model_normal.jpg",
+    "size_bytes": 702035,
+    "sha256": "b85a98f453e2103aacdd3060f2cb7f7ed95516a5a918e09bbfb5e12e10a9d3b1"
+  },
+  {
+    "index": 1,
+    "name": "neon_blue_head_3d_model_basecolor",
+    "mimeType": "image/jpeg",
+    "file": "neon_blue_head_3d_model_basecolor.jpg",
+    "size_bytes": 1803990,
+    "sha256": "e44c179f88403b2650dbfc66ff31bf816b93c48067e3d63cf4d1e34b3d05f95e"
+  },
+  {
+    "index": 2,
+    "name": "neon_blue_head_3d_model_rm",
+    "mimeType": "image/jpeg",
+    "file": "neon_blue_head_3d_model_rm.jpg",
+    "size_bytes": 383299,
+    "sha256": "99f0dc6e66f98cc29d3ae094dd6c0faf24f68b108cef92f2a0aa114251f07396"
+  }
+]

@@ -1,0 +1,10 @@
+00:01.652  blend            | Read blend: "/home/hatch/workspace/god-molecule/stream2/derived/proper_v1/MARS_LOD2_proper.blend"
+[MARS_LOD2_proper] OBJECT MARS_LOD2_proper verts=161032 faces=161034
+[MARS_LOD2_proper] UV layers=['UVMap'] materials=['MARS_proper']
+[MARS_LOD2_proper] boundary=0 boundary_len_m=0.000 nonmanifold=0 signed_volume=0.2569 m3
+[MARS_LOD2_proper] BOUNDS min=(-0.4889, -0.4878, 0.0001) max=(0.4889, 0.4883, 0.8435) size=(0.9778, 0.9761, 0.8434) centre=(0.0, 0.0003, 0.4218)
+[MARS_LOD2_proper] RESULT {"label": "MARS_LOD2_proper", "object": "MARS_LOD2_proper", "verts": 161032, "faces": 161034, "uv_layers": ["UVMap"], "materials": ["MARS_proper"], "boundary": 0, "boundary_len_m": 0, "nonmanifold": 0, "signed_volume_m3": 0.2569, "bounds_size": [0.9778, 0.9761, 0.8434]}
+[MARS_LOD2_proper]: DONE
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:31:47)
+
+Blender quit

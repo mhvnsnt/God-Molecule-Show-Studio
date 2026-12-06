@@ -1,0 +1,27 @@
+{
+  "source_before_remesh": {
+    "verts": 1114516,
+    "faces": 1940858,
+    "boundary": 417564,
+    "nonmanifold": 417564,
+    "signed_volume_m3": 0.2566,
+    "bounds_size": [
+      0.9786,
+      0.9772,
+      0.8439
+    ]
+  },
+  "after_voxel_remesh": {
+    "verts": 161032,
+    "faces": 161034,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "signed_volume_m3": 0.2569,
+    "bounds_size": [
+      0.9778,
+      0.9761,
+      0.8434
+    ]
+  },
+  "voxel_size": 0.0055
+}

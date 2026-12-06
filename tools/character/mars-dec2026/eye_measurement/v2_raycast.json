@@ -1,0 +1,176 @@
+{
+  "eye_A_outer": {
+    "point": [
+      -0.19481,
+      -0.25476,
+      0.43228
+    ],
+    "method": "fallback_nearest_vertex_in_column",
+    "pixel": [
+      310.8,
+      508.7
+    ]
+  },
+  "eye_A_inner": {
+    "point": [
+      -0.10256,
+      -0.25474,
+      0.43372
+    ],
+    "method": "raycast",
+    "pixel": [
+      410.0,
+      500.6
+    ]
+  },
+  "eye_A_top": {
+    "point": [
+      -0.15765,
+      -0.25885,
+      0.44127
+    ],
+    "method": "raycast",
+    "pixel": [
+      355.2,
+      493.1
+    ]
+  },
+  "eye_A_bottom": {
+    "point": [
+      -0.15517,
+      -0.27851,
+      0.412
+    ],
+    "method": "fallback_nearest_vertex_in_column",
+    "pixel": [
+      357.3,
+      516.5
+    ]
+  },
+  "eye_B_outer": {
+    "point": [
+      0.14433,
+      -0.25919,
+      0.45017
+    ],
+    "method": "fallback_nearest_vertex_in_column",
+    "pixel": [
+      662.2,
+      484.9
+    ]
+  },
+  "eye_B_inner": {
+    "point": [
+      0.04748,
+      -0.24282,
+      0.44653
+    ],
+    "method": "raycast",
+    "pixel": [
+      559.5,
+      487.8
+    ]
+  },
+  "eye_B_top": {
+    "point": [
+      0.1081,
+      -0.25584,
+      0.45463
+    ],
+    "method": "fallback_nearest_vertex_in_column",
+    "pixel": [
+      613.6,
+      473.7
+    ]
+  },
+  "eye_B_bottom": {
+    "point": [
+      0.10165,
+      -0.26601,
+      0.42989
+    ],
+    "method": "fallback_nearest_vertex_in_column",
+    "pixel": [
+      612.8,
+      496.5
+    ]
+  },
+  "iris_A": {
+    "point": [
+      -0.1546,
+      -0.26419,
+      0.43167
+    ],
+    "method": "fallback_nearest_vertex_in_column",
+    "pixel": [
+      359.2,
+      505.6
+    ]
+  },
+  "iris_B": {
+    "point": [
+      0.10262,
+      -0.26475,
+      0.44674
+    ],
+    "method": "fallback_nearest_vertex_in_column",
+    "pixel": [
+      612.8,
+      486.6
+    ]
+  },
+  "brow_A": {
+    "point": [
+      -0.19786,
+      -0.24248,
+      0.5324
+    ],
+    "method": "raycast",
+    "pixel": [
+      315.1,
+      402.3
+    ]
+  },
+  "brow_B": {
+    "point": [
+      0.13307,
+      -0.24737,
+      0.55938
+    ],
+    "method": "raycast",
+    "pixel": [
+      644.7,
+      375.4
+    ]
+  },
+  "nose_tip": {
+    "point": [
+      -0.04265,
+      -0.40954,
+      0.36679
+    ],
+    "method": "raycast",
+    "pixel": [
+      469.7,
+      567.2
+    ]
+  },
+  "eye_A_centre_4corner": {
+    "point": [
+      -0.15255,
+      -0.26171,
+      0.42982
+    ],
+    "fissure_m": 0.09226,
+    "opening_m": 0.03535
+  },
+  "eye_B_centre_4corner": {
+    "point": [
+      0.10039,
+      -0.25596,
+      0.44531
+    ],
+    "fissure_m": 0.09829,
+    "opening_m": 0.02752
+  }
+}

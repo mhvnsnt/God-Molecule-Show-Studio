@@ -1,0 +1,25 @@
+00:00.687  blend            | Read blend: "/home/hatch/workspace/god-molecule/stream2/derived/proper_v1/MARS_LOD2_proper.blend"
+TARGET MARS_LOD2_proper verts=161032 faces=161034 uv=['UVMap']
+IMPORTING SOURCE FOR BAKE
+16:08:31 | INFO: Data are loaded, start creating Blender stuff
+16:08:31 | INFO: Blender create Mesh node tripo_mesh_63779a1f-eb9a-4b4a-a12c-e90b88a426b1
+16:08:39 | INFO: glTF import finished in 8.08s
+SOURCE MARS_SOURCE verts=1114516 faces=1940858
+MATERIAL MARS_proper roughness=0.6499999761581421
+BAKING DIFFUSE (cage 0.01, max_ray 0.02, samples 4) ...
+Info: Baking map saved to internal image, save it externally or pack it
+BAKED DIFFUSE -> /home/hatch/workspace/god-molecule/stream2/derived/proper_v1/proper_basecolor_2048.png
+BAKING NORMAL (cage 0.01, max_ray 0.02, samples 4) ...
+Info: Baking map saved to internal image, save it externally or pack it
+BAKED NORMAL -> /home/hatch/workspace/god-molecule/stream2/derived/proper_v1/proper_normal_2048.png
+RE-LINKED + PACKED color=True normal=True
+REMOVED old image proper_basecolor_2048
+REMOVED old image proper_normal_2048
+IMAGES NOW: [('neon_blue_head_3d_model_basecolor', 'FILE', True), ('neon_blue_head_3d_model_normal', 'FILE', True), ('neon_blue_head_3d_model_rm', 'FILE', True), ('proper_basecolor_2048.001', 'FILE', True), ('proper_normal_2048.001', 'FILE', True), ('rebake_DIFFUSE', 'GENERATED', False), ('rebake_NORMAL', 'GENERATED', False)]
+SOURCE REMOVED FROM FINAL BLEND
+Info: Saved as "MARS_LOD2_proper.blend"
+SAVED /home/hatch/workspace/god-molecule/stream2/derived/proper_v1/MARS_LOD2_proper.blend
+STEP_D4: DONE
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:31:47)
+
+Blender quit

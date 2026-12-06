@@ -1,0 +1,438 @@
+{
+  "objects": {
+    "MARS_EYE_L": {
+      "type": "MESH",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "parent": "MARS_rig_v2",
+      "verts": 771,
+      "faces": 1512,
+      "boundary": 24,
+      "nonmanifold": 24,
+      "shape_keys": null,
+      "materials": [
+        "MARS_EYE_SCLERA",
+        "MARS_EYE_IRIS",
+        "MARS_EYE_PUPIL"
+      ],
+      "modifiers": [],
+      "vgroups": [],
+      "bbox_min": [
+        -0.1884,
+        -0.2632,
+        0.3914
+      ],
+      "bbox_max": [
+        -0.1087,
+        -0.1788,
+        0.4712
+      ],
+      "mesh_centre_world": [
+        -0.149,
+        -0.2347,
+        0.4312
+      ]
+    },
+    "MARS_EYE_R": {
+      "type": "MESH",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "parent": "MARS_rig_v2",
+      "verts": 771,
+      "faces": 1512,
+      "boundary": 24,
+      "nonmanifold": 24,
+      "shape_keys": null,
+      "materials": [
+        "MARS_EYE_SCLERA",
+        "MARS_EYE_IRIS",
+        "MARS_EYE_PUPIL"
+      ],
+      "modifiers": [],
+      "vgroups": [],
+      "bbox_min": [
+        0.0607,
+        -0.2595,
+        0.4046
+      ],
+      "bbox_max": [
+        0.1461,
+        -0.1695,
+        0.4903
+      ],
+      "mesh_centre_world": [
+        0.102,
+        -0.2291,
+        0.4473
+      ]
+    },
+    "MARS_GUMS_LOWER": {
+      "type": "MESH",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "parent": "MARS_rig_v2",
+      "verts": 702,
+      "faces": 1188,
+      "boundary": 246,
+      "nonmanifold": 246,
+      "shape_keys": null,
+      "materials": [
+        "MARS_ORAL_GUMS"
+      ],
+      "modifiers": [],
+      "vgroups": [],
+      "bbox_min": [
+        -0.1477,
+        -0.4083,
+        0.1592
+      ],
+      "bbox_max": [
+        0.0939,
+        -0.2466,
+        0.2123
+      ],
+      "mesh_centre_world": [
+        -0.029,
+        -0.3437,
+        0.1928
+      ]
+    },
+    "MARS_GUMS_UPPER": {
+      "type": "MESH",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "parent": "MARS_rig_v2",
+      "verts": 702,
+      "faces": 1188,
+      "boundary": 246,
+      "nonmanifold": 246,
+      "shape_keys": null,
+      "materials": [
+        "MARS_ORAL_GUMS"
+      ],
+      "modifiers": [],
+      "vgroups": [],
+      "bbox_min": [
+        -0.1266,
+        -0.4039,
+        0.2138
+      ],
+      "bbox_max": [
+        0.0665,
+        -0.2199,
+        0.2823
+      ],
+      "mesh_centre_world": [
+        -0.0307,
+        -0.3222,
+        0.2396
+      ]
+    },
+    "MARS_LOD2_proper": {
+      "type": "MESH",
+      "loc": [
+        0.0001,
+        0.0001,
+        0.0
+      ],
+      "parent": "MARS_rig_v2",
+      "verts": 161558,
+      "faces": 161230,
+      "boundary": 465,
+      "nonmanifold": 465,
+      "shape_keys": [
+        "Basis",
+        "blink_L",
+        "blink_R",
+        "AA",
+        "OH",
+        "EE",
+        "MM",
+        "smile"
+      ],
+      "materials": [
+        "MARS_proper",
+        null,
+        "MARS_CAVITY"
+      ],
+      "modifiers": [
+        "ARMATURE:MARS_rig"
+      ],
+      "vgroups": [
+        "head",
+        "jaw",
+        "dread_T",
+        "dread_L",
+        "dread_R",
+        "dread_BL",
+        "dread_BR",
+        "dread_B"
+      ],
+      "bbox_min": [
+        -0.4888,
+        -0.4877,
+        0.0001
+      ],
+      "bbox_max": [
+        0.489,
+        0.4884,
+        0.8435
+      ],
+      "mesh_centre_world": [
+        -0.0253,
+        0.0636,
+        0.388
+      ]
+    },
+    "MARS_MOUTH_SOCK": {
+      "type": "MESH",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "parent": "MARS_rig_v2",
+      "verts": 339,
+      "faces": 612,
+      "boundary": 64,
+      "nonmanifold": 64,
+      "shape_keys": null,
+      "materials": [
+        "MARS_ORAL_SOCK"
+      ],
+      "modifiers": [
+        "ARMATURE:MARS_rig"
+      ],
+      "vgroups": [
+        "head",
+        "jaw"
+      ],
+      "bbox_min": [
+        -0.1471,
+        -0.3932,
+        0.1632
+      ],
+      "bbox_max": [
+        0.0886,
+        -0.2093,
+        0.2757
+      ],
+      "mesh_centre_world": [
+        -0.0292,
+        -0.2977,
+        0.2236
+      ]
+    },
+    "MARS_rig_v2": {
+      "type": "ARMATURE",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "parent": null
+    },
+    "MARS_SOCKET_L": {
+      "type": "MESH",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "parent": "MARS_rig_v2",
+      "verts": 24,
+      "faces": 1,
+      "boundary": 24,
+      "nonmanifold": 24,
+      "shape_keys": null,
+      "materials": [
+        "MARS_EYE_SOCKET"
+      ],
+      "modifiers": [],
+      "vgroups": [],
+      "bbox_min": [
+        -0.2255,
+        -0.1361,
+        0.3516
+      ],
+      "bbox_max": [
+        -0.0662,
+        -0.131,
+        0.511
+      ],
+      "mesh_centre_world": [
+        -0.1459,
+        -0.1336,
+        0.4313
+      ]
+    },
+    "MARS_SOCKET_R": {
+      "type": "MESH",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "parent": "MARS_rig_v2",
+      "verts": 24,
+      "faces": 1,
+      "boundary": 24,
+      "nonmanifold": 24,
+      "shape_keys": null,
+      "materials": [
+        "MARS_EYE_SOCKET"
+      ],
+      "modifiers": [],
+      "vgroups": [],
+      "bbox_min": [
+        0.0311,
+        -0.134,
+        0.3675
+      ],
+      "bbox_max": [
+        0.1905,
+        -0.1203,
+        0.5275
+      ],
+      "mesh_centre_world": [
+        0.1108,
+        -0.1272,
+        0.4475
+      ]
+    },
+    "MARS_TEETH_LOWER": {
+      "type": "MESH",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "parent": "MARS_rig_v2",
+      "verts": 934,
+      "faces": 1640,
+      "boundary": 196,
+      "nonmanifold": 196,
+      "shape_keys": null,
+      "materials": [
+        "MARS_ORAL_TEETH"
+      ],
+      "modifiers": [],
+      "vgroups": [],
+      "bbox_min": [
+        -0.1285,
+        -0.4074,
+        0.1773
+      ],
+      "bbox_max": [
+        0.0715,
+        -0.2524,
+        0.2291
+      ],
+      "mesh_centre_world": [
+        -0.0301,
+        -0.3463,
+        0.2064
+      ]
+    },
+    "MARS_TEETH_UPPER": {
+      "type": "MESH",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "parent": "MARS_rig_v2",
+      "verts": 934,
+      "faces": 1640,
+      "boundary": 196,
+      "nonmanifold": 196,
+      "shape_keys": null,
+      "materials": [
+        "MARS_ORAL_TEETH"
+      ],
+      "modifiers": [],
+      "vgroups": [],
+      "bbox_min": [
+        -0.1256,
+        -0.4104,
+        0.2038
+      ],
+      "bbox_max": [
+        0.0671,
+        -0.2271,
+        0.2571
+      ],
+      "mesh_centre_world": [
+        -0.0302,
+        -0.3313,
+        0.2269
+      ]
+    },
+    "MARS_TONGUE": {
+      "type": "MESH",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "parent": "MARS_rig_v2",
+      "verts": 933,
+      "faces": 1824,
+      "boundary": 40,
+      "nonmanifold": 40,
+      "shape_keys": [
+        "Basis",
+        "tongue_up",
+        "tongue_out"
+      ],
+      "materials": [
+        "MARS_ORAL_TONGUE"
+      ],
+      "modifiers": [],
+      "vgroups": [],
+      "bbox_min": [
+        -0.0905,
+        -0.3952,
+        0.1764
+      ],
+      "bbox_max": [
+        0.0413,
+        -0.2227,
+        0.2502
+      ],
+      "mesh_centre_world": [
+        -0.0271,
+        -0.2994,
+        0.1975
+      ]
+    }
+  },
+  "armatures": {
+    "MARS_rig_v2": [
+      "root",
+      "neck",
+      "head",
+      "jaw",
+      "eye.L",
+      "eye.R",
+      "dread_T",
+      "dread_L",
+      "dread_R",
+      "dread_BL",
+      "dread_BR",
+      "dread_B"
+    ]
+  }
+}

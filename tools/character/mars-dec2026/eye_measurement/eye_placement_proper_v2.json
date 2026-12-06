@@ -1,0 +1,319 @@
+{
+  "almond_shape_mediapipe_raycast_top_bottom": {
+    "eye_negX": {
+      "almond_vertical_centre_z_m": 0.4356,
+      "bottom_lid_m": [
+        -0.156,
+        -0.2545,
+        0.4209
+      ],
+      "height_mm": 29.4,
+      "inner_m": [
+        -0.0993,
+        -0.2485,
+        0.4376
+      ],
+      "note": "top point lands on the lid crease ~4.5mm above the rim top; the raycast almond is shifted up vs the hole. Treat as an upper bound, not the hole.",
+      "outer_m": [
+        -0.2072,
+        -0.2358,
+        0.4295
+      ],
+      "top_lid_m": [
+        -0.1583,
+        -0.2537,
+        0.4503
+      ]
+    },
+    "eye_posX": {
+      "almond_vertical_centre_z_m": 0.4472,
+      "bottom_lid_m": [
+        0.1109,
+        -0.2638,
+        0.4336
+      ],
+      "height_mm": 27.1,
+      "inner_m": [
+        0.0551,
+        -0.1941,
+        0.4456
+      ],
+      "note": "inner-corner ray hit the socket cup through the hole; bottom point is lower-lid skin just below the rim.",
+      "outer_m": [
+        0.1616,
+        -0.2371,
+        0.4446
+      ],
+      "top_lid_m": [
+        0.112,
+        -0.2543,
+        0.4607
+      ]
+    }
+  },
+  "almond_shape_mesh_truth_rim_boundary_verts": {
+    "eye_negX": {
+      "bottom_rim_m": [
+        -0.1611,
+        -0.2685,
+        0.4168
+      ],
+      "centre_m": [
+        -0.1495,
+        -0.2561,
+        0.4313
+      ],
+      "height_mm": 29.0,
+      "inner_corner_m": [
+        -0.0997,
+        -0.2499,
+        0.4344
+      ],
+      "n_rim_verts": 114,
+      "outer_corner_m": [
+        -0.1992,
+        -0.2429,
+        0.426
+      ],
+      "top_rim_m": [
+        -0.1283,
+        -0.2507,
+        0.4458
+      ],
+      "width_mm": 99.5,
+      "x_range_m": [
+        -0.1992,
+        -0.0997
+      ],
+      "z_range_m": [
+        0.4168,
+        0.4458
+      ]
+    },
+    "eye_posX": {
+      "bottom_rim_m": [
+        0.1133,
+        -0.2604,
+        0.4368
+      ],
+      "centre_m": [
+        0.1012,
+        -0.2531,
+        0.448
+      ],
+      "height_mm": 22.5,
+      "inner_corner_m": [
+        0.0474,
+        -0.2402,
+        0.4469
+      ],
+      "n_rim_verts": 107,
+      "outer_corner_m": [
+        0.155,
+        -0.2466,
+        0.4471
+      ],
+      "top_rim_m": [
+        0.1022,
+        -0.2523,
+        0.4593
+      ],
+      "width_mm": 107.6,
+      "x_range_m": [
+        0.0474,
+        0.155
+      ],
+      "z_range_m": [
+        0.4368,
+        0.4593
+      ]
+    }
+  },
+  "blink_audit_same_session": {
+    "anatomy_researched": "Upper lid: levator palpebrae superioris, 12-20mm elevation; lower lid has no true levator, moves by capsulopalpebral fascia + orbicularis. In a blink the upper lid descends vertically (fast, ~17-20 cm/s) and the lower lid moves mostly horizontally/nasally with a small real upward lift, and the lids meet with the upper lid overlapping ('over-blinking') the lower by ~0.7mm+ in humans \u2014 central lid margins do not simply touch edge-to-edge (Doane 1980 high-speed study, PubMed 7369314; lid-margin apposition model, ScienceDirect S1367048415000144; Optometry Times 'Think about the blink'). Mars scale: aperture 20-26mm vs human 9-11mm, so the measured 24mm upper / 8mm lower split is the correctly scaled version of the same anatomy. Marquis's direction (both lids move, bottom lifts up to meet the top) is already what the rig does \u2014 kept, not redesigned; the fix is the saved rest pose.",
+    "bug_found": "The saved file MARS_proper_v2.blend has ALL shape keys saved at value 1.0 (blink_L/R, AA, OH, EE, MM, smile) \u2014 opening the file shows the eyes CLOSED and the mouth in all mouth shapes at once. Render scripts reset the keys to 0, which is why the proof renders looked open. This is almost certainly what Marquis saw as 'the eyes closing wrong'. The fixed file saves all shape keys at 0 (rest pose).",
+    "finding": "Blink is lid-only: eyeball centre moves 0.0mm from blink 0 to blink 1, eye bones stay at 0 rotation, and the blink shape keys move only head-mesh lid verts (upper lid down max 24mm, lower lid up max 8mm - both lids move, upper doing ~3/4 of the travel, lower ~1/4, meeting with the upper lid overlapping the lower by ~11mm at full close, matching the anatomy research: upper lid does most of the vertical travel, lower lid lifts and moves slightly inward, lids meet with the upper overlapping the lower). blink_L moves only the negX side, blink_R only posX. BUT the first closure check FAILED: a front-raycast over the eye opening showed 47% (negX) / 21% (posX) of rays still hitting the ball at blink 1.0 - the upper lid rolled 4mm BACKWARD as it descended and slid behind the ball instead of over it. FIXED in the fixed file (scripts/fix_blink_roll.py + fix_blink_roll2.py): upper lid now rolls 8mm FORWARD as it descends, hugging the ball. After the fix the same raycast reads 3% / 0% ball visible at blink 1.0 (half blink 34% / 21%). Remaining limit: the negX eye still shows a small white crescent at the very top from a tight close-up angle (the ball upper cap over the lid line; the brow skin sits behind the ball front, so no lid-key tweak can cover it - removing it needs a brow/lid-fold remodel). From the front it is 2-3% of the eye area; posX closes fully.",
+    "closure_raycast": {
+      "blink_0": {
+        "negX_ball_pct": 66,
+        "posX_ball_pct": 58
+      },
+      "blink_0.5_after_fix": {
+        "negX_ball_pct": 34,
+        "posX_ball_pct": 21
+      },
+      "blink_1.0_after_fix": {
+        "negX_ball_pct": 3,
+        "posX_ball_pct": 0
+      },
+      "blink_1.0_before_fix": {
+        "negX_ball_pct": 47,
+        "posX_ball_pct": 21
+      },
+      "method": "front-parallel rays over the eye opening (x centre+-45mm, z centre+-14mm), counting first hits on the eyeball vs head skin"
+    }
+  },
+  "coordinate_system": "Blender world, metres. X: -X=image-left in front render, +X=image-right. Y: -Y=forward out of face, +Y=into skull. Z: up. Mars faces -Y.",
+  "correct_seated_centres_after_move_m": {
+    "eye_negX": [
+      -0.1496,
+      -0.2185,
+      0.435
+    ],
+    "eye_posX": [
+      0.1001,
+      -0.2118,
+      0.4492
+    ],
+    "move_applied": {
+      "eye_negX": {
+        "dx_mm": 0,
+        "dy_mm": 0,
+        "dz_mm": 4
+      },
+      "eye_posX": {
+        "dx_mm": 0,
+        "dy_mm": 0,
+        "dz_mm": 2
+      }
+    },
+    "plain": "Both eyes move straight UP only \u2014 negX up 4mm, posX up 2mm. No sideways move, no depth move. After the move the iris top sits ~4mm above the hole's top edge, covered by the upper lid (about 1/6 of the iris, like a real eye), and ~3mm of white shows below the iris, so the iris sits in the middle of the white almond instead of low in it. Socket cups move up with the balls by the same amount; socket discs stay (the hole does not move)."
+  },
+  "cross_check_vs_prior_measurement": "eye_placement_measurement.json adopted iris centres were negX 0.431 / posX 0.449. The new move lands negX at 0.435 (4mm above the old adopted centre \u2014 the old measurement used the intact head's lid lines; the cut model's visible almond sits higher because of the lid fold) and posX at 0.4492 (matches the old adopted centre). The old v2 depth error (orbs 28mm too shallow) does NOT apply here: proper_v2 balls are already seated 38/41mm deep with the front pole behind the lid plane, verified by raycast grid (eyeball is the first hit down the centre column, lid skin only outside the hole).",
+  "date": "2026-12-06",
+  "files": {
+    "before_renders": "proper_v2/proper_v2_before_front.png / _side.png / _threequarter.png",
+    "eye_zooms": "proper_v2/negX_eye_zoom.png / posX_eye_zoom.png",
+    "mediapipe": "proper_v2/mvmp478/landmarks.json + report.json + overlay.png",
+    "ortho_camera": "proper_v2/ortho_camera.json",
+    "ortho_render": "proper_v2/proper_v2_ortho_front.png",
+    "raycast": "proper_v2/raycast_proper_v2.json"
+  },
+  "iris_disc_actual_mesh_face_centres": {
+    "eye_negX": {
+      "ball_diameter_mm": 79.5,
+      "bone_centre_m": [
+        -0.1485,
+        -0.2185,
+        0.4313
+      ],
+      "centre_m": [
+        -0.1496,
+        -0.2549,
+        0.431
+      ],
+      "diameter_mm": 29.7,
+      "pupil_centre_m": [
+        -0.1496,
+        -0.2541,
+        0.4311
+      ]
+    },
+    "eye_posX": {
+      "ball_diameter_mm": 85.2,
+      "bone_centre_m": [
+        0.1035,
+        -0.2118,
+        0.4475
+      ],
+      "centre_m": [
+        0.1001,
+        -0.2507,
+        0.4472
+      ],
+      "diameter_mm": 31.3,
+      "pupil_centre_m": [
+        0.1002,
+        -0.2498,
+        0.4472
+      ]
+    }
+  },
+  "mediapipe": {
+    "blendshapes_note": "eyeLookDownLeft 0.82 / eyeLookDownRight 0.84 \u2014 MediaPipe reads the eyes as looking down, i.e. the iris sits low in the eye outline. eyeBlinkLeft 0.35 / eyeBlinkRight 0.14.",
+    "eye_metrics_px": {
+      "left_aperture": 29.33,
+      "left_eye_width": 107.77,
+      "left_iris_centre_px": [
+        354.5,
+        499.8
+      ],
+      "right_aperture": 27.06,
+      "right_eye_width": 106.1,
+      "right_iris_centre_px": [
+        625.1,
+        488.7
+      ]
+    },
+    "faces_detected": 1,
+    "image": "proper_v2/proper_v2_ortho_front.png",
+    "landmark_count": 478,
+    "status": "OK"
+  },
+  "method": "Orthographic front render (1024px, orthoScale 1.028291, 1.004mm/px, Cycles 16sp, shape keys reset to 0) -> MediaPipe Face Landmarker 478/478 -> raycast onto the real surface + direct mesh measurement (aperture rim = boundary verts of the head mesh; iris/pupil disc face-centres) + pixel-colour column profiles at the iris-centre columns + close-up visual inspection of the renders. Cross-checked against face_anatomy.json (intact LOD2) and eye_placement_measurement.json (v2 orbs).",
+  "model": "workspace/god-molecule/stream2/derived/proper_v2/MARS_proper_v2.blend",
+  "schema": "god-molecule.eye-placement-measurement-proper-v2.v1",
+  "sclera_white_in_the_render": {
+    "pixel_white_bbox_in_mediapipe_outline": {
+      "eye_negX": {
+        "centre_z_m": 0.4358,
+        "note": "top is lid skin above the rim (rim top is y~489); contaminated upward, so this is an upper bound.",
+        "white_y_px": [
+          484,
+          513
+        ]
+      },
+      "eye_posX": {
+        "centre_z_m": 0.4499,
+        "note": "same caveat, smaller.",
+        "white_y_px": [
+          473,
+          496
+        ]
+      }
+    },
+    "what_was_seen": "Close-up zooms of both eyes: the brown iris + pupil sit in the LOWER half of the white opening, a wide band of white shows above the iris and almost none below it, and the bottom of the iris is cut by the lower lid. The iris disc fills the cut hole top-to-bottom at centre-x (raycast grid: iris/pupil faces are the first hit all down the centre column), so the 'low' read comes from the visible white almond: bright upper-lid skin + the lid crease sit above the hole, while the lower lid cuts the iris at the bottom.",
+    "white_band_inside_hole_centre_column": {
+      "eye_negX": "white above iris ~1px inside the hole, iris 490..515px, white below iris ~3px \u2014 iris fills the hole; the low read is the lid/crease above the hole, not a gap in the hole.",
+      "eye_posX": "iris fills the hole; white above/below only a few px."
+    }
+  },
+  "side_definitions": {
+    "eye_negX": {
+      "bone": "eye.L",
+      "image_position": "left in front render",
+      "mars_own": "RIGHT eye",
+      "object": "MARS_EYE_L",
+      "x_sign": "-X"
+    },
+    "eye_posX": {
+      "bone": "eye.R",
+      "image_position": "right in front render",
+      "mars_own": "LEFT eye",
+      "object": "MARS_EYE_R",
+      "x_sign": "+X"
+    }
+  },
+  "task": "MEASURE the whites (sclera) on the ACTUAL rigged proper_v2 model, then move the eyes. No push, no repo, workspace only.",
+  "vertical_offset_iris_vs_visible_almond_centre_mm": {
+    "eye_negX": {
+      "dz_mm": -4.6,
+      "plain": "iris is ~4-5mm too low: MediaPipe almond centre z 0.4356 vs iris disc 0.4310; white-bbox centre 0.4358 agrees. Rim centre 0.4313 is NOT the visual centre \u2014 the lid crease/bright lid above the hole lifts the visible almond."
+    },
+    "eye_posX": {
+      "dz_mm": -2.0,
+      "plain": "iris is ~2mm too low: prior adopted iris centre 0.449 (face_anatomy, intact head) vs current disc 0.4472; white-bbox centre 0.4499 agrees within 1mm. MediaPipe raycast almond centre 0.4472 happens to equal the disc \u2014 the raycast bottom point is lower-lid skin, so trust the adopted centre + white bbox here, not the raycast bottom."
+    }
+  },
+  "x_and_depth": {
+    "eye_negX": {
+      "dx_mm_vs_rim_centre": -0.1,
+      "plain": "centred left-right in the hole; do not move in X. Depth: ball seated 37.6mm, front pole ~3mm behind lid plane \u2014 already correct, do not move in Y."
+    },
+    "eye_posX": {
+      "dx_mm_vs_rim_centre": -1.1,
+      "plain": "centred left-right in the hole within 1mm; do not move in X. Depth: seated 41.4mm, front pole ~3mm behind lid plane \u2014 already correct, do not move in Y."
+    },
+    "note": "MediaPipe's outline ring is wider than the hole (108mm vs 99.5/107.6mm) and shifted outward on both sides \u2014 it tracks the lid crease, not the hole edge. Do NOT use its X centre; the rim is the truth for X."
+  }
+}

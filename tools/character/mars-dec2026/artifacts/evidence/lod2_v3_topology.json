@@ -1,0 +1,19 @@
+{
+  "before": {
+    "boundary": 12504,
+    "len_m": 138.32,
+    "nonmanifold": 12562
+  },
+  "after_merge": {
+    "boundary": 11947,
+    "len_m": 137.17,
+    "nonmanifold": 12196
+  },
+  "after_fill": {
+    "boundary": 5445,
+    "len_m": 20.34,
+    "nonmanifold": 5694,
+    "verts": 56517,
+    "faces": 99455
+  }
+}

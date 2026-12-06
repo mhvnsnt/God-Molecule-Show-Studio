@@ -1,0 +1,10 @@
+{
+  "voxel_size": 0.0055,
+  "verts": 161032,
+  "faces": 161034,
+  "boundary": 0,
+  "boundary_len_m": 0,
+  "nonmanifold": 0,
+  "signed_volume_m3": 0.2569,
+  "boundary_locations": {}
+}

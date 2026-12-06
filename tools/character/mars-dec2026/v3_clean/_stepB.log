@@ -1,0 +1,14 @@
+00:02.075  blend            | Read blend: "/home/hatch/workspace/god-molecule/stream2/derived/v3_clean/_work_source_import.blend"
+BEFORE verts=1114516 faces=1940858
+APPLYING VOXEL REMESH voxel_size=0.002
+REMESHED verts=1239876 faces=1239880
+NORMALS RECALC OUTSIDE + SMOOTH SHADING DONE
+TOPO verts=1239876 faces=1239880 boundary=0 boundary_len_m=0.000 nonmanifold=0 signed_volume=0.2566
+BOUNDARY LOCATIONS {}
+{"voxel_size": 0.002, "verts": 1239876, "faces": 1239880, "boundary": 0, "boundary_len_m": 0, "nonmanifold": 0, "signed_volume_m3": 0.2566, "boundary_locations": {}}
+Info: Saved as "_work_remeshed.blend"
+SAVED /home/hatch/workspace/god-molecule/stream2/derived/v3_clean/_work_remeshed.blend
+STEP_B: DONE
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:31:47)
+
+Blender quit

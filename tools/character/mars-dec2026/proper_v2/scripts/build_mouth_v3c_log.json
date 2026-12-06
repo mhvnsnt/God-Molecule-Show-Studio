@@ -1,0 +1,12 @@
+{
+  "base": "/home/hatch/workspace/god-molecule/stream2/derived/MARS_LOD2_mouth_v3b.blend",
+  "fixes": [
+    "delete_straddling_skin_faces",
+    "wall_weights_consistent"
+  ],
+  "skin_faces_deleted": 27,
+  "wall_faces_weight_fixed": 55,
+  "mixed_skin_faces_remaining": 0,
+  "time_s": 9.5,
+  "skin_faces_deleted_pass2": 0
+}
