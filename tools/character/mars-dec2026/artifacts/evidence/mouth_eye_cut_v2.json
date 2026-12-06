@@ -1,0 +1,90 @@
+{
+  "input": "/home/hatch/workspace/god-molecule/stream2/derived/MARS_LOD2_oral.blend",
+  "output": "/home/hatch/workspace/god-molecule/stream2/derived/MARS_LOD2_mouth_v2.blend",
+  "materials_fixed": [
+    "MARS_ORAL_TEETH",
+    "MARS_ORAL_GUMS",
+    "MARS_ORAL_TONGUE",
+    "MARS_ORAL_CAVITY"
+  ],
+  "jaw_scaled": {
+    "MARS_ORAL_TEETH": {
+      "scale": 0.37,
+      "max_delta_before_m": 0.0381,
+      "max_delta_after_m": 0.0141
+    },
+    "MARS_ORAL_GUMS": {
+      "scale": 0.37,
+      "max_delta_before_m": 0.0381,
+      "max_delta_after_m": 0.0141
+    },
+    "MARS_ORAL_TONGUE": {
+      "scale": 0.37,
+      "max_delta_before_m": 0.0315,
+      "max_delta_after_m": 0.0117
+    }
+  },
+  "sock_render_hidden": true,
+  "faces_deleted": {
+    "mouth": 254,
+    "eye_L": 96,
+    "eye_R": 90
+  },
+  "apertures": [
+    {
+      "name": "mouth",
+      "centre": [
+        -0.036,
+        -0.432,
+        0.237
+      ],
+      "width_m": 0.212,
+      "height_m": 0.018,
+      "roll_deg": 4.37
+    },
+    {
+      "name": "eye_L",
+      "centre": [
+        -0.157,
+        -0.255,
+        0.427
+      ],
+      "width_m": 0.1109,
+      "height_m": 0.0252,
+      "roll_deg": 0.0
+    },
+    {
+      "name": "eye_R",
+      "centre": [
+        0.102,
+        -0.253,
+        0.448
+      ],
+      "width_m": 0.1071,
+      "height_m": 0.0251,
+      "roll_deg": 0.0
+    }
+  ],
+  "boundary_edges_after_cut": 12744,
+  "eye_material_created": true,
+  "eyeballs": [
+    {
+      "name": "MARS_EYE_L",
+      "centre": [
+        -0.157,
+        -0.24076,
+        0.427
+      ],
+      "radius_m": 0.045
+    },
+    {
+      "name": "MARS_EYE_R",
+      "centre": [
+        0.102,
+        -0.23876,
+        0.448
+      ],
+      "radius_m": 0.045
+    }
+  ]
+}

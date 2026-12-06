@@ -1,0 +1,49 @@
+{
+  "image": "derived/eye_measurement/proper_v2/proper_v2_ortho_front.png",
+  "width": 1024,
+  "height": 1024,
+  "faces_detected": 1,
+  "landmark_count": 478,
+  "status": "OK",
+  "eye_metrics_px": {
+    "left_aperture": 29.328727018151188,
+    "right_aperture": 27.05573523616534,
+    "left_eye_width": 107.77049658894431,
+    "right_eye_width": 106.09884962231979,
+    "left_iris_centre": [
+      354.4786376953125,
+      499.80157470703125
+    ],
+    "right_iris_centre": [
+      625.1326904296875,
+      488.7244873046875
+    ],
+    "brow_to_lid_left": 103.32051524306905,
+    "brow_to_lid_right": 105.61726017110071,
+    "mouth_width": 231.22256780479017,
+    "mouth_height": 98.72824880607729
+  },
+  "blendshapes": {
+    "browInnerUp": 0.341,
+    "browOuterUpLeft": 0.6493,
+    "browOuterUpRight": 0.6306,
+    "eyeBlinkLeft": 0.3488,
+    "eyeBlinkRight": 0.143,
+    "eyeLookDownLeft": 0.8194,
+    "eyeLookDownRight": 0.8441,
+    "eyeLookInLeft": 0.0321,
+    "eyeLookInRight": 0.1105,
+    "eyeLookOutLeft": 0.1505,
+    "eyeLookOutRight": 0.0571,
+    "eyeSquintLeft": 0.1045,
+    "eyeSquintRight": 0.0713,
+    "mouthFrownLeft": 0.0616,
+    "mouthFrownRight": 0.0694,
+    "mouthPucker": 0.223,
+    "mouthShrugUpper": 0.0936,
+    "mouthStretchLeft": 0.0311,
+    "mouthStretchRight": 0.0695,
+    "mouthUpperUpLeft": 0.0954,
+    "mouthUpperUpRight": 0.1182
+  }
+}

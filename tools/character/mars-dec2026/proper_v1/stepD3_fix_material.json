@@ -1,0 +1,5 @@
+{
+  "fix": "replaced GENERATED bake images with FILE images loaded from saved PNGs + packed",
+  "basecolor_png": "/home/hatch/workspace/god-molecule/stream2/derived/proper_v1/proper_basecolor_2048.png",
+  "normal_png": "/home/hatch/workspace/god-molecule/stream2/derived/proper_v1/proper_normal_2048.png"
+}

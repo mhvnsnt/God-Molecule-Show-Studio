@@ -1,0 +1,51 @@
+{
+  "schema": "god-molecule.mars-lod2.v1",
+  "asset": "MARS_LOD2.glb",
+  "required_path": "assets/source_models/MARS_LOD2.glb",
+  "derived_from": {
+    "file": "tools/character/Marshead_Tripo_63779a1f.glb",
+    "size_bytes": 61846048,
+    "sha256": "e317d06aba68c7cdf56a3e3a0b639770714a8a1f7287897f74672cb191d0fff1",
+    "vertices": 1114516,
+    "faces": 1940858,
+    "bounds": [
+      [
+        -0.4893036484718323,
+        0.0,
+        -0.4885864853858948
+      ],
+      [
+        0.4893036484718323,
+        0.843902587890625,
+        0.4885864853858948
+      ]
+    ]
+  },
+  "method": "trimesh simplify_quadric_decimation (fast-simplification) outside Blender; source GLB untouched; target 100000 faces (same target as v1 rig decimation). KNOWN LIMIT: fast-simplification drops UVs and the PBR material, so this v1 export has 0 textures / has_uv=false (same UV loss as the v1 rig decimation). UVs + textures are restored in the Blender pass (Data Transfer from source).",
+  "result": {
+    "size_bytes": 1894116,
+    "sha256": "751af37bac8beaebd9a373358b3104f4d09ed1354d8a1a42b39f16d19c233beb",
+    "vertices": 57779,
+    "faces": 100000,
+    "has_uv": false,
+    "materials": [],
+    "textures": 0,
+    "images": [],
+    "bounds": [
+      [
+        -0.48984805594401526,
+        0.0,
+        -0.48860460288081387
+      ],
+      [
+        0.4894767931806723,
+        0.8445002753668615,
+        0.48793597228715707
+      ]
+    ],
+    "skins": 0
+  },
+  "generated_utc": "2026-12-06T03:30:19Z",
+  "tool": "trimesh + fast-simplification (venv), Blender 5.2.4 LTS available for next steps",
+  "notes": "No rig, no morphs in this file: LOD2 is the decimated canonical mesh. Rig/eyes/oral work layers on top of it. v1 export is UNTEXTURED (UVs dropped by the simplifier); textured v2 comes from the Blender UV-transfer pass."
+}

@@ -1,0 +1,535 @@
+[
+  {
+    "frame": 0,
+    "head_yaw": 0.0,
+    "head_pitch": 0.0,
+    "dread_T_swing_deg": 0.0,
+    "dread_T_tip_world": [
+      -0.017,
+      0.183,
+      0.79
+    ],
+    "dread_L_swing_deg": 0.0,
+    "dread_L_tip_world": [
+      -0.41,
+      0.103,
+      0.39
+    ],
+    "dread_R_swing_deg": 0.0,
+    "dread_R_tip_world": [
+      0.369,
+      0.109,
+      0.383
+    ],
+    "dread_BL_swing_deg": 0.0,
+    "dread_BL_tip_world": [
+      -0.31,
+      0.336,
+      0.401
+    ],
+    "dread_BR_swing_deg": 0.0,
+    "dread_BR_tip_world": [
+      0.278,
+      0.305,
+      0.387
+    ],
+    "dread_B_swing_deg": 0.0,
+    "dread_B_tip_world": [
+      -0.019,
+      0.461,
+      0.406
+    ]
+  },
+  {
+    "frame": 12,
+    "head_yaw": 0.0,
+    "head_pitch": 0.0,
+    "dread_T_swing_deg": -0.1,
+    "dread_T_tip_world": [
+      -0.016,
+      0.183,
+      0.79
+    ],
+    "dread_L_swing_deg": -0.03,
+    "dread_L_tip_world": [
+      -0.41,
+      0.103,
+      0.39
+    ],
+    "dread_R_swing_deg": -0.02,
+    "dread_R_tip_world": [
+      0.369,
+      0.109,
+      0.383
+    ],
+    "dread_BL_swing_deg": -0.03,
+    "dread_BL_tip_world": [
+      -0.31,
+      0.336,
+      0.401
+    ],
+    "dread_BR_swing_deg": -0.02,
+    "dread_BR_tip_world": [
+      0.278,
+      0.304,
+      0.387
+    ],
+    "dread_B_swing_deg": -0.03,
+    "dread_B_tip_world": [
+      -0.019,
+      0.461,
+      0.406
+    ]
+  },
+  {
+    "frame": 20,
+    "head_yaw": 18.0,
+    "head_pitch": 0.0,
+    "dread_T_swing_deg": 19.64,
+    "dread_T_tip_world": [
+      -0.077,
+      0.167,
+      0.789
+    ],
+    "dread_L_swing_deg": -341.63,
+    "dread_L_tip_world": [
+      -0.423,
+      -0.032,
+      0.39
+    ],
+    "dread_R_swing_deg": 18.19,
+    "dread_R_tip_world": [
+      0.314,
+      0.217,
+      0.383
+    ],
+    "dread_BL_swing_deg": 18.42,
+    "dread_BL_tip_world": [
+      -0.4,
+      0.221,
+      0.401
+    ],
+    "dread_BR_swing_deg": 18.24,
+    "dread_BR_tip_world": [
+      0.169,
+      0.377,
+      0.387
+    ],
+    "dread_B_swing_deg": 18.47,
+    "dread_B_tip_world": [
+      -0.164,
+      0.431,
+      0.406
+    ]
+  },
+  {
+    "frame": 24,
+    "head_yaw": 17.67,
+    "head_pitch": 2.59,
+    "dread_T_swing_deg": 20.33,
+    "dread_T_tip_world": [
+      -0.078,
+      0.163,
+      0.785
+    ],
+    "dread_L_swing_deg": -339.94,
+    "dread_L_tip_world": [
+      -0.428,
+      -0.045,
+      0.389
+    ],
+    "dread_R_swing_deg": 17.09,
+    "dread_R_tip_world": [
+      0.309,
+      0.205,
+      0.38
+    ],
+    "dread_BL_swing_deg": 19.5,
+    "dread_BL_tip_world": [
+      -0.398,
+      0.21,
+      0.414
+    ],
+    "dread_BR_swing_deg": 17.8,
+    "dread_BR_tip_world": [
+      0.17,
+      0.37,
+      0.398
+    ],
+    "dread_B_swing_deg": 18.92,
+    "dread_B_tip_world": [
+      -0.166,
+      0.428,
+      0.418
+    ]
+  },
+  {
+    "frame": 28,
+    "head_yaw": 15.33,
+    "head_pitch": 7.41,
+    "dread_T_swing_deg": 16.48,
+    "dread_T_tip_world": [
+      -0.052,
+      0.131,
+      0.805
+    ],
+    "dread_L_swing_deg": -344.43,
+    "dread_L_tip_world": [
+      -0.425,
+      -0.011,
+      0.4
+    ],
+    "dread_R_swing_deg": 15.42,
+    "dread_R_tip_world": [
+      0.325,
+      0.202,
+      0.393
+    ],
+    "dread_BL_swing_deg": 15.81,
+    "dread_BL_tip_world": [
+      -0.388,
+      0.238,
+      0.443
+    ],
+    "dread_BR_swing_deg": 15.27,
+    "dread_BR_tip_world": [
+      0.187,
+      0.365,
+      0.425
+    ],
+    "dread_B_swing_deg": 15.41,
+    "dread_B_tip_world": [
+      -0.14,
+      0.439,
+      0.462
+    ]
+  },
+  {
+    "frame": 36,
+    "head_yaw": -2.0,
+    "head_pitch": 9.59,
+    "dread_T_swing_deg": 3.04,
+    "dread_T_tip_world": [
+      -0.015,
+      0.101,
+      0.823
+    ],
+    "dread_L_swing_deg": -2.94,
+    "dread_L_tip_world": [
+      -0.409,
+      0.125,
+      0.42
+    ],
+    "dread_R_swing_deg": -0.05,
+    "dread_R_tip_world": [
+      0.369,
+      0.109,
+      0.414
+    ],
+    "dread_BL_swing_deg": -2.05,
+    "dread_BL_tip_world": [
+      -0.3,
+      0.35,
+      0.463
+    ],
+    "dread_BR_swing_deg": -0.81,
+    "dread_BR_tip_world": [
+      0.288,
+      0.306,
+      0.442
+    ],
+    "dread_B_swing_deg": -1.64,
+    "dread_B_tip_world": [
+      -0.006,
+      0.453,
+      0.493
+    ]
+  },
+  {
+    "frame": 44,
+    "head_yaw": -18.0,
+    "head_pitch": 5.0,
+    "dread_T_swing_deg": -20.1,
+    "dread_T_tip_world": [
+      0.038,
+      0.144,
+      0.805
+    ],
+    "dread_L_swing_deg": -19.21,
+    "dread_L_tip_world": [
+      -0.35,
+      0.23,
+      0.399
+    ],
+    "dread_R_swing_deg": -18.02,
+    "dread_R_tip_world": [
+      0.391,
+      -0.011,
+      0.393
+    ],
+    "dread_BL_swing_deg": -18.87,
+    "dread_BL_tip_world": [
+      -0.186,
+      0.421,
+      0.431
+    ],
+    "dread_BR_swing_deg": -18.29,
+    "dread_BR_tip_world": [
+      0.36,
+      0.202,
+      0.414
+    ],
+    "dread_B_swing_deg": -18.89,
+    "dread_B_tip_world": [
+      0.132,
+      0.444,
+      0.447
+    ]
+  },
+  {
+    "frame": 52,
+    "head_yaw": -13.33,
+    "head_pitch": -4.04,
+    "dread_T_swing_deg": -13.41,
+    "dread_T_tip_world": [
+      0.03,
+      0.209,
+      0.773
+    ],
+    "dread_L_swing_deg": -12.64,
+    "dread_L_tip_world": [
+      -0.377,
+      0.19,
+      0.382
+    ],
+    "dread_R_swing_deg": -13.94,
+    "dread_R_tip_world": [
+      0.382,
+      0.017,
+      0.375
+    ],
+    "dread_BL_swing_deg": -12.93,
+    "dread_BL_tip_world": [
+      -0.225,
+      0.394,
+      0.376
+    ],
+    "dread_BR_swing_deg": -13.72,
+    "dread_BR_tip_world": [
+      0.34,
+      0.228,
+      0.366
+    ],
+    "dread_B_swing_deg": -13.17,
+    "dread_B_tip_world": [
+      0.086,
+      0.451,
+      0.372
+    ]
+  },
+  {
+    "frame": 60,
+    "head_yaw": -4.67,
+    "head_pitch": -4.44,
+    "dread_T_swing_deg": -5.5,
+    "dread_T_tip_world": [
+      0.001,
+      0.225,
+      0.759
+    ],
+    "dread_L_swing_deg": -2.93,
+    "dread_L_tip_world": [
+      -0.4,
+      0.122,
+      0.374
+    ],
+    "dread_R_swing_deg": -6.9,
+    "dread_R_tip_world": [
+      0.376,
+      0.063,
+      0.368
+    ],
+    "dread_BL_swing_deg": -3.81,
+    "dread_BL_tip_world": [
+      -0.282,
+      0.35,
+      0.371
+    ],
+    "dread_BR_swing_deg": -6.02,
+    "dread_BR_tip_world": [
+      0.302,
+      0.268,
+      0.364
+    ],
+    "dread_B_swing_deg": -4.71,
+    "dread_B_tip_world": [
+      0.019,
+      0.458,
+      0.36
+    ]
+  },
+  {
+    "frame": 68,
+    "head_yaw": 0.0,
+    "head_pitch": 0.0,
+    "dread_T_swing_deg": 1.28,
+    "dread_T_tip_world": [
+      -0.019,
+      0.167,
+      0.801
+    ],
+    "dread_L_swing_deg": -0.93,
+    "dread_L_tip_world": [
+      -0.412,
+      0.11,
+      0.4
+    ],
+    "dread_R_swing_deg": 1.56,
+    "dread_R_tip_world": [
+      0.366,
+      0.119,
+      0.393
+    ],
+    "dread_BL_swing_deg": -0.4,
+    "dread_BL_tip_world": [
+      -0.311,
+      0.342,
+      0.406
+    ],
+    "dread_BR_swing_deg": 1.0,
+    "dread_BR_tip_world": [
+      0.278,
+      0.315,
+      0.39
+    ],
+    "dread_B_swing_deg": 0.27,
+    "dread_B_tip_world": [
+      -0.021,
+      0.46,
+      0.416
+    ]
+  },
+  {
+    "frame": 76,
+    "head_yaw": 0.0,
+    "head_pitch": 0.0,
+    "dread_T_swing_deg": -0.52,
+    "dread_T_tip_world": [
+      -0.016,
+      0.189,
+      0.784
+    ],
+    "dread_L_swing_deg": 0.43,
+    "dread_L_tip_world": [
+      -0.409,
+      0.099,
+      0.386
+    ],
+    "dread_R_swing_deg": -0.7,
+    "dread_R_tip_world": [
+      0.369,
+      0.104,
+      0.38
+    ],
+    "dread_BL_swing_deg": 0.19,
+    "dread_BL_tip_world": [
+      -0.31,
+      0.334,
+      0.399
+    ],
+    "dread_BR_swing_deg": -0.43,
+    "dread_BR_tip_world": [
+      0.278,
+      0.3,
+      0.387
+    ],
+    "dread_B_swing_deg": -0.12,
+    "dread_B_tip_world": [
+      -0.018,
+      0.462,
+      0.402
+    ]
+  },
+  {
+    "frame": 84,
+    "head_yaw": 0.0,
+    "head_pitch": 0.0,
+    "dread_T_swing_deg": 0.22,
+    "dread_T_tip_world": [
+      -0.017,
+      0.18,
+      0.792
+    ],
+    "dread_L_swing_deg": -0.16,
+    "dread_L_tip_world": [
+      -0.411,
+      0.104,
+      0.392
+    ],
+    "dread_R_swing_deg": 0.28,
+    "dread_R_tip_world": [
+      0.368,
+      0.111,
+      0.385
+    ],
+    "dread_BL_swing_deg": -0.08,
+    "dread_BL_tip_world": [
+      -0.31,
+      0.337,
+      0.402
+    ],
+    "dread_BR_swing_deg": 0.18,
+    "dread_BR_tip_world": [
+      0.278,
+      0.306,
+      0.388
+    ],
+    "dread_B_swing_deg": 0.05,
+    "dread_B_tip_world": [
+      -0.019,
+      0.461,
+      0.408
+    ]
+  },
+  {
+    "frame": 95,
+    "head_yaw": 0.0,
+    "head_pitch": 0.0,
+    "dread_T_swing_deg": -0.1,
+    "dread_T_tip_world": [
+      -0.017,
+      0.184,
+      0.789
+    ],
+    "dread_L_swing_deg": 0.07,
+    "dread_L_tip_world": [
+      -0.41,
+      0.102,
+      0.39
+    ],
+    "dread_R_swing_deg": -0.12,
+    "dread_R_tip_world": [
+      0.369,
+      0.108,
+      0.383
+    ],
+    "dread_BL_swing_deg": 0.03,
+    "dread_BL_tip_world": [
+      -0.31,
+      0.336,
+      0.4
+    ],
+    "dread_BR_swing_deg": -0.08,
+    "dread_BR_tip_world": [
+      0.278,
+      0.304,
+      0.387
+    ],
+    "dread_B_swing_deg": -0.02,
+    "dread_B_tip_world": [
+      -0.019,
+      0.462,
+      0.405
+    ]
+  }
+]

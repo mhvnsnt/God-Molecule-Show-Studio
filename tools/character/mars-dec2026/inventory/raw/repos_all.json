@@ -1,0 +1,1410 @@
+[
+ {
+  "name": "wh-mocap-viewer",
+  "full_name": "mhvnsnt/wh-mocap-viewer",
+  "private": false,
+  "description": "Stick-figure mocap viewer \u2014 test fighting-game animations on the little blue and orange guys (white grid, shadows, thrower cyan / victim orange). Plays real source clip data.",
+  "language": "JavaScript",
+  "updated_at": "2026-11-30T16:43:40Z"
+ },
+ {
+  "name": "Wrestli6game-3",
+  "full_name": "mhvnsnt/Wrestli6game-3",
+  "private": false,
+  "description": "Sovereign Striker ",
+  "language": "TypeScript",
+  "updated_at": "2026-10-27T17:50:31Z"
+ },
+ {
+  "name": "chimera-rom-nomercy",
+  "full_name": "mhvnsnt/chimera-rom-nomercy",
+  "private": true,
+  "description": "WWF No Mercy N64 ROM for Chimera Emulator Hub (jsDelivr CORS)",
+  "language": null,
+  "updated_at": "2026-10-27T17:15:25Z"
+ },
+ {
+  "name": "clouddog-storage",
+  "full_name": "mhvnsnt/clouddog-storage",
+  "private": true,
+  "description": "CloudDog 24/7 daemon bulk store: verified file mirrors cleared off local disk (releases named clouddog-YYYYMMDD)",
+  "language": null,
+  "updated_at": "2026-10-27T17:15:33Z"
+ },
+ {
+  "name": "pokemon-arena-3d",
+  "full_name": "mhvnsnt/pokemon-arena-3d",
+  "private": true,
+  "description": "Pokemon Arena 3D \u2014 real-time 3D arena battles, teams of 3, Three.js/WebGL web build",
+  "language": "JavaScript",
+  "updated_at": "2026-11-22T09:21:00Z"
+ },
+ {
+  "name": "Breakbones-hall-of-meat",
+  "full_name": "mhvnsnt/Breakbones-hall-of-meat",
+  "private": false,
+  "description": "Hall of meat game ",
+  "language": "TypeScript",
+  "updated_at": "2026-10-27T17:14:27Z"
+ },
+ {
+  "name": "cn-gigaleak-my-gym-partner",
+  "full_name": "mhvnsnt/cn-gigaleak-my-gym-partner",
+  "private": true,
+  "description": "CN Gigaleak archive: my-gym-partner production materials (study only)",
+  "language": "PostScript",
+  "updated_at": "2026-10-27T17:16:41Z"
+ },
+ {
+  "name": "box-storage",
+  "full_name": "mhvnsnt/box-storage",
+  "private": true,
+  "description": "Grok Bot box disk offload: old renders, frames, playtest captures (private)",
+  "language": "Python",
+  "updated_at": "2026-10-27T17:14:25Z"
+ },
+ {
+  "name": "Core-blueprint-og-prototype-",
+  "full_name": "mhvnsnt/Core-blueprint-og-prototype-",
+  "private": true,
+  "description": "First core blueprint",
+  "language": "TypeScript",
+  "updated_at": "2026-10-27T17:17:39Z"
+ },
+ {
+  "name": "os-harvest",
+  "full_name": "mhvnsnt/os-harvest",
+  "private": true,
+  "description": "Open-source harvest: free API integrations",
+  "language": "GDScript",
+  "updated_at": "2026-10-27T17:19:36Z"
+ },
+ {
+  "name": "western-heart",
+  "full_name": "mhvnsnt/western-heart",
+  "private": false,
+  "description": "WESTERN HEART \u2014 Chimera-built fighting game. Tekken 7 base + Tekken 3 legacy + Eastern Mind soul + wrestling systems.",
+  "language": "Assembly",
+  "updated_at": "2026-11-11T08:44:08Z"
+ },
+ {
+  "name": "scarlett-work-archive",
+  "full_name": "mhvnsnt/scarlett-work-archive",
+  "private": true,
+  "description": "Archive: scarlett-work work (backed up 2026-10-15)",
+  "language": null,
+  "updated_at": "2026-10-27T17:19:56Z"
+ },
+ {
+  "name": "teardown-hgss",
+  "full_name": "mhvnsnt/teardown-hgss",
+  "private": true,
+  "description": "Teardown: Pokemon HeartGold/SoulSilver (pret pokeheartgold) - systems extraction + transfer map for Mochiichao",
+  "language": null,
+  "updated_at": "2026-10-30T19:06:57Z"
+ },
+ {
+  "name": "Mochiichao-Crystal-Version-2d",
+  "full_name": "mhvnsnt/Mochiichao-Crystal-Version-2d",
+  "private": true,
+  "description": null,
+  "language": "Python",
+  "updated_at": "2026-11-02T17:22:09Z"
+ },
+ {
+  "name": "dream-girl-disapproved-art",
+  "full_name": "mhvnsnt/dream-girl-disapproved-art",
+  "private": true,
+  "description": "Disapproved Dream Girl art \u2014 Phase 2 Tammy portraits judged disapproved by the owner 2026-11-14. Record only, not for use as likeness references.",
+  "language": null,
+  "updated_at": "2026-11-15T03:06:18Z"
+ },
+ {
+  "name": "ontology-mixer",
+  "full_name": "mhvnsnt/ontology-mixer",
+  "private": true,
+  "description": null,
+  "language": "HTML",
+  "updated_at": "2026-11-09T04:28:45Z"
+ },
+ {
+  "name": "TRIPPEDD-Animation-Studio",
+  "full_name": "mhvnsnt/TRIPPEDD-Animation-Studio",
+  "private": true,
+  "description": "TRIPPEDD 3D animation/CGI pipeline: single source of truth",
+  "language": "Python",
+  "updated_at": "2026-10-27T17:20:22Z"
+ },
+ {
+  "name": "cn-gigaleak-johnny-bravo",
+  "full_name": "mhvnsnt/cn-gigaleak-johnny-bravo",
+  "private": true,
+  "description": "CN Gigaleak archive: johnny-bravo production materials (study only)",
+  "language": null,
+  "updated_at": "2026-10-27T17:16:26Z"
+ },
+ {
+  "name": "CloudDog-Muse-Storage-Disc-Assistant",
+  "full_name": "mhvnsnt/CloudDog-Muse-Storage-Disc-Assistant",
+  "private": false,
+  "description": "Makes space for muses (and other AI agents) bullshit",
+  "language": "Python",
+  "updated_at": "2026-10-27T17:15:30Z"
+ },
+ {
+  "name": "Mochiichao-Diamond-Version-2d--mirror",
+  "full_name": "mhvnsnt/Mochiichao-Diamond-Version-2d--mirror",
+  "private": true,
+  "description": "Private mirror of mfluidmusic/Mochiichao-Diamond-Version-2d- (backup)",
+  "language": "TypeScript",
+  "updated_at": "2026-10-31T01:43:25Z"
+ },
+ {
+  "name": "Combat-RPG-prototype-",
+  "full_name": "mhvnsnt/Combat-RPG-prototype-",
+  "private": false,
+  "description": "Combat rpg",
+  "language": "TypeScript",
+  "updated_at": "2026-10-27T17:44:31Z"
+ },
+ {
+  "name": "God-Mode-OS-D3MN",
+  "full_name": "mhvnsnt/God-Mode-OS-D3MN",
+  "private": true,
+  "description": "New os by m os",
+  "language": "JavaScript",
+  "updated_at": "2026-10-27T17:18:25Z"
+ },
+ {
+  "name": "cn-gigaleak-duck-dodgers",
+  "full_name": "mhvnsnt/cn-gigaleak-duck-dodgers",
+  "private": true,
+  "description": "CN Gigaleak archive: duck-dodgers production materials (study only)",
+  "language": "PostScript",
+  "updated_at": "2026-10-27T17:16:07Z"
+ },
+ {
+  "name": "brutalfistgrokversionthree",
+  "full_name": "mhvnsnt/brutalfistgrokversionthree",
+  "private": false,
+  "description": null,
+  "language": "C",
+  "updated_at": "2026-10-27T17:43:39Z"
+ },
+ {
+  "name": "teardown-bw2",
+  "full_name": "mhvnsnt/teardown-bw2",
+  "private": true,
+  "description": "Teardown: Pokemon Black 2/White 2 (pret pokeblack) - systems extraction + transfer map for Mochiichao",
+  "language": null,
+  "updated_at": "2026-10-30T19:34:24Z"
+ },
+ {
+  "name": "ragdoll-wrestler",
+  "full_name": "mhvnsnt/ragdoll-wrestler",
+  "private": false,
+  "description": "Ragdoll Wrestler \u2014 physics playground variant (touch demos, drills, 3D model viewer)",
+  "language": "JavaScript",
+  "updated_at": "2026-10-27T17:49:07Z"
+ },
+ {
+  "name": "cn-gigaleak-grim-adventures",
+  "full_name": "mhvnsnt/cn-gigaleak-grim-adventures",
+  "private": true,
+  "description": "CN Gigaleak archive: grim-adventures production materials (study only)",
+  "language": "PostScript",
+  "updated_at": "2026-10-27T17:16:19Z"
+ },
+ {
+  "name": "cn-gigaleak-wabbit",
+  "full_name": "mhvnsnt/cn-gigaleak-wabbit",
+  "private": true,
+  "description": "CN Gigaleak archive: wabbit production materials (study only)",
+  "language": null,
+  "updated_at": "2026-10-27T17:17:14Z"
+ },
+ {
+  "name": "teardown-skyrim-se",
+  "full_name": "mhvnsnt/teardown-skyrim-se",
+  "private": true,
+  "description": "Teardown: Skyrim Special Edition - open-world + RPG layer extraction for Mochiichao",
+  "language": null,
+  "updated_at": "2026-10-30T19:07:25Z"
+ },
+ {
+  "name": "Brutal-Fist",
+  "full_name": "mhvnsnt/Brutal-Fist",
+  "private": true,
+  "description": "3d ps1 style fighter/wrestling game",
+  "language": "TypeScript",
+  "updated_at": "2026-10-27T17:14:31Z"
+ },
+ {
+  "name": "pocket-studio",
+  "full_name": "mhvnsnt/pocket-studio",
+  "private": true,
+  "description": "Pocket Studio v2 \u2014 mobile production hub",
+  "language": "HTML",
+  "updated_at": "2026-10-27T17:19:43Z"
+ },
+ {
+  "name": "Tekken3Recompiled-private",
+  "full_name": "mhvnsnt/Tekken3Recompiled-private",
+  "private": true,
+  "description": "Private copy of BrutalfistbaseofTekken3Recompiled (full history)",
+  "language": "C++",
+  "updated_at": "2026-10-27T17:20:06Z"
+ },
+ {
+  "name": "cn-gigaleak-cow-and-chicken",
+  "full_name": "mhvnsnt/cn-gigaleak-cow-and-chicken",
+  "private": true,
+  "description": "CN Gigaleak archive: cow-and-chicken production materials (study only)",
+  "language": null,
+  "updated_at": "2026-10-27T17:15:54Z"
+ },
+ {
+  "name": "chimera-roms",
+  "full_name": "mhvnsnt/chimera-roms",
+  "private": true,
+  "description": "Chunked game ROMs for Chimera Emulator Hub (CORS-enabled via jsDelivr)",
+  "language": null,
+  "updated_at": "2026-10-27T17:15:30Z"
+ },
+ {
+  "name": "steal-like-artist-archive",
+  "full_name": "mhvnsnt/steal-like-artist-archive",
+  "private": true,
+  "description": "Study archive: game leaks and pull-in materials for reverse-engineering (study only, never redistribute)",
+  "language": null,
+  "updated_at": "2026-10-27T17:13:30Z"
+ },
+ {
+  "name": "CODEDUMMY-",
+  "full_name": "mhvnsnt/CODEDUMMY-",
+  "private": true,
+  "description": "Learn to code",
+  "language": null,
+  "updated_at": "2026-10-27T17:17:23Z"
+ },
+ {
+  "name": "cn-gigaleak-cow-chicken",
+  "full_name": "mhvnsnt/cn-gigaleak-cow-chicken",
+  "private": true,
+  "description": "CN Gigaleak archive: cow-chicken production materials (study only, private)",
+  "language": null,
+  "updated_at": "2026-10-27T17:15:58Z"
+ },
+ {
+  "name": "teardown-yakuza",
+  "full_name": "mhvnsnt/teardown-yakuza",
+  "private": true,
+  "description": "Teardown: Yakuza 0/Kiwami - living-city systems extraction for Mochiichao",
+  "language": null,
+  "updated_at": "2026-10-30T19:08:41Z"
+ },
+ {
+  "name": "Forge3D",
+  "full_name": "mhvnsnt/Forge3D",
+  "private": false,
+  "description": "Free open-source 3D character model generation pipeline \u2014 Tripo3D-quality output at zero cost. Local + free-API providers behind one interface.",
+  "language": "HTML",
+  "updated_at": "2026-10-27T17:45:19Z"
+ },
+ {
+  "name": "mochiichao-staging-vault",
+  "full_name": "mhvnsnt/mochiichao-staging-vault",
+  "private": true,
+  "description": "Private binary staging vault - split-part archives + manifests for Mochiichao production piles cleared off local disk. See STAGING-REGISTRY.md.",
+  "language": "Python",
+  "updated_at": "2026-10-31T04:09:26Z"
+ },
+ {
+  "name": "Infinity-Fighter",
+  "full_name": "mhvnsnt/Infinity-Fighter",
+  "private": true,
+  "description": "New combat game 3d physics based",
+  "language": "TypeScript",
+  "updated_at": "2026-10-27T17:18:47Z"
+ },
+ {
+  "name": "cn-gigaleak-ed-edd-n-eddy",
+  "full_name": "mhvnsnt/cn-gigaleak-ed-edd-n-eddy",
+  "private": true,
+  "description": "CN Gigaleak archive: ed-edd-n-eddy production materials (study only)",
+  "language": "PostScript",
+  "updated_at": "2026-10-27T17:16:10Z"
+ },
+ {
+  "name": "cn-gigaleak-pink-panther",
+  "full_name": "mhvnsnt/cn-gigaleak-pink-panther",
+  "private": true,
+  "description": "CN Gigaleak archive: pink-panther production materials (study only)",
+  "language": "PostScript",
+  "updated_at": "2026-10-27T17:16:47Z"
+ },
+ {
+  "name": "cape-jones",
+  "full_name": "mhvnsnt/cape-jones",
+  "private": false,
+  "description": "Cape Jones show repo (Space Ghost -> CAPE JONES, proprietary rename)",
+  "language": "C++",
+  "updated_at": "2026-11-12T11:23:03Z"
+ },
+ {
+  "name": "BlairWitch",
+  "full_name": "mhvnsnt/BlairWitch",
+  "private": true,
+  "description": "BlairWitch - rig, sheet, and puppet creator for 2D puppet animation production",
+  "language": "Python",
+  "updated_at": "2026-10-30T22:47:59Z"
+ },
+ {
+  "name": "cn-gigaleak-regular-show",
+  "full_name": "mhvnsnt/cn-gigaleak-regular-show",
+  "private": true,
+  "description": "CN Gigaleak archive: regular-show production materials (study only, private)",
+  "language": null,
+  "updated_at": "2026-10-27T17:16:54Z"
+ },
+ {
+  "name": "cn-gigaleak-gym-partner",
+  "full_name": "mhvnsnt/cn-gigaleak-gym-partner",
+  "private": true,
+  "description": "CN Gigaleak archive: gym-partner production materials (study only, private)",
+  "language": null,
+  "updated_at": "2026-10-27T17:16:24Z"
+ },
+ {
+  "name": "blend-physics-playground",
+  "full_name": "mhvnsnt/blend-physics-playground",
+  "private": true,
+  "description": "Blend physics playground: experiments and demos with Blender physics simulations.",
+  "language": "Python",
+  "updated_at": "2026-10-27T17:14:15Z"
+ },
+ {
+  "name": "God-Mode-OS-D3MN-V2",
+  "full_name": "mhvnsnt/God-Mode-OS-D3MN-V2",
+  "private": true,
+  "description": "Remix daemon branch 2",
+  "language": "HTML",
+  "updated_at": "2026-10-27T17:18:27Z"
+ },
+ {
+  "name": "game-reverse-engineering",
+  "full_name": "mhvnsnt/game-reverse-engineering",
+  "private": true,
+  "description": "Reverse-engineering teardowns for the Western Heart chimera build (No Mercy, WMXIX, Tekken, etc.)",
+  "language": "C",
+  "updated_at": "2026-11-21T22:13:55Z"
+ },
+ {
+  "name": "def-jam-fight-for-ny",
+  "full_name": "mhvnsnt/def-jam-fight-for-ny",
+  "private": false,
+  "description": "Def Jam: Fight for NY ISO",
+  "language": "Shell",
+  "updated_at": "2026-10-27T17:17:42Z"
+ },
+ {
+  "name": "finish-gate",
+  "full_name": "mhvnsnt/finish-gate",
+  "private": true,
+  "description": "EP01 (Mochiichao show Episode 1) finish-gate: governed proof gates, calibration, evidence. Staged 2026-10-30 from the local-only original so no work is held on local disk.",
+  "language": "Python",
+  "updated_at": "2026-10-30T18:03:07Z"
+ },
+ {
+  "name": "Grok-Animation-Project",
+  "full_name": "mhvnsnt/Grok-Animation-Project",
+  "private": true,
+  "description": "Professional animation production hub for Mochiichao and related shows. Synthesizes research from real studios, user repos (TRIPPEDD, gigaleaks, techniques archives, etc.), and enforces proper timing (FPS/DPS), cuts, angles, and transitions. Working copies and pipeline for the show.",
+  "language": null,
+  "updated_at": "2026-10-31T13:45:22Z"
+ },
+ {
+  "name": "cn-gigaleak-mgm-shorts",
+  "full_name": "mhvnsnt/cn-gigaleak-mgm-shorts",
+  "private": true,
+  "description": "CN Gigaleak: MGM Shorts production materials",
+  "language": null,
+  "updated_at": "2026-10-27T17:16:38Z"
+ },
+ {
+  "name": "Funnel-and-rod-fully-interactive-physics-biomechanics-simulator-",
+  "full_name": "mhvnsnt/Funnel-and-rod-fully-interactive-physics-biomechanics-simulator-",
+  "private": true,
+  "description": "Play with your models ",
+  "language": "TypeScript",
+  "updated_at": "2026-10-27T17:18:06Z"
+ },
+ {
+  "name": "God-Molecule-Show-Studio",
+  "full_name": "mhvnsnt/God-Molecule-Show-Studio",
+  "private": false,
+  "description": "God molecule by TRIPPEDD Production studios ",
+  "language": "Python",
+  "updated_at": "2026-10-27T17:45:54Z"
+ },
+ {
+  "name": "ConcreteDragon",
+  "full_name": "mhvnsnt/ConcreteDragon",
+  "private": false,
+  "description": "Street Brawl \u2014 addictive mobile street brawler. Tap combat, ragdoll KOs, battle pass, live service. By Orion Enterprises LLC.",
+  "language": "JavaScript",
+  "updated_at": "2026-11-07T18:12:09Z"
+ },
+ {
+  "name": "concrete-dragon-launch-archive",
+  "full_name": "mhvnsnt/concrete-dragon-launch-archive",
+  "private": true,
+  "description": "Archive: concrete-dragon-launch work (backed up 2026-10-15)",
+  "language": "Shell",
+  "updated_at": "2026-10-27T17:17:29Z"
+ },
+ {
+  "name": "muse-backup",
+  "full_name": "mhvnsnt/muse-backup",
+  "private": true,
+  "description": "Backup of Muse's working files \u2014 memory, notes, and research.",
+  "language": null,
+  "updated_at": "2026-11-18T15:58:22Z"
+ },
+ {
+  "name": "dream-girl",
+  "full_name": "mhvnsnt/dream-girl",
+  "private": true,
+  "description": null,
+  "language": "Python",
+  "updated_at": "2026-11-12T15:05:33Z"
+ },
+ {
+  "name": "teardown-tekken7",
+  "full_name": "mhvnsnt/teardown-tekken7",
+  "private": true,
+  "description": "Teardown: Tekken 7 - fighting systems extraction for Western Heart / Pantera",
+  "language": null,
+  "updated_at": "2026-10-30T19:07:14Z"
+ },
+ {
+  "name": "cn-gigaleak-camp-lazlo",
+  "full_name": "mhvnsnt/cn-gigaleak-camp-lazlo",
+  "private": true,
+  "description": "CN Gigaleak archive: camp-lazlo production materials (study only, private)",
+  "language": null,
+  "updated_at": "2026-10-27T17:15:49Z"
+ },
+ {
+  "name": "font-wizard",
+  "full_name": "mhvnsnt/font-wizard",
+  "private": false,
+  "description": "Font Wizard \u2014 free, open-source custom font foundry. Build, federate, and ship font packs with free tools and APIs.",
+  "language": "Python",
+  "updated_at": "2026-10-27T17:45:01Z"
+ },
+ {
+  "name": "CODEDUMMY",
+  "full_name": "mhvnsnt/CODEDUMMY",
+  "private": true,
+  "description": "Ai code learning app",
+  "language": "HTML",
+  "updated_at": "2026-10-27T17:17:20Z"
+ },
+ {
+  "name": "dispossessory-case",
+  "full_name": "mhvnsnt/dispossessory-case",
+  "private": true,
+  "description": "Private case file for Whitacre v. Law (26DV-0118) \u2014 Dooly County GA dispossessory appeal. Everything a lawyer needs: case facts, timeline, damages, documents inventory, owner's statement. NEVER PUBLIC.",
+  "language": null,
+  "updated_at": "2026-10-27T17:17:47Z"
+ },
+ {
+  "name": "box-orphans",
+  "full_name": "mhvnsnt/box-orphans",
+  "private": true,
+  "description": "Box orphan backups 2026-10-14 (no-remote repos and loose folders)",
+  "language": "TypeScript",
+  "updated_at": "2026-10-27T17:14:23Z"
+ },
+ {
+  "name": "atlas",
+  "full_name": "mhvnsnt/atlas",
+  "private": true,
+  "description": "A living map of Marquis Deshaun Whitacre \u2014 verified ontologies, identity systems, life patterns, and planning. Private.",
+  "language": "Python",
+  "updated_at": "2026-10-27T17:14:05Z"
+ },
+ {
+  "name": "drive-storage",
+  "full_name": "mhvnsnt/drive-storage",
+  "private": true,
+  "description": "Permanent storage for Drive assets: models, animations, audio, project files",
+  "language": "Python",
+  "updated_at": "2026-10-27T17:17:55Z"
+ },
+ {
+  "name": "animation-techniques-archive",
+  "full_name": "mhvnsnt/animation-techniques-archive",
+  "private": true,
+  "description": "Archive: animation techniques research (backed up 2026-10-15)",
+  "language": "Wolfram Language",
+  "updated_at": "2026-10-27T17:13:55Z"
+ },
+ {
+  "name": "cn-gigaleak-scooby-doo",
+  "full_name": "mhvnsnt/cn-gigaleak-scooby-doo",
+  "private": true,
+  "description": "CN Gigaleak archive: scooby-doo production materials (study only, private)",
+  "language": null,
+  "updated_at": "2026-10-27T17:17:01Z"
+ },
+ {
+  "name": "cn-gigaleak-ok-ko",
+  "full_name": "mhvnsnt/cn-gigaleak-ok-ko",
+  "private": true,
+  "description": "CN Gigaleak: OK KO! Let's Be Heroes production materials",
+  "language": "Python",
+  "updated_at": "2026-10-27T17:16:44Z"
+ },
+ {
+  "name": "ts-spaces-archive",
+  "full_name": "mhvnsnt/ts-spaces-archive",
+  "private": true,
+  "description": "Archive: ts-spaces work (backed up 2026-10-15)",
+  "language": "JavaScript",
+  "updated_at": "2026-10-27T17:20:28Z"
+ },
+ {
+  "name": "Bannon",
+  "full_name": "mhvnsnt/Bannon",
+  "private": true,
+  "description": "The wrestling game based on my life and book ",
+  "language": "HTML",
+  "updated_at": "2026-10-27T17:14:08Z"
+ },
+ {
+  "name": "cn-gigaleak-juniper-lee",
+  "full_name": "mhvnsnt/cn-gigaleak-juniper-lee",
+  "private": true,
+  "description": "The Life and Times of Juniper Lee \u2014 Cartoon Network gigaleak Documents.zip tree (38 files).",
+  "language": null,
+  "updated_at": "2026-11-22T20:45:38Z"
+ },
+ {
+  "name": "off-the-top-rope",
+  "full_name": "mhvnsnt/off-the-top-rope",
+  "private": true,
+  "description": "Off The Top Rope \u2014 the show built from the OTTR books",
+  "language": null,
+  "updated_at": "2026-11-29T19:27:38Z"
+ },
+ {
+  "name": "samurai-jack-repo",
+  "full_name": "mhvnsnt/samurai-jack-repo",
+  "private": true,
+  "description": "Samurai Jack / Primal study archive - construction kit: wordless-storytelling craft, episode structure + transcripts, Tartakovsky method, EP01 tone reference (private study repo)",
+  "language": null,
+  "updated_at": "2026-10-28T00:31:29Z"
+ },
+ {
+  "name": "pokemon-code-study",
+  "full_name": "mhvnsnt/pokemon-code-study",
+  "private": true,
+  "description": "Private study archive of public Pokemon decompilation/disassembly code (pret + community), staged from local clones on 2026-10-27. Study/reverse-engineering reference only - all-rights-reserved material handled as private, never redistributed publicly.",
+  "language": "Assembly",
+  "updated_at": "2026-10-28T07:15:19Z"
+ },
+ {
+  "name": "brutalfistgrokversionfour",
+  "full_name": "mhvnsnt/brutalfistgrokversionfour",
+  "private": false,
+  "description": null,
+  "language": "C",
+  "updated_at": "2026-10-27T17:42:32Z"
+ },
+ {
+  "name": "WWE-2k-repo",
+  "full_name": "mhvnsnt/WWE-2k-repo",
+  "private": true,
+  "description": null,
+  "language": "C",
+  "updated_at": "2026-11-22T21:54:13Z"
+ },
+ {
+  "name": "cn-gigaleak-bonus-non-cn",
+  "full_name": "mhvnsnt/cn-gigaleak-bonus-non-cn",
+  "private": false,
+  "description": "CN Gigaleak bonus non-CN material: Nickelodeon, Disney, Club Penguin, Care Bears, Rick & Morty (owner-approved)",
+  "language": null,
+  "updated_at": "2026-10-27T17:15:45Z"
+ },
+ {
+  "name": "brutalfistgrokversion",
+  "full_name": "mhvnsnt/brutalfistgrokversion",
+  "private": false,
+  "description": null,
+  "language": "TypeScript",
+  "updated_at": "2026-10-27T17:41:24Z"
+ },
+ {
+  "name": "disney-tva-bbb-pulls",
+  "full_name": "mhvnsnt/disney-tva-bbb-pulls",
+  "private": true,
+  "description": "Production-study reference pulls: Disney TVA pitch/show bibles + Big Buck Bunny (CC-BY) production files. Study the craft, never copy the work.",
+  "language": null,
+  "updated_at": "2026-10-27T17:17:45Z"
+ },
+ {
+  "name": "cn-gigaleak-jimmy-two-shoes",
+  "full_name": "mhvnsnt/cn-gigaleak-jimmy-two-shoes",
+  "private": true,
+  "description": "Jimmy Two-Shoes (j2s) files from the Cartoon Network gigaleak Documents.zip",
+  "language": null,
+  "updated_at": "2026-11-22T18:36:32Z"
+ },
+ {
+  "name": "google-drive-repo",
+  "full_name": "mhvnsnt/google-drive-repo",
+  "private": true,
+  "description": "Overflow and backup home for Google Drive contents, stored as release assets.",
+  "language": null,
+  "updated_at": "2026-10-27T17:18:41Z"
+ },
+ {
+  "name": "God-Mode-OS",
+  "full_name": "mhvnsnt/God-Mode-OS",
+  "private": true,
+  "description": "My new os, fully custom",
+  "language": "TypeScript",
+  "updated_at": "2026-10-27T17:18:22Z"
+ },
+ {
+  "name": "brutalfistgrokversion12",
+  "full_name": "mhvnsnt/brutalfistgrokversion12",
+  "private": true,
+  "description": null,
+  "language": "TypeScript",
+  "updated_at": "2026-10-27T17:14:39Z"
+ },
+ {
+  "name": "God-molecule-production-stage",
+  "full_name": "mhvnsnt/God-molecule-production-stage",
+  "private": true,
+  "description": "Animation and blender tooling etc",
+  "language": "Python",
+  "updated_at": "2026-10-27T17:18:31Z"
+ },
+ {
+  "name": "cn-gigaleak-adventure-time",
+  "full_name": "mhvnsnt/cn-gigaleak-adventure-time",
+  "private": true,
+  "description": "CN Gigaleak archive: adventure-time production materials (study only, private)",
+  "language": null,
+  "updated_at": "2026-10-27T17:15:35Z"
+ },
+ {
+  "name": "M-Hero-Simulator-",
+  "full_name": "mhvnsnt/M-Hero-Simulator-",
+  "private": false,
+  "description": "Hero sim RPG / fighter/ open world sandbox ",
+  "language": "TypeScript",
+  "updated_at": "2026-10-27T17:46:46Z"
+ },
+ {
+  "name": "video-fix-tools",
+  "full_name": "mhvnsnt/video-fix-tools",
+  "private": false,
+  "description": "Open Source Animation Pipeline \u2014 tools for fixing AI-generated video back to 2D cartoon style",
+  "language": "Python",
+  "updated_at": "2026-10-27T17:20:38Z"
+ },
+ {
+  "name": "universal-emulator",
+  "full_name": "mhvnsnt/universal-emulator",
+  "private": true,
+  "description": "Universal emulator: every system in one phone app, with an AI agent and live in-game modding built in. Research + build plan.",
+  "language": null,
+  "updated_at": "2026-11-17T04:15:06Z"
+ },
+ {
+  "name": "steam-games-list",
+  "full_name": "mhvnsnt/steam-games-list",
+  "private": true,
+  "description": "Mars's Steam games list \u2014 all 88 owned games, with teardown status and sourcing notes.",
+  "language": null,
+  "updated_at": "2026-11-19T22:11:40Z"
+ },
+ {
+  "name": "barebody-sheets",
+  "full_name": "mhvnsnt/barebody-sheets",
+  "private": true,
+  "description": "Bare-body / uncensored character-sheet pipeline (Janae method): prep, de-line, AI Horde img2img with WAI-NSFW, verification, assembly. Private use only.",
+  "language": "Python",
+  "updated_at": "2026-11-15T23:33:53Z"
+ },
+ {
+  "name": "teardown-shadow-of-war",
+  "full_name": "mhvnsnt/teardown-shadow-of-war",
+  "private": true,
+  "description": "Teardown: Shadow of War - Nemesis system extraction for Mochiichao living world",
+  "language": null,
+  "updated_at": "2026-10-30T19:08:24Z"
+ },
+ {
+  "name": "mystery-coast-ghosted",
+  "full_name": "mhvnsnt/mystery-coast-ghosted",
+  "private": false,
+  "description": "Mystery Coast: Ghosted \u2014 TRIPPEDD show. Scooby-Doo + Space Ghost Coast to Coast + ATHF. A mystery team too lazy to solve mysteries.",
+  "language": null,
+  "updated_at": "2026-10-27T17:47:38Z"
+ },
+ {
+  "name": "Physics-sandbox-playground-",
+  "full_name": "mhvnsnt/Physics-sandbox-playground-",
+  "private": true,
+  "description": "Throw, toss, knock over, stretch, real physics",
+  "language": "TypeScript",
+  "updated_at": "2026-11-10T11:01:48Z"
+ },
+ {
+  "name": "URBAN-MAYHEM-",
+  "full_name": "mhvnsnt/URBAN-MAYHEM-",
+  "private": true,
+  "description": "RPG fps with free flow combat and skills/narrative branches ",
+  "language": "JavaScript",
+  "updated_at": "2026-10-27T17:20:31Z"
+ },
+ {
+  "name": "physics-playground-pwa",
+  "full_name": "mhvnsnt/physics-playground-pwa",
+  "private": true,
+  "description": "Physics Playground \u2014 mobile physics lab PWA (touch demos, drills, 3D model viewer)",
+  "language": "Python",
+  "updated_at": "2026-11-11T21:25:31Z"
+ },
+ {
+  "name": "brutalfistgrokversionten",
+  "full_name": "mhvnsnt/brutalfistgrokversionten",
+  "private": true,
+  "description": null,
+  "language": "TypeScript",
+  "updated_at": "2026-10-27T17:15:04Z"
+ },
+ {
+  "name": "chimera-emulator-hub",
+  "full_name": "mhvnsnt/chimera-emulator-hub",
+  "private": true,
+  "description": "Universal emulator hub - one library, all games, playable from phone. EmulatorJS + native Android.",
+  "language": "JavaScript",
+  "updated_at": "2026-10-27T17:15:22Z"
+ },
+ {
+  "name": "code-doctor",
+  "full_name": "mhvnsnt/code-doctor",
+  "private": false,
+  "description": "Code Doctor: fixed-price fixes for broken AI-built apps",
+  "language": "HTML",
+  "updated_at": "2026-10-27T17:44:14Z"
+ },
+ {
+  "name": "toon-mash-studio-archive",
+  "full_name": "mhvnsnt/toon-mash-studio-archive",
+  "private": true,
+  "description": "Archive: toon mash studio work (backed up 2026-10-15)",
+  "language": null,
+  "updated_at": "2026-10-27T17:20:16Z"
+ },
+ {
+  "name": "torbox-range-runner",
+  "full_name": "mhvnsnt/torbox-range-runner",
+  "private": false,
+  "description": "Range-extraction runner: streams byte slices of a remote zip straight to GitHub releases. Code only, no data.",
+  "language": "Python",
+  "updated_at": "2026-10-27T17:20:22Z"
+ },
+ {
+  "name": "TRIPPEDD-Production-studios-",
+  "full_name": "mhvnsnt/TRIPPEDD-Production-studios-",
+  "private": false,
+  "description": "TRIPPEDD Production studios ",
+  "language": "PostScript",
+  "updated_at": "2026-11-09T15:19:03Z"
+ },
+ {
+  "name": "GAME-Emulator",
+  "full_name": "mhvnsnt/GAME-Emulator",
+  "private": false,
+  "description": null,
+  "language": "Python",
+  "updated_at": "2026-10-27T17:45:36Z"
+ },
+ {
+  "name": "the-bastard",
+  "full_name": "mhvnsnt/the-bastard",
+  "private": true,
+  "description": "The Bastard \u2014 the show",
+  "language": null,
+  "updated_at": "2026-11-29T19:28:05Z"
+ },
+ {
+  "name": "cn-gigaleak-gumball",
+  "full_name": "mhvnsnt/cn-gigaleak-gumball",
+  "private": true,
+  "description": "CN Gigaleak archive: Amazing World of Gumball production materials (study only)",
+  "language": null,
+  "updated_at": "2026-10-27T17:16:22Z"
+ },
+ {
+  "name": "cn-gigaleak-scooby-doo-mystery-inc",
+  "full_name": "mhvnsnt/cn-gigaleak-scooby-doo-mystery-inc",
+  "private": true,
+  "description": "CN Gigaleak archive: scooby-doo-mystery-inc production materials (study only)",
+  "language": null,
+  "updated_at": "2026-10-27T17:17:05Z"
+ },
+ {
+  "name": "cn-gigaleak-robot-chicken",
+  "full_name": "mhvnsnt/cn-gigaleak-robot-chicken",
+  "private": true,
+  "description": "CN Gigaleak archive: robot-chicken production materials (study only)",
+  "language": "PostScript",
+  "updated_at": "2026-10-27T17:16:59Z"
+ },
+ {
+  "name": "3d-toolkit-archive",
+  "full_name": "mhvnsnt/3d-toolkit-archive",
+  "private": true,
+  "description": "Archive: 3D toolkit work (backed up 2026-10-15)",
+  "language": "C++",
+  "updated_at": "2026-10-27T17:13:47Z"
+ },
+ {
+  "name": "money-machine-hq",
+  "full_name": "mhvnsnt/money-machine-hq",
+  "private": true,
+  "description": "Money HQ: working AI service demos, offers, plan, research",
+  "language": "Python",
+  "updated_at": "2026-11-11T17:32:09Z"
+ },
+ {
+  "name": "cn-gigaleak-chowder",
+  "full_name": "mhvnsnt/cn-gigaleak-chowder",
+  "private": true,
+  "description": "Chowder donor repo for the Mochiichao show: production research, background/texture systems, environment + prop kit (construction-kit rule applies: no characters/names/logos carried into productions).",
+  "language": null,
+  "updated_at": "2026-10-27T18:49:17Z"
+ },
+ {
+  "name": "theyard",
+  "full_name": "mhvnsnt/theyard",
+  "private": false,
+  "description": null,
+  "language": "JavaScript",
+  "updated_at": "2026-10-27T17:49:58Z"
+ },
+ {
+  "name": "cn-gigaleak-dexters-lab",
+  "full_name": "mhvnsnt/cn-gigaleak-dexters-lab",
+  "private": true,
+  "description": "CN Gigaleak archive: dexters-lab production materials (study only)",
+  "language": "PostScript",
+  "updated_at": "2026-10-27T17:16:00Z"
+ },
+ {
+  "name": "cn-gigaleak-fosters-home",
+  "full_name": "mhvnsnt/cn-gigaleak-fosters-home",
+  "private": true,
+  "description": "CN Gigaleak archive: fosters-home production materials (study only)",
+  "language": null,
+  "updated_at": "2026-10-27T17:16:17Z"
+ },
+ {
+  "name": "cn-gigaleak-teen-titans",
+  "full_name": "mhvnsnt/cn-gigaleak-teen-titans",
+  "private": true,
+  "description": "CN Gigaleak archive: teen-titans production materials (study only)",
+  "language": null,
+  "updated_at": "2026-10-27T17:17:11Z"
+ },
+ {
+  "name": "animation-research-library",
+  "full_name": "mhvnsnt/animation-research-library",
+  "private": true,
+  "description": "Legal PD/CC animation research library",
+  "language": "Shell",
+  "updated_at": "2026-10-27T17:13:52Z"
+ },
+ {
+  "name": "cn-gigaleak-kids-next-door",
+  "full_name": "mhvnsnt/cn-gigaleak-kids-next-door",
+  "private": true,
+  "description": "CN Gigaleak archive: kids-next-door production materials (study only)",
+  "language": null,
+  "updated_at": "2026-10-27T17:16:32Z"
+ },
+ {
+  "name": "Dream-Infinite-World",
+  "full_name": "mhvnsnt/Dream-Infinite-World",
+  "private": true,
+  "description": "Infinite world engine",
+  "language": "TypeScript",
+  "updated_at": "2026-10-27T17:17:53Z"
+ },
+ {
+  "name": "build-your-own-world",
+  "full_name": "mhvnsnt/build-your-own-world",
+  "private": true,
+  "description": "Idea bank for building worlds. Living notes from real conversations: the self, ritual objects, machines, games.",
+  "language": null,
+  "updated_at": "2026-11-17T00:40:35Z"
+ },
+ {
+  "name": "cn-gigaleak-looney-tunes",
+  "full_name": "mhvnsnt/cn-gigaleak-looney-tunes",
+  "private": true,
+  "description": "CN Gigaleak archive: looney-tunes production materials (study only)",
+  "language": null,
+  "updated_at": "2026-10-27T17:16:35Z"
+ },
+ {
+  "name": "SMOKE-MIRROR-S-",
+  "full_name": "mhvnsnt/SMOKE-MIRROR-S-",
+  "private": true,
+  "description": "Turn on the lights...",
+  "language": "C++",
+  "updated_at": "2026-10-27T17:20:04Z"
+ },
+ {
+  "name": "cn-gigaleak-powerpuff-girls",
+  "full_name": "mhvnsnt/cn-gigaleak-powerpuff-girls",
+  "private": true,
+  "description": "CN Gigaleak archive: powerpuff-girls production materials (study only)",
+  "language": "PostScript",
+  "updated_at": "2026-10-27T17:16:50Z"
+ },
+ {
+  "name": "brutalfistgrokversion9",
+  "full_name": "mhvnsnt/brutalfistgrokversion9",
+  "private": false,
+  "description": null,
+  "language": "JavaScript",
+  "updated_at": "2026-10-27T17:41:41Z"
+ },
+ {
+  "name": "brutalfistgrokversioneight",
+  "full_name": "mhvnsnt/brutalfistgrokversioneight",
+  "private": false,
+  "description": null,
+  "language": "JavaScript",
+  "updated_at": "2026-10-27T17:41:59Z"
+ },
+ {
+  "name": "wwe-wrestler-models",
+  "full_name": "mhvnsnt/wwe-wrestler-models",
+  "private": true,
+  "description": "Wrestler models reverse-engineered from WWF No Mercy (N64) and WWE WrestleMania XIX (GameCube) \u2014 for the Western Heart chimera build",
+  "language": "Python",
+  "updated_at": "2026-10-27T17:21:02Z"
+ },
+ {
+  "name": "pokemon-arena-2d",
+  "full_name": "mhvnsnt/pokemon-arena-2d",
+  "private": true,
+  "description": "Poke2D Arena \u2014 full playable local pull of the poke2darena.com browser arena game (unofficial fan game, private preservation copy)",
+  "language": "JavaScript",
+  "updated_at": "2026-11-15T20:01:50Z"
+ },
+ {
+  "name": "Moneymachine-private",
+  "full_name": "mhvnsnt/Moneymachine-private",
+  "private": true,
+  "description": "Private copy of mfluidmusic/Moneymachine",
+  "language": "TypeScript",
+  "updated_at": "2026-10-27T17:19:17Z"
+ },
+ {
+  "name": "teardown-persona5",
+  "full_name": "mhvnsnt/teardown-persona5",
+  "private": true,
+  "description": "Teardown: Persona 5 - UI dialect, calendar, social systems extraction for Mochiichao",
+  "language": null,
+  "updated_at": "2026-10-30T19:07:43Z"
+ },
+ {
+  "name": "AshLanev2",
+  "full_name": "mhvnsnt/AshLanev2",
+  "private": true,
+  "description": null,
+  "language": "JavaScript",
+  "updated_at": "2026-10-27T17:14:03Z"
+ },
+ {
+  "name": "homefront",
+  "full_name": "mhvnsnt/homefront",
+  "private": true,
+  "description": "Private war room: Dooly County house & land legal defense + money battle fund (Orion Enterprises LLC)",
+  "language": null,
+  "updated_at": "2026-10-27T17:18:44Z"
+ },
+ {
+  "name": "pokebw2-private-reference",
+  "full_name": "mhvnsnt/pokebw2-private-reference",
+  "private": true,
+  "description": "Private reference mirror for the pokebw2 Black 2 decomp submodule (commit e522642) used by Mochiichao research. Not for public distribution; public Mochiichao repo receives only sanitized, non-Pokemon-name/cry/dialogue/town-name/logo data.",
+  "language": null,
+  "updated_at": "2026-10-27T17:19:47Z"
+ },
+ {
+  "name": "madelyn-work-archive",
+  "full_name": "mhvnsnt/madelyn-work-archive",
+  "private": true,
+  "description": "Archive: madelyn-work work (backed up 2026-10-15)",
+  "language": null,
+  "updated_at": "2026-10-27T17:19:05Z"
+ },
+ {
+  "name": "BioMechania",
+  "full_name": "mhvnsnt/BioMechania",
+  "private": false,
+  "description": null,
+  "language": "TypeScript",
+  "updated_at": "2026-10-14T23:50:59Z"
+ },
+ {
+  "name": "cn-gigaleak-documents-archive",
+  "full_name": "mhvnsnt/cn-gigaleak-documents-archive",
+  "private": true,
+  "description": "Private vault: Documents.zip raw slices (2GB assets) from the TorBox cached torrent, for verified reassembly.",
+  "language": null,
+  "updated_at": "2026-10-27T17:16:04Z"
+ },
+ {
+  "name": "cn-gigaleak-bakugan",
+  "full_name": "mhvnsnt/cn-gigaleak-bakugan",
+  "private": true,
+  "description": "CN Gigaleak archive: bakugan production materials (study only, private)",
+  "language": null,
+  "updated_at": "2026-10-27T17:15:38Z"
+ },
+ {
+  "name": "genex-archive",
+  "full_name": "mhvnsnt/genex-archive",
+  "private": true,
+  "description": "Archive: genex work (backed up 2026-10-15)",
+  "language": "TypeScript",
+  "updated_at": "2026-10-27T17:18:19Z"
+ },
+ {
+  "name": "cn-gigaleak-i-am-weasel",
+  "full_name": "mhvnsnt/cn-gigaleak-i-am-weasel",
+  "private": true,
+  "description": "CN Gigaleak - I Am Weasel production files (TorBox Documents.zip extraction)",
+  "language": null,
+  "updated_at": "2026-10-27T17:13:37Z"
+ },
+ {
+  "name": "agent-ops",
+  "full_name": "mhvnsnt/agent-ops",
+  "private": false,
+  "description": "Agent operations: checkpoints, watchdog, Proving Ground",
+  "language": "Python",
+  "updated_at": "2026-11-12T13:56:37Z"
+ },
+ {
+  "name": "ConcreteDragon2",
+  "full_name": "mhvnsnt/ConcreteDragon2",
+  "private": true,
+  "description": "Concrete Dragon 2 \u2014 the next-level humanoid street brawler: Urban Reign x Def Jam systems on Concrete Dragon's block. CD1 stays the all-ages game in mhvnsnt/ConcreteDragon.",
+  "language": "GDScript",
+  "updated_at": "2026-11-10T06:45:53Z"
+ },
+ {
+  "name": "brutalfistgrokversionsix",
+  "full_name": "mhvnsnt/brutalfistgrokversionsix",
+  "private": false,
+  "description": null,
+  "language": "C",
+  "updated_at": "2026-10-27T17:43:07Z"
+ },
+ {
+  "name": "AshLane-prototype",
+  "full_name": "mhvnsnt/AshLane-prototype",
+  "private": false,
+  "description": "RETIRED prototype \u2014 active development moved to mhvnsnt/AshLanev2. Kept for reference only.",
+  "language": "JavaScript",
+  "updated_at": "2026-10-27T17:40:34Z"
+ },
+ {
+  "name": "whitacre-v-law",
+  "full_name": "mhvnsnt/whitacre-v-law",
+  "private": true,
+  "description": "Case file for Whitacre v. Law, Civil Action No. 26DV-0118, Dooly County Superior Court - deeds, survey, plat overlay, motion, and research.",
+  "language": "Python",
+  "updated_at": "2026-11-17T18:16:52Z"
+ },
+ {
+  "name": "teardown-fire-pro",
+  "full_name": "mhvnsnt/teardown-fire-pro",
+  "private": true,
+  "description": "Teardown: Fire Pro Wrestling World - wrestling sim construction for Off the Top Rope",
+  "language": null,
+  "updated_at": "2026-10-30T19:07:55Z"
+ },
+ {
+  "name": "wizard-gang-storage",
+  "full_name": "mhvnsnt/wizard-gang-storage",
+  "private": true,
+  "description": "Second-copy archive of Wizard Gang production assets (voice, masters manifests, docs). Large video lives in B2; this repo holds everything under GitHub file limits.",
+  "language": "Python",
+  "updated_at": "2026-10-27T17:20:47Z"
+ },
+ {
+  "name": "XXXSL",
+  "full_name": "mhvnsnt/XXXSL",
+  "private": true,
+  "description": "XXXSL womens sports league game - private home for the league project",
+  "language": "Python",
+  "updated_at": "2026-12-05T13:54:09Z"
+ },
+ {
+  "name": "agent-memory",
+  "full_name": "mhvnsnt/agent-memory",
+  "private": true,
+  "description": "Private backup of Ashes' MEMORY.md (agent memory) - restore source of truth",
+  "language": "Shell",
+  "updated_at": "2026-11-12T13:23:12Z"
+ },
+ {
+  "name": "M-OS-Daywalker-private",
+  "full_name": "mhvnsnt/M-OS-Daywalker-private",
+  "private": true,
+  "description": "Private copy of mfluidmusic/M-OS-Daywalker",
+  "language": "TypeScript",
+  "updated_at": "2026-10-27T17:18:59Z"
+ },
+ {
+  "name": "brutalfist11",
+  "full_name": "mhvnsnt/brutalfist11",
+  "private": true,
+  "description": null,
+  "language": "TypeScript",
+  "updated_at": "2026-10-27T17:14:34Z"
+ },
+ {
+  "name": "doa4",
+  "full_name": "mhvnsnt/doa4",
+  "private": true,
+  "description": "DOA4 (Xbox 360) teardown working dir: extraction reports, carved models, tools, ISO pieces",
+  "language": "Python",
+  "updated_at": "2026-10-27T17:17:50Z"
+ },
+ {
+  "name": "wrestlemania-xix-mod",
+  "full_name": "mhvnsnt/wrestlemania-xix-mod",
+  "private": false,
+  "description": "WrestleMania XIX modding project",
+  "language": "Python",
+  "updated_at": "2026-10-27T17:20:54Z"
+ },
+ {
+  "name": "brutalfistgrokversiontenpointfive",
+  "full_name": "mhvnsnt/brutalfistgrokversiontenpointfive",
+  "private": false,
+  "description": null,
+  "language": "TypeScript",
+  "updated_at": "2026-10-27T17:43:23Z"
+ },
+ {
+  "name": "Goodville-Show",
+  "full_name": "mhvnsnt/Goodville-Show",
+  "private": false,
+  "description": "Goodville animated series - gag family inside TRIPPEDD EP01",
+  "language": null,
+  "updated_at": "2026-10-27T17:46:11Z"
+ },
+ {
+  "name": "vendor-tools",
+  "full_name": "mhvnsnt/vendor-tools",
+  "private": false,
+  "description": "Vendor software tools: re-downloadable binaries stored as release assets with version/source docs",
+  "language": null,
+  "updated_at": "2026-10-27T17:20:36Z"
+ },
+ {
+  "name": "cn-gigaleak-billy-mandy",
+  "full_name": "mhvnsnt/cn-gigaleak-billy-mandy",
+  "private": true,
+  "description": "CN Gigaleak archive: billy-mandy production materials (study only, private)",
+  "language": null,
+  "updated_at": "2026-10-27T17:15:42Z"
+ },
+ {
+  "name": "Core-blueprint-game",
+  "full_name": "mhvnsnt/Core-blueprint-game",
+  "private": true,
+  "description": "Game based in core blueprint ",
+  "language": "TypeScript",
+  "updated_at": "2026-10-27T17:17:36Z"
+ },
+ {
+  "name": "wrestling-game",
+  "full_name": "mhvnsnt/wrestling-game",
+  "private": true,
+  "description": "Standalone wrestling game \u2014 all wrestler models from the Western Heart teardown federation (WWF No Mercy, WWE WrestleMania XIX, Def Jam, and more). Separated from Western Heart per owner directive 2026-10-13: wrestlers live here, Western Heart keeps everything else.",
+  "language": "Python",
+  "updated_at": "2026-10-27T17:21:00Z"
+ },
+ {
+  "name": "Mochiichao-Diamond-Version-2d-fresh-start",
+  "full_name": "mhvnsnt/Mochiichao-Diamond-Version-2d-fresh-start",
+  "private": false,
+  "description": "Cleaned-history copy of Mochiichao-Diamond-Version-2d-fresh-start (dialogue-kit removed) \u2014 Stage B build 2026-10-29, pre-swap.",
+  "language": "TypeScript",
+  "updated_at": "2026-11-09T09:06:11Z"
+ },
+ {
+  "name": "cn-gigaleak-johnny-test",
+  "full_name": "mhvnsnt/cn-gigaleak-johnny-test",
+  "private": true,
+  "description": "CN Gigaleak archive: johnny-test production materials (study only)",
+  "language": null,
+  "updated_at": "2026-10-27T17:16:31Z"
+ },
+ {
+  "name": "cn-gigaleak-cartoon-vault",
+  "full_name": "mhvnsnt/cn-gigaleak-cartoon-vault",
+  "private": true,
+  "description": "CN Gigaleak archive: cartoon-vault production materials (study only, private)",
+  "language": null,
+  "updated_at": "2026-10-27T17:15:51Z"
+ },
+ {
+  "name": "texture-customizer",
+  "full_name": "mhvnsnt/texture-customizer",
+  "private": false,
+  "description": null,
+  "language": "JavaScript",
+  "updated_at": "2026-10-27T17:49:42Z"
+ },
+ {
+  "name": "brutalfistgrokversiontwo",
+  "full_name": "mhvnsnt/brutalfistgrokversiontwo",
+  "private": false,
+  "description": null,
+  "language": "C",
+  "updated_at": "2026-10-27T17:43:56Z"
+ },
+ {
+  "name": "cn-gigaleak-space-ghost",
+  "full_name": "mhvnsnt/cn-gigaleak-space-ghost",
+  "private": true,
+  "description": "CN Gigaleak archive: space-ghost production materials (study only)",
+  "language": "PostScript",
+  "updated_at": "2026-10-27T17:17:07Z"
+ },
+ {
+  "name": "brutalfistgrokversionseven",
+  "full_name": "mhvnsnt/brutalfistgrokversionseven",
+  "private": false,
+  "description": null,
+  "language": "JavaScript",
+  "updated_at": "2026-10-27T17:42:50Z"
+ },
+ {
+  "name": "teardown-spore",
+  "full_name": "mhvnsnt/teardown-spore",
+  "private": true,
+  "description": "Teardown: Spore - creature creator construction kit for Mochiichao species/creature mode",
+  "language": null,
+  "updated_at": "2026-10-30T19:08:05Z"
+ },
+ {
+  "name": "teardown-fallout",
+  "full_name": "mhvnsnt/teardown-fallout",
+  "private": true,
+  "description": "Teardown: Fallout New Vegas + Fallout 3 - honor/faction/quest systems extraction for Mochiichao",
+  "language": null,
+  "updated_at": "2026-10-30T19:07:34Z"
+ },
+ {
+  "name": "MPersona",
+  "full_name": "mhvnsnt/MPersona",
+  "private": true,
+  "description": "MPersona \u2014 a personal AI companion for practical guidance, information, and help creating, that actually learns and grows with you. Memory-first, built on LangGraph + Mem0 + MCP.",
+  "language": "Python",
+  "updated_at": "2026-11-17T17:01:24Z"
+ },
+ {
+  "name": "wizard-gang-voice-pipe",
+  "full_name": "mhvnsnt/wizard-gang-voice-pipe",
+  "private": true,
+  "description": "Private voice render pipeline for Wizard Gang \u2014 GitHub Actions runs Chatterbox TTS on free runners",
+  "language": "Python",
+  "updated_at": "2026-10-27T17:20:50Z"
+ },
+ {
+  "name": "M.-Engine-",
+  "full_name": "mhvnsnt/M.-Engine-",
+  "private": false,
+  "description": "Be like me",
+  "language": "Kotlin",
+  "updated_at": "2026-10-27T17:47:05Z"
+ },
+ {
+  "name": "teardown-reference-library",
+  "full_name": "mhvnsnt/teardown-reference-library",
+  "private": true,
+  "description": "Private staging of public modding tools, decompilations and open-source study code for the Mochiichao teardown programme. Study reference only; all-rights-reserved material never redistributed publicly.",
+  "language": "C",
+  "updated_at": "2026-10-30T00:44:08Z"
+ },
+ {
+  "name": "brutalfistgrokversionfive",
+  "full_name": "mhvnsnt/brutalfistgrokversionfive",
+  "private": false,
+  "description": null,
+  "language": "JavaScript",
+  "updated_at": "2026-10-27T17:42:15Z"
+ },
+ {
+  "name": "cn-gigaleak-fosters",
+  "full_name": "mhvnsnt/cn-gigaleak-fosters",
+  "private": true,
+  "description": "CN Gigaleak archive: fosters production materials (study only, private)",
+  "language": null,
+  "updated_at": "2026-10-27T17:16:12Z"
+ },
+ {
+  "name": "cn-gigaleak-powerpuff-girls-special",
+  "full_name": "mhvnsnt/cn-gigaleak-powerpuff-girls-special",
+  "private": true,
+  "description": "CN gigaleak: Powerpuff Girls Special production archive (cow-chicken IA item)",
+  "language": null,
+  "updated_at": "2026-10-27T17:16:53Z"
+ },
+ {
+  "name": "johnny-test-parody",
+  "full_name": "mhvnsnt/johnny-test-parody",
+  "private": false,
+  "description": "Johnny Test but the tests are on Johnny himself. A parody repository of dubious scientific experiments.",
+  "language": null,
+  "updated_at": "2026-10-27T17:18:49Z"
+ },
+ {
+  "name": "WWE-2k26-bf100-wave2",
+  "full_name": "mhvnsnt/WWE-2k26-bf100-wave2",
+  "private": true,
+  "description": "Home for the WWE 2K26 bakedfile100 wave-2 raw files (CAS, Arena, UI, MaterialLibrary, Pedestrians, Logo, rest \u2014 ~63 GB expanded). Part of the Bannon repo family; see the registry at mhvnsnt/Bannon docs/repo-registry.md.",
+  "language": null,
+  "updated_at": "2026-12-06T15:52:38Z"
+ },
+ {
+  "name": "mguide",
+  "full_name": "mhvnsnt/mguide",
+  "private": true,
+  "description": null,
+  "language": "Kotlin",
+  "updated_at": "2026-11-11T15:42:18Z"
+ }
+]

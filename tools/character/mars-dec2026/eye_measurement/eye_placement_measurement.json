@@ -1,0 +1,260 @@
+{
+  "schema": "god-molecule.eye-placement-measurement.v1",
+  "date": "2026-12-06",
+  "task": "MEASURE ONLY - no fix, no push to GitHub",
+  "coordinate_system": "Blender world, metres. X: -X=image-left in front render, +X=image-right. Y: -Y=forward out of face, +Y=into skull. Z: up. Mars faces -Y.",
+  "side_definitions": {
+    "eye_A": {
+      "x_sign": "-X",
+      "image_position": "left in front render",
+      "mars_own": "RIGHT eye (Mars faces -Y, his right is -X)"
+    },
+    "eye_B": {
+      "x_sign": "+X",
+      "image_position": "right in front render",
+      "mars_own": "LEFT eye (Mars faces -Y, his left is +X)"
+    }
+  },
+  "naming_flip_resolved": {
+    "summary": "The L/R flip is a NAMING trap, NOT a placement swap. No orb is on the wrong side.",
+    "files": {
+      "MARS_appearance.json / mouth_eye_cut_v2.json / face_anatomy.json / mvmp478.py / gnm_eye_donor.py docstring": {
+        "left": "eye_A (-X)",
+        "right": "eye_B (+X)",
+        "note": "'left' here means image/viewer left, i.e. Mars's own RIGHT"
+      },
+      "semantic_eyelids.json / mouth_anatomy.json contours": {
+        "eye_L_upper": "eye_B (+X)",
+        "eye_R_upper": "eye_A (-X)",
+        "note": "'L/R' here means Mars's OWN left/right. eye_L contours (+X) describe eye_B, eye_R contours (-X) describe eye_A. Their ring centres agree with MediaPipe within 7mm, so the flip is in the labels only."
+      },
+      "fix_mouth_eyes_v2.py": {
+        "note": "Its comment 'L in file = +x side' is wrong/confused, but it used the face_anatomy/appearance centres (-0.157 / +0.102) as measured, no mirroring, so the orbs landed on the correct sides."
+      },
+      "contribution_to_offset": "NONE - the flip did not move an orb to the wrong eye. The offset is a depth (Y) error, not a left/right swap."
+    }
+  },
+  "orb_actual_from_blend_file": {
+    "source": "derived/MARS_LOD2_mouth_v2.blend, read with Blender 5.2.4 (dump_eye_orbs.py), NOT the script that made them",
+    "eye_A_MARS_EYE_L": {
+      "centre_m": [
+        -0.157,
+        -0.24076,
+        0.427
+      ],
+      "dimensions_m": [
+        0.09,
+        0.081,
+        0.072
+      ],
+      "radius_x_m": 0.045,
+      "radius_y_depth_m": 0.0405,
+      "radius_z_m": 0.036,
+      "front_surface_y_m": -0.28126,
+      "back_surface_y_m": -0.20026
+    },
+    "eye_B_MARS_EYE_R": {
+      "centre_m": [
+        0.102,
+        -0.23876,
+        0.448
+      ],
+      "dimensions_m": [
+        0.09,
+        0.081,
+        0.072
+      ],
+      "radius_x_m": 0.045,
+      "radius_y_depth_m": 0.0405,
+      "radius_z_m": 0.036,
+      "front_surface_y_m": -0.27926,
+      "back_surface_y_m": -0.19826
+    }
+  },
+  "where_eyes_should_be_authoritative": {
+    "method": "MediaPipe Face Landmarker 478-pt on ORTHOGRAPHIC front render (1024px, orthoScale 1.028291, pixel=1.004mm) + raycast onto the real surface (measure_face.py method). PRIMARY source is the intact LOD2 render (derived/proofs/lod2_front_ortho.png, 478/478, face_anatomy.json) because the surface was uncut and MediaPipe tracked the painted lids cleanly. Fresh v2 ortho (orbs hidden, apertures cut) was also run: 478/478, but its landmarks are LESS trustworthy - the cut holes confuse MediaPipe (see trust notes). Cross-checks: semantic contours (agree within 7mm X/Z), placement plates (placement constraint only, not landmark truth).",
+    "eye_A_iris_centre_old_intact_m": [
+      -0.151,
+      -0.256,
+      0.434
+    ],
+    "eye_A_iris_centre_v2_cut_m": [
+      -0.154,
+      -0.256,
+      0.429
+    ],
+    "eye_A_iris_centre_adopted_m": [
+      -0.152,
+      -0.256,
+      0.431
+    ],
+    "eye_B_iris_centre_old_intact_m": [
+      0.106,
+      -0.254,
+      0.451
+    ],
+    "eye_B_iris_centre_v2_cut_m": [
+      0.101,
+      -0.254,
+      0.448
+    ],
+    "eye_B_iris_centre_adopted_m": [
+      0.104,
+      -0.254,
+      0.449
+    ],
+    "eye_A_outline_centre_face_anatomy_m": [
+      -0.15,
+      -0.256,
+      0.431
+    ],
+    "eye_B_outline_centre_face_anatomy_m": [
+      0.1,
+      -0.253,
+      0.448
+    ],
+    "eye_A_semantic_ring_centre_m": [
+      -0.156,
+      -0.26,
+      0.433
+    ],
+    "eye_B_semantic_ring_centre_m": [
+      0.107,
+      -0.258,
+      0.448
+    ],
+    "fissure_m": {
+      "eye_A": 0.0995,
+      "eye_B": 0.106,
+      "source": "MediaPipe outer-inner corners, face_anatomy.json; aperture cut widths 0.1109/0.1071 are the same within 11mm"
+    },
+    "opening_m": {
+      "eye_A": 0.0255,
+      "eye_B": 0.0197,
+      "source": "MediaPipe top-bottom, face_anatomy.json; mvmp478 pixel apertures 22.4px/18.4px = 22.5mm/18.5mm, consistent"
+    },
+    "lid_plane_y_m": {
+      "eye_A": -0.256,
+      "eye_B": -0.254,
+      "source": "mean lid surface Y, face_anatomy + semantic contours"
+    }
+  },
+  "correct_seated_centre": {
+    "definition": "Eyeball centre directly behind the iris (same X/Z as iris), deep enough that its front pole sits 3mm BEHIND the lid plane, so lids can roll over it instead of it bulging through. Uses the v2 orb's own size (Y radius 0.0405m), which is approximately correct for Mars scale (fissure*0.80 = 80-85mm diameter). Seated Y = lid_plane_Y + 0.0405 + 0.003.",
+    "eye_A_m": [
+      -0.152,
+      -0.2125,
+      0.431
+    ],
+    "eye_B_m": [
+      0.104,
+      -0.2105,
+      0.449
+    ],
+    "front_pole_y_m": {
+      "eye_A": -0.253,
+      "eye_B": -0.251,
+      "note": "3mm behind lid plane (-0.256 / -0.254)"
+    }
+  },
+  "offset_orb_vs_correct_seated_mm": {
+    "definition": "seated_minus_orb, in mm. +X = toward Mars's own left / image-right, +Y = deeper into skull, +Z = up. A negative Y would mean orb is too deep; here Y is positive, orb is too shallow/forward.",
+    "eye_A": {
+      "dx_mm": 5,
+      "dy_mm": 28,
+      "dz_mm": 4,
+      "total_mm": 29,
+      "plain": "orb is 5mm too far to image-left, 28mm too far FORWARD (too shallow), 4mm too low"
+    },
+    "eye_B": {
+      "dx_mm": 2,
+      "dy_mm": 28,
+      "dz_mm": 1,
+      "total_mm": 28,
+      "plain": "orb is 2mm too far to image-left, 28mm too far FORWARD (too shallow), 1mm too low"
+    }
+  },
+  "orb_vs_aperture_centre_mm": {
+    "eye_A": {
+      "dx_mm": 0,
+      "dy_mm": 14,
+      "dz_mm": 0,
+      "note": "by construction: orb centre = aperture centre + 14.24mm into skull (spec centre_depth_mm 14.24)"
+    },
+    "eye_B": {
+      "dx_mm": 0,
+      "dy_mm": 14,
+      "dz_mm": 0
+    }
+  },
+  "orb_front_surface_vs_lid_plane_mm": {
+    "eye_A": {
+      "front_y_m": -0.28126,
+      "lid_y_m": -0.256,
+      "protrusion_mm": 25,
+      "plain": "orb front sticks 25mm IN FRONT of the lid plane - it bulges out of the face, not seated behind the lids"
+    },
+    "eye_B": {
+      "front_y_m": -0.27926,
+      "lid_y_m": -0.254,
+      "protrusion_mm": 25,
+      "plain": "same, 25mm in front of the lid plane"
+    }
+  },
+  "gnm_eye_donor_crosscheck": {
+    "donor_eyeball_true_size_m": "GNM left/right eye groups: 0.0292 x 0.0292 x 0.0308 m in GNM canonical (human scale). True diameter ~0.031m, NOT the 0.0515m bbox diagonal used in gnm_eye_donor.py.",
+    "bug_found": "gnm_eye_donor.py uses diam_g = norm(P.max-P.min) = 0.0515m (bbox diagonal) as the eyeball diameter, so its scale S is ~1.55-1.65 instead of ~2.6-2.75. Its fitted eyeball is ~46-51mm diameter, about 42% too small for Mars (correct Mars eyeball is fissure*0.80 = 80-85mm). The v2 orb (90x81x72mm) is approximately the CORRECT size - the GNM script size is wrong, not the orb size.",
+    "gnm_script_seated_centre_for_its_undersized_eyeball_m": {
+      "eye_A": [
+        -0.153,
+        -0.2279,
+        0.431
+      ],
+      "eye_B": [
+        0.104,
+        -0.2242,
+        0.448
+      ],
+      "note": "ring centre + 0.34*fissure*0.80 into skull. That is 13-15mm deeper than the v2 orb, but still 15mm too shallow for a Mars-size (80mm) eyeball - because the script's seat shift was sized for its 46mm eyeball. Do NOT use the GNM script centre as the seated centre for an 80mm eyeball; use the correct seated centre above."
+    },
+    "gnm_docstring_centres_m": {
+      "eye_L_docstring": [
+        -0.1567,
+        -0.2547,
+        0.4267
+      ],
+      "eye_R_docstring": [
+        0.1019,
+        -0.253,
+        0.4483
+      ],
+      "note": "These are aperture/lid centres, NOT eyeball centres - they sit on the lid plane. Their naming follows image-left/right (L=-X, R=+X), opposite to the contour file. They agree with the authoritative iris/aperture centres within 6mm X/Z."
+    }
+  },
+  "semantic_fit_trust": {
+    "rms_mm": 40.4,
+    "verdict": "NOT acceptable as truth. A 40.4mm RMS fit of a canonical human face onto Mars is not a measurement of Mars's eyes - it is a fit that is 40mm off on average. Its contours still agree with direct MediaPipe within ~7mm in X/Z, so it is a useful cross-check only. Direct MediaPipe + ortho raycast is the authority, as Marquis said: Mars IS a human head, so MediaPipe should fit it, and it does (478/478, outlines track the lids in the overlay).",
+    "aperture_disagreement_mm": "semantic apertureMm 28.36/21.98mm vs MediaPipe pixel apertures 22.5/18.5mm - semantic overstates opening by ~3-6mm"
+  },
+  "trust_notes": {
+    "v2_mediapipe": "Fresh v2 ortho MediaPipe: 478/478 detected, but iris centres differ from intact LOD2 by 2-6mm and the overlay shows the eye outline tracking the black cut hole, not the lid, on eye_A. The cut itself degrades the measurement. Do NOT use v2 MediaPipe alone; use intact LOD2 as primary, v2 as a check (agreement within 6mm).",
+    "raycast_on_cut_mesh": "Raycast on the v2 repaired surface falls back to nearest-vertex in a widening column through the aperture holes, giving opening 35.4/27.5mm vs true 23.6/22.9mm pixel - inflated by 5-12mm. Raycast Y through a hole is NOT trustworthy. X/Z from ortho pixels are exact (1px=1.004mm) and were used instead.",
+    "placement_plates": "mars_placement_plates manifest: annotation_is_ground_truth=false, placement_constraint only. Bboxes confirm two eyes at roughly same height, widths ~295-320px, consistent with ~100mm fissures. They cannot resolve a 17mm Z difference (B eye is 17mm higher than A in MediaPipe) because they are uncalibrated 1600px crops, not ortho renders."
+  },
+  "visual_check_my_eyes": {
+    "front": "White orbs are big ovals, B (+X) visibly higher and rounder than A (-X), matching the 17mm Z / 21mm height difference. Marker circles cluster on the white - front view hides depth, X/Z offsets are only a few mm.",
+    "side": "From +X side, the near (B) orb is a white crescent/dome sticking out in front of the brow/cheek line - it bulges, it is not seated behind the lids. Green seated markers sit clearly behind (to the right in the side view) the red orb markers.",
+    "threequarter": "Near (B) orb is a big white ball with a blue shard/crack across its lower edge - the lid does not cover it, the ball sits on top of the face. Far (A) orb is a small white sliver.",
+    "verdict": "The picture agrees with the numbers: the main error is depth, ~28mm too far forward. X/Z are only a few mm off. A render that looks wrong is a fail - this one looks wrong in side/3-4, even though the front view looks roughly okay."
+  },
+  "files": {
+    "v2_blend_dump": "derived/eye_measurement/v2_blend_dump.json",
+    "v2_ortho_front": "derived/eye_measurement/v2_ortho_front.png",
+    "mvmp478_v2": "derived/eye_measurement/mvmp478_v2/landmarks.json, report.json, overlay.png",
+    "v2_raycast": "derived/eye_measurement/v2_raycast.json (raycast through cut holes - see trust notes, opening inflated)",
+    "marker_renders": "derived/eye_measurement/eye_v2_front.png, eye_v2_side.png, eye_v2_threequarter.png",
+    "marker_renders_marked": "derived/eye_measurement/eye_v2_front_marked.png, eye_v2_side_marked.png, eye_v2_threequarter_marked.png (RED=orb centre, GREEN=correct seated, CYAN=iris, YELLOW=aperture)",
+    "marker_projection": "derived/eye_measurement/marker_projection.json",
+    "scripts": "stream2/dump_eye_orbs.py, stream2/render_eye_measure_ortho.py, stream2/measure_eye_v2.py, stream2/render_eye_markers.py"
+  }
+}

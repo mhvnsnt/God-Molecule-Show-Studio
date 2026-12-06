@@ -1,0 +1,196 @@
+{
+  "markers": {
+    "orb_A": [
+      -0.157,
+      -0.24076,
+      0.427
+    ],
+    "orb_B": [
+      0.102,
+      -0.23876,
+      0.448
+    ],
+    "aperture_A": [
+      -0.157,
+      -0.255,
+      0.427
+    ],
+    "aperture_B": [
+      0.102,
+      -0.253,
+      0.448
+    ],
+    "iris_A": [
+      -0.151,
+      -0.256,
+      0.434
+    ],
+    "iris_B": [
+      0.106,
+      -0.254,
+      0.451
+    ],
+    "seated_A": [
+      -0.151,
+      -0.2125,
+      0.434
+    ],
+    "seated_B": [
+      0.106,
+      -0.2105,
+      0.451
+    ]
+  },
+  "projections": {
+    "eye_v2_front": {
+      "orb_A": {
+        "x_px": 298.6,
+        "y_px": 358.3,
+        "depth": 1.9591,
+        "behind": true
+      },
+      "orb_B": {
+        "x_px": 598.1,
+        "y_px": 334.0,
+        "depth": 1.9608,
+        "behind": true
+      },
+      "aperture_A": {
+        "x_px": 297.2,
+        "y_px": 358.5,
+        "depth": 1.9448,
+        "behind": true
+      },
+      "aperture_B": {
+        "x_px": 599.0,
+        "y_px": 334.0,
+        "depth": 1.9465,
+        "behind": true
+      },
+      "iris_A": {
+        "x_px": 304.1,
+        "y_px": 350.4,
+        "depth": 1.9437,
+        "behind": true
+      },
+      "iris_B": {
+        "x_px": 603.7,
+        "y_px": 330.5,
+        "depth": 1.9455,
+        "behind": true
+      },
+      "seated_A": {
+        "x_px": 308.0,
+        "y_px": 349.9,
+        "depth": 1.9872,
+        "behind": true
+      },
+      "seated_B": {
+        "x_px": 601.0,
+        "y_px": 330.5,
+        "depth": 1.989,
+        "behind": true
+      }
+    },
+    "eye_v2_side": {
+      "orb_A": {
+        "x_px": 248.1,
+        "y_px": 353.4,
+        "depth": 2.3569,
+        "behind": true
+      },
+      "orb_B": {
+        "x_px": 221.6,
+        "y_px": 333.7,
+        "depth": 2.0977,
+        "behind": true
+      },
+      "aperture_A": {
+        "x_px": 234.4,
+        "y_px": 353.4,
+        "depth": 2.3569,
+        "behind": true
+      },
+      "aperture_B": {
+        "x_px": 206.3,
+        "y_px": 333.7,
+        "depth": 2.0977,
+        "behind": true
+      },
+      "iris_A": {
+        "x_px": 232.8,
+        "y_px": 346.7,
+        "depth": 2.3508,
+        "behind": true
+      },
+      "iris_B": {
+        "x_px": 204.6,
+        "y_px": 330.4,
+        "depth": 2.0936,
+        "behind": true
+      },
+      "seated_A": {
+        "x_px": 274.8,
+        "y_px": 346.7,
+        "depth": 2.3508,
+        "behind": true
+      },
+      "seated_B": {
+        "x_px": 251.7,
+        "y_px": 330.4,
+        "depth": 2.0936,
+        "behind": true
+      }
+    },
+    "eye_v2_threequarter": {
+      "orb_A": {
+        "x_px": 183.0,
+        "y_px": 360.9,
+        "depth": 2.1318,
+        "behind": true
+      },
+      "orb_B": {
+        "x_px": 376.8,
+        "y_px": 353.4,
+        "depth": 1.9549,
+        "behind": true
+      },
+      "aperture_A": {
+        "x_px": 171.2,
+        "y_px": 361.8,
+        "depth": 2.1214,
+        "behind": true
+      },
+      "aperture_B": {
+        "x_px": 364.9,
+        "y_px": 354.4,
+        "depth": 1.9446,
+        "behind": true
+      },
+      "iris_A": {
+        "x_px": 174.3,
+        "y_px": 354.8,
+        "depth": 2.116,
+        "behind": true
+      },
+      "iris_B": {
+        "x_px": 367.3,
+        "y_px": 351.2,
+        "depth": 1.9409,
+        "behind": true
+      },
+      "seated_A": {
+        "x_px": 210.2,
+        "y_px": 352.1,
+        "depth": 2.1476,
+        "behind": true
+      },
+      "seated_B": {
+        "x_px": 403.3,
+        "y_px": 348.4,
+        "depth": 1.9725,
+        "behind": true
+      }
+    }
+  }
+}

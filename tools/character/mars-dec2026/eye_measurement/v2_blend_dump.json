@@ -1,0 +1,305 @@
+{
+  "MARS_EYE_L": {
+    "type": "MESH",
+    "location": [
+      -0.157,
+      -0.24076,
+      0.427
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "dimensions": [
+      0.09,
+      0.081,
+      0.072
+    ],
+    "hide_render": false,
+    "verts": 482,
+    "bbox_min": [
+      -0.202,
+      -0.28126,
+      0.391
+    ],
+    "bbox_max": [
+      -0.112,
+      -0.20026,
+      0.463
+    ],
+    "mesh_centre_world": [
+      -0.157,
+      -0.24076,
+      0.427
+    ],
+    "radius_max_m": 0.045,
+    "radius_min_m": 0.036,
+    "front_surface_y_m": -0.28126,
+    "back_surface_y_m": -0.20026
+  },
+  "MARS_EYE_R": {
+    "type": "MESH",
+    "location": [
+      0.102,
+      -0.23876,
+      0.448
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "dimensions": [
+      0.09,
+      0.081,
+      0.072
+    ],
+    "hide_render": false,
+    "verts": 482,
+    "bbox_min": [
+      0.057,
+      -0.27926,
+      0.412
+    ],
+    "bbox_max": [
+      0.147,
+      -0.19826,
+      0.484
+    ],
+    "mesh_centre_world": [
+      0.102,
+      -0.23876,
+      0.448
+    ],
+    "radius_max_m": 0.045,
+    "radius_min_m": 0.036,
+    "front_surface_y_m": -0.27926,
+    "back_surface_y_m": -0.19826
+  },
+  "MARS_LOD2": {
+    "type": "MESH",
+    "location": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "dimensions": [
+      0.979325,
+      0.976541,
+      0.8445
+    ],
+    "hide_render": true,
+    "verts": 57779,
+    "bbox_min": [
+      -0.489848,
+      -0.487936,
+      0.0
+    ],
+    "bbox_max": [
+      0.489477,
+      0.488605,
+      0.8445
+    ]
+  },
+  "MARS_ORAL_GUMS": {
+    "type": "MESH",
+    "location": [
+      -0.03524,
+      -0.069704,
+      -0.429681
+    ],
+    "scale": [
+      2.833786,
+      2.833786,
+      2.833786
+    ],
+    "dimensions": [
+      0.241074,
+      0.11376,
+      0.185297
+    ],
+    "hide_render": false,
+    "verts": 1404,
+    "bbox_min": [
+      -0.158046,
+      -0.422907,
+      0.175529
+    ],
+    "bbox_max": [
+      0.083028,
+      -0.23761,
+      0.289289
+    ]
+  },
+  "MARS_ORAL_REPAIRED_SURFACE": {
+    "type": "MESH",
+    "location": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "dimensions": [
+      0.979325,
+      0.976541,
+      0.8445
+    ],
+    "hide_render": false,
+    "verts": 58591,
+    "bbox_min": [
+      -0.489848,
+      -0.487936,
+      0.0
+    ],
+    "bbox_max": [
+      0.489477,
+      0.488605,
+      0.8445
+    ]
+  },
+  "MARS_ORAL_SOCK": {
+    "type": "MESH",
+    "location": [
+      -0.03524,
+      -0.060974,
+      -0.429681
+    ],
+    "scale": [
+      2.833786,
+      2.833786,
+      2.833786
+    ],
+    "dimensions": [
+      0.08294,
+      0.04113,
+      0.070866
+    ],
+    "hide_render": true,
+    "verts": 406,
+    "bbox_min": [
+      -0.04183,
+      0.214748,
+      0.0569
+    ],
+    "bbox_max": [
+      0.04111,
+      0.255878,
+      0.127766
+    ]
+  },
+  "MARS_ORAL_TEETH": {
+    "type": "MESH",
+    "location": [
+      -0.03524,
+      -0.067416,
+      -0.429681
+    ],
+    "scale": [
+      2.833786,
+      2.833786,
+      2.833786
+    ],
+    "dimensions": [
+      0.199513,
+      0.062471,
+      0.182065
+    ],
+    "hide_render": false,
+    "verts": 1868,
+    "bbox_min": [
+      -0.137373,
+      -0.424684,
+      0.195861
+    ],
+    "bbox_max": [
+      0.06214,
+      -0.242619,
+      0.258332
+    ]
+  },
+  "MARS_ORAL_TONGUE": {
+    "type": "MESH",
+    "location": [
+      -0.03524,
+      -0.093089,
+      -0.429681
+    ],
+    "scale": [
+      2.833786,
+      2.833786,
+      2.833786
+    ],
+    "dimensions": [
+      0.131366,
+      0.065126,
+      0.197397
+    ],
+    "hide_render": false,
+    "verts": 933,
+    "bbox_min": [
+      -0.101212,
+      -0.427163,
+      0.188144
+    ],
+    "bbox_max": [
+      0.030154,
+      -0.229766,
+      0.25327
+    ]
+  },
+  "ProofCam": {
+    "type": "CAMERA",
+    "location": [
+      -0.000186,
+      -4.929287,
+      0.42225
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "dimensions": null,
+    "hide_render": false
+  },
+  "ProofFill": {
+    "type": "LIGHT",
+    "location": [
+      -2.5,
+      -1.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "dimensions": null,
+    "hide_render": false
+  },
+  "ProofKey": {
+    "type": "LIGHT",
+    "location": [
+      2.0,
+      -3.0,
+      3.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "dimensions": null,
+    "hide_render": false
+  }
+}

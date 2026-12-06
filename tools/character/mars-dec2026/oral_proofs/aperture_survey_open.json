@@ -1,0 +1,42 @@
+{
+  "schema": "god-molecule.oral-aperture-survey.v2",
+  "rays": 64,
+  "cleared_aperture_rays": 9,
+  "protrusion_intercept_rays": 11,
+  "hit_counts": {
+    "teeth": 9,
+    "gums": 0,
+    "tongue": 0,
+    "cavity": 11,
+    "shell": 44,
+    "other": 0,
+    "none": 0
+  },
+  "fractions_of_all_rays": {
+    "teeth": 0.140625,
+    "gums": 0.0,
+    "tongue": 0.0,
+    "cavity": 0.171875,
+    "shell": 0.6875,
+    "other": 0.0,
+    "none": 0.0
+  },
+  "fractions_behind_lip_plane": {
+    "teeth": 1.0,
+    "gums": 0.0,
+    "tongue": 0.0,
+    "cavity": 1.2222222222222223,
+    "shell": 4.888888888888889,
+    "other": 0.0,
+    "none": null
+  },
+  "object_protrusion": {
+    "MARS_ORAL_REPAIRED_SURFACE": 0.0556359589099884,
+    "MARS_ORAL_SOCK": -0.009263545274734497,
+    "MARS_ORAL_TEETH": -0.0076160430908203125,
+    "MARS_ORAL_GUMS": -0.009393274784088135,
+    "MARS_ORAL_TONGUE": -0.005136817693710327
+  },
+  "protrusion_gate": "PASS",
+  "note": "Use fractions_behind_lip_plane for anatomy. All-ray fractions include protrusion intercepts."
+}
