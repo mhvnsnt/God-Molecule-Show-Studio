@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>God Molecule - nested splat world</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #000; color: #cfe; font: 14px system-ui, sans-serif; overflow: hidden; }
+  #ui { position: fixed; left: 12px; top: 12px; display: flex; flex-wrap: wrap; gap: 6px; max-width: 70vw; }
+  button { background: #0b1830; color: #B9FAFC; border: 1px solid #6173F4; border-radius: 6px; padding: 6px 10px; cursor: pointer; }
+  #msg { position: fixed; left: 12px; bottom: 12px; opacity: .8; }
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/",
+  "@sparkjsdev/spark": "https://cdn.jsdelivr.net/npm/@sparkjsdev/spark@0.1.10/dist/spark.module.js"
+} }
+</script>
+</head>
+<body>
+<div id="ui"></div>
+<div id="msg">Loading god_molecule_world.ply (about 76 MB)...</div>
+<script type="module">
+import * as THREE from "three";
+import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+import { SplatMesh } from "@sparkjsdev/spark";
+// Same levels and camera stops as scripts/render_world.py; anchors from data/god_molecule_world.json
+const A = await (await fetch("../data/god_molecule_world.json")).json().then(j => j.anchors);
+const v = (a, d = [0, 0, 0]) => new THREE.Vector3(a[0] + d[0], a[1] + d[1], a[2] + d[2]);
+const HC = A.HEAD_C, FEET = A.FEET, KH = A.KEV_HEAD, C2 = A.C2, C3 = A.C3, C4 = A.C4, R2 = A.R2, R3 = A.R3, S4 = A.S4;
+const STOPS = [
+  ["Mars in space", v(HC, [0, -2.6, 0.25]), v(HC, [0, 0, 0.02])],
+  ["Mars's face", v(HC, [0, -0.95, 0.12]), v(HC, [0, 0, 0.10])],
+  ["Kevin's district", v(HC, [0, -0.22, 0.02]), v(FEET, [0, 0, 0.01])],
+  ["Kevin's home", v(FEET, [-0.01, -0.075, 0.03]), v(FEET, [0.015, 0, 0.018])],
+  ["Kevin", v(KH, [0, -0.012, 0.001]), v(KH)],
+  ["Inside Kevin's head", v(C2, [0, -R2 * 1.25, R2 * 0.3]), v(C2)],
+  ["A concept", v(C3, [0, -R3 * 1.05, R3 * 0.25]), v(C3)],
+  ["The God Molecule", v(C4, [0, -S4 * 7, S4 * 1.5]), v(C4)],
+];
+const renderer = new THREE.WebGLRenderer({ antialias: false });
+renderer.setSize(innerWidth, innerHeight); renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+document.body.appendChild(renderer.domElement);
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(50, innerWidth / innerHeight, 1e-7, 200);
+camera.up.set(0, 0, 1);
+const controls = new OrbitControls(camera, renderer.domElement); controls.enableDamping = true;
+const splats = new SplatMesh({ url: "../data/god_molecule_world.ply" });
+scene.add(splats);
+splats.initialized.then(() => { document.getElementById("msg").textContent = "Pick a level, then drag to look around and scroll to zoom."; });
+function go(i) {
+  const [, p, t] = STOPS[i]; const d = p.distanceTo(t);
+  camera.position.copy(p); controls.target.copy(t); camera.near = d * 0.005; camera.far = Math.max(d * 400, 60);
+  camera.updateProjectionMatrix(); controls.minDistance = d * 0.05; controls.maxDistance = d * 20;
+}
+STOPS.forEach((s, i) => { const b = document.createElement("button"); b.textContent = s[0]; b.onclick = () => go(i); document.getElementById("ui").appendChild(b); });
+go(0);
+addEventListener("resize", () => { camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); renderer.setSize(innerWidth, innerHeight); });
+renderer.setAnimationLoop(() => { controls.update(); renderer.render(scene, camera); });
+</script>
+</body>
+</html>

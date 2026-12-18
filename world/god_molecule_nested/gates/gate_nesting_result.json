@@ -1,0 +1,51 @@
+{
+ "gate": "W1_nesting",
+ "pass_": true,
+ "checks": {
+  "L1_inside_mars": {
+   "ok": true,
+   "max": 0.2705842067868084,
+   "limit": 0.27058427255141015
+  },
+  "L0_clear_of_interior": {
+   "ok": true,
+   "min": 0.29412825750729144,
+   "limit": 0.26517258710038194
+  },
+  "L2_inside_kevin_head": {
+   "ok": true,
+   "max": 0.001575016101685262,
+   "limit": 0.00162
+  },
+  "L3_inside_bubble": {
+   "ok": true,
+   "max": 7.771478842240734e-05,
+   "limit": 9.066120780237447e-05
+  },
+  "L4_inside_concept": {
+   "ok": true,
+   "max": 7.978891700784817e-05,
+   "limit": 8.634400743083283e-05
+  },
+  "L1_splat_size": {
+   "ok": true,
+   "max": 0.0035000001080334187,
+   "limit": 0.013529213627570508
+  },
+  "L2_splat_size": {
+   "ok": true,
+   "max": 1.8000000636675395e-05,
+   "limit": 4.4999999999999996e-05
+  },
+  "L3_splat_size": {
+   "ok": true,
+   "max": 5.180640414437221e-07,
+   "limit": 4.317200371541642e-06
+  },
+  "L4_splat_size": {
+   "ok": true,
+   "max": 5.756267000833759e-07,
+   "limit": 4.317200371541642e-06
+  }
+ }
+}
