@@ -1,0 +1,6 @@
+# GitHub LFS uploads are blocked from the agent build machines (lfs.github.com) - that is how the Dec 6 binaries were lost.
+# Store this folder's binaries as plain git blobs so they always arrive.
+*.blend -filter -diff -merge binary
+*.glb -filter -diff -merge binary
+*.mp4 -filter -diff -merge binary
+*.npz -filter -diff -merge binary
