@@ -1,0 +1,113 @@
+{
+  "oral": {
+    "gnm_scale": 2.85,
+    "recess_mm": 0,
+    "inside_gate": "PASS 0 outside",
+    "tries": 1,
+    "selftest_outside_at_minus40mm": 36,
+    "pivot_local": [
+      0.0011,
+      -0.0104,
+      -0.0011
+    ],
+    "mouth_origin": [
+      -0.0319,
+      -0.4095,
+      0.2291
+    ]
+  },
+  "MARS_TEETH_UPPER": {
+    "verts": 738,
+    "tris": 1248
+  },
+  "MARS_GUMS_UPPER": {
+    "verts": 702,
+    "tris": 1188
+  },
+  "MARS_TEETH_LOWER": {
+    "verts": 738,
+    "tris": 1248
+  },
+  "MARS_GUMS_LOWER": {
+    "verts": 702,
+    "tris": 1188
+  },
+  "MARS_TONGUE": {
+    "verts": 933,
+    "tris": 1824
+  },
+  "tongue_keys": [
+    "Basis",
+    "tongue_up",
+    "tongue_out",
+    "gnm_tongue_000",
+    "gnm_tongue_001",
+    "gnm_tongue_002",
+    "gnm_tongue_003",
+    "gnm_tongue_004",
+    "gnm_tongue_005",
+    "gnm_tongue_006",
+    "gnm_tongue_007"
+  ],
+  "eye_L": {
+    "semi_axes_mm": [
+      53.7,
+      39.8,
+      39.8
+    ],
+    "centre_depth_mm": 37.6,
+    "ball_centre": [
+      -0.1485,
+      -0.2185,
+      0.4313
+    ],
+    "coverage": 1.0,
+    "material": "canon white emission"
+  },
+  "eye_negX": {
+    "semi_axes_mm": [
+      53.7,
+      39.8,
+      39.8
+    ],
+    "centre_depth_mm": 37.6,
+    "ball_centre": [
+      -0.1485,
+      -0.2185,
+      0.4313
+    ],
+    "coverage": 1.0,
+    "material": "canon white emission"
+  },
+  "eye_R": {
+    "semi_axes_mm": [
+      57.5,
+      42.6,
+      42.6
+    ],
+    "centre_depth_mm": 41.4,
+    "ball_centre": [
+      0.1035,
+      -0.2118,
+      0.4475
+    ],
+    "coverage": 1.0,
+    "material": "canon white emission"
+  },
+  "eye_posX": {
+    "semi_axes_mm": [
+      57.5,
+      42.6,
+      42.6
+    ],
+    "centre_depth_mm": 41.4,
+    "ball_centre": [
+      0.1035,
+      -0.2118,
+      0.4475
+    ],
+    "coverage": 1.0,
+    "material": "canon white emission"
+  },
+  "time_s": 0.8
+}
