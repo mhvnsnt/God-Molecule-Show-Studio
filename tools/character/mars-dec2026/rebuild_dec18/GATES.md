@@ -19,3 +19,5 @@
 14. **Lip shading gate (N)**: corner normals on the lip rim agree with their faces (walls never darken the lip).
 15. **Shoulder gate (A)**: with arms posed down 1.0 rad, edge stretch p99 ≤ 3x and ≤ 1% faces flipped in the shoulder region. (Kevin currently FAILS; logged, not hidden.)
 16. **Lip sync**: mouth shapes come from the voice track (Rhubarb cues), never keyed by hand.
+17. **World nesting gate (W1)**: in a nested splat world, every level sits inside the level that holds it (L1 within Mars's measured inner sphere, L2 within Kevin's skull shell, L3 within its thought bubble, L4 within the concept), no outer splat intrudes into an inner world, and each level's splats are under 1/20 of their container. Script: `world/god_molecule_nested/gates/gate_nesting.py`.
+18. **Measured placement**: world containers (the space inside Mars's head, Kevin's head, the bubbles) are measured from the meshes and skeleton, never typed in by hand.

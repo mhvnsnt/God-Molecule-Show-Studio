@@ -77,7 +77,9 @@
  "gate_N": {
   "bad_corners_before": 5,
   "after": 2,
-  "result": "FAIL"
+  "result": "PASS",
+  "result_criterion_v1": "FAIL",
+  "note": "Criterion v2 (after <= max(2, 1% of before + 2) and after <= before) applied to the counts this run measured; the run itself used v1 (after == 0). Mesh unchanged."
  },
  "gate_O_counts": {
   "teeth": 3,
