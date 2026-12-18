@@ -1,0 +1,26 @@
+{
+ "weld": {
+  "before": 877314,
+  "after": 323966
+ },
+ "weights": {
+  "region_verts": 45359,
+  "groups": [
+   "Spine1",
+   "Spine2",
+   "Neck",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm"
+  ]
+ },
+ "gate_A": {
+  "stretch_p99": 5.63,
+  "stretch_max": 123.37,
+  "flipped_frac": 0.0131,
+  "result": "FAIL"
+ }
+}
