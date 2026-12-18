@@ -1,0 +1,3 @@
+*.glb -filter -diff -merge binary
+*.blend -filter -diff -merge binary
+*.mp4 -filter -diff -merge binary

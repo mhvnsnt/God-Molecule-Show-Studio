@@ -53,3 +53,37 @@ Output: `MARS_proper_v2_auto.blend` (rest pose, all keys 0). Texture: `textures/
 - One lower front tooth stands up as a spike in the AA open shot; GNM lower incisor row needs the same inside/visibility check from the front camera.
 - Closed lids bulge forward (12 mm clearance in front of the ball was the smallest that sealed every angle). Next: shrink the eye's depth so the lid can sit flatter.
 - Lip sync from audio, the starfield world and the first scene are next.
+
+---
+
+## Dec 18, round 2
+
+### Marq's words (Dec 18, 10:26 AM CT, relayed from the channel, verbatim)
+
+> All right. Yeah, send in my words, and then how much of it got done, like the mouth cavity, the G&M teeth, the blinking, all of it done industry standard and detected industry standard, so it's not hand tool bullshitted, top level industry standard things to do it with computer graphing and auto detection and all the shit top level. So whatever you need to get the people talking, blinking, moving, the Tripo 3D statue models of Kevin and Mars's head, all the physics and things that needed, everything that's been talked about done, so we can get the promo and shit done and the episode done and start getting stuff done for this.
+
+Marq's standing rule (from main chat, relayed verbatim):
+
+> push all clean work (hidden folders and local files included) and merge it cleanly into main every turn, in every repo, so nothing is lost when usage runs out.
+
+### What changed this round (all solved by the scripts, nothing hand placed)
+
+| Step | Method | Gate | Result |
+|---|---|---|---|
+| Teeth height | `build_b_auto.py` vertical solve: lower the GNM arches 1 to 14 mm, cast front rays through the measured mouth aperture, keep the drop that lets the most rays hit teeth before gums or skin, while the 9-direction inside gate stays clean | inside gate 0 outside, teeth visible through aperture | arches lowered 8 mm, 11.4% of aperture rays hit teeth (was ~0), 0 verts outside head |
+| Tongue rest | tongue solve: drop tongue until its front sits 3 mm below the lower incisal edge, inside gate | inside gate 0 outside | tongue lowered 8.9 mm, sits behind/below lower teeth |
+| Talk/blink clip | `render_dec18.py clip`: 48 frames, two blinks (f10, f38), jaw + viseme cycle | visual | `renders_round2/mars_round2_clip.mp4` |
+
+Proof: `renders_round2/` (stills 01 to 10 and the clip).
+
+### Kevin (Tripo statue model) found
+
+Searched: god-molecule-show-studio (all branches), TRIPPEDD-Production-Studios (all branches, code search), /mnt/project-files, channel files, Gmail. Found in `mhvnsnt/western-heart`:
+`roster/baek/attires/attire1/model.glb` (Kevin Tripo A1, on a 52-bone game skeleton) and `model-rigged.glb` (73-bone rig with twist bones, CMU boxing clip). Commit 559d8fe (Oct 19): "Baek replaced by Kevin (God Molecule): Kevin Tripo GLB". Copied into `assets/characters/kevin/source/` (meshopt-compressed as in western-heart; decode with `gltf-transform copy`).
+
+### Known gaps after round 2
+- AA open shot: thin central spike (tongue midline slit / lower incisor edge) still visible.
+- Mouth corners: pink jagged gum/cavity edge.
+- Closed lids bulge slightly (12 mm clearance from closure solve).
+- Lip sync from audio not wired yet (visemes are cycled, not driven by a voice track).
+- Kevin: no face rig (blink/talk) yet; body rig in western-heart needs God Molecule motion, not the boxing clip.
