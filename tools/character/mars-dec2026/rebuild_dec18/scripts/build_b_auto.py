@@ -131,16 +131,60 @@ for s_step in range(8):
     scale *= 0.98
 assert solved, f"ORAL GATE FAIL (closed): no placement keeps every oral vertex inside the head. tries={tries[-5:]}"
 scale, rec_mm = solved
+# VERTICAL solve (visibility): from straight in front, rays through the measured
+# lip aperture should meet TEETH, not gum. Move the arch down in 1 mm steps
+# (0..14 mm); keep the step with the most teeth seen that still passes the inside gate.
+up_cls = d_up["vertex_class"]; lo_cls = d_lo["vertex_class"]
+def tri_bvh(V, F, keep):
+    sel = F[keep[F].all(axis=1)]
+    return BVHTree.FromPolygons([tuple(v) for v in V], [tuple(int(i) for i in f) for f in sel])
+ap = A["aperture"]; aw = ap["width"]; ah = ap["height"]
+def teeth_seen(Pl):
+    Wu = to_world(Pl["up"]); Wl = to_world(Pl["lo"])
+    T = [tri_bvh(Wu, d_up["triangles"].astype(int), up_cls == 1), tri_bvh(Wl, d_lo["triangles"].astype(int), lo_cls == 1)]
+    G = [tri_bvh(Wu, d_up["triangles"].astype(int), up_cls == 2), tri_bvh(Wl, d_lo["triangles"].astype(int), lo_cls == 2)]
+    fwd = Vector(Mm[:, 1]); seen = tot = 0
+    for u in np.linspace(-0.35, 0.35, 15):
+        for w in np.linspace(-0.45, 0.45, 7):
+            p = Vector(to_world(np.array([[u * aw, -0.12, w * ah]]))[0]); tot += 1
+            ht = min([b.ray_cast(p, fwd)[3] or 9 for b in T]); hg = min([b.ray_cast(p, fwd)[3] or 9 for b in G])
+            hh = bvh.ray_cast(p, fwd)[3] or 9
+            if ht < 9 and ht < hg and ht <= hh + 1e-4: seen += 1
+    return seen / tot
+best_v = (teeth_seen(Pl), 0)
+for dz_mm in range(1, 15):
+    P2 = place(scale, rec_mm / 1000)
+    for k in P2: P2[k][:, 2] -= dz_mm / 1000
+    if int((~inside(to_world(gate_pts(P2)))).sum()): continue
+    ts = teeth_seen(P2)
+    if ts > best_v[0] + 1e-9: best_v = (ts, dz_mm)
+LOG_VERT = dict(teeth_seen_fraction=round(best_v[0], 3), arch_lowered_mm=best_v[1])
+print(f"VERTICAL SOLVED: arch lowered {best_v[1]} mm -> teeth seen through the aperture on {best_v[0]*100:.0f}% of front rays")
+_base_place = place
+def place(scale_rel, recess, _dz=best_v[1] / 1000):
+    out = _base_place(scale_rel, recess)
+    for k in out: out[k][:, 2] -= _dz
+    return out
 # gate self-test: the same gate MUST fail when the teeth are pushed 40 mm out through the lips
 _bad = int((~inside(to_world(gate_pts(place(scale, -0.040)))[::3])).sum())
 assert _bad > 0, "gate self-test failed: protrusion not detected"
 print(f"GATE SELF-TEST: teeth pushed 40 mm forward -> {_bad} vertices flagged outside (gate can fail: OK)")
 LOG_SELFTEST = _bad
 Pl = place(scale, rec_mm / 1000)
+# TONGUE rest height (solved): at rest the tongue sits behind and below the lower
+# incisal edge, so it never covers the lower teeth from the front.
+loT = Pl["lo"][d_lo["vertex_class"] == 1]; lo_front = loT[loT[:, 1] < loT[:, 1].min() + 0.012]
+lo_edge = lo_front[:, 2].max()
+tg_front = Pl["tg"][Pl["tg"][:, 1] < Pl["tg"][:, 1].min() + 0.030]
+tongue_drop = max(0.0, tg_front[:, 2].max() - (lo_edge - 0.003))
+Pl["tg"][:, 2] -= tongue_drop; Pl["tg"][:, 1] += min(tongue_drop, 0.004)
+assert int((~inside(to_world(Pl["tg"]))).sum()) == 0, "TONGUE inside gate fail"
+print(f"TONGUE SOLVED: lowered {tongue_drop*1000:.1f} mm so its front sits 3 mm under the lower incisal edge")
+LOG_TONGUE = round(tongue_drop * 1000, 1)
 print(f"ORAL SOLVED: GNM scale {scale*3.125644:.3f}, incisors {rec_mm} mm behind the aperture plane, "
-      f"centreline x 0, incisal edge on lip-meet line; tries {len(tries)}")
+      f"centreline x 0, arch height solved for teeth visibility; tries {len(tries)}")
 LOG["oral"] = dict(gnm_scale=round(scale * 3.125644, 4), recess_mm=rec_mm, inside_gate="PASS 0 outside",
-                   tries=len(tries), selftest_outside_at_minus40mm=LOG_SELFTEST, pivot_local=[round(float(v), 4) for v in pivot],
+                   vertical=LOG_VERT, tongue_lowered_mm=LOG_TONGUE, tries=len(tries), selftest_outside_at_minus40mm=LOG_SELFTEST, pivot_local=[round(float(v), 4) for v in pivot],
                    mouth_origin=[round(float(v), 4) for v in O])
 
 def split(dn, L, cls, mask_cls):
