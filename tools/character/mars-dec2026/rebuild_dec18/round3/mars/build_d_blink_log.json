@@ -1,0 +1,96 @@
+{
+  "blink_L": {
+    "margin_verts": 228,
+    "closure_drop": 0.1,
+    "upper_lap_mm": 2,
+    "ball_clearance_mm": 12,
+    "falloff_upper": 1.4,
+    "falloff_lower": 0.7,
+    "upper_travel_mm": 18.5,
+    "lower_travel_mm": 10.3,
+    "white_by_frame": [
+      0.4671,
+      0.34,
+      0.2196,
+      0.0907,
+      0.0
+    ],
+    "open_white": 0.4671,
+    "rays": 2250,
+    "view_angles": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        -20
+      ],
+      [
+        0,
+        20
+      ],
+      [
+        -25,
+        0
+      ],
+      [
+        25,
+        0
+      ],
+      [
+        0,
+        -35
+      ]
+    ],
+    "gate": "PASS",
+    "trials": 19
+  },
+  "blink_R": {
+    "margin_verts": 214,
+    "closure_drop": 0.1,
+    "upper_lap_mm": 2,
+    "ball_clearance_mm": 12,
+    "falloff_upper": 1.4,
+    "falloff_lower": 0.7,
+    "upper_travel_mm": 16.3,
+    "lower_travel_mm": 8.3,
+    "white_by_frame": [
+      0.4707,
+      0.3476,
+      0.2196,
+      0.0831,
+      0.0
+    ],
+    "open_white": 0.4707,
+    "rays": 2250,
+    "view_angles": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        -20
+      ],
+      [
+        0,
+        20
+      ],
+      [
+        -25,
+        0
+      ],
+      [
+        25,
+        0
+      ],
+      [
+        0,
+        -35
+      ]
+    ],
+    "gate": "PASS",
+    "trials": 19
+  }
+}

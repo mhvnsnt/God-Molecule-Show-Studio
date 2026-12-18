@@ -87,3 +87,55 @@ Searched: god-molecule-show-studio (all branches), TRIPPEDD-Production-Studios (
 - Closed lids bulge slightly (12 mm clearance from closure solve).
 - Lip sync from audio not wired yet (visemes are cycled, not driven by a voice track).
 - Kevin: no face rig (blink/talk) yet; body rig in western-heart needs God Molecule motion, not the boxing clip.
+
+## Round 3 (Dec 18, 2026)
+
+### Marq's words (Dec 18, 10:53 AM CT, relayed from the channel, verbatim)
+
+> Alright, go ahead and get all that 100% done. And then we can start doing the Gaussian splat world, the different scenes and settings. Create a couple settings, get Kevin all rigged, get Kevin able to be inside of Mars's head like he lives there, and then get worlds inside of his head, get all these multi-level, multi-dimensional of worlds inside of thoughts, inside of worlds, inside of concepts, you know, to a molecular level, and make that into a 3D thing. But we get all this stuff to 100% and then get all of it wired up into the repo, render it and show it to me.
+
+Order taken from that: every face/body area to 100% with automatic detection and gates first, then the Gaussian splat world, settings, Kevin inside Mars's head and the nested worlds, then wire, render and show.
+
+### Mars (head statue) this round
+
+| Step | Script | Method | Gate / result |
+|---|---|---|---|
+| Closed-lid shading | `round3/mars/build_f_lidshade.py` | per-vertex blink-motion weight (smoothstep 0.5→3 mm), colour from the scan texture blurred 6 px at each vertex's UV; shader blends to it by weight | closed lids read as skin, no sawtooth slivers |
+| Mouth rim + walls | `round3/mars/build_g_mouthrim.py` | Taubin fairing of both lip loops (zigzag 0.84 → 0.32 mm), cavity wall verts follow rim key offsets, viseme deltas smoothed (AA roughness 0.79 → 0.10 mm) | gates in `build_g_mouthrim_log.json` all PASS |
+| Lip sync from a voice | `round3/mars/perform_line.py` | Rhubarb Lip Sync 1.14 (dialog-hinted) cues → viseme + jaw + tongue mix, 60 ms coarticulation, blinks (seeded + one in a speech pause), head float + nods on loud syllables, dread spring-dampers | `round3/mars/mars_line01_talk.mp4` (136 frames, 5.4 s) |
+
+Voice on the Mars test line is a placeholder (Piper TTS, lessac). Line: "Also, I might have swallowed a guy named Kevin in twenty nineteen. We're still mapping that district."
+
+### Kevin (Tripo statue) face rig, all automatic
+
+Source: `assets/characters/kevin/source/kevin_tripo_A1.glb` (52-bone WH skeleton, 977k-vertex statue). Scripts in `assets/characters/kevin/face_rig/scripts/`, run in order a → b → c, then `kevin_perform.py`.
+
+| Step | Script | Method | Gate / result |
+|---|---|---|---|
+| Head split + clean | `kevin_face_a.py` | head = faces mostly weighted to Neck/Head, weld 1e-6, imported shading normals restored by Data Transfer, tiny floater islands removed | |
+| Face landmarks | `kevin_face_a.py` | MediaPipe Face Mesh (478 points) on an ortho render, back-projected onto the mesh with BVH ray casts | GATE L PASS: 0 misses, 0 px reprojection, eye widths 30/32 mm, mouth 55.5 mm, eyes 72.9 mm apart |
+| Blink keys | `kevin_face_a.py` | lid curves from the landmarks, closure line 30% down from the upper lid, delta smoothing + Taubin, closed-lid skin tone from the surrounding skin ring, lash line | GATE B PASS: grazing rays reaching the eye ≤ 2.5% (R 1.9%, L 1.0%), exposed eye area ≤ 3% (R 1.6%, L 2.5%) |
+| Mouth slit | `kevin_face_b.py` | shortest path along the inner-lip landmark midpoints, faired, then split so the lips can part | GATE S PASS: rest gap 0, span 56.8 mm |
+| Jaw | `kevin_face_b.py` | Jaw bone added under Head (hinge solved from the mesh), jaw weights by geodesic distance from the lower lip with a hinge rule, rig prop `jaw_open` drives it | |
+| Teeth, gums, tongue, mouth lining | `kevin_face_b.py` | GNM (Google, Apache-2.0) parts, scaled to Kevin's mouth width (0.8635), recess solved by the inside gate | inside gate 0 outside (self-test 580 outside when pushed 30 mm out); lining trimmed until inside (10 mm) |
+| Visemes | `kevin_face_b.py` | AA, OH, EE, MM, FV, smile on a lip-region weight, delta smoothed, walls follow the rim | GATE O PASS (jaw .55 + AA .8): 0 rays see through, teeth and tongue hit |
+| Rest look | `kevin_face_b.py` | new: no lip wall face visible at rest from front and ±34° (2,193 rays) | GATE R PASS |
+| Lip shading | `kevin_face_b.py` | new: rim corner normals rebuilt from skin faces only, so the walls never darken the lip | GATE N PASS (5 → 2 off corners) |
+| Body for posing | `kevin_body_c.py` | body welded (877k → 324k verts), weights smoothed around both shoulders (30 passes), preserve volume + Corrective Smooth on the shoulder region | GATE A FAIL with arms down 1.0 rad: edge stretch p99 5.6x (limit 3x), 1.3% faces flipped. The shirt is a T-pose shell with poor auto weights; needs a real re-skin |
+| Talking clip | `kevin_perform.py` | same Rhubarb table as Mars (Kevin jaw scale), blinks, layered idle: breathing 0.24 Hz, weight shift 0.11 Hz with spine counter-rotation, head float and nods on loud syllables, arms lowered 0.62 rad with elbow bend, right-arm gesture on emphasis | `face_rig/renders/kevin_line01_talk.mp4` |
+
+Kevin's test voice is a scratch placeholder (Piper "ryan", CC BY-NC-SA: internal test only, never in a release). Line: "Hey. Hi. I'm Kevin. I live in here now. It's honestly not bad. The rent is zero and the view is mostly thoughts."
+
+Rejected this round: a Laplacian spike-removal pass on Kevin's head (moved 8.5k verts and added dark specks).
+
+### Bugs found and fixed this round (root cause, permanent fix)
+- Dark red strip under Kevin's lower lip at rest: the GNM mouth lining poked through the thin lip. Fix: the lining now goes through the same inside gate as the teeth.
+- Blender 5 shape keys are created at value 1.0: every builder sets new keys to 0 (gate 6, rest pose on save).
+- Welding scrambles imported custom normals: normals are always restored by Data Transfer from an unwelded copy.
+
+### Known gaps after round 3
+- Kevin arms-down posing fails GATE A (shirt pinches, inner shell shows); clip is framed head and shoulders until he is re-skinned.
+- Kevin source texture: subject's right eye has glassy shards in the Tripo scan itself; small dark specks on the beard skin.
+- Mars: faint upper-lip texture streaks (needs a higher-res rebake from MARS_source.glb).
+- Voices are placeholders until Marq records or picks voices.
+- Not started yet: Gaussian splat world, settings, Kevin inside Mars's head, nested worlds.

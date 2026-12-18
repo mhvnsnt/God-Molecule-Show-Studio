@@ -1,0 +1,56 @@
+{
+  "loops": [
+    {
+      "n": 238,
+      "zigzag_before": 0.0008409979305415857,
+      "zigzag_after": 0.00032257329128164555,
+      "len_before": 0.49292663084374516,
+      "len_after": 0.4873655570357752,
+      "max_move_mm": 1.2407712677603189
+    },
+    {
+      "n": 238,
+      "zigzag_before": 0.0008409978383182509,
+      "zigzag_after": 0.0003225732569325739,
+      "len_before": 0.49292661808571475,
+      "len_after": 0.4873655421270441,
+      "max_move_mm": 1.240771267735012
+    }
+  ],
+  "upper_wall_jaw_fixed": 238,
+  "key_lag_fixed_mm": {
+    "AA": 2.63,
+    "OH": 0.93,
+    "EE": 0.7,
+    "MM": 1.15,
+    "smile": 0.52
+  },
+  "viseme_smoothing": {
+    "AA": {
+      "rough_before_mm": 0.793,
+      "rough_after_mm": 0.101,
+      "peak98_mm": 12.11
+    },
+    "OH": {
+      "rough_before_mm": 0.342,
+      "rough_after_mm": 0.069,
+      "peak98_mm": 12.19
+    },
+    "EE": {
+      "rough_before_mm": 0.239,
+      "rough_after_mm": 0.052,
+      "peak98_mm": 11.17
+    },
+    "MM": {
+      "rough_before_mm": 0.35,
+      "rough_after_mm": 0.044,
+      "peak98_mm": 4.0
+    },
+    "smile": {
+      "rough_before_mm": 0.167,
+      "rough_after_mm": 0.071,
+      "peak98_mm": 11.11
+    }
+  },
+  "gate": "PASS"
+}

@@ -1,0 +1,70 @@
+{
+ "head_bones": [
+  "Head",
+  "Neck"
+ ],
+ "split": {
+  "head_faces": 121127,
+  "body_faces": 646940,
+  "head_verts_incl_loose": 101250,
+  "head_verts_used": 101250,
+  "head_verts": 61039,
+  "islands": 3,
+  "floaters_removed": 2,
+  "floater_faces": 6,
+  "kept_islands": [
+   121117
+  ]
+ },
+ "rest_to_world_offset": [
+  -2e-05,
+  0.0,
+  0.89444
+ ],
+ "landmarks": {
+  "n": 478,
+  "miss": 0,
+  "reproj_max_px": 0.0,
+  "eye_width_mm": [
+   30.3,
+   32.3
+  ],
+  "mouth_width_mm": 55.5,
+  "interpupil_mm": 72.9
+ },
+ "gate_L": "PASS",
+ "blink": {
+  "R": {
+   "width_mm": 29.8,
+   "opening_mm": 8.0,
+   "moved": 469,
+   "opening_verts": 54,
+   "max_delta_mm": 7.06,
+   "eye_area_left_closed": 0.0163,
+   "eye_seen_closed": 0.0185,
+   "rays": 108,
+   "lid_tone_linear": [
+    0.4129999876022339,
+    0.24199999868869781,
+    0.16500000655651093
+   ]
+  },
+  "L": {
+   "width_mm": 31.4,
+   "opening_mm": 9.4,
+   "moved": 605,
+   "opening_verts": 97,
+   "max_delta_mm": 8.58,
+   "eye_area_left_closed": 0.025,
+   "eye_seen_closed": 0.0101,
+   "rays": 198,
+   "lid_tone_linear": [
+    0.4129999876022339,
+    0.23800000548362732,
+    0.17100000381469727
+   ]
+  }
+ },
+ "gate_B": "PASS",
+ "seconds": 12.8
+}

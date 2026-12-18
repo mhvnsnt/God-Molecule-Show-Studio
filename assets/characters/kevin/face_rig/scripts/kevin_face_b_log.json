@@ -1,0 +1,94 @@
+{
+ "mouth_frame": {
+  "origin": [
+   0.128,
+   -0.00465,
+   0.69687
+  ],
+  "x": [
+   0.178,
+   0.984,
+   -0.0065
+  ],
+  "y": [
+   -0.984,
+   0.178,
+   -0.0012
+  ],
+  "z": [
+   0.0,
+   0.0066,
+   1.0
+  ],
+  "half_width_mm": 27.7
+ },
+ "slit": {
+  "path_verts": 35,
+  "span_mm": 56.8,
+  "max_off_meetline_mm": 1.95,
+  "fair_max_mm": 1.29,
+  "rest_gap": 0.0
+ },
+ "gate_S": "PASS",
+ "walls": {
+  "new_verts": 140,
+  "faces": 136
+ },
+ "gate_R": {
+  "visible_wall_faces": 0,
+  "rays": 2193,
+  "fix_iters": 0,
+  "result": "PASS"
+ },
+ "jaw": {
+  "hinge_local_mm": [
+   0.0,
+   77.2,
+   47.5
+  ],
+  "chin_local_mm": [
+   0.6,
+   9.9,
+   -53.2
+  ],
+  "jaw_weighted_verts": 8612,
+  "open_sign": 1,
+  "max_rad": 0.3
+ },
+ "oral": {
+  "scale_vs_native": 0.8635,
+  "start_scale": 0.8635,
+  "incisor_recess_mm": 5,
+  "inside_gate": "PASS 0 outside",
+  "selftest_outside_when_pushed_30mm_out": 580,
+  "tongue_lowered_mm": 2.8,
+  "tries": 4,
+  "sock_trim_mm": 10,
+  "sock_outside": 0
+ },
+ "visemes": {
+  "AA": 1.5,
+  "OH": 6.42,
+  "EE": 3.61,
+  "MM": 1.8,
+  "FV": 4.24,
+  "smile": 7.15
+ },
+ "gate_N": {
+  "bad_corners_before": 5,
+  "after": 2,
+  "result": "FAIL"
+ },
+ "gate_O_counts": {
+  "teeth": 3,
+  "gums": 0,
+  "tongue": 19,
+  "sock": 6,
+  "wall_or_inside": 77,
+  "through": 0,
+  "skin_front": 0,
+  "rays": 105
+ },
+ "gate_O": "PASS",
+ "seconds": 5.7
+}

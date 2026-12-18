@@ -7,3 +7,15 @@
 5. **Lid skin gate**: with the eyeballs hidden, the closed lids show skin, not painted eye-white.
 6. **Rest pose on save**: all shape keys 0, jaw_open 0.
 7. **Proof**: every change ships stills (open / half / closed eyes, mouth rest / AA / OH / EE) and a clip rendered from the .blend itself.
+
+## Added Dec 18 round 3 (apply to every face rig, Mars and Kevin)
+
+8. **Landmarks gate (L)**: face points come from a detector (MediaPipe Face Mesh 478) back-projected onto the mesh; 0 misses, reprojection ≤ 1 px, eye and mouth widths inside human ranges.
+9. **Grazing blink gate (B)**: at blink 1.0, grazing rays that reach the eye ≤ 2.5% and front-projected exposed eye area ≤ 3% of open.
+10. **Slit gate (S)**: the mouth split is closed at rest (gap 0) and spans corner to corner.
+11. **Oral inside gate**: teeth, gums, tongue AND the mouth lining all inside the head at rest.
+12. **Open-mouth gate (O)**: jaw .55 + AA .8, rays through the opening never see through the head and some hit teeth.
+13. **Rest wall gate (R)**: no lip wall face is visible at rest from front or ±34°.
+14. **Lip shading gate (N)**: corner normals on the lip rim agree with their faces (walls never darken the lip).
+15. **Shoulder gate (A)**: with arms posed down 1.0 rad, edge stretch p99 ≤ 3x and ≤ 1% faces flipped in the shoulder region. (Kevin currently FAILS; logged, not hidden.)
+16. **Lip sync**: mouth shapes come from the voice track (Rhubarb cues), never keyed by hand.
