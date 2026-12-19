@@ -1,0 +1,16 @@
+; God Molecule wave4B — nested world dressing + streaming (Godot 4.5.1 held binary)
+config_version=5
+[application]
+config/name="God Molecule — Nested World Streaming"
+run/main_scene="res://main.tscn"
+[display]
+window/size/viewport_width=960
+window/size/viewport_height=540
+[physics]
+common/physics_ticks_per_second=60
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
+limits/directional_shadow/size=1024
+environment/defaults/default_clear_color=Color(0.01,0.02,0.08,1)

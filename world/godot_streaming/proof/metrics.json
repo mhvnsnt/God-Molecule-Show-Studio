@@ -1,0 +1,9 @@
+{
+	"fps_capture": 20.0,
+	"frames": 294,
+	"max_ms": 22219,
+	"mean_ms": 2530.82437275986,
+	"p95_ms": 5537.0,
+	"renderer": "Godot 4.5.1 Compatibility / Mesa llvmpipe (software GL, this VM)",
+	"resolution": "854x480"
+}
