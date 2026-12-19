@@ -59,8 +59,14 @@ class Rig:
                 pts=out; nrm=nout
             else:
                 nrm=part["vn"].copy()
-            # object matrix_world: bone-parented follows pose bone; else rest mw
-            if pm["parent_type"]=="BONE" and pm["parent_bone"] in self.bidx:
+            # SINGLE DEFORM PATH (oral-rig fix 2026-12-19): a part with armature
+            # weights is already moved by skinning (upper oral=head rigid,
+            # lower oral/tongue=jaw rigid, jaw FK already composes head).
+            # Bone-parenting such a part too (Mars teeth/gums/tongue in the
+            # wave4A blend) double-applies the head/jaw transform and the
+            # mouth floats out of the face on head turns. Only unweighted
+            # bone-parented parts (eyes) follow the parent bone matrix.
+            if pm["parent_type"]=="BONE" and pm["parent_bone"] in self.bidx and not part["bone_idx"]:
                 mw=(pose[self.bidx[pm["parent_bone"]]]@self.rest_inv[self.bidx[pm["parent_bone"]]])@part["mw"]
             else:
                 mw=part["mw"]

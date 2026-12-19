@@ -16,7 +16,13 @@ for ri,r in enumerate(rigs):
             for bi in nz: wbone.append(boff+int(bi)); wval.append(Wm[vi,bi])
             woff.append(len(wbone))
         pm=part["meta"]
-        parent=boff+r.bidx[pm["parent_bone"]] if pm["parent_type"]=="BONE" and pm["parent_bone"] in r.bidx else -1
+        # SINGLE DEFORM PATH (oral-rig fix 2026-12-19): weighted parts are
+        # moved by skinning alone; bone-parent matrix only for unweighted
+        # parts (eyes). Mars teeth/gums/tongue are BOTH bone-parented and
+        # armature-weighted in the blend = double head transform = mouth
+        # floating out of the face on turns. See oral_gate.py.
+        has_weights=bool((Wm>0).any())
+        parent=boff+r.bidx[pm["parent_bone"]] if (pm["parent_type"]=="BONE" and pm["parent_bone"] in r.bidx and not has_weights) else -1
         parts.append([voff,voff+nv,parent,ri]+list(part["mw"].astype(np.float32).ravel()))
         for kname,(idx,delta) in part["keys"].items():
             if (ri,kname) not in keyval_names: keyval_names.append((ri,kname))
