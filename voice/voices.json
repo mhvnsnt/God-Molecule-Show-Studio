@@ -22,13 +22,10 @@
       ]
     },
     "mars": {
-      "voice": "am_fenrir",
-      "speed": 0.9,
-      "ab_alternates": [
-        "bm_george",
-        "am_onyx"
-      ],
-      "status": "provisional, owner A/B verdict pending"
+      "voice": "owner recorded voice (L1-L4 promo lines, voice/mars/owner-lines/)",
+      "status": "OWNER VOICE \u2014 never TTS replace these lines",
+      "owner_at": "2026-12-19 04:56-04:58 CST",
+      "superseded": "Kokoro provisional am_fenrir (ab bm_george/am_onyx) superseded for owner-recorded lines; Kokoro Mars remains provisional candidate only for any future unrecorded lines, owner ear pick required"
     }
   }
 }

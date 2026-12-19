@@ -1,0 +1,387 @@
+{
+ "1": {
+  "file": "let_me_show_u_line_1_0_cqkl.wav",
+  "segments": [
+   {
+    "raw_start": 0.3,
+    "raw_end": 4.8,
+    "master_start": 0.0,
+    "master_end": 4.5,
+    "join_gap_before": 0.0
+   },
+   {
+    "raw_start": 13.3,
+    "raw_end": 18.4,
+    "master_start": 5.2,
+    "master_end": 10.3,
+    "join_gap_before": 0.7
+   },
+   {
+    "raw_start": 20.9,
+    "raw_end": 23.2,
+    "master_start": 11.0,
+    "master_end": 13.3,
+    "join_gap_before": 0.7
+   },
+   {
+    "raw_start": 24.4,
+    "raw_end": 27.6,
+    "master_start": 13.75,
+    "master_end": 16.95,
+    "join_gap_before": 0.45
+   },
+   {
+    "raw_start": 30.0,
+    "raw_end": 33.0,
+    "master_start": 17.65,
+    "master_end": 20.65,
+    "join_gap_before": 0.7
+   },
+   {
+    "raw_start": 35.2,
+    "raw_end": 36.8,
+    "master_start": 21.35,
+    "master_end": 22.95,
+    "join_gap_before": 0.7
+   }
+  ],
+  "mastered_duration": 22.95,
+  "raw_duration": 39.04,
+  "edit_note": "manual keep ranges from Whisper word anchors + per-second RMS; non-speech/background stretches and tails excluded, quiet script phrases kept",
+  "pre_loudnorm": {
+   "input_i": "-29.38",
+   "input_tp": "-9.96",
+   "input_lra": "7.00",
+   "input_thresh": "-40.95",
+   "output_i": "-14.89",
+   "output_tp": "-1.50",
+   "output_lra": "2.60",
+   "output_thresh": "-26.30",
+   "normalization_type": "dynamic",
+   "target_offset": "0.89"
+  },
+  "final_measure": {
+   "input_i": "-14.55",
+   "input_tp": "-1.45",
+   "input_lra": "2.80",
+   "input_thresh": "-25.99",
+   "output_i": "-14.02",
+   "output_tp": "-1.50",
+   "output_lra": "2.70",
+   "output_thresh": "-25.44",
+   "normalization_type": "dynamic",
+   "target_offset": "0.02"
+  }
+ },
+ "2": {
+  "file": "darkest_fears_line_2_2_dn0t.wav",
+  "segments": [
+   {
+    "raw_start": 0.3,
+    "raw_end": 5.9,
+    "master_start": 0.0,
+    "master_end": 5.6,
+    "join_gap_before": 0.0
+   },
+   {
+    "raw_start": 7.7,
+    "raw_end": 11.0,
+    "master_start": 6.05,
+    "master_end": 9.35,
+    "join_gap_before": 0.45
+   },
+   {
+    "raw_start": 12.7,
+    "raw_end": 16.2,
+    "master_start": 9.8,
+    "master_end": 13.3,
+    "join_gap_before": 0.45
+   },
+   {
+    "raw_start": 17.3,
+    "raw_end": 19.6,
+    "master_start": 13.75,
+    "master_end": 16.05,
+    "join_gap_before": 0.45
+   },
+   {
+    "raw_start": 22.8,
+    "raw_end": 26.2,
+    "master_start": 16.75,
+    "master_end": 20.15,
+    "join_gap_before": 0.7
+   },
+   {
+    "raw_start": 26.8,
+    "raw_end": 30.0,
+    "master_start": 20.6,
+    "master_end": 23.8,
+    "join_gap_before": 0.45
+   },
+   {
+    "raw_start": 30.1,
+    "raw_end": 32.0,
+    "master_start": 24.25,
+    "master_end": 26.15,
+    "join_gap_before": 0.45
+   },
+   {
+    "raw_start": 33.4,
+    "raw_end": 36.8,
+    "master_start": 26.6,
+    "master_end": 30.0,
+    "join_gap_before": 0.45
+   },
+   {
+    "raw_start": 37.5,
+    "raw_end": 39.8,
+    "master_start": 30.45,
+    "master_end": 32.75,
+    "join_gap_before": 0.45
+   }
+  ],
+  "mastered_duration": 32.75,
+  "raw_duration": 41.28,
+  "edit_note": "manual keep ranges from Whisper word anchors + per-second RMS; non-speech/background stretches and tails excluded, quiet script phrases kept",
+  "pre_loudnorm": {
+   "input_i": "-27.85",
+   "input_tp": "-6.32",
+   "input_lra": "7.00",
+   "input_thresh": "-39.43",
+   "output_i": "-15.39",
+   "output_tp": "-1.50",
+   "output_lra": "4.50",
+   "output_thresh": "-27.06",
+   "normalization_type": "dynamic",
+   "target_offset": "1.39"
+  },
+  "final_measure": {
+   "input_i": "-14.32",
+   "input_tp": "0.09",
+   "input_lra": "6.20",
+   "input_thresh": "-25.88",
+   "output_i": "-14.04",
+   "output_tp": "-1.50",
+   "output_lra": "4.90",
+   "output_thresh": "-25.68",
+   "normalization_type": "dynamic",
+   "target_offset": "0.04"
+  }
+ },
+ "3": {
+  "file": "the_molecule_line_3_1_eqwm.wav",
+  "segments": [
+   {
+    "raw_start": 0.5,
+    "raw_end": 3.4,
+    "master_start": 0.0,
+    "master_end": 2.9,
+    "join_gap_before": 0.0
+   },
+   {
+    "raw_start": 4.8,
+    "raw_end": 8.6,
+    "master_start": 3.35,
+    "master_end": 7.15,
+    "join_gap_before": 0.45
+   },
+   {
+    "raw_start": 9.8,
+    "raw_end": 11.8,
+    "master_start": 7.6,
+    "master_end": 9.6,
+    "join_gap_before": 0.45
+   },
+   {
+    "raw_start": 14.6,
+    "raw_end": 25.4,
+    "master_start": 10.3,
+    "master_end": 21.1,
+    "join_gap_before": 0.7
+   },
+   {
+    "raw_start": 26.2,
+    "raw_end": 29.8,
+    "master_start": 21.55,
+    "master_end": 25.15,
+    "join_gap_before": 0.45
+   },
+   {
+    "raw_start": 30.6,
+    "raw_end": 33.2,
+    "master_start": 25.6,
+    "master_end": 28.2,
+    "join_gap_before": 0.45
+   },
+   {
+    "raw_start": 34.5,
+    "raw_end": 36.4,
+    "master_start": 28.65,
+    "master_end": 30.55,
+    "join_gap_before": 0.45
+   },
+   {
+    "raw_start": 37.8,
+    "raw_end": 39.4,
+    "master_start": 31.0,
+    "master_end": 32.6,
+    "join_gap_before": 0.45
+   }
+  ],
+  "mastered_duration": 32.6,
+  "raw_duration": 43.52,
+  "edit_note": "manual keep ranges from Whisper word anchors + per-second RMS; non-speech/background stretches and tails excluded, quiet script phrases kept",
+  "pre_loudnorm": {
+   "input_i": "-29.83",
+   "input_tp": "-7.49",
+   "input_lra": "6.40",
+   "input_thresh": "-40.67",
+   "output_i": "-14.85",
+   "output_tp": "-1.50",
+   "output_lra": "3.90",
+   "output_thresh": "-25.60",
+   "normalization_type": "dynamic",
+   "target_offset": "0.85"
+  },
+  "final_measure": {
+   "input_i": "-14.42",
+   "input_tp": "-1.02",
+   "input_lra": "3.00",
+   "input_thresh": "-25.21",
+   "output_i": "-14.11",
+   "output_tp": "-1.50",
+   "output_lra": "3.70",
+   "output_thresh": "-24.88",
+   "normalization_type": "dynamic",
+   "target_offset": "0.11"
+  }
+ },
+ "4": {
+  "file": "you_are_real_line_4_3_shee.wav",
+  "segments": [
+   {
+    "raw_start": 1.7,
+    "raw_end": 5.2,
+    "master_start": 0.0,
+    "master_end": 3.5,
+    "join_gap_before": 0.0
+   },
+   {
+    "raw_start": 5.8,
+    "raw_end": 8.9,
+    "master_start": 3.95,
+    "master_end": 7.05,
+    "join_gap_before": 0.45
+   },
+   {
+    "raw_start": 11.3,
+    "raw_end": 13.6,
+    "master_start": 7.75,
+    "master_end": 10.05,
+    "join_gap_before": 0.7
+   },
+   {
+    "raw_start": 14.4,
+    "raw_end": 15.9,
+    "master_start": 10.5,
+    "master_end": 12.0,
+    "join_gap_before": 0.45
+   },
+   {
+    "raw_start": 16.7,
+    "raw_end": 18.8,
+    "master_start": 12.45,
+    "master_end": 14.55,
+    "join_gap_before": 0.45
+   },
+   {
+    "raw_start": 19.9,
+    "raw_end": 22.2,
+    "master_start": 15.0,
+    "master_end": 17.3,
+    "join_gap_before": 0.45
+   },
+   {
+    "raw_start": 23.8,
+    "raw_end": 26.6,
+    "master_start": 17.75,
+    "master_end": 20.55,
+    "join_gap_before": 0.45
+   },
+   {
+    "raw_start": 28.2,
+    "raw_end": 29.9,
+    "master_start": 21.0,
+    "master_end": 22.7,
+    "join_gap_before": 0.45
+   },
+   {
+    "raw_start": 30.8,
+    "raw_end": 32.8,
+    "master_start": 23.15,
+    "master_end": 25.15,
+    "join_gap_before": 0.45
+   }
+  ],
+  "mastered_duration": 25.15,
+  "raw_duration": 35.84,
+  "edit_note": "manual keep ranges from Whisper word anchors + per-second RMS; non-speech/background stretches and tails excluded, quiet script phrases kept",
+  "pre_loudnorm": {
+   "input_i": "-28.32",
+   "input_tp": "-6.66",
+   "input_lra": "6.10",
+   "input_thresh": "-39.32",
+   "output_i": "-16.14",
+   "output_tp": "-1.50",
+   "output_lra": "4.30",
+   "output_thresh": "-27.18",
+   "normalization_type": "dynamic",
+   "target_offset": "2.14"
+  },
+  "final_measure": {
+   "input_i": "-15.21",
+   "input_tp": "-1.39",
+   "input_lra": "4.40",
+   "input_thresh": "-26.22",
+   "output_i": "-14.67",
+   "output_tp": "-1.50",
+   "output_lra": "3.80",
+   "output_thresh": "-25.73",
+   "normalization_type": "dynamic",
+   "target_offset": "0.67"
+  }
+ },
+ "sequence": {
+  "offsets": {
+   "1": 0.0,
+   "2": 23.95,
+   "3": 57.7,
+   "4": 91.3
+  },
+  "duration": 116.45,
+  "final_measure": {
+   "input_i": "-14.13",
+   "input_tp": "-1.22",
+   "input_lra": "4.90",
+   "input_thresh": "-25.39",
+   "output_i": "-14.05",
+   "output_tp": "-1.50",
+   "output_lra": "4.80",
+   "output_thresh": "-25.30",
+   "normalization_type": "dynamic",
+   "target_offset": "0.05"
+  },
+  "pre_loudnorm": {
+   "input_i": "-14.71",
+   "input_tp": "0.09",
+   "input_lra": "4.90",
+   "input_thresh": "-25.95",
+   "output_i": "-14.22",
+   "output_tp": "-1.50",
+   "output_lra": "5.00",
+   "output_thresh": "-25.46",
+   "normalization_type": "dynamic",
+   "target_offset": "0.22"
+  }
+ }
+}
