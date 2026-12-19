@@ -119,6 +119,8 @@ sc.render.image_settings.file_format = 'PNG'
 os.makedirs(OUTD, exist_ok=True); log = []
 for f in range(NF):
     t = f / FPS
+    if os.path.exists(f"{OUTD}/f{f + 1:04d}.png"):  # resume: frame already rendered
+        log.append(dict(f=f + 1, cue=cue_at(t)["value"], resumed=True)); continue
     deform(False)
     nod, gest = pose_body(t, f)
     keys, jaw = target(t)
@@ -128,7 +130,8 @@ for f in range(NF):
         if n in KB: KB[n].value = v
     b = blink_amt(t); KB["blink_L"].value = b; KB["blink_R"].value = b
     deform(True); rig.update_tag(); bpy.context.view_layer.update()
-    sc.render.filepath = f"{OUTD}/f{f + 1:04d}.png"; bpy.ops.render.render(write_still=True)
+    sc.render.filepath = f"{OUTD}/f{f + 1:04d}.png"
+    if not os.path.exists(sc.render.filepath): bpy.ops.render.render(write_still=True)  # resume: keep frames already rendered
     log.append(dict(f=f + 1, cue=cue_at(t)["value"], jaw=round(jaw, 3), blink=round(b, 2), nod=round(nod, 3), gest=round(gest, 2)))
     print("FRAME", f + 1, NF, cue_at(t)["value"], round(jaw, 2), round(b, 2), flush=True)
 json.dump(dict(wav=WAV, cues=len(cues), frames=NF, blinks=blinks, peaks=peaks, log=log), open(OUTD + "/perform_log.json", "w"), indent=1)
