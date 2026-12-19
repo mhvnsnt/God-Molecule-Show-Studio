@@ -1,1 +1,34 @@
-{"engine":"kokoro-82m-v1.0-int8-onnx","license":"Apache-2.0","weights":{"model":"voice/kokoro/kokoro-v1.0.int8.onnx","model_sha256":"6e742170d309016e5891a994e1ce1559c702a2ccd0075e67ef7157974f6406cb","voices":"voice/kokoro/voices-v1.0.bin","voices_sha256":"bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"},"characters":{"kevin":{"voice":"am_michael","speed":0.95,"ab_alternates":["am_puck","am_adam"],"status":"provisional, owner A/B verdict pending"},"mars":{"voice":"am_fenrir","speed":0.9,"ab_alternates":["bm_george","am_onyx"],"status":"provisional, owner A/B verdict pending"}}}
+{
+  "engine": "kokoro-82m-v1.0-int8-onnx",
+  "license": "Apache-2.0",
+  "weights": {
+    "model": "voice/kokoro/kokoro-v1.0.int8.onnx",
+    "model_sha256": "6e742170d309016e5891a994e1ce1559c702a2ccd0075e67ef7157974f6406cb",
+    "voices": "voice/kokoro/voices-v1.0.bin",
+    "voices_sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+  },
+  "characters": {
+    "kevin": {
+      "voice": "am_michael",
+      "speed": 0.95,
+      "status": "APPROVED default",
+      "approved_by": "owner",
+      "approved_at": "2026-12-19 04:43 CST",
+      "owner_words": "That's works don't regress his voice or voice weights.",
+      "lock": "Never re-download, replace, swap or regress Kevin voice/weights without owner ear pick. Candidate A/Bs (e.g. Chatterbox) are candidates only.",
+      "ab_alternates_candidate_only": [
+        "am_puck",
+        "am_adam"
+      ]
+    },
+    "mars": {
+      "voice": "am_fenrir",
+      "speed": 0.9,
+      "ab_alternates": [
+        "bm_george",
+        "am_onyx"
+      ],
+      "status": "provisional, owner A/B verdict pending"
+    }
+  }
+}
