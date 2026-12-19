@@ -1,0 +1,91 @@
+{
+ "tongue_keys_before": {
+  "Basis": 1.0,
+  "tongue_up": 1.0,
+  "tongue_out": 1.0,
+  "gnm_tongue_000": 1.0,
+  "gnm_tongue_001": 1.0,
+  "gnm_tongue_002": 1.0,
+  "gnm_tongue_003": 1.0,
+  "gnm_tongue_004": 1.0,
+  "gnm_tongue_005": 1.0,
+  "gnm_tongue_006": 1.0,
+  "gnm_tongue_007": 1.0
+ },
+ "tongue_keys_after": {
+  "Basis": 1.0,
+  "tongue_up": 0.0,
+  "tongue_out": 0.0,
+  "gnm_tongue_000": 0.0,
+  "gnm_tongue_001": 0.0,
+  "gnm_tongue_002": 0.0,
+  "gnm_tongue_003": 0.0,
+  "gnm_tongue_004": 0.0,
+  "gnm_tongue_005": 0.0,
+  "gnm_tongue_006": 0.0,
+  "gnm_tongue_007": 0.0
+ },
+ "oral_smooth": {
+  "MARS_TEETH_UPPER": 1.0,
+  "MARS_GUMS_UPPER": 1.0,
+  "MARS_TEETH_LOWER": 1.0,
+  "MARS_GUMS_LOWER": 1.0,
+  "MARS_TONGUE": 1.0,
+  "MARS_MOUTH_SOCK": 1.0
+ },
+ "corner_recess": {
+  "MARS_GUMS_UPPER": {
+   "centre_x": -0.0312,
+   "half_width_mm": 96.6,
+   "max_recess_mm": 18.0,
+   "moved": 376
+  },
+  "MARS_GUMS_LOWER": {
+   "centre_x": -0.0247,
+   "half_width_mm": 120.5,
+   "max_recess_mm": 18.0,
+   "moved": 224
+  },
+  "MARS_MOUTH_SOCK": {
+   "centre_x": -0.0291,
+   "half_width_mm": 117.8,
+   "max_recess_mm": 18.0,
+   "moved": 220
+  }
+ },
+ "rim_fairing": [
+  {
+   "n": 238,
+   "zigzag_before_mm": 0.323,
+   "zigzag_after_mm": 0.262,
+   "max_move_mm": 0.6
+  },
+  {
+   "n": 238,
+   "zigzag_before_mm": 0.323,
+   "zigzag_after_mm": 0.262,
+   "max_move_mm": 0.6
+  }
+ ],
+ "lid_closure_extend": {
+  "blink_L": {
+   "margin_verts": 284,
+   "max_extra_mm": 4.89
+  },
+  "blink_R": {
+   "margin_verts": 213,
+   "max_extra_mm": 4.32
+  }
+ },
+ "gates": {
+  "tongue_rest_zero": true,
+  "oral_smooth_all": true,
+  "rim_zigzag_down": true,
+  "blink_L_open_eye_first_frac": 0.3382,
+  "blink_L_closed_eye_first_frac": 0.0,
+  "blink_R_open_eye_first_frac": 0.2609,
+  "blink_R_closed_eye_first_frac": 0.0,
+  "blink_closed_no_white": true
+ },
+ "gate_result": "PASS"
+}

@@ -1,0 +1,34 @@
+{
+ "dread_verts": {
+  "dread_T": 11090,
+  "dread_L": 13771,
+  "dread_R": 7369,
+  "dread_BL": 13069,
+  "dread_BR": 11673,
+  "dread_B": 5973
+ },
+ "scalp_centre": [
+  -0.008,
+  -0.02,
+  0.26
+ ],
+ "scalp_radii": [
+  0.489,
+  0.484,
+  0.355
+ ],
+ "tip_travel_mm": {
+  "dread_T": 91.7,
+  "dread_L": 96.9,
+  "dread_R": 87.6,
+  "dread_BL": 76.6,
+  "dread_BR": 74.2,
+  "dread_B": 21.7
+ },
+ "dread_ellipsoid_r_p1_min": 0.672,
+ "gates": {
+  "tip_travel_gt_5mm": true,
+  "no_deep_scalp_penetration": true
+ },
+ "gate_result": "PASS"
+}
