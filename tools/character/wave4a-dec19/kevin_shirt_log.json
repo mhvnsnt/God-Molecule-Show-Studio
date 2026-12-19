@@ -1,0 +1,52 @@
+{
+ "before": {
+  "stretch_p99": 5.647,
+  "stretch_max": 137.25,
+  "flipped_frac": 0.0118
+ },
+ "trials": [
+  {
+   "sigma": 0.05,
+   "blend": 1.0,
+   "passes": 80,
+   "cs_factor": 1.0,
+   "cs_iter": 30,
+   "stretch_p99": 3.506,
+   "stretch_max": 123.49,
+   "flipped_frac": 0.0166
+  },
+  {
+   "sigma": 0.08,
+   "blend": 1.0,
+   "passes": 80,
+   "cs_factor": 1.0,
+   "cs_iter": 30,
+   "stretch_p99": 3.442,
+   "stretch_max": 123.49,
+   "flipped_frac": 0.0161
+  },
+  {
+   "sigma": 0.12,
+   "blend": 1.0,
+   "passes": 80,
+   "cs_factor": 1.0,
+   "cs_iter": 30,
+   "stretch_p99": 3.426,
+   "stretch_max": 123.49,
+   "flipped_frac": 0.0167
+  }
+ ],
+ "chosen": {
+  "sigma": 0.12,
+  "blend": 1.0,
+  "passes": 80,
+  "cs_factor": 1.0,
+  "cs_iter": 30
+ },
+ "after": {
+  "stretch_p99": 3.426,
+  "stretch_max": 123.49,
+  "flipped_frac": 0.0167
+ },
+ "gate_A": "FAIL"
+}
