@@ -1,6 +1,6 @@
 # God Molecule Promo REDO — real 3D rig performance (2026-12-19)
 
-**Status: PENDING OWNER VERDICT.** This cut replaces the wave4D promo
+**Status: v1 SUPERSEDED (oral defect, below); v2 PENDING OWNER VERDICT.** This cut replaces the wave4D promo
 (NOT APPROVED, unapproved draft concept only — see
 `docs/APPROVAL_REGISTRY.md`). Nothing here claims approval; the owner
 judges this cut. Judged under `docs/REAL_3D_MODEL_PERFORMANCE_GATE.md`.
@@ -79,3 +79,19 @@ Mars voice = owner recorded lines, never TTS.
   Delivered to owner as proof file; binary not pushed via connector
   (UTF-8 snapshot limit) — rebuild route is the code in
   `promo/redo-real3d-dec19/` + wave4A blends + wave4D audio/cues/dive.
+
+## v2 oral-rig fix (2026-12-19, owner defect 14:07/14:17 CST)
+Owner: teeth/gums/tongue floated horizontally, poking/clipping out of
+cheeks on each side on every head turn. Root cause: Mars oral parts are
+both bone-parented and armature-weighted; renderer applied both transforms
+(double head/jaw; up to 514mm displacement at gate extremes). v1 gate
+compared against Blender evaluated mesh, which double-transforms too.
+Fix: single deform path in `prep_skin.py`/`rig.py` (upper oral rigid head,
+lower oral/tongue rigid jaw=head+jaw driver, sock blended, eyes parent-only).
+Gate `oral_gate.py` PASS: 67 poses both yaw directions, rigid deviation
+0.0001mm, cheek margins L145mm/R160mm, zero cheek clip; gate sheet
+eye-checked at yaw/pitch extremes. Proof v2:
+`god-molecule-promo-real3d-v2-dec19.mp4` 119.46s 854x480 24fps 2867f
+66,310,565 bytes sha256
+`3b6ce7c5ceb146e825dfab0637944c0524cdfe4b21c772aeb87298f900af2a43`
+(binary delivered to owner, not snapshot-pushed; rebuild route as v1).

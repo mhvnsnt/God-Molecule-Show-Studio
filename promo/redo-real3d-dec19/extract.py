@@ -120,6 +120,12 @@ for pi,n in enumerate(PARTS):
         data[f"{p}key{ki}_idx"]=idx; data[f"{p}key{ki}_delta"]=d[idx]
         print("KEY",n,kname,"moved",len(idx),"max",float(np.abs(d).max()) if len(d) else 0,flush=True)
     print("PART",n,len(V),len(lv),len(tri),"bounds",V.min(0),V.max(0),flush=True)
+    # ORAL-RIG FIX 2026-12-19: bone-parented + armature-weighted = double
+    # head/jaw transform in Blender evaluated mesh itself (mouth floats out
+    # on turns). Renderer must use SINGLE deform path for such parts
+    # (prep_skin.py/rig.py); gate = oral_gate.py. Flag them loudly here.
+    if o.parent_type=="BONE" and W.sum()>0:
+        print("DOUBLE_DEFORM",n,"parent_bone",o.parent_bone,"weighted: renderer single-path required",flush=True)
 
 # posed validation frames: set pose, export evaluated world verts + pose bone matrices + mws
 def set_pose(spec):
