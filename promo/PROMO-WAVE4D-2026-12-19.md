@@ -1,3 +1,11 @@
+> **NOT APPROVED (owner verdict Dec 19, 2026 13:06 CST)** — this cut is an
+> unapproved draft concept only: lazy fake-blink 2D cutout (exemplar plates
+> + jaw warp + composited blink), never canon, never a build base. Merged
+> to main to preserve the draft and its owner-voice assets, not as
+> approval. See `docs/APPROVAL_REGISTRY.md` and
+> `docs/REAL_3D_MODEL_PERFORMANCE_GATE.md`. The redo performs Mars on the
+> wave4A real rig route in the real 3D world.
+
 # God Molecule PROMO — Mars owner voice L1-L4 (wave4D, Dec 19 2026)
 
 Owner direction: lines labelled line1/2/3/4, lip-sync to them, make scenes;
