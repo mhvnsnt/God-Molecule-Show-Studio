@@ -1,0 +1,285 @@
+{
+ "model": "Whisper large-v3-turbo int8",
+ "file": "becomes_real_6_29d7.wav",
+ "segments": [
+  {
+   "start": 1.0,
+   "end": 25.84,
+   "text": "Layers, the atomic scale, billions of neurons, thoughts created from billions of sparks and electrical synapses, the latter molecules, cells, into your brain, to your neurons, your synapses, your senses, your world.",
+   "words": [
+    {
+     "w": "Layers,",
+     "start": 1.0,
+     "end": 2.24
+    },
+    {
+     "w": "the",
+     "start": 3.04,
+     "end": 3.6
+    },
+    {
+     "w": "atomic",
+     "start": 3.6,
+     "end": 4.06
+    },
+    {
+     "w": "scale,",
+     "start": 4.06,
+     "end": 4.72
+    },
+    {
+     "w": "billions",
+     "start": 5.6,
+     "end": 6.0
+    },
+    {
+     "w": "of",
+     "start": 6.0,
+     "end": 6.2
+    },
+    {
+     "w": "neurons,",
+     "start": 6.2,
+     "end": 6.66
+    },
+    {
+     "w": "thoughts",
+     "start": 6.92,
+     "end": 7.22
+    },
+    {
+     "w": "created",
+     "start": 7.22,
+     "end": 8.02
+    },
+    {
+     "w": "from",
+     "start": 8.02,
+     "end": 8.62
+    },
+    {
+     "w": "billions",
+     "start": 8.62,
+     "end": 9.12
+    },
+    {
+     "w": "of",
+     "start": 9.12,
+     "end": 9.54
+    },
+    {
+     "w": "sparks",
+     "start": 9.54,
+     "end": 10.14
+    },
+    {
+     "w": "and",
+     "start": 10.14,
+     "end": 11.14
+    },
+    {
+     "w": "electrical",
+     "start": 11.14,
+     "end": 11.72
+    },
+    {
+     "w": "synapses,",
+     "start": 11.72,
+     "end": 12.88
+    },
+    {
+     "w": "the",
+     "start": 13.36,
+     "end": 14.2
+    },
+    {
+     "w": "latter",
+     "start": 14.2,
+     "end": 14.62
+    },
+    {
+     "w": "molecules,",
+     "start": 14.62,
+     "end": 15.86
+    },
+    {
+     "w": "cells,",
+     "start": 16.5,
+     "end": 17.06
+    },
+    {
+     "w": "into",
+     "start": 17.82,
+     "end": 18.4
+    },
+    {
+     "w": "your",
+     "start": 18.4,
+     "end": 18.64
+    },
+    {
+     "w": "brain,",
+     "start": 18.64,
+     "end": 19.16
+    },
+    {
+     "w": "to",
+     "start": 19.54,
+     "end": 19.88
+    },
+    {
+     "w": "your",
+     "start": 19.88,
+     "end": 20.08
+    },
+    {
+     "w": "neurons,",
+     "start": 20.08,
+     "end": 20.78
+    },
+    {
+     "w": "your",
+     "start": 21.22,
+     "end": 21.48
+    },
+    {
+     "w": "synapses,",
+     "start": 21.48,
+     "end": 22.52
+    },
+    {
+     "w": "your",
+     "start": 22.84,
+     "end": 23.42
+    },
+    {
+     "w": "senses,",
+     "start": 23.42,
+     "end": 24.02
+    },
+    {
+     "w": "your",
+     "start": 24.76,
+     "end": 25.26
+    },
+    {
+     "w": "world.",
+     "start": 25.26,
+     "end": 25.84
+    }
+   ]
+  },
+  {
+   "start": 25.84,
+   "end": 43.3,
+   "text": "Your systemic brain neurologically combines consensus, all of this stuff, into your thoughts and into your world, and it becomes real.",
+   "words": [
+    {
+     "w": "Your",
+     "start": 25.84,
+     "end": 27.24
+    },
+    {
+     "w": "systemic",
+     "start": 27.24,
+     "end": 27.92
+    },
+    {
+     "w": "brain",
+     "start": 27.92,
+     "end": 28.5
+    },
+    {
+     "w": "neurologically",
+     "start": 28.5,
+     "end": 29.68
+    },
+    {
+     "w": "combines",
+     "start": 29.68,
+     "end": 32.42
+    },
+    {
+     "w": "consensus,",
+     "start": 32.42,
+     "end": 33.62
+    },
+    {
+     "w": "all",
+     "start": 33.62,
+     "end": 34.9
+    },
+    {
+     "w": "of",
+     "start": 34.9,
+     "end": 35.08
+    },
+    {
+     "w": "this",
+     "start": 35.08,
+     "end": 35.34
+    },
+    {
+     "w": "stuff,",
+     "start": 35.34,
+     "end": 35.8
+    },
+    {
+     "w": "into",
+     "start": 36.26,
+     "end": 36.7
+    },
+    {
+     "w": "your",
+     "start": 36.7,
+     "end": 36.92
+    },
+    {
+     "w": "thoughts",
+     "start": 36.92,
+     "end": 37.46
+    },
+    {
+     "w": "and",
+     "start": 37.46,
+     "end": 38.42
+    },
+    {
+     "w": "into",
+     "start": 38.42,
+     "end": 38.88
+    },
+    {
+     "w": "your",
+     "start": 38.88,
+     "end": 39.12
+    },
+    {
+     "w": "world,",
+     "start": 39.12,
+     "end": 39.64
+    },
+    {
+     "w": "and",
+     "start": 39.64,
+     "end": 41.52
+    },
+    {
+     "w": "it",
+     "start": 41.52,
+     "end": 41.74
+    },
+    {
+     "w": "becomes",
+     "start": 41.74,
+     "end": 42.56
+    },
+    {
+     "w": "real.",
+     "start": 42.56,
+     "end": 43.3
+    }
+   ]
+  }
+ ]
+}
