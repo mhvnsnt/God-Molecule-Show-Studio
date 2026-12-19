@@ -1,0 +1,190 @@
+{
+ "date": "2026-12-19",
+ "wave": "wave4D Mars owner voice promo",
+ "mars_voice": "owner recorded voice; never TTS replace; Kokoro Mars provisional superseded for L1-L4",
+ "kevin_voice_lock": "Kokoro am_michael speed 0.95 APPROVED, unchanged (voice/check_kevin_voice_gate.py)",
+ "mastering": "pause-trim EDL (edl.json) -> HPF70 -> afftdn denoise -> de-ess -> EQ -> 3:1 compression -> cosmic convolution reverb 12% wet/45ms predelay (voice front) -> two-pass loudnorm -14 LUFS, limiter -1.5dBTP",
+ "loudness": {
+  "1": {
+   "input_i": "-14.55",
+   "input_tp": "-1.45",
+   "input_lra": "2.80",
+   "input_thresh": "-25.99",
+   "output_i": "-14.02",
+   "output_tp": "-1.50",
+   "output_lra": "2.70",
+   "output_thresh": "-25.44",
+   "normalization_type": "dynamic",
+   "target_offset": "0.02"
+  },
+  "2": {
+   "input_i": "-14.32",
+   "input_tp": "0.09",
+   "input_lra": "6.20",
+   "input_thresh": "-25.88",
+   "output_i": "-14.04",
+   "output_tp": "-1.50",
+   "output_lra": "4.90",
+   "output_thresh": "-25.68",
+   "normalization_type": "dynamic",
+   "target_offset": "0.04"
+  },
+  "3": {
+   "input_i": "-14.42",
+   "input_tp": "-1.02",
+   "input_lra": "3.00",
+   "input_thresh": "-25.21",
+   "output_i": "-14.11",
+   "output_tp": "-1.50",
+   "output_lra": "3.70",
+   "output_thresh": "-24.88",
+   "normalization_type": "dynamic",
+   "target_offset": "0.11"
+  },
+  "4": {
+   "input_i": "-15.21",
+   "input_tp": "-1.39",
+   "input_lra": "4.40",
+   "input_thresh": "-26.22",
+   "output_i": "-14.67",
+   "output_tp": "-1.50",
+   "output_lra": "3.80",
+   "output_thresh": "-25.73",
+   "normalization_type": "dynamic",
+   "target_offset": "0.67"
+  }
+ },
+ "sequence": {
+  "duration_s": 116.45,
+  "offsets": {
+   "1": 0.0,
+   "2": 23.95,
+   "3": 57.7,
+   "4": 91.3
+  },
+  "final_measure": {
+   "input_i": "-14.13",
+   "input_tp": "-1.22",
+   "input_lra": "4.90",
+   "input_thresh": "-25.39",
+   "output_i": "-14.05",
+   "output_tp": "-1.50",
+   "output_lra": "4.80",
+   "output_thresh": "-25.30",
+   "normalization_type": "dynamic",
+   "target_offset": "0.05"
+  }
+ },
+ "files": [
+  {
+   "path": "voice/mars/owner-lines/TRANSCRIPT.md",
+   "bytes": 5925,
+   "sha256": "e76bf6abc714e868ceecc069d6a3f39563ec325af7d5380183880e232aaea66d"
+  },
+  {
+   "path": "voice/mars/owner-lines/dialog_line1.txt",
+   "bytes": 203,
+   "sha256": "19733046806587c009825831ed119a1988ef9398eb7cd1df193457f2c6a65fd4"
+  },
+  {
+   "path": "voice/mars/owner-lines/dialog_line2.txt",
+   "bytes": 251,
+   "sha256": "a6926a368cc3f17dd101f62ec4e366e8549d857f121f164b3ccac54d7e798418"
+  },
+  {
+   "path": "voice/mars/owner-lines/dialog_line3.txt",
+   "bytes": 289,
+   "sha256": "f335086a10cdbba2b6c558f7c3b74237b10eb13481b5816ef5dac4a738d5422d"
+  },
+  {
+   "path": "voice/mars/owner-lines/dialog_line4.txt",
+   "bytes": 192,
+   "sha256": "b3cc9f0afdfbe54f9c5d6968624d416df34a40e0a847767324e50b5158f466f4"
+  },
+  {
+   "path": "voice/mars/owner-lines/edl.json",
+   "bytes": 8461,
+   "sha256": "848acd58a591bb03ef4828f26d4302a81af09b72ab69ff590b9b26012aca5fe0"
+  },
+  {
+   "path": "voice/mars/owner-lines/promo_timeline.json",
+   "bytes": 5111,
+   "sha256": "847c594032b1c8d95525e8241eeae65c1b4452cd2e0b055b4ac2fa56fc3bb09a"
+  },
+  {
+   "path": "voice/mars/owner-lines/rhubarb_line1.json",
+   "bytes": 3526,
+   "sha256": "aa10ca78ca8395cabe196325bbadf09bbb4d0b03b551219c761205359cc64c81"
+  },
+  {
+   "path": "voice/mars/owner-lines/rhubarb_line2.json",
+   "bytes": 7360,
+   "sha256": "520c63769f47d0ab80d20af83674e0f811ff05d2179538f7060204864ced127c"
+  },
+  {
+   "path": "voice/mars/owner-lines/rhubarb_line3.json",
+   "bytes": 7252,
+   "sha256": "89be7fb25731dd70d4df536915db031f1cbca09a9eda22fa98ed472c82b7a7c0"
+  },
+  {
+   "path": "voice/mars/owner-lines/rhubarb_line4.json",
+   "bytes": 6046,
+   "sha256": "1f3c93c468e55480f916e4444ea6284ada25bd3ffb17b8f72f0031ee411cae1c"
+  },
+  {
+   "path": "voice/mars/owner-lines/transcript.srt",
+   "bytes": 2150,
+   "sha256": "6baa8231581577fdd75c60c3fe32260fec6e19089ab32f2b99e6df85817211ce"
+  },
+  {
+   "path": "voice/mars/owner-lines/transcript_whisper.json",
+   "bytes": 19572,
+   "sha256": "7d811a812fa3decd32270b18f3f73c6db8e38d47759303e5e8b4c2e05e57882e"
+  },
+  {
+   "path": "voice/mars/owner-lines/raw/darkest_fears_line_2_2_dn0t.wav",
+   "bytes": 7281792,
+   "sha256": "72e7d71fb744f149768d333e34d7639144d332738392bd6fa35ec70edae30e04"
+  },
+  {
+   "path": "voice/mars/owner-lines/raw/let_me_show_u_line_1_0_cqkl.wav",
+   "bytes": 6886656,
+   "sha256": "d0cb870f739059a262ec309b23855ec87aaa45a5aa0400dd18e5bc5c75642db1"
+  },
+  {
+   "path": "voice/mars/owner-lines/raw/the_molecule_line_3_1_eqwm.wav",
+   "bytes": 7676928,
+   "sha256": "4b2a03d63b2f4eb0001bd619fa7f09ac97a96f24db2c5dbb58e5f64d4169a59f"
+  },
+  {
+   "path": "voice/mars/owner-lines/raw/you_are_real_line_4_3_shee.wav",
+   "bytes": 6322176,
+   "sha256": "da4fc20bd71bf7b2b6ba6d13be474bf532f4ff3125d54196c0a6d122e5619750"
+  },
+  {
+   "path": "voice/mars/owner-lines/mastered/mars_line1_mastered.wav",
+   "bytes": 6609702,
+   "sha256": "48b1a16d1b4c7b92153a1b8b6fb9fc5e1d93ec34377d530513242f6f3f1ff709"
+  },
+  {
+   "path": "voice/mars/owner-lines/mastered/mars_line2_mastered.wav",
+   "bytes": 9432102,
+   "sha256": "96a1a77ff9299ae3f643ab7c247080b942ce044a3245c4c285e698aceb7ec611"
+  },
+  {
+   "path": "voice/mars/owner-lines/mastered/mars_line3_mastered.wav",
+   "bytes": 9388902,
+   "sha256": "ad1029a1a2d8b0fe3e3b7bfead686d822de332faa26af10ef8e5587d65643426"
+  },
+  {
+   "path": "voice/mars/owner-lines/mastered/mars_line4_mastered.wav",
+   "bytes": 7243302,
+   "sha256": "9a552078ae634d2fedc8fe25377074de58e44587d4bb67bb8a93db60c140e787"
+  },
+  {
+   "path": "voice/mars/owner-lines/mastered/mars_promo_sequence_mastered.wav",
+   "bytes": 33537702,
+   "sha256": "7191f248ba58e6dcf2416902c42f2114e62fc9278b6d41aeab7855ca7be175d8"
+  }
+ ]
+}

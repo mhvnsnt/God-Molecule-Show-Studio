@@ -1,0 +1,1137 @@
+{
+ "model": "Whisper large-v3-turbo, faster-whisper/CTranslate2 int8 (Zoont/faster-whisper-large-v3-turbo-int8-ct2), CPU beam5 word-timestamps, Silero VAD, loudness-lifted input",
+ "lines": {
+  "1": {
+   "file": "let_me_show_u_line_1_0_cqkl.wav",
+   "duration": 39.04,
+   "segments": [
+    {
+     "start": 13.59,
+     "end": 36.3,
+     "text": "Oh, oh. I didn't see you there. I was just busy working on a couple things. The universe is vast and expansive. Let me show you.",
+     "avg_logprob": -0.341,
+     "no_speech_prob": 0.0,
+     "words": [
+      {
+       "w": "Oh,",
+       "start": 13.59,
+       "end": 14.09,
+       "p": 0.242
+      },
+      {
+       "w": "oh.",
+       "start": 14.09,
+       "end": 14.59,
+       "p": 0.434
+      },
+      {
+       "w": "I",
+       "start": 14.97,
+       "end": 15.09,
+       "p": 0.939
+      },
+      {
+       "w": "didn't",
+       "start": 17.37,
+       "end": 17.57,
+       "p": 0.985
+      },
+      {
+       "w": "see",
+       "start": 17.57,
+       "end": 17.73,
+       "p": 0.997
+      },
+      {
+       "w": "you",
+       "start": 17.73,
+       "end": 17.89,
+       "p": 0.995
+      },
+      {
+       "w": "there.",
+       "start": 17.89,
+       "end": 18.15,
+       "p": 0.996
+      },
+      {
+       "w": "I",
+       "start": 19.48,
+       "end": 19.98,
+       "p": 0.659
+      },
+      {
+       "w": "was",
+       "start": 19.98,
+       "end": 20.32,
+       "p": 0.989
+      },
+      {
+       "w": "just",
+       "start": 25.42,
+       "end": 25.56,
+       "p": 0.992
+      },
+      {
+       "w": "busy",
+       "start": 25.56,
+       "end": 25.92,
+       "p": 0.996
+      },
+      {
+       "w": "working",
+       "start": 25.92,
+       "end": 26.26,
+       "p": 0.991
+      },
+      {
+       "w": "on",
+       "start": 26.26,
+       "end": 26.48,
+       "p": 0.997
+      },
+      {
+       "w": "a",
+       "start": 26.48,
+       "end": 26.62,
+       "p": 0.969
+      },
+      {
+       "w": "couple",
+       "start": 26.62,
+       "end": 26.8,
+       "p": 0.991
+      },
+      {
+       "w": "things.",
+       "start": 26.8,
+       "end": 27.22,
+       "p": 0.784
+      },
+      {
+       "w": "The",
+       "start": 30.42,
+       "end": 30.92,
+       "p": 0.673
+      },
+      {
+       "w": "universe",
+       "start": 30.92,
+       "end": 31.38,
+       "p": 0.954
+      },
+      {
+       "w": "is",
+       "start": 31.38,
+       "end": 31.6,
+       "p": 0.998
+      },
+      {
+       "w": "vast",
+       "start": 31.6,
+       "end": 32.08,
+       "p": 0.803
+      },
+      {
+       "w": "and",
+       "start": 32.08,
+       "end": 32.3,
+       "p": 0.996
+      },
+      {
+       "w": "expansive.",
+       "start": 32.3,
+       "end": 32.9,
+       "p": 0.468
+      },
+      {
+       "w": "Let",
+       "start": 33.34,
+       "end": 33.58,
+       "p": 0.978
+      },
+      {
+       "w": "me",
+       "start": 35.8,
+       "end": 35.88,
+       "p": 0.999
+      },
+      {
+       "w": "show",
+       "start": 35.88,
+       "end": 36.1,
+       "p": 1.0
+      },
+      {
+       "w": "you.",
+       "start": 36.1,
+       "end": 36.3,
+       "p": 0.999
+      }
+     ]
+    }
+   ],
+   "seconds": 63.3
+  },
+  "2": {
+   "file": "darkest_fears_line_2_2_dn0t.wav",
+   "duration": 41.28,
+   "segments": [
+    {
+     "start": 0.49,
+     "end": 13.76,
+     "text": "So this is the inside of my head and these are my thoughts and those over there",
+     "avg_logprob": -0.325,
+     "no_speech_prob": 0.0,
+     "words": [
+      {
+       "w": "So",
+       "start": 0.49,
+       "end": 0.95,
+       "p": 0.747
+      },
+      {
+       "w": "this",
+       "start": 0.95,
+       "end": 1.45,
+       "p": 0.888
+      },
+      {
+       "w": "is",
+       "start": 1.45,
+       "end": 2.33,
+       "p": 0.828
+      },
+      {
+       "w": "the",
+       "start": 2.88,
+       "end": 3.08,
+       "p": 0.991
+      },
+      {
+       "w": "inside",
+       "start": 3.08,
+       "end": 3.44,
+       "p": 0.992
+      },
+      {
+       "w": "of",
+       "start": 3.44,
+       "end": 4.4,
+       "p": 0.979
+      },
+      {
+       "w": "my",
+       "start": 4.8,
+       "end": 5.08,
+       "p": 0.996
+      },
+      {
+       "w": "head",
+       "start": 5.08,
+       "end": 5.54,
+       "p": 0.997
+      },
+      {
+       "w": "and",
+       "start": 5.54,
+       "end": 6.04,
+       "p": 0.45
+      },
+      {
+       "w": "these",
+       "start": 8.16,
+       "end": 8.58,
+       "p": 0.995
+      },
+      {
+       "w": "are",
+       "start": 8.58,
+       "end": 9.34,
+       "p": 0.955
+      },
+      {
+       "w": "my",
+       "start": 9.9,
+       "end": 10.12,
+       "p": 0.996
+      },
+      {
+       "w": "thoughts",
+       "start": 10.12,
+       "end": 10.68,
+       "p": 0.996
+      },
+      {
+       "w": "and",
+       "start": 10.68,
+       "end": 11.42,
+       "p": 0.311
+      },
+      {
+       "w": "those",
+       "start": 13.0,
+       "end": 13.18,
+       "p": 0.978
+      },
+      {
+       "w": "over",
+       "start": 13.18,
+       "end": 13.44,
+       "p": 0.984
+      },
+      {
+       "w": "there",
+       "start": 13.44,
+       "end": 13.76,
+       "p": 0.993
+      }
+     ]
+    },
+    {
+     "start": 13.76,
+     "end": 29.99,
+     "text": "and those are my ideas. You don't want to mess with those. Shit. Don't tell me. He's right behind me.",
+     "avg_logprob": -0.325,
+     "no_speech_prob": 0.0,
+     "words": [
+      {
+       "w": "and",
+       "start": 13.76,
+       "end": 14.56,
+       "p": 0.271
+      },
+      {
+       "w": "those",
+       "start": 15.31,
+       "end": 15.45,
+       "p": 0.844
+      },
+      {
+       "w": "are",
+       "start": 15.45,
+       "end": 15.65,
+       "p": 0.982
+      },
+      {
+       "w": "my",
+       "start": 15.65,
+       "end": 15.81,
+       "p": 0.995
+      },
+      {
+       "w": "ideas.",
+       "start": 15.81,
+       "end": 16.39,
+       "p": 0.989
+      },
+      {
+       "w": "You",
+       "start": 17.59,
+       "end": 18.03,
+       "p": 0.901
+      },
+      {
+       "w": "don't",
+       "start": 18.03,
+       "end": 18.25,
+       "p": 0.997
+      },
+      {
+       "w": "want",
+       "start": 18.25,
+       "end": 18.37,
+       "p": 0.875
+      },
+      {
+       "w": "to",
+       "start": 18.37,
+       "end": 18.51,
+       "p": 0.976
+      },
+      {
+       "w": "mess",
+       "start": 18.51,
+       "end": 18.71,
+       "p": 0.961
+      },
+      {
+       "w": "with",
+       "start": 18.71,
+       "end": 18.91,
+       "p": 0.93
+      },
+      {
+       "w": "those.",
+       "start": 18.91,
+       "end": 19.33,
+       "p": 0.985
+      },
+      {
+       "w": "Shit.",
+       "start": 25.0,
+       "end": 25.5,
+       "p": 0.399
+      },
+      {
+       "w": "Don't",
+       "start": 27.02,
+       "end": 27.28,
+       "p": 0.919
+      },
+      {
+       "w": "tell",
+       "start": 27.28,
+       "end": 27.48,
+       "p": 0.997
+      },
+      {
+       "w": "me.",
+       "start": 27.48,
+       "end": 27.78,
+       "p": 0.997
+      },
+      {
+       "w": "He's",
+       "start": 28.51,
+       "end": 28.73,
+       "p": 0.973
+      },
+      {
+       "w": "right",
+       "start": 28.73,
+       "end": 29.07,
+       "p": 0.985
+      },
+      {
+       "w": "behind",
+       "start": 29.07,
+       "end": 29.65,
+       "p": 0.997
+      },
+      {
+       "w": "me.",
+       "start": 29.65,
+       "end": 29.99,
+       "p": 0.989
+      }
+     ]
+    },
+    {
+     "start": 30.27,
+     "end": 39.46,
+     "text": "Isn't he? My deepest darkest fears. Yeah, let's just ignore that.",
+     "avg_logprob": -0.325,
+     "no_speech_prob": 0.0,
+     "words": [
+      {
+       "w": "Isn't",
+       "start": 30.27,
+       "end": 30.95,
+       "p": 0.958
+      },
+      {
+       "w": "he?",
+       "start": 31.0,
+       "end": 31.1,
+       "p": 0.624
+      },
+      {
+       "w": "My",
+       "start": 33.75,
+       "end": 34.01,
+       "p": 0.689
+      },
+      {
+       "w": "deepest",
+       "start": 34.01,
+       "end": 34.73,
+       "p": 0.997
+      },
+      {
+       "w": "darkest",
+       "start": 34.73,
+       "end": 35.55,
+       "p": 0.45
+      },
+      {
+       "w": "fears.",
+       "start": 35.55,
+       "end": 36.49,
+       "p": 0.991
+      },
+      {
+       "w": "Yeah,",
+       "start": 37.78,
+       "end": 38.14,
+       "p": 0.963
+      },
+      {
+       "w": "let's",
+       "start": 38.32,
+       "end": 38.48,
+       "p": 0.992
+      },
+      {
+       "w": "just",
+       "start": 38.48,
+       "end": 38.66,
+       "p": 0.907
+      },
+      {
+       "w": "ignore",
+       "start": 38.66,
+       "end": 39.06,
+       "p": 0.999
+      },
+      {
+       "w": "that.",
+       "start": 39.06,
+       "end": 39.46,
+       "p": 0.997
+      }
+     ]
+    }
+   ],
+   "seconds": 76.2
+  },
+  "3": {
+   "file": "the_molecule_line_3_1_eqwm.wav",
+   "duration": 43.52,
+   "segments": [
+    {
+     "start": 0.77,
+     "end": 11.5,
+     "text": "okay now that we've gotten away from that um and avoided that bullshit back to what i was saying",
+     "avg_logprob": -0.119,
+     "no_speech_prob": 0.0,
+     "words": [
+      {
+       "w": "okay",
+       "start": 0.77,
+       "end": 1.07,
+       "p": 0.089
+      },
+      {
+       "w": "now",
+       "start": 1.07,
+       "end": 1.35,
+       "p": 0.904
+      },
+      {
+       "w": "that",
+       "start": 1.35,
+       "end": 1.57,
+       "p": 0.968
+      },
+      {
+       "w": "we've",
+       "start": 1.57,
+       "end": 1.91,
+       "p": 0.996
+      },
+      {
+       "w": "gotten",
+       "start": 1.91,
+       "end": 2.13,
+       "p": 0.995
+      },
+      {
+       "w": "away",
+       "start": 2.13,
+       "end": 2.47,
+       "p": 0.999
+      },
+      {
+       "w": "from",
+       "start": 2.47,
+       "end": 2.73,
+       "p": 0.999
+      },
+      {
+       "w": "that",
+       "start": 2.73,
+       "end": 3.13,
+       "p": 0.992
+      },
+      {
+       "w": "um",
+       "start": 3.13,
+       "end": 4.31,
+       "p": 0.677
+      },
+      {
+       "w": "and",
+       "start": 5.09,
+       "end": 5.99,
+       "p": 0.932
+      },
+      {
+       "w": "avoided",
+       "start": 6.58,
+       "end": 7.02,
+       "p": 0.904
+      },
+      {
+       "w": "that",
+       "start": 7.02,
+       "end": 7.38,
+       "p": 0.999
+      },
+      {
+       "w": "bullshit",
+       "start": 7.38,
+       "end": 8.02,
+       "p": 0.584
+      },
+      {
+       "w": "back",
+       "start": 8.02,
+       "end": 9.06,
+       "p": 0.894
+      },
+      {
+       "w": "to",
+       "start": 10.48,
+       "end": 10.68,
+       "p": 0.999
+      },
+      {
+       "w": "what",
+       "start": 10.68,
+       "end": 10.84,
+       "p": 0.989
+      },
+      {
+       "w": "i",
+       "start": 10.84,
+       "end": 10.94,
+       "p": 0.857
+      },
+      {
+       "w": "was",
+       "start": 10.94,
+       "end": 11.16,
+       "p": 0.999
+      },
+      {
+       "w": "saying",
+       "start": 11.16,
+       "end": 11.5,
+       "p": 0.999
+      }
+     ]
+    },
+    {
+     "start": 14.79,
+     "end": 25.15,
+     "text": "the world is just worlds on top of worlds on top of thoughts on top of ideas on top of imagination",
+     "avg_logprob": -0.119,
+     "no_speech_prob": 0.0,
+     "words": [
+      {
+       "w": "the",
+       "start": 14.79,
+       "end": 15.23,
+       "p": 0.956
+      },
+      {
+       "w": "world",
+       "start": 15.23,
+       "end": 15.83,
+       "p": 0.999
+      },
+      {
+       "w": "is",
+       "start": 15.83,
+       "end": 16.57,
+       "p": 0.997
+      },
+      {
+       "w": "just",
+       "start": 16.57,
+       "end": 16.93,
+       "p": 1.0
+      },
+      {
+       "w": "worlds",
+       "start": 16.93,
+       "end": 17.83,
+       "p": 0.98
+      },
+      {
+       "w": "on",
+       "start": 17.83,
+       "end": 18.37,
+       "p": 0.998
+      },
+      {
+       "w": "top",
+       "start": 18.37,
+       "end": 18.65,
+       "p": 1.0
+      },
+      {
+       "w": "of",
+       "start": 18.65,
+       "end": 18.93,
+       "p": 1.0
+      },
+      {
+       "w": "worlds",
+       "start": 18.93,
+       "end": 19.63,
+       "p": 0.99
+      },
+      {
+       "w": "on",
+       "start": 19.63,
+       "end": 20.33,
+       "p": 0.986
+      },
+      {
+       "w": "top",
+       "start": 20.33,
+       "end": 20.65,
+       "p": 1.0
+      },
+      {
+       "w": "of",
+       "start": 20.65,
+       "end": 21.01,
+       "p": 0.999
+      },
+      {
+       "w": "thoughts",
+       "start": 21.01,
+       "end": 21.55,
+       "p": 0.998
+      },
+      {
+       "w": "on",
+       "start": 21.55,
+       "end": 22.03,
+       "p": 0.998
+      },
+      {
+       "w": "top",
+       "start": 22.03,
+       "end": 22.25,
+       "p": 1.0
+      },
+      {
+       "w": "of",
+       "start": 22.25,
+       "end": 22.53,
+       "p": 1.0
+      },
+      {
+       "w": "ideas",
+       "start": 22.53,
+       "end": 23.13,
+       "p": 1.0
+      },
+      {
+       "w": "on",
+       "start": 23.13,
+       "end": 23.87,
+       "p": 0.999
+      },
+      {
+       "w": "top",
+       "start": 23.87,
+       "end": 24.13,
+       "p": 1.0
+      },
+      {
+       "w": "of",
+       "start": 24.13,
+       "end": 24.41,
+       "p": 1.0
+      },
+      {
+       "w": "imagination",
+       "start": 24.41,
+       "end": 25.15,
+       "p": 0.992
+      }
+     ]
+    },
+    {
+     "start": 26.39,
+     "end": 38.86,
+     "text": "and it all starts with one little spark within an atom on an atomic scale the molecule",
+     "avg_logprob": -0.119,
+     "no_speech_prob": 0.0,
+     "words": [
+      {
+       "w": "and",
+       "start": 26.39,
+       "end": 26.83,
+       "p": 0.99
+      },
+      {
+       "w": "it",
+       "start": 26.83,
+       "end": 26.99,
+       "p": 1.0
+      },
+      {
+       "w": "all",
+       "start": 26.99,
+       "end": 27.23,
+       "p": 1.0
+      },
+      {
+       "w": "starts",
+       "start": 27.23,
+       "end": 27.81,
+       "p": 1.0
+      },
+      {
+       "w": "with",
+       "start": 27.81,
+       "end": 28.23,
+       "p": 1.0
+      },
+      {
+       "w": "one",
+       "start": 28.23,
+       "end": 28.71,
+       "p": 1.0
+      },
+      {
+       "w": "little",
+       "start": 28.71,
+       "end": 29.15,
+       "p": 1.0
+      },
+      {
+       "w": "spark",
+       "start": 29.15,
+       "end": 29.81,
+       "p": 0.998
+      },
+      {
+       "w": "within",
+       "start": 30.81,
+       "end": 31.87,
+       "p": 0.991
+      },
+      {
+       "w": "an",
+       "start": 31.87,
+       "end": 32.15,
+       "p": 0.959
+      },
+      {
+       "w": "atom",
+       "start": 32.15,
+       "end": 32.59,
+       "p": 0.997
+      },
+      {
+       "w": "on",
+       "start": 32.59,
+       "end": 33.21,
+       "p": 0.988
+      },
+      {
+       "w": "an",
+       "start": 34.79,
+       "end": 34.97,
+       "p": 0.996
+      },
+      {
+       "w": "atomic",
+       "start": 34.97,
+       "end": 35.43,
+       "p": 0.999
+      },
+      {
+       "w": "scale",
+       "start": 35.43,
+       "end": 35.97,
+       "p": 0.995
+      },
+      {
+       "w": "the",
+       "start": 35.97,
+       "end": 36.81,
+       "p": 0.975
+      },
+      {
+       "w": "molecule",
+       "start": 38.36,
+       "end": 38.86,
+       "p": 0.988
+      }
+     ]
+    }
+   ],
+   "seconds": 128.8
+  },
+  "4": {
+   "file": "you_are_real_line_4_3_shee.wav",
+   "duration": 35.84,
+   "segments": [
+    {
+     "start": 1.93,
+     "end": 8.54,
+     "text": "And all of this is just to tell you, nothing.",
+     "avg_logprob": -0.302,
+     "no_speech_prob": 0.0,
+     "words": [
+      {
+       "w": "And",
+       "start": 1.93,
+       "end": 2.17,
+       "p": 0.579
+      },
+      {
+       "w": "all",
+       "start": 2.17,
+       "end": 2.45,
+       "p": 0.988
+      },
+      {
+       "w": "of",
+       "start": 2.45,
+       "end": 2.65,
+       "p": 0.986
+      },
+      {
+       "w": "this",
+       "start": 2.65,
+       "end": 3.03,
+       "p": 0.997
+      },
+      {
+       "w": "is",
+       "start": 3.03,
+       "end": 3.39,
+       "p": 0.99
+      },
+      {
+       "w": "just",
+       "start": 3.39,
+       "end": 3.69,
+       "p": 0.984
+      },
+      {
+       "w": "to",
+       "start": 3.69,
+       "end": 3.89,
+       "p": 0.998
+      },
+      {
+       "w": "tell",
+       "start": 3.89,
+       "end": 4.23,
+       "p": 0.999
+      },
+      {
+       "w": "you,",
+       "start": 4.23,
+       "end": 4.79,
+       "p": 0.998
+      },
+      {
+       "w": "nothing.",
+       "start": 7.74,
+       "end": 8.54,
+       "p": 0.881
+      }
+     ]
+    },
+    {
+     "start": 11.52,
+     "end": 15.64,
+     "text": "What you're looking at right now, it's nothing.",
+     "avg_logprob": -0.302,
+     "no_speech_prob": 0.0,
+     "words": [
+      {
+       "w": "What",
+       "start": 11.52,
+       "end": 11.84,
+       "p": 0.971
+      },
+      {
+       "w": "you're",
+       "start": 11.84,
+       "end": 12.04,
+       "p": 0.989
+      },
+      {
+       "w": "looking",
+       "start": 12.04,
+       "end": 12.34,
+       "p": 0.998
+      },
+      {
+       "w": "at",
+       "start": 12.34,
+       "end": 12.64,
+       "p": 0.999
+      },
+      {
+       "w": "right",
+       "start": 12.64,
+       "end": 12.96,
+       "p": 0.995
+      },
+      {
+       "w": "now,",
+       "start": 12.96,
+       "end": 13.44,
+       "p": 0.999
+      },
+      {
+       "w": "it's",
+       "start": 14.7,
+       "end": 15.12,
+       "p": 0.989
+      },
+      {
+       "w": "nothing.",
+       "start": 15.12,
+       "end": 15.64,
+       "p": 0.999
+      }
+     ]
+    },
+    {
+     "start": 16.87,
+     "end": 18.59,
+     "text": "It doesn't exist.",
+     "avg_logprob": -0.302,
+     "no_speech_prob": 0.0,
+     "words": [
+      {
+       "w": "It",
+       "start": 16.87,
+       "end": 17.33,
+       "p": 0.998
+      },
+      {
+       "w": "doesn't",
+       "start": 17.33,
+       "end": 18.01,
+       "p": 1.0
+      },
+      {
+       "w": "exist.",
+       "start": 18.01,
+       "end": 18.59,
+       "p": 0.999
+      }
+     ]
+    },
+    {
+     "start": 20.11,
+     "end": 21.97,
+     "text": "I'm not real.",
+     "avg_logprob": -0.302,
+     "no_speech_prob": 0.0,
+     "words": [
+      {
+       "w": "I'm",
+       "start": 20.11,
+       "end": 20.61,
+       "p": 0.896
+      },
+      {
+       "w": "not",
+       "start": 20.61,
+       "end": 21.13,
+       "p": 0.997
+      },
+      {
+       "w": "real.",
+       "start": 21.13,
+       "end": 21.97,
+       "p": 0.999
+      }
+     ]
+    },
+    {
+     "start": 24.99,
+     "end": 26.27,
+     "text": "Change one thing.",
+     "avg_logprob": -0.302,
+     "no_speech_prob": 0.0,
+     "words": [
+      {
+       "w": "Change",
+       "start": 24.99,
+       "end": 25.41,
+       "p": 0.862
+      },
+      {
+       "w": "one",
+       "start": 25.41,
+       "end": 25.75,
+       "p": 0.996
+      },
+      {
+       "w": "thing.",
+       "start": 25.75,
+       "end": 26.27,
+       "p": 1.0
+      }
+     ]
+    },
+    {
+     "start": 28.38,
+     "end": 29.6,
+     "text": "You are.",
+     "avg_logprob": -0.302,
+     "no_speech_prob": 0.0,
+     "words": [
+      {
+       "w": "You",
+       "start": 28.38,
+       "end": 28.68,
+       "p": 0.995
+      },
+      {
+       "w": "are.",
+       "start": 28.68,
+       "end": 29.6,
+       "p": 0.998
+      }
+     ]
+    },
+    {
+     "start": 31.03,
+     "end": 32.45,
+     "text": "I know it.",
+     "avg_logprob": -0.302,
+     "no_speech_prob": 0.0,
+     "words": [
+      {
+       "w": "I",
+       "start": 31.03,
+       "end": 31.71,
+       "p": 0.999
+      },
+      {
+       "w": "know",
+       "start": 31.71,
+       "end": 32.11,
+       "p": 0.999
+      },
+      {
+       "w": "it.",
+       "start": 32.11,
+       "end": 32.45,
+       "p": 0.999
+      }
+     ]
+    }
+   ],
+   "seconds": 166.5
+  }
+ }
+}
