@@ -1,5 +1,11 @@
 # HANDOFF — God-Molecule-Show-Studio
 
+## Dec 19, 2026 wave (read first)
+Owner orders + honest board: `docs/DEVLOG_2026-12-19.md`. Tools/systems registry: `docs/TOOLS_SYSTEMS_REGISTRY.md`.
+- Dive video landed: `world/god_molecule_nested/renders/god_molecule_dive.mp4` (265f, 11s) + contact sheet. Rebuild: `scripts/ply_to_npz.py` then `scripts/splat_dive.c`.
+- Kevin talking landed: `assets/characters/kevin/face_rig/renders/kevin_line01_talking.mp4` (151f, voice) + contact sheet. Route: kevin_export.py + kevin_frames_export.py + kevin_prep.py + kevin_render.c (Cycles OOM / Eevee no-GPU on VM; Blender 5.3.1 wired).
+- Next: Mars/Kevin defects to 100% (mouth corners, tongue spike, lid slivers, Kevin shirt pinch gate FAIL, dreads physics), then world dressing quality (lighting/water/weather/vegetation/particles/god rays/physics-breaking), promo + episode. Video proof every wave.
+
 **Last updated: 2026-12-18 22:20 CT (America/Chicago); previous update 2026-11-22.**
 **Repo:** `mhvnsnt/God-Molecule-Show-Studio` (PUBLIC, ~303 MB), default branch `main`.
 **Purpose of this file:** any agent that picks up work here reads this FIRST, then the linked docs. It states what we've done, where we're at, and what we're working toward — so the owner can say "go to this repo, pick up the work" and you just know. Update this file in the same PR whenever the state changes (add, don't delete).
