@@ -27,3 +27,5 @@ approve it. Approval is the owner's verdict only, recorded here.
 - 3D performance proof is judged under
   `docs/REAL_3D_MODEL_PERFORMANCE_GATE.md`. A cut that fails that gate
   cannot be entered as APPROVED.
+
+| 2026-12-19 15:03 | Promo v3 clean title — proof `god-molecule-promo-real3d-v3-dec19.mp4` sha256 `a9113b42cd554facc629da391722116e15bdeec3fd3c0f599bdecca1f617f84c` | **PENDING OWNER VERDICT** (v2 meta subtitle removed) | No — pending | Owner: remove production-conversation subtitle under title, breaks immersion, shows don't do that. No-meta-text gate PASS. Facial dials added Mars mesh. |
