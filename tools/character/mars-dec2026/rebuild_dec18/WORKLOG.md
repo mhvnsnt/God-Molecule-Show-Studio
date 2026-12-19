@@ -152,3 +152,9 @@ Built in `world/god_molecule_nested/` (README there has the full process):
 - Kevin GATE N log: re-evaluated the counts the run measured (5 → 2) with the criterion the script now uses; PASS. The first run had used "0 left" as the bar.
 
 Gaps: the web viewer is untested in a real browser here; preview renders are Cycles points, not a Gaussian rasterizer; level dressing is procedural placeholder art.
+
+## Dec 18 10:20 PM CT: push everything
+
+Marq (verbatim): "Alright, it's 10:20 p.m. right now, and you gotta get all the work pushed to the repo. Don't hold anything hostage. Get all the handoff documents saying everything you got done, and get everything on your computer into all the appropriate repos. Get all the documents made, and get everything merged into main and clean. And then we keep working on everything."
+
+Done: Cycles dive video (265 frames, space to molecule) in `world/god_molecule_nested/renders/god_molecule_dive_cycles.mp4` (Muse's splat-rasterizer dive is `god_molecule_dive.mp4`); splat sample files (Mars, Kevin) in `world/god_molecule_nested/data/`; everything else from the working computer that no repo had (checked by git blob hash against both repos' main) in `archive/work_container_dec18/`; HANDOFF.md section 0 with % per area. Kevin talk script now resumes from frames already rendered (`kevin_perform.py`).

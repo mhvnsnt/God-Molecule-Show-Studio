@@ -6,9 +6,35 @@ Owner orders + honest board: `docs/DEVLOG_2026-12-19.md`. Tools/systems registry
 - Kevin talking landed: `assets/characters/kevin/face_rig/renders/kevin_line01_talking.mp4` (151f, voice) + contact sheet. Route: kevin_export.py + kevin_frames_export.py + kevin_prep.py + kevin_render.c (Cycles OOM / Eevee no-GPU on VM; Blender 5.3.1 wired).
 - Next: Mars/Kevin defects to 100% (mouth corners, tongue spike, lid slivers, Kevin shirt pinch gate FAIL, dreads physics), then world dressing quality (lighting/water/weather/vegetation/particles/god rays/physics-breaking), promo + episode. Video proof every wave.
 
-**Last updated: 2026-11-22 (America/New_York).**
+**Last updated: 2026-12-18 22:20 CT (America/Chicago); previous update 2026-11-22.**
 **Repo:** `mhvnsnt/God-Molecule-Show-Studio` (PUBLIC, ~303 MB), default branch `main`.
 **Purpose of this file:** any agent that picks up work here reads this FIRST, then the linked docs. It states what we've done, where we're at, and what we're working toward — so the owner can say "go to this repo, pick up the work" and you just know. Update this file in the same PR whenever the state changes (add, don't delete).
+
+## 0. Latest state (Dec 14 to Dec 18 2026): cast blinking, talking, and the nested world
+
+Marq, Dec 18 2026 10:20 PM CT (verbatim): "Alright, it's 10:20 p.m. right now, and you gotta get all the work pushed to the repo. Don't hold anything hostage. Get all the handoff documents saying everything you got done, and get everything on your computer into all the appropriate repos. Get all the documents made, and get everything merged into main and clean. And then we keep working on everything."
+
+Every Marq quote for this work is logged verbatim in `tools/character/mars-dec2026/rebuild_dec18/WORKLOG.md`. Gates (the bar nothing may regress past) are in `tools/character/mars-dec2026/rebuild_dec18/GATES.md` (18 gates).
+
+| Area | % to 100 | Proof | What is left |
+|---|---|---|---|
+| Mars mouth cavity (auto-placed, gated) | 90 | `rebuild_dec18/round3/mars/build_g_mouthrim_log.json` | faint upper-lip texture streaks (rebake from MARS_source.glb) |
+| Mars teeth / gums / tongue (GNM, Apache-2.0) | 85 | same | tongue tip shape pass |
+| Mars blink (sealed, lids read as skin) | 90 | blink + lidskin logs | none blocking |
+| Mars lip sync from a voice (Rhubarb) | 75 | `round3/mars/mars_line01_talk.mp4` | real voice; jaw/tongue polish |
+| Mars dread physics | 30 | spring-dampers in the talk clip | per-strand sim |
+| Kevin face rig (landmarks, blink, mouth, teeth, jaw) | 85 | `assets/characters/kevin/face_rig/` | eye shards in the Tripo scan texture |
+| Kevin talking clip | 70 | `face_rig/renders/kevin_line01_talk.mp4` | real voice (test voice is CC BY-NC-SA, internal only) |
+| Kevin body motion (full skeleton) | 40 | GATE A log | shirt pinch with arms down: needs a re-skin |
+| Nested splat world (5 levels, Mars to molecule) | 60 | `world/god_molecule_nested/` (PLY, stills, dive video, viewer) | modelled sets per level; viewer browser test |
+| Promo | 5 | | cut from talk clips + dive |
+| Episode | 5 | | scenes, script, voices |
+
+How each piece is made: Mars chain `tools/character/mars-dec2026/rebuild_dec18/` (README + WORKLOG); Kevin chain `assets/characters/kevin/face_rig/scripts/` (a -> b -> body_c -> perform); world `world/god_molecule_nested/README.md`.
+
+Everything from the working computer that was not already in a repo is in `archive/work_container_dec18/` (Mars derived builds and proofs, Kevin intermediate blends and face crops, diagnostic scripts, probe renders). Left out on purpose, with how to get them back: decoded GLBs (`gltf-transform copy` on the repo GLBs), Rhubarb 1.14 and Piper (public releases; tools/voice has the install notes), the "ryan" Piper voice (CC BY-NC-SA, never ship), the GNM clone (public Apache-2.0 repo).
+
+Sister work: TRIPPEDD-Production-Studios- main also has real-time EEVEE God Molecule builders (void, door, Kevin, molecule) from another session (PR 326, Dec 18).
 
 ## 1. What this repo is
 
