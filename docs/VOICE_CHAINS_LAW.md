@@ -19,9 +19,18 @@ dramatic, etc.
   hall/cave reverb, parallel saturation, wet stereo widening).
 - New moment = new named chain + A/B example in `voice/chains/examples/`.
 - Kevin Kokoro am_michael locked, untouched by Mars chains. Mars = owner voice.
-- Word-tail gate: edits never cut word endings (the "ideas" fix, Dec 19:
-  EDL segment ended raw 16.2s, word ended 16.39s; tail restored from raw
-  into the edit gap, no timeline shift).
+- Word-tail gate: edits never cut word endings. "Ideas" correction Dec 19
+  19:58 CST: v5 restored only to raw 16.39s, word actually ends raw 16.66s,
+  owner heard I and D with no EAS. V6 restores raw 16.39-16.66s at promo
+  37.30s. Verify on the final file (transcript + waveform tail), never claim
+  fixed from the edit alone. Fix only the named defect, change nothing else
+  around it (owner Dec 19 19:59 CST): no music ducking, no other sound changes.
+- Selectable presets: `python3 voice/chains/apply_chain.py god-voice-1 in.wav out.wav`
+  or `god-voice-2`, plus `underwater`, `distorted`, `musical`, `atmospheric`,
+  `dramatic`. Names are the keys in `voice/chains/chains.json` on main.
+- Subtitle gate: no opaque black strip/box behind subtitles, clean text with
+  outline/shadow only (owner Dec 19 19:53 CST). Gate:
+  `promo/redo-real3d-dec19/subtitle_gate.py`.
 
 Owner Dec 19 19:16 CST... em dash never in show text. Subtitles/titles/public
 copy use dot dot dot ... for pauses. Hand authored human made content,
