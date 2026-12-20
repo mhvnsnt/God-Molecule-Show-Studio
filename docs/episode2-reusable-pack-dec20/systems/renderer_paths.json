@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "texture_root": "~/workspace/god-molecule-pulls/textures",
+  "materials": {
+    "mud_dirt_ground": {
+      "slug": "brown_mud_03",
+      "license": "CC0 1.0",
+      "maps_2k_jpg": {
+        "Diffuse": "/home/hatch/workspace/god-molecule-pulls/textures/brown_mud_03/brown_mud_03_diff_2k.jpg",
+        "nor_gl": "/home/hatch/workspace/god-molecule-pulls/textures/brown_mud_03/brown_mud_03_nor_gl_2k.jpg",
+        "Rough": "/home/hatch/workspace/god-molecule-pulls/textures/brown_mud_03/brown_mud_03_rough_2k.jpg",
+        "AO": "/home/hatch/workspace/god-molecule-pulls/textures/brown_mud_03/brown_mud_03_ao_2k.jpg",
+        "Displacement": "/home/hatch/workspace/god-molecule-pulls/textures/brown_mud_03/brown_mud_03_disp_2k.jpg"
+      },
+      "godot_standard_material_3d": {
+        "albedo_texture": "Diffuse",
+        "normal_texture": "nor_gl (OpenGL, Godot convention)",
+        "roughness_texture": "Rough",
+        "ao_texture": "AO",
+        "heightmap_texture": "Displacement",
+        "uv1_triplanar": true,
+        "texture_filter": "linear_mipmap_anisotropic"
+      },
+      "blender_principled": {
+        "Base Color": "Diffuse (sRGB)",
+        "Normal": "nor_gl via Normal Map node (Non-Color)",
+        "Roughness": "Rough (Non-Color)",
+        "Displacement": "Displacement via Displacement node, scale 0.02 to 0.08 m, midlevel 0.5"
+      },
+      "wet_state": {
+        "albedo_multiplier": 0.62,
+        "roughness_multiplier": 0.35,
+        "roughness_floor_puddles": 0.05,
+        "note": "Darken and drop roughness with rain wetness 0..1; puddle mask from Displacement low areas plus noise; dry back over minutes, GTA VI persistent wet ground standard."
+      },
+      "texel_density_gate": "2K over 2m tile = about 1024 px/m hero ground; 4m tile = 512 px/m mid; never stretch one 2K set over more than 8m in hero frame (PS1/PS2 look ban)."
+    },
+    "rock_terrain": {
+      "slug": "rocky_terrain_03",
+      "license": "CC0 1.0",
+      "maps_2k_jpg": {
+        "Diffuse": "/home/hatch/workspace/god-molecule-pulls/textures/rocky_terrain_03/rocky_terrain_03_diff_2k.jpg",
+        "nor_gl": "/home/hatch/workspace/god-molecule-pulls/textures/rocky_terrain_03/rocky_terrain_03_nor_gl_2k.jpg",
+        "Rough": "/home/hatch/workspace/god-molecule-pulls/textures/rocky_terrain_03/rocky_terrain_03_rough_2k.jpg",
+        "AO": "/home/hatch/workspace/god-molecule-pulls/textures/rocky_terrain_03/rocky_terrain_03_ao_2k.jpg",
+        "Displacement": "/home/hatch/workspace/god-molecule-pulls/textures/rocky_terrain_03/rocky_terrain_03_disp_2k.jpg"
+      },
+      "godot_standard_material_3d": {
+        "albedo_texture": "Diffuse",
+        "normal_texture": "nor_gl (OpenGL, Godot convention)",
+        "roughness_texture": "Rough",
+        "ao_texture": "AO",
+        "heightmap_texture": "Displacement",
+        "uv1_triplanar": true,
+        "texture_filter": "linear_mipmap_anisotropic"
+      },
+      "blender_principled": {
+        "Base Color": "Diffuse (sRGB)",
+        "Normal": "nor_gl via Normal Map node (Non-Color)",
+        "Roughness": "Rough (Non-Color)",
+        "Displacement": "Displacement via Displacement node, scale 0.02 to 0.08 m, midlevel 0.5"
+      },
+      "wet_state": {
+        "albedo_multiplier": 0.62,
+        "roughness_multiplier": 0.35,
+        "roughness_floor_puddles": 0.05,
+        "note": "Darken and drop roughness with rain wetness 0..1; puddle mask from Displacement low areas plus noise; dry back over minutes, GTA VI persistent wet ground standard."
+      },
+      "texel_density_gate": "2K over 2m tile = about 1024 px/m hero ground; 4m tile = 512 px/m mid; never stretch one 2K set over more than 8m in hero frame (PS1/PS2 look ban)."
+    },
+    "wet_city_asphalt": {
+      "slug": "asphalt_03",
+      "license": "CC0 1.0",
+      "maps_2k_jpg": {
+        "Diffuse": "/home/hatch/workspace/god-molecule-pulls/textures/asphalt_03/asphalt_03_diff_2k.jpg",
+        "nor_gl": "/home/hatch/workspace/god-molecule-pulls/textures/asphalt_03/asphalt_03_nor_gl_2k.jpg",
+        "Rough": "/home/hatch/workspace/god-molecule-pulls/textures/asphalt_03/asphalt_03_rough_2k.jpg",
+        "AO": "/home/hatch/workspace/god-molecule-pulls/textures/asphalt_03/asphalt_03_ao_2k.jpg",
+        "Displacement": "/home/hatch/workspace/god-molecule-pulls/textures/asphalt_03/asphalt_03_disp_2k.jpg"
+      },
+      "godot_standard_material_3d": {
+        "albedo_texture": "Diffuse",
+        "normal_texture": "nor_gl (OpenGL, Godot convention)",
+        "roughness_texture": "Rough",
+        "ao_texture": "AO",
+        "heightmap_texture": "Displacement",
+        "uv1_triplanar": true,
+        "texture_filter": "linear_mipmap_anisotropic"
+      },
+      "blender_principled": {
+        "Base Color": "Diffuse (sRGB)",
+        "Normal": "nor_gl via Normal Map node (Non-Color)",
+        "Roughness": "Rough (Non-Color)",
+        "Displacement": "Displacement via Displacement node, scale 0.02 to 0.08 m, midlevel 0.5"
+      },
+      "wet_state": {
+        "albedo_multiplier": 0.62,
+        "roughness_multiplier": 0.35,
+        "roughness_floor_puddles": 0.05,
+        "note": "Darken and drop roughness with rain wetness 0..1; puddle mask from Displacement low areas plus noise; dry back over minutes, GTA VI persistent wet ground standard."
+      },
+      "texel_density_gate": "2K over 2m tile = about 1024 px/m hero ground; 4m tile = 512 px/m mid; never stretch one 2K set over more than 8m in hero frame (PS1/PS2 look ban)."
+    }
+  }
+}
