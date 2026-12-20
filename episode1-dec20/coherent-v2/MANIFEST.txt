@@ -1,0 +1,5 @@
+God Molecule Ep1 coherent v2 Dec 20 2026
+file your_files/god-molecule-ep1-coherent-v2-dec20.mp4 (local deliverable, not in repo)
+duration 254.0s size 20428788 sha256 162148c71123d9a4be6581e4f16120f6f22c1eeacc5005d4bd1d9db79b16e5fc
+854x480 24fps h264 aac faststart moov before mdat
+timeline TIMELINE_COHERENT_V2_DEC20.md systems SYSTEMS_PULL_REGISTRY.md

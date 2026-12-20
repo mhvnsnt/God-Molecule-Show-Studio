@@ -1,0 +1,15 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Sub,DejaVu Sans,30,&H00FFFFFF,&H00000000,&H00000000,-1,1,2,1,2,40,40,26
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:00.16,0:00:02.36,Sub,Oh... oh shit,
+Dialogue: 0,0:00:03.52,0:00:07.76,Sub,my fucking back. Oh God...
+Dialogue: 0,0:00:08.86,0:00:13.78,Sub,Hold up... we forgot... I don't have a back?
+Dialogue: 0,0:00:13.78,0:00:16.40,Sub,And I am God...
