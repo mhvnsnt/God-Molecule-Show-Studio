@@ -1,0 +1,611 @@
+{
+  "registry": "God Molecule seed registry",
+  "law": "Every seeded world saved as seed plus full settings, regenerable. Discovery cards keep plus clean no-card version every time. No em dash in show text, pauses written dot dot dot ...",
+  "generator": {
+    "planet_spec": "~/workspace/god-molecule-nms/planetgen.py planet_spec(seed, family)",
+    "micro": "~/workspace/god-molecule-nms/scenes.py Micro(kind, seed, palette, bg_top, bg_bot)",
+    "orbital": "~/workspace/god-molecule-nms/scenes.py Orbital(spec, cx, cy, r, network, ship)",
+    "surface": "~/workspace/god-molecule-nms/planetgen.py Surface(spec, horizon, speed, sun_x)",
+    "city": "~/workspace/god-molecule-nms/scenes.py LeonidaCity(centre, sunset)",
+    "discovery_card": "~/workspace/god-molecule-nms/scenes.py discovery_card(img, spec, t, sub)",
+    "rng": "numpy default_rng(seed), same seed and family always regenerate the same name, palette draws, sea, cloud, temp, ring, flora_kind, moons and sun_az"
+  },
+  "worlds": [
+    {
+      "id": "lush-4217",
+      "seed": 4217,
+      "family": "lush",
+      "name": "Drthoum-7",
+      "palette": {
+        "deep": "#0b3d5c",
+        "shallow": "#1b7f8e",
+        "beach": "#d9c08a",
+        "low": "#3f7d3a",
+        "mid": "#6a9a44",
+        "high": "#8a7a52",
+        "rock": "#6b6259",
+        "snow": "#eef4f2",
+        "veg": "#2e6b34",
+        "atmo": "#7fd4ff",
+        "sky_top": "#1a3a6b",
+        "sky_hor": "#bfe3e0",
+        "flora": "#ff7fb0",
+        "fauna": "#22303a"
+      },
+      "sea": 0.384119687404545,
+      "cloud": 0.4265105702611113,
+      "temp": 0.29945780132936534,
+      "ring": false,
+      "flora_kind": "coral",
+      "moons": 1,
+      "sun_az": -0.37342092102379526,
+      "overrides": {},
+      "uses": [
+        {
+          "file": "render_fly.py",
+          "shot": "orbital",
+          "scene": "Orbital",
+          "settings": {
+            "cx": 560,
+            "cy": 235,
+            "r": 195,
+            "ship": true,
+            "zoom": 0.12,
+            "shot_seconds": 7.0
+          }
+        },
+        {
+          "file": "render_layers.py",
+          "beat": 4,
+          "beat_start_seconds": 25.8,
+          "scene": "Orbital",
+          "settings": {
+            "cx": 600,
+            "cy": 240,
+            "r": 178,
+            "network": true
+          }
+        }
+      ],
+      "discovery_card": {
+        "shown": true,
+        "clean_version_required": true
+      }
+    },
+    {
+      "id": "savanna-9021",
+      "seed": 9021,
+      "family": "savanna",
+      "name": "Drlu-98",
+      "palette": {
+        "deep": "#14425e",
+        "shallow": "#2b8a8a",
+        "beach": "#e3c184",
+        "low": "#b08a44",
+        "mid": "#c49a4e",
+        "high": "#9a6b3c",
+        "rock": "#7a4f30",
+        "snow": "#f2e6cc",
+        "veg": "#7d8a3a",
+        "atmo": "#ffd9a0",
+        "sky_top": "#3a4a7a",
+        "sky_hor": "#f6cf96",
+        "flora": "#d95f43",
+        "fauna": "#3a2a1c"
+      },
+      "sea": 0.5254268305161157,
+      "cloud": 0.30232381110221934,
+      "temp": -0.08284909930378852,
+      "ring": false,
+      "flora_kind": "crystal",
+      "moons": 2,
+      "sun_az": -0.5928979448632911,
+      "overrides": {},
+      "uses": [
+        {
+          "file": "render_fly.py",
+          "shot": "surface",
+          "scene": "Surface",
+          "settings": {
+            "horizon": 0.46,
+            "speed": 0.06,
+            "sun_x": 0.78,
+            "ship_low_cruise": true,
+            "ship_sprite_size": 200,
+            "shot_seconds": 7.0
+          }
+        }
+      ],
+      "discovery_card": {
+        "shown": true,
+        "clean_version_required": true
+      }
+    },
+    {
+      "id": "crystal-5150-ring",
+      "seed": 5150,
+      "family": "crystal",
+      "name": "Umyl-75",
+      "palette": {
+        "deep": "#0e2a4a",
+        "shallow": "#1f6f9a",
+        "beach": "#b8d4d9",
+        "low": "#3a7a6b",
+        "mid": "#4a9a8a",
+        "high": "#6bb0a0",
+        "rock": "#4a5e6b",
+        "snow": "#f4fbff",
+        "veg": "#2b8a6b",
+        "atmo": "#9affd9",
+        "sky_top": "#123a5e",
+        "sky_hor": "#c8f0e0",
+        "flora": "#7fe8ff",
+        "fauna": "#16303a"
+      },
+      "sea": 0.451536928987435,
+      "cloud": 0.32433074934504685,
+      "temp": -0.14790654878908638,
+      "ring": true,
+      "flora_kind": "coral",
+      "moons": 1,
+      "sun_az": 0.21494872216499783,
+      "overrides": {
+        "ring": true,
+        "note": "ring forced True in both render files. render_layers.py also forces moons 0 for the title scene."
+      },
+      "uses": [
+        {
+          "file": "render_fly.py",
+          "shot": "orbital_trippy",
+          "scene": "Orbital",
+          "settings": {
+            "cx": 470,
+            "cy": 240,
+            "r": 170,
+            "zoom": 0.35,
+            "hue_shift_degrees": "70 * sin(local * 0.6)",
+            "saturation": 1.25,
+            "card_subtitle": "Xavier colour pass, non-canon",
+            "shot_seconds": 7.0
+          }
+        },
+        {
+          "file": "render_layers.py",
+          "beat": 7,
+          "beat_start_seconds": 43.3,
+          "scene": "TitleScene",
+          "settings": {
+            "orbital_cx": 600,
+            "orbital_cy": 235,
+            "orbital_r": 150,
+            "moons_override": 0,
+            "title_text": [
+              "GOD",
+              "MOLECULE",
+              "L A Y E R S"
+            ]
+          }
+        }
+      ],
+      "discovery_card": {
+        "shown": true,
+        "clean_version_required": true
+      }
+    },
+    {
+      "id": "violet-ocean-7331",
+      "seed": 7331,
+      "family": "violet_ocean",
+      "name": "Phphve-47",
+      "palette": {
+        "deep": "#1c1e5e",
+        "shallow": "#3a5fb0",
+        "beach": "#cbb8d9",
+        "low": "#4a6b8a",
+        "mid": "#5e7fa0",
+        "high": "#7a6b9a",
+        "rock": "#554a6b",
+        "snow": "#e8e4f4",
+        "veg": "#3a8a7a",
+        "atmo": "#b79aff",
+        "sky_top": "#241a4e",
+        "sky_hor": "#d9b8e8",
+        "flora": "#5ff2d0",
+        "fauna": "#1c1830"
+      },
+      "sea": 0.38812256666520517,
+      "cloud": 0.5771874426210377,
+      "temp": -0.09622407716383624,
+      "ring": true,
+      "flora_kind": "coral",
+      "moons": 2,
+      "sun_az": -0.055021621547660216,
+      "overrides": {},
+      "uses": [
+        {
+          "file": "render_fly.py",
+          "shot": "surface2",
+          "scene": "Surface",
+          "settings": {
+            "horizon": 0.48,
+            "speed": 0.04,
+            "sun_x": 0.3,
+            "shot_seconds": 7.0
+          }
+        }
+      ],
+      "discovery_card": {
+        "shown": true,
+        "clean_version_required": true
+      }
+    },
+    {
+      "id": "frost-7331",
+      "seed": 7331,
+      "family": "frost",
+      "name": "Phphve-47",
+      "palette": {
+        "deep": "#123a5e",
+        "shallow": "#3a7ab0",
+        "beach": "#d9e4ea",
+        "low": "#7a9a9a",
+        "mid": "#9ab8b0",
+        "high": "#b8ccd4",
+        "rock": "#6b7d8a",
+        "snow": "#ffffff",
+        "veg": "#3a6b5e",
+        "atmo": "#c8e8ff",
+        "sky_top": "#1c2e5e",
+        "sky_hor": "#d4ecf6",
+        "flora": "#ff9ad9",
+        "fauna": "#22303e"
+      },
+      "sea": 0.38812256666520517,
+      "cloud": 0.5771874426210377,
+      "temp": -0.09622407716383624,
+      "ring": true,
+      "flora_kind": "coral",
+      "moons": 2,
+      "sun_az": -0.055021621547660216,
+      "overrides": {
+        "note": "Same seed 7331 as violet_ocean, frost family palette. Same name and numeric draws, different palette."
+      },
+      "uses": [
+        {
+          "file": "render_layers.py",
+          "beat": 6,
+          "beat_start_seconds": 39.6,
+          "scene": "Surface",
+          "settings": {
+            "horizon": 0.46,
+            "speed": 0.045,
+            "sun_x": 0.72,
+            "read": "planet surface sunrise"
+          }
+        }
+      ],
+      "discovery_card": {
+        "shown": false,
+        "clean_version_required": true,
+        "note": "Background beat behind Mars, no card in render_layers.py. Clean version law still applies to the whole render."
+      }
+    },
+    {
+      "id": "ember-2718-ring",
+      "seed": 2718,
+      "family": "ember",
+      "name": "Veekka-73",
+      "palette": {
+        "deep": "#3a1410",
+        "shallow": "#8a3a1c",
+        "beach": "#d9a06b",
+        "low": "#8a5a34",
+        "mid": "#a06b3c",
+        "high": "#6b4030",
+        "rock": "#4a2e26",
+        "snow": "#e8d9c8",
+        "veg": "#5e6b2e",
+        "atmo": "#ffab6b",
+        "sky_top": "#2e1a2e",
+        "sky_hor": "#f0a868",
+        "flora": "#ffb03a",
+        "fauna": "#2a1810"
+      },
+      "sea": 0.497358296795794,
+      "cloud": 0.29933211581059505,
+      "temp": -0.016565988521862862,
+      "ring": true,
+      "flora_kind": "coral",
+      "moons": 0,
+      "sun_az": -0.4193009787280566,
+      "overrides": {
+        "ring": true,
+        "moons": 0
+      },
+      "uses": [
+        {
+          "file": "render_fly.py",
+          "shot": "built_not_shot",
+          "scene": "planet_spec only",
+          "settings": {
+            "note": "Built in build() and passed through shot_frame, no shot uses ember yet. Saved here so the world is regenerable when its shot lands."
+          }
+        }
+      ],
+      "discovery_card": {
+        "shown": false,
+        "clean_version_required": true
+      }
+    },
+    {
+      "id": "leonida-city-613",
+      "seed": 613,
+      "family": "city",
+      "name": "Leonida City",
+      "palette": {
+        "sky_top": "#2a2a5e",
+        "sky_hor": "#f2a868",
+        "note": "Sunset sky override on savanna family palette. Building tint rng default_rng(613), tint uniform 0.72 to 1.12, warm multiplier 1.05, 0.92, 0.80."
+      },
+      "sea": 0.5312776692306258,
+      "cloud": 0.41420026006907595,
+      "temp": 0.16826694951696658,
+      "ring": false,
+      "flora_kind": "palm",
+      "moons": 2,
+      "sun_az": 0.19091637398961625,
+      "overrides": {
+        "flora_kind_card": "palm",
+        "sky_top": "#2a2a5e",
+        "sky_hor": "#f2a868",
+        "sunset": true,
+        "centre": [
+          -600.0,
+          -900.0
+        ]
+      },
+      "held_layout": {
+        "source": "~/workspace/so-real-leonida/work/leonida.npz",
+        "footprints": 40750,
+        "fields": [
+          "bx",
+          "by",
+          "bw",
+          "bd",
+          "bh",
+          "bgz"
+        ],
+        "note": "Held layout and catalogue data only. No GTA meshes or textures held or used."
+      },
+      "uses": [
+        {
+          "file": "render_fly.py",
+          "shot": "city",
+          "scene": "LeonidaCity",
+          "settings": {
+            "card_subtitle": "held Leonida layout, 40,750 footprints",
+            "shot_seconds": 7.0
+          }
+        },
+        {
+          "file": "render_layers.py",
+          "beat": 5,
+          "beat_start_seconds": 33.6,
+          "scene": "LeonidaCity",
+          "settings": {}
+        }
+      ],
+      "discovery_card": {
+        "shown": true,
+        "clean_version_required": true,
+        "card_spec": {
+          "name": "Leonida City",
+          "family": "city",
+          "seed": 613,
+          "flora_kind": "palm"
+        }
+      }
+    },
+    {
+      "id": "molecular-4242",
+      "seed": 4242,
+      "family": "nested",
+      "name": "Molecular Layer",
+      "kind": "atoms",
+      "palette": [
+        "#ffd97a",
+        "#5fd4ff",
+        "#ff9a5f",
+        "#b79aff"
+      ],
+      "bg_top": "#081426",
+      "bg_bot": "#241040",
+      "overrides": {},
+      "uses": [
+        {
+          "file": "render_fly.py",
+          "shot": "nested",
+          "scene": "Micro",
+          "settings": {
+            "kind": "atoms",
+            "title_at_local_seconds": 4.2,
+            "title_text": [
+              "GOD MOLECULE",
+              "PROCEDURAL WORLDS, EVERY LAYER A WORLD"
+            ],
+            "card_subtitle": "nested zoom, molecular layer",
+            "shot_seconds": 7.0
+          }
+        }
+      ],
+      "discovery_card": {
+        "shown": true,
+        "clean_version_required": true,
+        "card_spec": {
+          "name": "Molecular Layer",
+          "family": "nested",
+          "seed": 4242,
+          "flora_kind": "atom"
+        }
+      }
+    }
+  ],
+  "micro_layers": [
+    {
+      "id": "micro-atoms-11",
+      "kind": "atoms",
+      "seed": 11,
+      "palette": [
+        "#ffd97a",
+        "#5fd4ff",
+        "#ff9a5f",
+        "#b79aff"
+      ],
+      "bg_top": "#081426",
+      "bg_bot": "#1c2a4e",
+      "uses": [
+        {
+          "file": "render_layers.py",
+          "beat": 0,
+          "beat_start_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "id": "micro-neurons-77",
+      "kind": "neurons",
+      "seed": 77,
+      "palette": [
+        "#b79aff",
+        "#5fd4ff",
+        "#ff7fb0",
+        "#ffe6a0"
+      ],
+      "bg_top": "#12082e",
+      "bg_bot": "#2a1052",
+      "uses": [
+        {
+          "file": "render_layers.py",
+          "beat": 1,
+          "beat_start_seconds": 5.6
+        }
+      ]
+    },
+    {
+      "id": "micro-cells-31",
+      "kind": "cells",
+      "seed": 31,
+      "palette": [
+        "#5ff2c0",
+        "#3ab0ff",
+        "#7ae8a0",
+        "#ff9ad9"
+      ],
+      "bg_top": "#06281e",
+      "bg_bot": "#0e3a4a",
+      "uses": [
+        {
+          "file": "render_layers.py",
+          "beat": 2,
+          "beat_start_seconds": 13.0
+        }
+      ]
+    },
+    {
+      "id": "micro-brain-99",
+      "kind": "brain",
+      "seed": 99,
+      "palette": [
+        "#ff7fb0",
+        "#b79aff",
+        "#5fd4ff",
+        "#ffd97a"
+      ],
+      "bg_top": "#1c0826",
+      "bg_bot": "#33104e",
+      "uses": [
+        {
+          "file": "render_layers.py",
+          "beat": 3,
+          "beat_start_seconds": 17.8,
+          "settings": {
+            "hue_shift_degrees": "55 * sin((t - start) * 0.55)",
+            "saturation": 1.22,
+            "note": "Xavier and Archangel non-canon trippy colour"
+          }
+        }
+      ]
+    }
+  ],
+  "micro_generator_settings": {
+    "plate_size": [
+      1280,
+      720
+    ],
+    "sky_plate": {
+      "seed_off": "seed",
+      "nebula": 0.9,
+      "sun_xy": [
+        0.82,
+        0.22
+      ]
+    },
+    "splat_layer": {
+      "seed": "seed * 3 + 1",
+      "n": 240,
+      "rmax": 120,
+      "alpha": 0.15
+    },
+    "atoms_centres": 15
+  },
+  "render_settings": {
+    "render_fly.py": {
+      "fps": 24,
+      "duration_seconds": 42.0,
+      "frames": 1008,
+      "resolution": [
+        854,
+        480
+      ],
+      "shots": 6,
+      "shot_seconds": 7.0,
+      "crossfade_seconds": 0.8,
+      "music": "nosferatu-t01.mp3 from god-molecule-promo-v4",
+      "music_start_offset_seconds": 12,
+      "final": "~/workspace/your_files/god-molecule-procedural-planets-fly-dec19.mp4",
+      "clean_version_required": true
+    },
+    "render_layers.py": {
+      "fps": 24,
+      "duration_seconds": 48.219771,
+      "frames": 1157,
+      "resolution": [
+        854,
+        480
+      ],
+      "beats": 8,
+      "beat_starts_seconds": [
+        0.0,
+        5.6,
+        13.0,
+        17.8,
+        25.8,
+        33.6,
+        39.6,
+        43.3
+      ],
+      "crossfade_seconds": 0.7,
+      "voice": "Mars mastered owner line, front",
+      "music": "nosferatu-t01.mp3 sidechain ducked under voice",
+      "final": "~/workspace/your_files/god-molecule-layers-full-nms-dec19.mp4",
+      "clean_version_required": true
+    }
+  },
+  "regeneration_recipe": [
+    "Planet: call planet_spec(seed, family), apply overrides, palette and numeric fields above must match the call output.",
+    "Micro layer: call Micro(kind, seed, palette, bg_top, bg_bot) with micro_generator_settings.",
+    "City: call LeonidaCity(centre, sunset) with the held layout source named above.",
+    "Scene framing: apply the per use settings for cx, cy, r, zoom, horizon, speed and sun_x.",
+    "Ship both files every time: discovery card version and clean no-card version."
+  ]
+}
