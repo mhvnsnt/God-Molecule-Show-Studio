@@ -1,0 +1,1406 @@
+{
+ "registry": "god-molecule Mars face dials <- Google GNM v4 (OpenXR semantic set) + authored AU38/AU39 nostril family",
+ "version": "wave5-gnm 2026-12-19",
+ "gnm_files": {
+  "gnm_head.npz": {
+   "bytes": 53838789,
+   "sha256": "89bfb586614cf9baf7afbbe552877d6e96ea9d1877117fb8d01ebca0b0a2fc44",
+   "identity_dim": 253,
+   "expression_dim": 383,
+   "expression_names": "left_eye_region_000..099, right_eye_region_000..099, lower_face_region_000..149, tongue_mean, tongue_000..030, pupils_000 (PCA region basis, NOT semantic; no named nostril/brow dial)"
+  },
+  "gnm_openxr_head.npz": {
+   "bytes": 33613623,
+   "sha256": "92b12b276fa9612c529ff58ff68847691ba31ec3551f498f8f7e32a5dc544229",
+   "identity_dim": 126,
+   "expression_dim": 68,
+   "expression_names": [
+    "brow_lowerer_l",
+    "brow_lowerer_r",
+    "cheek_puff_l",
+    "cheek_puff_r",
+    "cheek_raiser_l",
+    "cheek_raiser_r",
+    "cheek_suck_l",
+    "cheek_suck_r",
+    "chin_raiser_b",
+    "chin_raiser_t",
+    "dimpler_l",
+    "dimpler_r",
+    "eyes_closed_l",
+    "eyes_closed_r",
+    "eyes_look_down_l",
+    "eyes_look_down_r",
+    "eyes_look_left_l",
+    "eyes_look_left_r",
+    "eyes_look_right_l",
+    "eyes_look_right_r",
+    "eyes_look_up_l",
+    "eyes_look_up_r",
+    "inner_brow_raiser_l",
+    "inner_brow_raiser_r",
+    "jaw_drop",
+    "jaw_sideways_left",
+    "jaw_sideways_right",
+    "jaw_thrust",
+    "lid_tightener_l",
+    "lid_tightener_r",
+    "lip_corner_depressor_l",
+    "lip_corner_depressor_r",
+    "lip_corner_puller_l",
+    "lip_corner_puller_r",
+    "lip_funneler_lb",
+    "lip_funneler_lt",
+    "lip_funneler_rb",
+    "lip_funneler_rt",
+    "lip_pressor_l",
+    "lip_pressor_r",
+    "lip_pucker_l",
+    "lip_pucker_r",
+    "lip_stretcher_l",
+    "lip_stretcher_r",
+    "lip_suck_lb",
+    "lip_suck_lt",
+    "lip_suck_rb",
+    "lip_suck_rt",
+    "lip_tightener_l",
+    "lip_tightener_r",
+    "lips_toward",
+    "lower_lip_depressor_l",
+    "lower_lip_depressor_r",
+    "mouth_left",
+    "mouth_right",
+    "nose_wrinkler_l",
+    "nose_wrinkler_r",
+    "outer_brow_raiser_l",
+    "outer_brow_raiser_r",
+    "upper_lid_raiser_l",
+    "upper_lid_raiser_r",
+    "upper_lip_raiser_l",
+    "upper_lip_raiser_r",
+    "tongue_out",
+    "tongue_left",
+    "tongue_right",
+    "tongue_up",
+    "tongue_down"
+   ]
+  }
+ },
+ "gnm_mesh": {
+  "vertices": 17821,
+  "triangles": 35324,
+  "quads": 17662,
+  "components": [
+   "skin",
+   "left_eye",
+   "right_eye",
+   "upper_teeth_and_gums",
+   "lower_teeth_and_gums",
+   "tongue"
+  ],
+  "joints": [
+   "neck",
+   "head",
+   "left_eye",
+   "right_eye"
+  ],
+  "vertex_groups": [
+   "skin",
+   "skin_exterior",
+   "left",
+   "right",
+   "hockey_mask",
+   "upper_lip",
+   "lower_lip",
+   "mouth_sock",
+   "tongue",
+   "gums",
+   "teeth",
+   "upper_teeth_and_gums",
+   "lower_teeth_and_gums",
+   "eyes",
+   "left_eye",
+   "right_eye",
+   "eye_sockets",
+   "eye_interiors",
+   "eye_exteriors",
+   "scleras",
+   "irises",
+   "pupils",
+   "ears",
+   "expression_basis_left_eye",
+   "expression_basis_right_eye",
+   "expression_basis_mouth_nose_ears",
+   "forehead_region",
+   "left_brow_region",
+   "middle_brow_region",
+   "right_brow_region",
+   "left_temple_region",
+   "right_temple_region",
+   "left_orbital_region",
+   "right_orbital_region",
+   "left_zygomatic_region",
+   "right_zygomatic_region",
+   "nose_region",
+   "left_parotid_region",
+   "right_parotid_region",
+   "left_infraorbital_region",
+   "right_infraorbital_region",
+   "left_cheek_region",
+   "right_cheek_region",
+   "upper_lip_region",
+   "lower_lip_region",
+   "chin_region"
+  ]
+ },
+ "nostril_finding": "Neither GNM set contains a nostril dilator/flare dial. Full set = numbered PCA regions; OpenXR 68 = FACS-style semantic set whose only nose dials are nose_wrinkler_l/r (AU9, max 10.58mm). ARKit likewise lacks AU38/AU39. DAZ Genesis 9 ecosystem DOES ship them (JW Face Control: Nostril L/R More Open, Nostril Up; G9 FACS micro: NasalFlare). So Mars nostrilFlare/widen/open/extend/compress are authored here and measured: wing width 43.31mm neutral -> 48.35mm flare / 49.47mm widen at 1.0.",
+ "dials": [
+  {
+   "mars_shape_key": "browFurrow_L",
+   "gnm_openxr": "brow_lowerer_l",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU4 brow lowerer",
+   "daz_genesis_style_dial": "Brow Squeeze / Brow Down L",
+   "region": "brow",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 8.94,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "browFurrow_R",
+   "gnm_openxr": "brow_lowerer_r",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU4 brow lowerer",
+   "daz_genesis_style_dial": "Brow Squeeze / Brow Down R",
+   "region": "brow",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 8.94,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "cheekPuff_L",
+   "gnm_openxr": "cheek_puff_l",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU34 cheek puff",
+   "daz_genesis_style_dial": "Cheeks Inflated L",
+   "region": "cheek",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 13.53,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "cheekPuff_R",
+   "gnm_openxr": "cheek_puff_r",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU34 cheek puff",
+   "daz_genesis_style_dial": "Cheeks Inflated R",
+   "region": "cheek",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 13.53,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "cheekRaise_L",
+   "gnm_openxr": "cheek_raiser_l",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU6 cheek raiser",
+   "daz_genesis_style_dial": "Cheek Raise L",
+   "region": "cheek",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 7.01,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "cheekRaise_R",
+   "gnm_openxr": "cheek_raiser_r",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU6 cheek raiser",
+   "daz_genesis_style_dial": "Cheek Raise R",
+   "region": "cheek",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 7.01,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "cheekSuck_L",
+   "gnm_openxr": "cheek_suck_l",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU35 cheek suck",
+   "daz_genesis_style_dial": "Cheeks Hollow L",
+   "region": "cheek",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 5.76,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "cheekSuck_R",
+   "gnm_openxr": "cheek_suck_r",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU35 cheek suck",
+   "daz_genesis_style_dial": "Cheeks Hollow R",
+   "region": "cheek",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 5.76,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "chinRaise_B",
+   "gnm_openxr": "chin_raiser_b",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU17 chin raiser",
+   "daz_genesis_style_dial": "Chin Up B",
+   "region": "chin",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 10.26,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "chinRaise_T",
+   "gnm_openxr": "chin_raiser_t",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU17 chin raiser",
+   "daz_genesis_style_dial": "Chin Up T",
+   "region": "chin",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 7.99,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "dimpler_L",
+   "gnm_openxr": "dimpler_l",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU14 dimpler",
+   "daz_genesis_style_dial": "Dimple L",
+   "region": "mouth",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 7.48,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "dimpler_R",
+   "gnm_openxr": "dimpler_r",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU14 dimpler",
+   "daz_genesis_style_dial": "Dimple R",
+   "region": "mouth",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 7.48,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "blink_L",
+   "gnm_openxr": "eyes_closed_l",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU43 eyes closed",
+   "daz_genesis_style_dial": "Eyes Closed L",
+   "region": "eye",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 10.29,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "blink_R",
+   "gnm_openxr": "eyes_closed_r",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU43 eyes closed",
+   "daz_genesis_style_dial": "Eyes Closed R",
+   "region": "eye",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 10.29,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "gazeDown_L",
+   "gnm_openxr": "eyes_look_down_l",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "M64 eyes down",
+   "daz_genesis_style_dial": "Eye Look Down L",
+   "region": "eye",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 4.97,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "gazeDown_R",
+   "gnm_openxr": "eyes_look_down_r",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "M64 eyes down",
+   "daz_genesis_style_dial": "Eye Look Down R",
+   "region": "eye",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 4.97,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "gazeLeft_L",
+   "gnm_openxr": "eyes_look_left_l",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "M61/M62 gaze",
+   "daz_genesis_style_dial": "Eye Look Side L",
+   "region": "eye",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 2.06,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "gazeLeft_R",
+   "gnm_openxr": "eyes_look_left_r",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "M61/M62 gaze",
+   "daz_genesis_style_dial": "Eye Look Side R",
+   "region": "eye",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 2.05,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "gazeRight_L",
+   "gnm_openxr": "eyes_look_right_l",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "M61/M62 gaze",
+   "daz_genesis_style_dial": "Eye Look Side L",
+   "region": "eye",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 2.05,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "gazeRight_R",
+   "gnm_openxr": "eyes_look_right_r",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "M61/M62 gaze",
+   "daz_genesis_style_dial": "Eye Look Side R",
+   "region": "eye",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 2.06,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "gazeUp_L",
+   "gnm_openxr": "eyes_look_up_l",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "M63 eyes up",
+   "daz_genesis_style_dial": "Eye Look Up L",
+   "region": "eye",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 1.36,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "gazeUp_R",
+   "gnm_openxr": "eyes_look_up_r",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "M63 eyes up",
+   "daz_genesis_style_dial": "Eye Look Up R",
+   "region": "eye",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 1.36,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "browLiftInner_L",
+   "gnm_openxr": "inner_brow_raiser_l",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU1 inner brow raiser",
+   "daz_genesis_style_dial": "Brow Inner Up L",
+   "region": "brow",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 7.05,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "browLiftInner_R",
+   "gnm_openxr": "inner_brow_raiser_r",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU1 inner brow raiser",
+   "daz_genesis_style_dial": "Brow Inner Up R",
+   "region": "brow",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 6.64,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "jawOpen",
+   "gnm_openxr": "jaw_drop",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU26/27 jaw drop",
+   "daz_genesis_style_dial": "Jaw Open",
+   "region": "jaw",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 32.42,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "jawLeft",
+   "gnm_openxr": "jaw_sideways_left",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU30 jaw sideways",
+   "daz_genesis_style_dial": "Jaw Side-Side",
+   "region": "jaw",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 10.52,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "jawRight",
+   "gnm_openxr": "jaw_sideways_right",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU30 jaw sideways",
+   "daz_genesis_style_dial": "Jaw Side-Side",
+   "region": "jaw",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 10.52,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "jawForward",
+   "gnm_openxr": "jaw_thrust",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU29 jaw thrust",
+   "daz_genesis_style_dial": "Jaw Forward",
+   "region": "jaw",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 8.08,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "lidTighten_L",
+   "gnm_openxr": "lid_tightener_l",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU7 lid tightener",
+   "daz_genesis_style_dial": "Eyelid Tighten L",
+   "region": "eye",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 4.44,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "lidTighten_R",
+   "gnm_openxr": "lid_tightener_r",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU7 lid tightener",
+   "daz_genesis_style_dial": "Eyelid Tighten R",
+   "region": "eye",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 4.44,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "lipCornerDown_L",
+   "gnm_openxr": "lip_corner_depressor_l",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU15 lip corner depressor",
+   "daz_genesis_style_dial": "Mouth Corner Down L",
+   "region": "mouth",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 7.46,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "lipCornerDown_R",
+   "gnm_openxr": "lip_corner_depressor_r",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU15 lip corner depressor",
+   "daz_genesis_style_dial": "Mouth Corner Down R",
+   "region": "mouth",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 7.46,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "lipCornerUp_L",
+   "gnm_openxr": "lip_corner_puller_l",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU12 lip corner puller",
+   "daz_genesis_style_dial": "Mouth Corner Up L",
+   "region": "mouth",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 20.11,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "lipCornerUp_R",
+   "gnm_openxr": "lip_corner_puller_r",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU12 lip corner puller",
+   "daz_genesis_style_dial": "Mouth Corner Up R",
+   "region": "mouth",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 20.11,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "lipFunnel_LB",
+   "gnm_openxr": "lip_funneler_lb",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU22 lip funneler",
+   "daz_genesis_style_dial": "Lip Funnel LB",
+   "region": "mouth",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 10.07,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "lipFunnel_LT",
+   "gnm_openxr": "lip_funneler_lt",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU22 lip funneler",
+   "daz_genesis_style_dial": "Lip Funnel LT",
+   "region": "mouth",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 14.73,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "lipFunnel_RB",
+   "gnm_openxr": "lip_funneler_rb",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU22 lip funneler",
+   "daz_genesis_style_dial": "Lip Funnel RB",
+   "region": "mouth",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 9.86,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "lipFunnel_RT",
+   "gnm_openxr": "lip_funneler_rt",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU22 lip funneler",
+   "daz_genesis_style_dial": "Lip Funnel RT",
+   "region": "mouth",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 14.69,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "lipPress_L",
+   "gnm_openxr": "lip_pressor_l",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU24 lip pressor",
+   "daz_genesis_style_dial": "Lips Pressed L",
+   "region": "mouth",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 3.41,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "lipPress_R",
+   "gnm_openxr": "lip_pressor_r",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU24 lip pressor",
+   "daz_genesis_style_dial": "Lips Pressed R",
+   "region": "mouth",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 3.41,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "lipPucker_L",
+   "gnm_openxr": "lip_pucker_l",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU18 lip pucker",
+   "daz_genesis_style_dial": "Lip Pucker L",
+   "region": "mouth",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 14.87,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "lipPucker_R",
+   "gnm_openxr": "lip_pucker_r",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU18 lip pucker",
+   "daz_genesis_style_dial": "Lip Pucker R",
+   "region": "mouth",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 14.87,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "lipStretch_L",
+   "gnm_openxr": "lip_stretcher_l",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU20 lip stretcher",
+   "daz_genesis_style_dial": "Lip Stretch L",
+   "region": "mouth",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 10.5,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "lipStretch_R",
+   "gnm_openxr": "lip_stretcher_r",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU20 lip stretcher",
+   "daz_genesis_style_dial": "Lip Stretch R",
+   "region": "mouth",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 10.5,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "lipSuck_LB",
+   "gnm_openxr": "lip_suck_lb",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU28 lip suck",
+   "daz_genesis_style_dial": "Lip Suck LB",
+   "region": "mouth",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 4.93,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "lipSuck_LT",
+   "gnm_openxr": "lip_suck_lt",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU28 lip suck",
+   "daz_genesis_style_dial": "Lip Suck LT",
+   "region": "mouth",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 5.03,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "lipSuck_RB",
+   "gnm_openxr": "lip_suck_rb",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU28 lip suck",
+   "daz_genesis_style_dial": "Lip Suck RB",
+   "region": "mouth",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 4.93,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "lipSuck_RT",
+   "gnm_openxr": "lip_suck_rt",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU28 lip suck",
+   "daz_genesis_style_dial": "Lip Suck RT",
+   "region": "mouth",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 5.03,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "lipTighten_L",
+   "gnm_openxr": "lip_tightener_l",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU23 lip tightener",
+   "daz_genesis_style_dial": "Lip Tighten L",
+   "region": "mouth",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 5.76,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "lipTighten_R",
+   "gnm_openxr": "lip_tightener_r",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU23 lip tightener",
+   "daz_genesis_style_dial": "Lip Tighten R",
+   "region": "mouth",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 5.76,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "lipsToward",
+   "gnm_openxr": "lips_toward",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU22/18 lips toward",
+   "daz_genesis_style_dial": "Lips Toward",
+   "region": "mouth",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 19.86,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "lowerLipDown_L",
+   "gnm_openxr": "lower_lip_depressor_l",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU16 lower lip depressor",
+   "daz_genesis_style_dial": "Lower Lip Down L",
+   "region": "mouth",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 10.05,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "lowerLipDown_R",
+   "gnm_openxr": "lower_lip_depressor_r",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU16 lower lip depressor",
+   "daz_genesis_style_dial": "Lower Lip Down R",
+   "region": "mouth",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 9.52,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "mouthLeft",
+   "gnm_openxr": "mouth_left",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU30 mouth shift",
+   "daz_genesis_style_dial": "Mouth Side-Side",
+   "region": "mouth",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 25.86,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "mouthRight",
+   "gnm_openxr": "mouth_right",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU30 mouth shift",
+   "daz_genesis_style_dial": "Mouth Side-Side",
+   "region": "mouth",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 25.86,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "noseWrinkle_L",
+   "gnm_openxr": "nose_wrinkler_l",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU9 nose wrinkler",
+   "daz_genesis_style_dial": "Nose Wrinkle / Sneer L",
+   "region": "nose",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 10.58,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "noseWrinkle_R",
+   "gnm_openxr": "nose_wrinkler_r",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU9 nose wrinkler",
+   "daz_genesis_style_dial": "Nose Wrinkle / Sneer R",
+   "region": "nose",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 10.58,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "browLiftOuter_L",
+   "gnm_openxr": "outer_brow_raiser_l",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU2 outer brow raiser",
+   "daz_genesis_style_dial": "Brow Outer Up L",
+   "region": "brow",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 6.7,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "browLiftOuter_R",
+   "gnm_openxr": "outer_brow_raiser_r",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU2 outer brow raiser",
+   "daz_genesis_style_dial": "Brow Outer Up R",
+   "region": "brow",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 6.57,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "upperLidRaise_L",
+   "gnm_openxr": "upper_lid_raiser_l",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU5 upper lid raiser",
+   "daz_genesis_style_dial": "Eyelid Upper Up L",
+   "region": "eye",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 4.0,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "upperLidRaise_R",
+   "gnm_openxr": "upper_lid_raiser_r",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU5 upper lid raiser",
+   "daz_genesis_style_dial": "Eyelid Upper Up R",
+   "region": "eye",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 4.0,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "upperLipRaise_L",
+   "gnm_openxr": "upper_lip_raiser_l",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU10 upper lip raiser",
+   "daz_genesis_style_dial": "Upper Lip Up L",
+   "region": "mouth",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 10.47,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "upperLipRaise_R",
+   "gnm_openxr": "upper_lip_raiser_r",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "AU10 upper lip raiser",
+   "daz_genesis_style_dial": "Upper Lip Up R",
+   "region": "mouth",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 10.32,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "tongueOut",
+   "gnm_openxr": "tongue_out",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "tongue protrusion",
+   "daz_genesis_style_dial": "Tongue Out",
+   "region": "tongue",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 37.75,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "tongueLeft",
+   "gnm_openxr": "tongue_left",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "tongue lateral",
+   "daz_genesis_style_dial": "Tongue Side",
+   "region": "tongue",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 53.82,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "tongueRight",
+   "gnm_openxr": "tongue_right",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "tongue lateral",
+   "daz_genesis_style_dial": "Tongue Side",
+   "region": "tongue",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 53.85,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "tongueUp",
+   "gnm_openxr": "tongue_up",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "tongue raise",
+   "daz_genesis_style_dial": "Tongue Up",
+   "region": "tongue",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 35.62,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "tongueDown",
+   "gnm_openxr": "tongue_down",
+   "source": "GNM v4 OpenXR expression_basis (native)",
+   "facs": "tongue lower",
+   "daz_genesis_style_dial": "Tongue Down",
+   "region": "tongue",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 41.67,
+   "microexpression_use": "drive 0.08-0.35 for micro; 0.6-1.0 full; asymmetric L/R offsets sell life"
+  },
+  {
+   "mars_shape_key": "nostrilFlare_L",
+   "gnm_openxr": null,
+   "source": "AUTHORED displacement field masked by GNM nose_region+left/right groups (scripts/render_gnm.py:nostril); NOT native GNM/OpenXR/ARKit",
+   "facs": "AU38 nostril dilator",
+   "daz_genesis_style_dial": "Nasal Flare / Nostril More Open L",
+   "region": "nose",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 4.51,
+   "microexpression_use": "breathing 0.05-0.18 at breath rate; anger/effort flare 0.5-1.0; sniff = 2 quick 0.4 pulses"
+  },
+  {
+   "mars_shape_key": "nostrilFlare_R",
+   "gnm_openxr": null,
+   "source": "AUTHORED displacement field masked by GNM nose_region+left/right groups (scripts/render_gnm.py:nostril); NOT native GNM/OpenXR/ARKit",
+   "facs": "AU38 nostril dilator",
+   "daz_genesis_style_dial": "Nasal Flare / Nostril More Open R",
+   "region": "nose",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 4.5,
+   "microexpression_use": "breathing 0.05-0.18 at breath rate; anger/effort flare 0.5-1.0; sniff = 2 quick 0.4 pulses"
+  },
+  {
+   "mars_shape_key": "nostrilWiden_L",
+   "gnm_openxr": null,
+   "source": "AUTHORED displacement field masked by GNM nose_region+left/right groups (scripts/render_gnm.py:nostril); NOT native GNM/OpenXR/ARKit",
+   "facs": "AU38 lateral component",
+   "daz_genesis_style_dial": "Nose Nostrils Wide L",
+   "region": "nose",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 4.87,
+   "microexpression_use": "breathing 0.05-0.18 at breath rate; anger/effort flare 0.5-1.0; sniff = 2 quick 0.4 pulses"
+  },
+  {
+   "mars_shape_key": "nostrilWiden_R",
+   "gnm_openxr": null,
+   "source": "AUTHORED displacement field masked by GNM nose_region+left/right groups (scripts/render_gnm.py:nostril); NOT native GNM/OpenXR/ARKit",
+   "facs": "AU38 lateral component",
+   "daz_genesis_style_dial": "Nose Nostrils Wide R",
+   "region": "nose",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 4.86,
+   "microexpression_use": "breathing 0.05-0.18 at breath rate; anger/effort flare 0.5-1.0; sniff = 2 quick 0.4 pulses"
+  },
+  {
+   "mars_shape_key": "nostrilOpen_L",
+   "gnm_openxr": null,
+   "source": "AUTHORED displacement field masked by GNM nose_region+left/right groups (scripts/render_gnm.py:nostril); NOT native GNM/OpenXR/ARKit",
+   "facs": "AU38 rim lift",
+   "daz_genesis_style_dial": "Nostril Up / More Open L",
+   "region": "nose",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 4.41,
+   "microexpression_use": "breathing 0.05-0.18 at breath rate; anger/effort flare 0.5-1.0; sniff = 2 quick 0.4 pulses"
+  },
+  {
+   "mars_shape_key": "nostrilOpen_R",
+   "gnm_openxr": null,
+   "source": "AUTHORED displacement field masked by GNM nose_region+left/right groups (scripts/render_gnm.py:nostril); NOT native GNM/OpenXR/ARKit",
+   "facs": "AU38 rim lift",
+   "daz_genesis_style_dial": "Nostril Up / More Open R",
+   "region": "nose",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 4.39,
+   "microexpression_use": "breathing 0.05-0.18 at breath rate; anger/effort flare 0.5-1.0; sniff = 2 quick 0.4 pulses"
+  },
+  {
+   "mars_shape_key": "nostrilExtend_L",
+   "gnm_openxr": null,
+   "source": "AUTHORED displacement field masked by GNM nose_region+left/right groups (scripts/render_gnm.py:nostril); NOT native GNM/OpenXR/ARKit",
+   "facs": "alar lengthen (authored)",
+   "daz_genesis_style_dial": "Nose Wings Up/Forward L",
+   "region": "nose",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 4.24,
+   "microexpression_use": "breathing 0.05-0.18 at breath rate; anger/effort flare 0.5-1.0; sniff = 2 quick 0.4 pulses"
+  },
+  {
+   "mars_shape_key": "nostrilExtend_R",
+   "gnm_openxr": null,
+   "source": "AUTHORED displacement field masked by GNM nose_region+left/right groups (scripts/render_gnm.py:nostril); NOT native GNM/OpenXR/ARKit",
+   "facs": "alar lengthen (authored)",
+   "daz_genesis_style_dial": "Nose Wings Up/Forward R",
+   "region": "nose",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 4.23,
+   "microexpression_use": "breathing 0.05-0.18 at breath rate; anger/effort flare 0.5-1.0; sniff = 2 quick 0.4 pulses"
+  },
+  {
+   "mars_shape_key": "nostrilCompress_L",
+   "gnm_openxr": null,
+   "source": "AUTHORED displacement field masked by GNM nose_region+left/right groups (scripts/render_gnm.py:nostril); NOT native GNM/OpenXR/ARKit",
+   "facs": "AU39 nostril compressor",
+   "daz_genesis_style_dial": "Nose Press L",
+   "region": "nose",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 3.07,
+   "microexpression_use": "breathing 0.05-0.18 at breath rate; anger/effort flare 0.5-1.0; sniff = 2 quick 0.4 pulses"
+  },
+  {
+   "mars_shape_key": "nostrilCompress_R",
+   "gnm_openxr": null,
+   "source": "AUTHORED displacement field masked by GNM nose_region+left/right groups (scripts/render_gnm.py:nostril); NOT native GNM/OpenXR/ARKit",
+   "facs": "AU39 nostril compressor",
+   "daz_genesis_style_dial": "Nose Press R",
+   "region": "nose",
+   "range": [
+    0,
+    1
+   ],
+   "default": 0,
+   "max_displacement_mm_at_1.0": 3.06,
+   "microexpression_use": "breathing 0.05-0.18 at breath rate; anger/effort flare 0.5-1.0; sniff = 2 quick 0.4 pulses"
+  }
+ ],
+ "microexpression_presets": {
+  "breathing_nostrils": {
+   "nostrilFlare_L": 0.14,
+   "nostrilFlare_R": 0.14,
+   "note": "oscillate 0.03..0.16 at breath rate, phase-locked to chest"
+  },
+  "suppressed_anger": {
+   "nostrilFlare_L": 0.55,
+   "nostrilFlare_R": 0.5,
+   "browFurrow_L": 0.35,
+   "browFurrow_R": 0.35,
+   "lidTighten_L": 0.3,
+   "lidTighten_R": 0.3,
+   "lipPress_L": 0.4,
+   "lipPress_R": 0.4
+  },
+  "surprise_micro": {
+   "browLiftInner_L": 0.4,
+   "browLiftInner_R": 0.4,
+   "browLiftOuter_L": 0.35,
+   "browLiftOuter_R": 0.35,
+   "upperLidRaise_L": 0.4,
+   "upperLidRaise_R": 0.4,
+   "jawOpen": 0.15
+  },
+  "disgust_micro": {
+   "noseWrinkle_L": 0.45,
+   "noseWrinkle_R": 0.45,
+   "nostrilCompress_L": 0.3,
+   "nostrilCompress_R": 0.3,
+   "upperLipRaise_L": 0.3,
+   "upperLipRaise_R": 0.3
+  },
+  "genuine_smile": {
+   "cheekRaise_L": 0.6,
+   "cheekRaise_R": 0.6,
+   "lipCornerUp_L": 0.7,
+   "lipCornerUp_R": 0.65
+  },
+  "sniff": {
+   "nostrilFlare_L": 0.45,
+   "nostrilFlare_R": 0.45,
+   "nostrilOpen_L": 0.35,
+   "nostrilOpen_R": 0.35,
+   "note": "two 120ms pulses"
+  }
+ },
+ "transfer_to_mars": [
+  "1. Correspondence: register Mars head to GNM template (landmarks: eye corners, nose tip/alar wings, lip corners, brow line) or use GNM as the DAZ-level base and fit Mars identity into identity basis (126 OpenXR / 253 full dims).",
+  "2. Native dials: barycentric-transfer each expression_basis delta through the correspondence; bake as Mars shape keys with the mars_shape_key names above; keep L/R separate, range 0..1 (allow -0.2..1.2 in rig for overshoot).",
+  "3. Nostril family: re-run the authored field on Mars using his nose/alar mask (same recipe, wing centre from his alar landmarks); gate on wing-width delta + no bridge/tip movement.",
+  "4. Eyes/gaze: blink = shape key; gaze = left_eye/right_eye joint rotation (GNM joints), not shape keys; pupils_000 (full set) for pupil dilation.",
+  "5. Oral attachment gate (owner law): teeth/gums/tongue are separate GNM components parented head/jaw; verify head-turn extremes, zero oral clipping, before any proof is shown.",
+  "6. Tripo statue -> DAZ-level: do NOT rig the statue; fit GNM identity to Mars reference, transfer skin/texture/hair/dreads onto GNM topology, keep statue as identity reference only."
+ ],
+ "interior_head": {
+  "skull_brain_obj": "data/interior_skull_brain.obj",
+  "source": "BodyParts3D 4.0 (c) The Database Center for Life Science, CC BY-SA 2.1 Japan, via brainlocation.com derived meshes (brain.bin/json, skull.bin/json)",
+  "skull_bones": [
+   "FJ3200 frontal",
+   "FJ3274/FJ3380 parietal L/R",
+   "FJ3281/FJ3386 temporal L/R",
+   "FJ3309 occipital",
+   "FJ3394 sphenoid",
+   "FJ3199 ethmoid"
+  ],
+  "brain_meshes": 128,
+  "note": "brain-case bones only in this derived set: NO facial bones/mandible/maxilla. Full BodyParts3D part-of archive (62MB) or Z-Anatomy (CC BY-SA 4.0, data/Z-Anatomy.zip) carries the rest; Z-Anatomy Startup.blend (293MB) timed out loading in Blender 4.0.2 under current machine load, not yet extracted.",
+  "alignment": "BP3D mm frame -> GNM metre frame, offset [0,0.312,0.008]; skull top meets GNM cranial top; refine by ICP to Mars cranium on integration",
+  "kevin": "cyan figure in proof is an 85mm scale mannequin ONLY, not the Kevin rig; real Kevin stands in a carved cranial-cavity room set, brain beside him"
+ },
+ "licenses": {
+  "gnm": "Apache-2.0 (google/gnm-v4, checksums verified against v4_0/checksums.sha256)",
+  "bodyparts3d_derived": "CC BY-SA 2.1 Japan - attribution + share-alike on derived interior meshes; keep interior files separately licensed in repo",
+  "z_anatomy": "CC BY-SA 4.0 (some included components NC - verify per-object before commercial use; not used in proof renders)",
+  "daz": "dial NAMES referenced for naming standard only; no DAZ assets included or redistributed"
+ }
+}

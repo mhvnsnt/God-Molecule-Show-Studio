@@ -50,10 +50,12 @@ def frame_data(i):
         kp["Jaw"]=(0.3*kkv.get("AA",0)*0.6,0,0)
         kpose=kev.pose_matrices(kp)
         model=np.eye(4); model[:3,:3]=Rz(-math.pi/2)*scale; model[:3,3]=pos
-    keyvals=np.zeros(25,np.float32)
-    for j,k in enumerate(KEYS): keyvals[j]=kv[k]  # mars keyvals order matches skin.json (tongue extras 0)
+    keyvals=np.zeros(34,np.float32)
+    for j,k in enumerate(KEYS[:7]): keyvals[j]=kv[k]
+    keyvals[7:16]=cur["dials"][i]  # wave5 facial dials
+    keyvals[16]=kv["tongue_up"]
     kev_order=["blink_R","blink_L","AA","OH","EE","MM","FV","smile"]
-    for j,k in enumerate(kev_order): keyvals[17+j]=kkv.get(k,0.0)
+    for j,k in enumerate(kev_order): keyvals[26+j]=kkv.get(k,0.0)
     allpose=np.vstack([pose.reshape(-1,16),kpose.reshape(-1,16)]).astype(np.float32)
     return hdr,np.ascontiguousarray(dive[cur["bgidx"][i]]),allpose,keyvals,model.astype(np.float32)
 def run(frames,out_png_dir=None,segment=None):

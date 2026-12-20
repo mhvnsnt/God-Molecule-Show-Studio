@@ -153,7 +153,25 @@ eye=np.zeros((NF,2))
 for i in range(NF):
     t=i/FPS; dist,az,xf,dive,grade,kev,look,smile,age=beat_vals(t)
     eye[i]=[look[1]*0.7+sac[i,1], look[0]*0.75+sac[i,0]]  # pitch,yaw
-np.savez_compressed(os.path.join(os.path.dirname(__file__),"curves.npz"),
+
+# facial dials (wave5): nostril flare, brow lift/furrow, nose wrinkle, cheek, chin
+DIALNAMES=["nostrilFlare_L","nostrilFlare_R","browLift_L","browLift_R","browFurrow","noseWrinkle","cheekRaise_L","cheekRaise_R","chinRaise"]
+def pulse(t,a,b,c,d):
+    if t<a or t>d: return 0.0
+    if t<b: u=(t-a)/(b-a)
+    elif t<c: u=1.0
+    else: u=1-(t-c)/(d-c)
+    return u*u*(3-2*u)
+dials=np.zeros((NF,len(DIALNAMES)))
+for i in range(NF):
+    t=i/FPS
+    brow=max(pulse(t,5.0,5.6,10.5,12.0),pulse(t,40.8,41.3,43.5,45.0),pulse(t,112.0,112.4,114.5,115.5))
+    flare=max(pulse(t,40.8,41.4,53.0,55.0),0.55*pulse(t,17.5,18.5,22.0,23.5),0.4*pulse(t,88.5,89.5,91.0,92.0))
+    furrow=pulse(t,44.0,45.0,53.0,55.5)
+    cheek=max(pulse(t,7.0,8.0,13.0,15.0),pulse(t,112.0,113.0,116.4,117.5))
+    vals=[flare,flare,brow,brow,furrow,0.8*furrow,cheek,cheek,0.6*furrow]
+    dials[i]=vals
+np.savez_compressed(os.path.join(os.path.dirname(__file__),"curves.npz"),dials=dials,dialnames=np.array(DIALNAMES),
   keys=sm,head=head,dread=dread,eye=eye,hdr=hdr.astype(np.float32),bgidx=bgidx,
   kev_mode=kev_mode,kev_phase=kev_phase,kev_blink=kev_blink,rms=rms_s,NF=NF)
 print("NF",NF,"cues",len(cues),"blink peaks",int((blink>0.9).sum()),"kev frames",int((kev_mode>0).sum()))
@@ -170,6 +188,5 @@ lines=["[Script Info]","ScriptType: v4.00+","PlayResX: 854","PlayResY: 480","",
 for s in tl["subs"]:
     lines.append(f"Dialogue: 0,{ts(s['start'])},{ts(s['end'])},Sub,{s['text']}")
 lines.append(f"Dialogue: 0,{ts(116.7)},{ts(119.35)},Title,{{\\pos(427,190)}}GOD MOLECULE")
-lines.append(f"Dialogue: 0,{ts(116.7)},{ts(119.35)},TitleSub,{{\\pos(427,252)}}PROMO — Episode 1 reuses these scenes, extended")
 open(os.path.join(os.path.dirname(__file__),"promo.ass"),"w").write("\n".join(lines)+"\n")
 print("ass written",len(tl["subs"]),"subs")

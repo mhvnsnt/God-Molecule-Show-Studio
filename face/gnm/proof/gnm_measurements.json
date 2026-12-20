@@ -1,0 +1,249 @@
+{
+ "brow_lowerer_l": {
+  "max_disp_mm": 8.94
+ },
+ "brow_lowerer_r": {
+  "max_disp_mm": 8.94
+ },
+ "cheek_puff_l": {
+  "max_disp_mm": 13.53
+ },
+ "cheek_puff_r": {
+  "max_disp_mm": 13.53
+ },
+ "cheek_raiser_l": {
+  "max_disp_mm": 7.01
+ },
+ "cheek_raiser_r": {
+  "max_disp_mm": 7.01
+ },
+ "cheek_suck_l": {
+  "max_disp_mm": 5.76
+ },
+ "cheek_suck_r": {
+  "max_disp_mm": 5.76
+ },
+ "chin_raiser_b": {
+  "max_disp_mm": 10.26
+ },
+ "chin_raiser_t": {
+  "max_disp_mm": 7.99
+ },
+ "dimpler_l": {
+  "max_disp_mm": 7.48
+ },
+ "dimpler_r": {
+  "max_disp_mm": 7.48
+ },
+ "eyes_closed_l": {
+  "max_disp_mm": 10.29
+ },
+ "eyes_closed_r": {
+  "max_disp_mm": 10.29
+ },
+ "eyes_look_down_l": {
+  "max_disp_mm": 4.97
+ },
+ "eyes_look_down_r": {
+  "max_disp_mm": 4.97
+ },
+ "eyes_look_left_l": {
+  "max_disp_mm": 2.06
+ },
+ "eyes_look_left_r": {
+  "max_disp_mm": 2.05
+ },
+ "eyes_look_right_l": {
+  "max_disp_mm": 2.05
+ },
+ "eyes_look_right_r": {
+  "max_disp_mm": 2.06
+ },
+ "eyes_look_up_l": {
+  "max_disp_mm": 1.36
+ },
+ "eyes_look_up_r": {
+  "max_disp_mm": 1.36
+ },
+ "inner_brow_raiser_l": {
+  "max_disp_mm": 7.05
+ },
+ "inner_brow_raiser_r": {
+  "max_disp_mm": 6.64
+ },
+ "jaw_drop": {
+  "max_disp_mm": 32.42
+ },
+ "jaw_sideways_left": {
+  "max_disp_mm": 10.52
+ },
+ "jaw_sideways_right": {
+  "max_disp_mm": 10.52
+ },
+ "jaw_thrust": {
+  "max_disp_mm": 8.08
+ },
+ "lid_tightener_l": {
+  "max_disp_mm": 4.44
+ },
+ "lid_tightener_r": {
+  "max_disp_mm": 4.44
+ },
+ "lip_corner_depressor_l": {
+  "max_disp_mm": 7.46
+ },
+ "lip_corner_depressor_r": {
+  "max_disp_mm": 7.46
+ },
+ "lip_corner_puller_l": {
+  "max_disp_mm": 20.11
+ },
+ "lip_corner_puller_r": {
+  "max_disp_mm": 20.11
+ },
+ "lip_funneler_lb": {
+  "max_disp_mm": 10.07
+ },
+ "lip_funneler_lt": {
+  "max_disp_mm": 14.73
+ },
+ "lip_funneler_rb": {
+  "max_disp_mm": 9.86
+ },
+ "lip_funneler_rt": {
+  "max_disp_mm": 14.69
+ },
+ "lip_pressor_l": {
+  "max_disp_mm": 3.41
+ },
+ "lip_pressor_r": {
+  "max_disp_mm": 3.41
+ },
+ "lip_pucker_l": {
+  "max_disp_mm": 14.87
+ },
+ "lip_pucker_r": {
+  "max_disp_mm": 14.87
+ },
+ "lip_stretcher_l": {
+  "max_disp_mm": 10.5
+ },
+ "lip_stretcher_r": {
+  "max_disp_mm": 10.5
+ },
+ "lip_suck_lb": {
+  "max_disp_mm": 4.93
+ },
+ "lip_suck_lt": {
+  "max_disp_mm": 5.03
+ },
+ "lip_suck_rb": {
+  "max_disp_mm": 4.93
+ },
+ "lip_suck_rt": {
+  "max_disp_mm": 5.03
+ },
+ "lip_tightener_l": {
+  "max_disp_mm": 5.76
+ },
+ "lip_tightener_r": {
+  "max_disp_mm": 5.76
+ },
+ "lips_toward": {
+  "max_disp_mm": 19.86
+ },
+ "lower_lip_depressor_l": {
+  "max_disp_mm": 10.05
+ },
+ "lower_lip_depressor_r": {
+  "max_disp_mm": 9.52
+ },
+ "mouth_left": {
+  "max_disp_mm": 25.86
+ },
+ "mouth_right": {
+  "max_disp_mm": 25.86
+ },
+ "nose_wrinkler_l": {
+  "max_disp_mm": 10.58
+ },
+ "nose_wrinkler_r": {
+  "max_disp_mm": 10.58
+ },
+ "outer_brow_raiser_l": {
+  "max_disp_mm": 6.7
+ },
+ "outer_brow_raiser_r": {
+  "max_disp_mm": 6.57
+ },
+ "upper_lid_raiser_l": {
+  "max_disp_mm": 4.0
+ },
+ "upper_lid_raiser_r": {
+  "max_disp_mm": 4.0
+ },
+ "upper_lip_raiser_l": {
+  "max_disp_mm": 10.47
+ },
+ "upper_lip_raiser_r": {
+  "max_disp_mm": 10.32
+ },
+ "tongue_out": {
+  "max_disp_mm": 37.75
+ },
+ "tongue_left": {
+  "max_disp_mm": 53.82
+ },
+ "tongue_right": {
+  "max_disp_mm": 53.85
+ },
+ "tongue_up": {
+  "max_disp_mm": 35.62
+ },
+ "tongue_down": {
+  "max_disp_mm": 41.67
+ },
+ "nostril_flare_l": {
+  "max_disp_mm": 4.51,
+  "authored": true
+ },
+ "nostril_flare_r": {
+  "max_disp_mm": 4.5,
+  "authored": true
+ },
+ "nostril_widen_l": {
+  "max_disp_mm": 4.87,
+  "authored": true
+ },
+ "nostril_widen_r": {
+  "max_disp_mm": 4.86,
+  "authored": true
+ },
+ "nostril_open_l": {
+  "max_disp_mm": 4.41,
+  "authored": true
+ },
+ "nostril_open_r": {
+  "max_disp_mm": 4.39,
+  "authored": true
+ },
+ "nostril_extend_l": {
+  "max_disp_mm": 4.24,
+  "authored": true
+ },
+ "nostril_extend_r": {
+  "max_disp_mm": 4.23,
+  "authored": true
+ },
+ "nostril_compress_l": {
+  "max_disp_mm": 3.07,
+  "authored": true
+ },
+ "nostril_compress_r": {
+  "max_disp_mm": 3.06,
+  "authored": true
+ },
+ "nostril_wing_width_neutral_mm": 43.31,
+ "nostril_wing_width_flare_mm": 48.35,
+ "nostril_wing_width_widen_mm": 49.47
+}
