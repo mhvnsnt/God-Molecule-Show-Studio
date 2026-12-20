@@ -5,9 +5,9 @@ PlayResY: 480
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
-Style: Sub,DejaVu Sans,30,&H00FFFFFF,&H00000000,&H64000000,-1,1,2,1,2,40,40,26
-Style: Title,DejaVu Sans,64,&H00FFE6BE,&H00000000,&H64000000,-1,1,3,2,5,20,20,0
-Style: TitleSub,DejaVu Sans,24,&H00DCBEA0,&H00000000,&H64000000,0,1,2,1,5,20,20,0
+Style: Sub,DejaVu Sans,30,&H00FFFFFF,&H00000000,&H80000000,-1,1,2,1,2,40,40,26
+Style: Title,DejaVu Sans,64,&H00FFE6BE,&H00000000,&H80000000,-1,1,3,2,5,20,20,0
+Style: TitleSub,DejaVu Sans,24,&H00DCBEA0,&H00000000,&H80000000,0,1,2,1,5,20,20,0
 
 [Events]
 Format: Layer, Start, End, Style, Text
