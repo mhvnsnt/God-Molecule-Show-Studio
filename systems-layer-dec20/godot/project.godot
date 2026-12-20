@@ -1,0 +1,13 @@
+; God Molecule systems-in-existing-scenes overlay (Dec 20 owner exact scope)
+config_version=5
+[application]
+config/name="God Molecule Systems Overlay"
+run/main_scene="res://main.tscn"
+[display]
+window/size/viewport_width=854
+window/size/viewport_height=480
+window/per_pixel_transparency/allowed=true
+[rendering]
+renderer/rendering_method="gl_compatibility"
+environment/defaults/default_clear_color=Color(0, 0, 0, 0)
+textures/vram_compression/import_etc2_astc=false
