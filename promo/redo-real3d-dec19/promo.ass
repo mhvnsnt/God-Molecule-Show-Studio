@@ -12,7 +12,7 @@ Style: TitleSub,DejaVu Sans,24,&H00DCBEA0,&H00000000,&H64000000,0,1,2,1,5,20,20,
 [Events]
 Format: Layer, Start, End, Style, Text
 Dialogue: 0,0:00:00.20,0:00:03.40,Sub,Oh yeah, what the fuck is this?
-Dialogue: 0,0:00:05.40,0:00:07.10,Sub,Oh— oh, what?
+Dialogue: 0,0:00:05.40,0:00:07.10,Sub,Oh... oh, what?
 Dialogue: 0,0:00:07.40,0:00:08.20,Sub,Oh, hey.
 Dialogue: 0,0:00:08.70,0:00:10.10,Sub,I didn't see you there.
 Dialogue: 0,0:00:11.20,0:00:12.90,Sub,How long were you there?
@@ -36,7 +36,7 @@ Dialogue: 0,0:01:13.00,0:01:15.80,Sub,on top of thoughts on top of ideas
 Dialogue: 0,0:01:16.40,0:01:18.60,Sub,on top of imagination,
 Dialogue: 0,0:01:19.45,0:01:22.65,Sub,and it all starts with one little spark
 Dialogue: 0,0:01:23.50,0:01:25.70,Sub,within an atom,
-Dialogue: 0,0:01:26.55,0:01:28.05,Sub,on an atomic scale—
+Dialogue: 0,0:01:26.55,0:01:28.05,Sub,on an atomic scale...
 Dialogue: 0,0:01:28.90,0:01:30.10,Sub,the molecule.
 Dialogue: 0,0:01:31.50,0:01:34.20,Sub,And all of this is just to tell you,
 Dialogue: 0,0:01:35.45,0:01:37.85,Sub,I know nothing.

@@ -1,0 +1,49 @@
+{
+ "law": "docs/VOICE_CHAINS_LAW.md",
+ "chains": {
+  "god-voice-1": {
+   "name": "GOD VOICE 1... Layers Cave Omniscient",
+   "when": "Layers speech; inside/outside the mind; echoey wet cave omniscient",
+   "source": "mars_layers_mastered.wav Dec 19 2026 (becomes_real_6_29d7.wav)",
+   "documented_chain": "pause-trim EDL -> HPF70 -> afftdn denoise -> de-ess -> EQ -> 3:1 compression -> cosmic convolution reverb 12% wet/45ms predelay (voice front) -> two-pass loudnorm -14 LUFS, limiter -1.5dBTP; layers master adds cave reverb + delay, omniscient inside/outside mind (owner direction Dec 19 15:14 CST)",
+   "note": "Exact documented settings above; original convolution IR was not saved in repo, ffmpeg graph below is the reproducible reconstruction preset.",
+   "ffmpeg": "[0:a]aresample=48000,asplit=2[dry][wet];[wet]adelay=45|45,aecho=0.8:0.55:180|360|720:0.35|0.22|0.12,lowpass=f=6500,volume=0.35[verb];[dry][verb]amix=inputs=2:normalize=0,alimiter=limit=0.89[out]"
+  },
+  "god-voice-2": {
+   "name": "GOD VOICE 2... Parallel Omniscient God",
+   "when": "Promo/episode Mars omniscient moments; godlike, atmospheric, actor tone/range preserved, effects behind dry voice, never overpowering",
+   "layers": {
+    "dry_front": 1.0,
+    "octave_down_rubberband_pitch_0.5_lowpass_900": 0.16,
+    "formant_down_pitch_0.84": 0.1,
+    "slapback_95ms": 0.12,
+    "dotted_delay_375ms_feedback": 0.1,
+    "hall_cave_multitap_reverb_predelay_55ms": 0.3,
+    "parallel_saturation_asoftclip": 0.12,
+    "stereo_widen_on_wet_only": true
+   },
+   "ffmpeg": "[0:a]aresample=48000,asplit=6[dry][oct][form][slap][hall][sat];[oct]rubberband=pitch=0.5,lowpass=f=900,volume=0.16[octo];[form]rubberband=pitch=0.84,lowpass=f=5000,volume=0.10[formo];[slap]aecho=0.85:0.5:95|375|750:0.22|0.16|0.08,lowpass=f=7000,volume=0.55[slapo];[hall]adelay=55|55,aecho=0.8:0.6:210|430|860|1400:0.32|0.24|0.15|0.08,lowpass=f=6000,extrastereo=m=1.6,volume=0.34[hallo];[sat]asoftclip=type=tanh,lowpass=f=4500,volume=0.12[sato];[dry][octo][formo][slapo][hallo][sato]amix=inputs=6:normalize=0,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=180,alimiter=limit=0.89[out]"
+  },
+  "underwater": {
+   "when": "inside fluid/brain-ocean/molecular submersion",
+   "ffmpeg": "[0:a]aresample=48000,lowpass=f=520,aphaser=type=t:delay=3:decay=0.35,aecho=0.8:0.5:140|290:0.25|0.14,volume=1.15,alimiter=limit=0.89[out]"
+  },
+  "distorted": {
+   "when": "fears entity, glitch, corrupted thought",
+   "ffmpeg": "[0:a]aresample=48000,asplit=2[dry][dist];[dist]acrusher=bits=9:mix=0.35,asoftclip=type=tanh,highpass=f=180,volume=0.35[disto];[dry][disto]amix=inputs=2:normalize=0,alimiter=limit=0.89[out]"
+  },
+  "musical": {
+   "when": "sung/chanted/mantra moments, synth-score blend",
+   "ffmpeg": "[0:a]aresample=48000,asplit=3[dry][up][down];[up]rubberband=pitch=1.006,adelay=18|18,volume=0.28[upo];[down]rubberband=pitch=0.994,adelay=27|27,volume=0.28[downo];[dry][upo][downo]amix=inputs=3:normalize=0,aecho=0.8:0.45:375|750:0.18|0.09,alimiter=limit=0.89[out]",
+   "note": "detuned double-track chorus (ffmpeg build has no achorus)"
+  },
+  "atmospheric": {
+   "when": "space void, universe narration, dream",
+   "ffmpeg": "[0:a]aresample=48000,asplit=2[dry][wet];[wet]adelay=80|80,aecho=0.85:0.65:320|640|1280|2100:0.3|0.22|0.14|0.07,lowpass=f=5200,extrastereo=m=1.8,volume=0.38[weto];[dry][weto]amix=inputs=2:normalize=0,alimiter=limit=0.89[out]"
+  },
+  "dramatic": {
+   "when": "revelations, title lines, deepest fears",
+   "ffmpeg": "[0:a]aresample=48000,asplit=3[dry][oct][hall];[oct]rubberband=pitch=0.5,lowpass=f=750,volume=0.2[octo];[hall]adelay=40|40,aecho=0.8:0.55:180|380|760:0.3|0.2|0.1,volume=0.32[hallo];[dry][octo][hallo]amix=inputs=3:normalize=0,acompressor=threshold=-16dB:ratio=3:attack=5:release=220,alimiter=limit=0.89[out]"
+  }
+ }
+}
