@@ -1,0 +1,187 @@
+{
+ "angles": {
+  "-0.9": {
+   "solver_delta_rad": [
+    0.2,
+    0.175
+   ],
+   "before_old": {
+    "Left": {
+     "min_clear_mm": -97.6,
+     "verts_pen": 11269
+    },
+    "Right": {
+     "min_clear_mm": -96.5,
+     "verts_pen": 9549
+    }
+   },
+   "after_clean": {
+    "Left": {
+     "min_clear_mm": 8.4,
+     "verts_pen": 0
+    },
+    "Right": {
+     "min_clear_mm": 5.6,
+     "verts_pen": 0
+    }
+   }
+  },
+  "-0.6": {
+   "solver_delta_rad": [
+    0.2,
+    0.2
+   ],
+   "before_old": {
+    "Left": {
+     "min_clear_mm": -97.8,
+     "verts_pen": 11202
+    },
+    "Right": {
+     "min_clear_mm": -97.0,
+     "verts_pen": 9902
+    }
+   },
+   "after_clean": {
+    "Left": {
+     "min_clear_mm": 8.3,
+     "verts_pen": 0
+    },
+    "Right": {
+     "min_clear_mm": 9.4,
+     "verts_pen": 0
+    }
+   }
+  },
+  "-0.3": {
+   "solver_delta_rad": [
+    0.2,
+    0.2
+   ],
+   "before_old": {
+    "Left": {
+     "min_clear_mm": -98.0,
+     "verts_pen": 11053
+    },
+    "Right": {
+     "min_clear_mm": -97.4,
+     "verts_pen": 10244
+    }
+   },
+   "after_clean": {
+    "Left": {
+     "min_clear_mm": 8.3,
+     "verts_pen": 0
+    },
+    "Right": {
+     "min_clear_mm": 9.0,
+     "verts_pen": 0
+    }
+   }
+  },
+  "0": {
+   "solver_delta_rad": [
+    0.2,
+    0.2
+   ],
+   "before_old": {
+    "Left": {
+     "min_clear_mm": -97.9,
+     "verts_pen": 10911
+    },
+    "Right": {
+     "min_clear_mm": -97.6,
+     "verts_pen": 10559
+    }
+   },
+   "after_clean": {
+    "Left": {
+     "min_clear_mm": 8.5,
+     "verts_pen": 0
+    },
+    "Right": {
+     "min_clear_mm": 8.8,
+     "verts_pen": 0
+    }
+   }
+  },
+  "0.3": {
+   "solver_delta_rad": [
+    0.2,
+    0.2
+   ],
+   "before_old": {
+    "Left": {
+     "min_clear_mm": -97.7,
+     "verts_pen": 10685
+    },
+    "Right": {
+     "min_clear_mm": -97.7,
+     "verts_pen": 10804
+    }
+   },
+   "after_clean": {
+    "Left": {
+     "min_clear_mm": 9.0,
+     "verts_pen": 0
+    },
+    "Right": {
+     "min_clear_mm": 8.7,
+     "verts_pen": 0
+    }
+   }
+  },
+  "0.6": {
+   "solver_delta_rad": [
+    0.175,
+    0.2
+   ],
+   "before_old": {
+    "Left": {
+     "min_clear_mm": -97.1,
+     "verts_pen": 10304
+    },
+    "Right": {
+     "min_clear_mm": -97.6,
+     "verts_pen": 10973
+    }
+   },
+   "after_clean": {
+    "Left": {
+     "min_clear_mm": 5.0,
+     "verts_pen": 0
+    },
+    "Right": {
+     "min_clear_mm": 8.6,
+     "verts_pen": 0
+    }
+   }
+  },
+  "0.9": {
+   "solver_delta_rad": [
+    0.175,
+    0.2
+   ],
+   "before_old": {
+    "Left": {
+     "min_clear_mm": -96.4,
+     "verts_pen": 9919
+    },
+    "Right": {
+     "min_clear_mm": -97.5,
+     "verts_pen": 11197
+    }
+   },
+   "after_clean": {
+    "Left": {
+     "min_clear_mm": 5.8,
+     "verts_pen": 0
+    },
+    "Right": {
+     "min_clear_mm": 8.5,
+     "verts_pen": 0
+    }
+   }
+  }
+ },
+ "standard": "shoulder>=50% turn, hip>5deg@0.9, arm clearance>=0mm all angles, full-body test framing"
+}
