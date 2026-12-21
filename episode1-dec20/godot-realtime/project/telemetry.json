@@ -1,0 +1,11 @@
+{
+	"adapter": "llvmpipe (LLVM 20.1.2, 256 bits)",
+	"frames": 22,
+	"mode": "shots",
+	"ocean_mode": "gerstner_fallback_compatibility_fft_wired_forward_plus",
+	"playable": "WASD/QE drag-look fly",
+	"renderer": "gl_compatibility",
+	"sky": "Sky3D day cycle",
+	"terrain": "Terrain3D v1.1.0 GDExtension seeded island 1024",
+	"wall_seconds": 318.716
+}
