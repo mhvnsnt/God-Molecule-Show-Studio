@@ -1,0 +1,2 @@
+regex:(?i).*pac/(ch|evt|mot|mov)/.*\.pac$
+regex:(?i).*pac/ingame/.*\.pac$
