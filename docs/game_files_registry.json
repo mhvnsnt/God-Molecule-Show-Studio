@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-20",
+  "lawful_only": true,
+  "game_files_held": {
+    "gta6_archives": 0,
+    "nms_gamedata_dirs": 0
+  },
+  "tools_pulled_this_lane": {
+    "OpenSix": {
+      "game": "gta",
+      "bytes": 6963718,
+      "path": "game-files-pull-dec20/gta/tools/OpenSix"
+    },
+    "PercyStar": {
+      "game": "gta",
+      "bytes": 37378675,
+      "path": "game-files-pull-dec20/gta/tools/PercyStar"
+    },
+    "awesome-gta6-reverse-engineering": {
+      "game": "gta",
+      "bytes": 2685480,
+      "path": "game-files-pull-dec20/gta/tools/awesome-gta6-reverse-engineering"
+    },
+    "forge9": {
+      "game": "gta",
+      "bytes": 6577617,
+      "path": "game-files-pull-dec20/gta/tools/forge9"
+    },
+    "leonida": {
+      "game": "gta",
+      "bytes": 1536273,
+      "path": "game-files-pull-dec20/gta/tools/leonida"
+    },
+    "rage-tools-vi": {
+      "game": "gta",
+      "bytes": 166737638,
+      "path": "game-files-pull-dec20/gta/tools/rage-tools-vi"
+    },
+    "AMUMSS": {
+      "game": "nms",
+      "bytes": 52283175,
+      "path": "game-files-pull-dec20/nms/tools/AMUMSS",
+      "state": "partial clone, not held runnable"
+    },
+    "NMSDK": {
+      "game": "nms",
+      "bytes": 47512533,
+      "path": "game-files-pull-dec20/nms/tools/NMSDK"
+    },
+    "NMSE": {
+      "game": "nms",
+      "bytes": 426779395,
+      "path": "game-files-pull-dec20/nms/tools/NMSE"
+    },
+    "nms-mod-installer-macos": {
+      "game": "nms",
+      "bytes": 18724823,
+      "path": "game-files-pull-dec20/nms/tools/nms-mod-installer-macos"
+    },
+    "pyMHF": {
+      "game": "nms",
+      "bytes": 1522151,
+      "path": "game-files-pull-dec20/nms/tools/pyMHF"
+    }
+  },
+  "tools_held_prior": [
+    "OpenVI",
+    "SixNG",
+    "vicerpf",
+    "gta6-explorer",
+    "openRAGE",
+    "HGPAKTool",
+    "MBINCompiler"
+  ],
+  "not_held": [
+    "AMUMSS complete tree (clone incomplete, route only)",
+    "Chomp/ViceViewerVI (exact repo URL unverified)"
+  ]
+}
