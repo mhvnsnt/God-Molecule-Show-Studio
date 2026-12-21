@@ -1,0 +1,121 @@
+{
+ "flex_+0.55": {
+  "v4": {
+   "buttock_dx_mm": 20.6,
+   "buttock_dx_min_mm": -69.2,
+   "thigh_dx_mm": -4.2,
+   "stretch_p99": 11.181,
+   "stretch_p999": 48.357,
+   "frac_gt2": 0.02049
+  },
+  "v5": {
+   "buttock_dx_mm": 2.4,
+   "buttock_dx_min_mm": -13.2,
+   "thigh_dx_mm": -4.2,
+   "stretch_p99": 3.836,
+   "stretch_p999": 8.677,
+   "frac_gt2": 0.03481
+  }
+ },
+ "extend_-0.55": {
+  "v4": {
+   "buttock_dx_mm": 12.9,
+   "buttock_dx_min_mm": -70.1,
+   "thigh_dx_mm": 7.2,
+   "stretch_p99": 11.086,
+   "stretch_p999": 47.982,
+   "frac_gt2": 0.02034
+  },
+  "v5": {
+   "buttock_dx_mm": 1.4,
+   "buttock_dx_min_mm": -14.4,
+   "thigh_dx_mm": 7.1,
+   "stretch_p99": 3.798,
+   "stretch_p999": 8.536,
+   "frac_gt2": 0.03363
+  }
+ },
+ "buttock_verts": 2659,
+ "thigh_verts": 4825,
+ "band_verts": 47193,
+ "changed_verts": 33330,
+ "outside_band_identical": true,
+ "weight_sums": [
+  0.9999998211860657,
+  1.000000238418579
+ ],
+ "per_leg": {
+  "Left_flex": {
+   "v4": {
+    "buttock_dx_mm": 61.8,
+    "buttock_back_mm": 42.5,
+    "thigh_dx_mm": -91.3,
+    "stretch_p99": 1.0,
+    "stretch_p999": 30.8,
+    "frac_gt2": 0.00332
+   },
+   "v5": {
+    "buttock_dx_mm": 6.6,
+    "buttock_back_mm": 2.8,
+    "thigh_dx_mm": -90.6,
+    "stretch_p99": 2.352,
+    "stretch_p999": 4.905,
+    "frac_gt2": 0.01381
+   }
+  },
+  "Left_extend": {
+   "v4": {
+    "buttock_dx_mm": -28.3,
+    "buttock_back_mm": -55.3,
+    "thigh_dx_mm": 94.6,
+    "stretch_p99": 1.0,
+    "stretch_p999": 29.95,
+    "frac_gt2": 0.00332
+   },
+   "v5": {
+    "buttock_dx_mm": -2.9,
+    "buttock_back_mm": -8.7,
+    "thigh_dx_mm": 93.8,
+    "stretch_p99": 2.249,
+    "stretch_p999": 4.8,
+    "frac_gt2": 0.01281
+   }
+  },
+  "Right_flex": {
+   "v4": {
+    "buttock_dx_mm": -29.7,
+    "buttock_back_mm": -57.1,
+    "thigh_dx_mm": 94.6,
+    "stretch_p99": 1.0,
+    "stretch_p999": 25.097,
+    "frac_gt2": 0.00301
+   },
+   "v5": {
+    "buttock_dx_mm": -2.9,
+    "buttock_back_mm": -7.6,
+    "thigh_dx_mm": 93.8,
+    "stretch_p99": 2.067,
+    "stretch_p999": 4.677,
+    "frac_gt2": 0.01088
+   }
+  },
+  "Right_extend": {
+   "v4": {
+    "buttock_dx_mm": 63.3,
+    "buttock_back_mm": 41.9,
+    "thigh_dx_mm": -91.9,
+    "stretch_p99": 1.0,
+    "stretch_p999": 25.26,
+    "frac_gt2": 0.00301
+   },
+   "v5": {
+    "buttock_dx_mm": 6.6,
+    "buttock_back_mm": 2.7,
+    "thigh_dx_mm": -91.3,
+    "stretch_p99": 2.088,
+    "stretch_p999": 4.81,
+    "frac_gt2": 0.01093
+   }
+  }
+ }
+}
