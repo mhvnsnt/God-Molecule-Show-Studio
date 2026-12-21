@@ -1,0 +1,152 @@
+{
+ "approved_rig": "static_v6_approved",
+ "owner_verdict": "perfect Dec 20 19:20 CST, only rig to use, delete old broken rigs",
+ "shape_keys_25": [
+  "blink_L",
+  "blink_R",
+  "AA",
+  "OH",
+  "EE",
+  "MM",
+  "smile",
+  "tongue_up",
+  "tongue_out",
+  "gnm_tongue_000",
+  "gnm_tongue_001",
+  "gnm_tongue_002",
+  "gnm_tongue_003",
+  "gnm_tongue_004",
+  "gnm_tongue_005",
+  "gnm_tongue_006",
+  "gnm_tongue_007",
+  "blink_R",
+  "blink_L",
+  "AA",
+  "OH",
+  "EE",
+  "MM",
+  "FV",
+  "smile"
+ ],
+ "kev_bones": 53,
+ "mars_bones": 12,
+ "geometry_identical_to_v4": [
+  "cols.bin",
+  "lv.bin",
+  "tri.bin",
+  "meta.txt",
+  "skin.json"
+ ],
+ "skin_bin_sha256": "6cecad780974456b7463c1657ca0da87eb3c665e48f6caa36d8b8f90b58d10f6",
+ "voice": "Kokoro am_michael 0.95 locked, repo voice/voices.json APPROVED default",
+ "features": [
+  "talk Rhubarb visemes AA/OH/EE/MM/FV + jaw",
+  "blink_L/R",
+  "breathing idle",
+  "walk facing velocity",
+  "turn chain whole body",
+  "arm self-collision solver",
+  "anatomical legs auto-correct ROM",
+  "hip seat flush",
+  "trap/clavicle fix"
+ ],
+ "knee_gate": {
+  "old_knee_flexion_deg": {
+   "Left": [
+    -40.1,
+    -0.0
+   ],
+   "Right": [
+    -40.1,
+    -0.0
+   ]
+  },
+  "new_knee_flexion_deg": {
+   "Left": [
+    5.0,
+    62.0
+   ],
+   "Right": [
+    5.0,
+    61.9
+   ]
+  },
+  "hyperextension_frames_new": 0,
+  "limits_deg": {
+   "hip_flexion": [
+    -30.0,
+    115.0
+   ],
+   "hip_abduction": [
+    -25.0,
+    25.0
+   ],
+   "hip_rotation": [
+    -30.0,
+    30.0
+   ],
+   "knee_flexion": [
+    0.0,
+    135.0
+   ],
+   "ankle_dorsiflexion": [
+    -50.0,
+    25.0
+   ]
+  },
+  "autocorrect_legacy_test": [
+   "Left knee_flexion -40.1 -> 0.0 deg (hyperextension removed)",
+   "Left ankle z-twist 14.3 deg -> 0 (sagittal is local X)"
+  ],
+  "signs_measured": {
+   "hip_flexion_forward": "UpLeg local-Z negative (z=-0.5 knee x +0.192)",
+   "knee_flexion_heel_back": "Leg local-Z positive (z=+0.5 ankle x -0.206)",
+   "ankle_dorsiflexion": "Foot local-X positive (x=+0.4 toe z -0.854 to -0.801)"
+  },
+  "changed_verts": 97287,
+  "outside_bands_identical_to_v5": true,
+  "weight_sums": [
+   0.9999998211860657,
+   1.000000238418579
+  ],
+  "knee_flex_60deg": {
+   "v5": {
+    "mean_disp_mm": 141.5,
+    "p95_disp_mm": 207.5
+   },
+   "v6": {
+    "mean_disp_mm": 15.1,
+    "p95_disp_mm": 57.0
+   }
+  },
+  "ankle_plantar_40deg": {
+   "v5": {
+    "mean_disp_mm": 54.5,
+    "p95_disp_mm": 153.3
+   },
+   "v6": {
+    "mean_disp_mm": 5.8,
+    "p95_disp_mm": 36.2
+   }
+  },
+  "leg_band_stretch_hip30_knee60": {
+   "v5": {
+    "stretch_p99": 2.902,
+    "stretch_p999": 97.545,
+    "frac_gt2": 0.01256
+   },
+   "v6": {
+    "stretch_p99": 2.831,
+    "stretch_p999": 8.159,
+    "frac_gt2": 0.02495
+   }
+  }
+ },
+ "fullanim_clearance_min_mm": 16.1,
+ "superseded_deleted": [
+  "static_v2",
+  "static_v4",
+  "static_v5",
+  "old weight npy files"
+ ]
+}
