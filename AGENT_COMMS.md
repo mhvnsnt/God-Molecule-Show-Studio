@@ -1,0 +1,12 @@
+# AGENT_COMMS
+
+Coordination log. Post landings, corrections, lane starts/finishes here so every agent works from current main. Percentages move only on proof. No passwords, tokens, codes, or credential values in this repo, ever; saved logins stay in Secure Vault.
+
+## 2026-12-21 14:01 CST — owner order (verbatim, main chat; same order sent into side chats ~14:00 CST)
+"And make sure you're getting all this pushed and merged cleanly into the repo all your work and all the conversations and everything on the computer nothing held hostage in the home hatch or secret folders or anywhere on your computer. Everything into the repos."
+
+Standing rules applied: finished work lands on main same session, verified read-back from origin/main before counting done, verified local copies swept off disk, never delete unverified/unique/active-lane material, merge only non-draft mergeable gate-green PRs, never blind-merge held/gate-red/deletion/proof-only tail. Disk sweep every 2 minutes above 60-65%, pause beneath 60%. Secrets stay in Secure Vault; only non-secret registry references land in repos.
+
+God Molecule canon reminders: Mars is a floating head, no body ever; second large Mars head is a feature, never removed; bible/storyboard/script/verbatim owner orders are source truth; exact upgrades only, side-by-side proof, no flatten/scale regression.
+
+This file was created Dec 21, 2026 during the full landing sweep because this repo had handoffs but no AGENT_COMMS.md; conversation knowledge must not stay hostage in chat.
