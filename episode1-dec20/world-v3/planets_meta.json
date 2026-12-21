@@ -1,0 +1,80 @@
+[
+  {
+    "seed": 20261,
+    "family": "lush",
+    "name": "Luph-73",
+    "flora": "mushroom",
+    "ring": false,
+    "cc0_tex": "leafy_grass",
+    "sea": 0.431,
+    "water_fraction": 0.394,
+    "flora_instances": 9000,
+    "rocks": 900,
+    "equirect_sha256": "4cfbbfcd99196b5ab18d3c00f26e6e74e1416ac8b1ab63f98947e7ccd4a05229"
+  },
+  {
+    "seed": 20262,
+    "family": "savanna",
+    "name": "Simidr-19",
+    "flora": "coral",
+    "ring": false,
+    "cc0_tex": "cracked_red_ground",
+    "sea": 0.549,
+    "water_fraction": 0.75,
+    "flora_instances": 9000,
+    "rocks": 900,
+    "equirect_sha256": "505c43aaa0b4ee113c0ffa8208f4b5be508b47263e29916684b4e0a8eda1e89f"
+  },
+  {
+    "seed": 20263,
+    "family": "violet_ocean",
+    "name": "Thokaor-23",
+    "flora": "crystal",
+    "ring": false,
+    "cc0_tex": "coral_ground_02",
+    "sea": 0.555,
+    "water_fraction": 0.515,
+    "flora_instances": 9000,
+    "rocks": 900,
+    "equirect_sha256": "b17ce55f78bbf8fd8b3811f3987d6ad362b0998e39d659b84b4c60833ae54cd0"
+  },
+  {
+    "seed": 20264,
+    "family": "crystal",
+    "name": "Ylaeio-2",
+    "flora": "crystal",
+    "ring": false,
+    "cc0_tex": "rock_face",
+    "sea": 0.497,
+    "water_fraction": 0.434,
+    "flora_instances": 9000,
+    "rocks": 900,
+    "equirect_sha256": "9ceb7138bcaa1c165c25dec7cd8e71ee0a99da4a85ceef2e4f508225ed6340b5"
+  },
+  {
+    "seed": 20265,
+    "family": "ember",
+    "name": "Lukaph-62",
+    "flora": "coral",
+    "ring": true,
+    "cc0_tex": "red_dirt_mud_01",
+    "sea": 0.467,
+    "water_fraction": 0.441,
+    "flora_instances": 9000,
+    "rocks": 900,
+    "equirect_sha256": "b26517e2fa3502f3a7638fb8ce99593490b41a4a6a5257afc8a51daa12381770"
+  },
+  {
+    "seed": 20266,
+    "family": "frost",
+    "name": "Ekmi-9",
+    "flora": "coral",
+    "ring": true,
+    "cc0_tex": "snow_02",
+    "sea": 0.449,
+    "water_fraction": 0.427,
+    "flora_instances": 9000,
+    "rocks": 900,
+    "equirect_sha256": "ffb6bc5b769b118b27feb150ce34f4176c9c4ea4d1fae853f66e5f202f25976d"
+  }
+]

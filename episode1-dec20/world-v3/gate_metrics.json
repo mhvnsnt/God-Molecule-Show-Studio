@@ -1,0 +1,202 @@
+{
+  "gate": {
+    "20261_orbital": {
+      "before": {
+        "colourfulness": 0.1907,
+        "saturation": 0.4572,
+        "luminance": 0.3698,
+        "edge_density": 0.0076
+      },
+      "after": {
+        "colourfulness": 0.2006,
+        "saturation": 0.4866,
+        "luminance": 0.3695,
+        "edge_density": 0.0076
+      }
+    },
+    "20261_surface": {
+      "before": {
+        "colourfulness": 0.2325,
+        "saturation": 0.377,
+        "luminance": 0.5175,
+        "edge_density": 0.0287
+      },
+      "after": {
+        "colourfulness": 0.2368,
+        "saturation": 0.3701,
+        "luminance": 0.5041,
+        "edge_density": 0.0325
+      }
+    },
+    "20262_orbital": {
+      "before": {
+        "colourfulness": 0.2166,
+        "saturation": 0.4018,
+        "luminance": 0.3675,
+        "edge_density": 0.0066
+      },
+      "after": {
+        "colourfulness": 0.2289,
+        "saturation": 0.4284,
+        "luminance": 0.3678,
+        "edge_density": 0.0065
+      }
+    },
+    "20262_surface": {
+      "before": {
+        "colourfulness": 0.1985,
+        "saturation": 0.3249,
+        "luminance": 0.5122,
+        "edge_density": 0.0155
+      },
+      "after": {
+        "colourfulness": 0.2228,
+        "saturation": 0.3697,
+        "luminance": 0.5138,
+        "edge_density": 0.0161
+      }
+    },
+    "20263_orbital": {
+      "before": {
+        "colourfulness": 0.1357,
+        "saturation": 0.3862,
+        "luminance": 0.3215,
+        "edge_density": 0.0071
+      },
+      "after": {
+        "colourfulness": 0.2277,
+        "saturation": 0.52,
+        "luminance": 0.3096,
+        "edge_density": 0.0074
+      }
+    },
+    "20263_surface": {
+      "before": {
+        "colourfulness": 0.151,
+        "saturation": 0.2835,
+        "luminance": 0.4367,
+        "edge_density": 0.0248
+      },
+      "after": {
+        "colourfulness": 0.2594,
+        "saturation": 0.4616,
+        "luminance": 0.4295,
+        "edge_density": 0.0216
+      }
+    },
+    "20264_orbital": {
+      "before": {
+        "colourfulness": 0.1558,
+        "saturation": 0.4392,
+        "luminance": 0.3891,
+        "edge_density": 0.0072
+      },
+      "after": {
+        "colourfulness": 0.1647,
+        "saturation": 0.4718,
+        "luminance": 0.3889,
+        "edge_density": 0.0072
+      }
+    },
+    "20264_surface": {
+      "before": {
+        "colourfulness": 0.1672,
+        "saturation": 0.3989,
+        "luminance": 0.4606,
+        "edge_density": 0.0165
+      },
+      "after": {
+        "colourfulness": 0.2029,
+        "saturation": 0.4796,
+        "luminance": 0.4632,
+        "edge_density": 0.0182
+      }
+    },
+    "20265_orbital": {
+      "before": {
+        "colourfulness": 0.165,
+        "saturation": 0.554,
+        "luminance": 0.3645,
+        "edge_density": 0.0096
+      },
+      "after": {
+        "colourfulness": 0.1963,
+        "saturation": 0.6304,
+        "luminance": 0.361,
+        "edge_density": 0.0078
+      }
+    },
+    "20265_surface": {
+      "before": {
+        "colourfulness": 0.2298,
+        "saturation": 0.6745,
+        "luminance": 0.4439,
+        "edge_density": 0.0331
+      },
+      "after": {
+        "colourfulness": 0.2478,
+        "saturation": 0.7559,
+        "luminance": 0.4442,
+        "edge_density": 0.0336
+      }
+    },
+    "20266_orbital": {
+      "before": {
+        "colourfulness": 0.0837,
+        "saturation": 0.2685,
+        "luminance": 0.4189,
+        "edge_density": 0.0098
+      },
+      "after": {
+        "colourfulness": 0.1087,
+        "saturation": 0.3537,
+        "luminance": 0.4134,
+        "edge_density": 0.008
+      }
+    },
+    "20266_surface": {
+      "before": {
+        "colourfulness": 0.1181,
+        "saturation": 0.2204,
+        "luminance": 0.5482,
+        "edge_density": 0.02
+      },
+      "after": {
+        "colourfulness": 0.1755,
+        "saturation": 0.297,
+        "luminance": 0.5562,
+        "edge_density": 0.0217
+      }
+    },
+    "splat": {
+      "before": {
+        "colourfulness": 0.2035,
+        "saturation": 0.5936,
+        "luminance": 0.3179,
+        "edge_density": 0.1175
+      },
+      "after": {
+        "colourfulness": 0.2083,
+        "saturation": 0.615,
+        "luminance": 0.31,
+        "edge_density": 0.1158
+      }
+    }
+  },
+  "no_flatten_pass": {
+    "20261_orbital": true,
+    "20261_surface": true,
+    "20262_orbital": true,
+    "20262_surface": true,
+    "20263_orbital": true,
+    "20263_surface": true,
+    "20264_orbital": true,
+    "20264_surface": true,
+    "20265_orbital": true,
+    "20265_surface": true,
+    "20266_orbital": true,
+    "20266_surface": true,
+    "splat": true
+  },
+  "pass_count": "13/13"
+}
