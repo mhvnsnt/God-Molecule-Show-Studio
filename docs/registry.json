@@ -1,0 +1,294 @@
+{
+ "date": "2026-12-21",
+ "law": "Lawful only: own-account/modding tools/CC0/open source. NO pirated/archive game files. 0 readable GTA/NMS archives held.",
+ "disk": "64% 95G/150G 55G free at audit; sweep only >65% verified",
+ "landing": {
+  "main_before": "6f85c388b2074bb7314dea57d936fb2edcffa717",
+  "commit": "becf55db1d04a27e4294c1af135e9082a79ae65c",
+  "tree": "8c02239afbc2f5b2a2c8198142187ae716eac5d3",
+  "branch": "godot-physics-dec21-land",
+  "pr": 108,
+  "pr_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/pull/108",
+  "merge": {
+   "sha": "d566c357185b54a9717fa5978cf3f6fb76ef25e1",
+   "merged": true,
+   "message": "Pull Request successfully merged"
+  },
+  "files": {
+   "MANIFEST.sha256": {
+    "sha256": "264a9ebc53d32f723e408ad675af0cb1216fb0454b51507fe75a1393fb254434",
+    "blob": "9da288590438ee2f13c4b9489dea2344d88d43af",
+    "bytes": 1222
+   },
+   "REPORT.md": {
+    "sha256": "69821aad51f7e187630f3a4d3998a3450903c2d936cbd9532a2bdd8ca3a4c058",
+    "blob": "31f7f1ee063af559f960d884cb9587191eded30f",
+    "bytes": 3690
+   },
+   "contact.jpg": {
+    "sha256": "4ec84af0d862a2f4fd3c4c490aff036d5a3fbc525cbd60a494874d6b7b9a6cf6",
+    "blob": "57caad8d654653c5c203b62e19055e4ae6afa05a",
+    "bytes": 317052
+   },
+   "gate_check.py": {
+    "sha256": "8732c6678bca13a3eaf48acde3b89e9229e3b8c5e8c5fe473d9e661decd78302",
+    "blob": "cf9f83e74aff067c738be569cf668be0109e5a92",
+    "bytes": 1428
+   },
+   "gate_metrics.json": {
+    "sha256": "c55771691cc7a07b3899d6a11eba74b2229460b7118c64137fd9ae16ad486fcd",
+    "blob": "62107573905cc82ac01ca269cea5a64b739eec3f",
+    "bytes": 43
+   },
+   "gen_presets.py": {
+    "sha256": "74618ff824a6008235e21e7bcf990dae409204ec460732141b2f3a553c4b5c2a",
+    "blob": "cd23e1017bb74be4ed29cc45ed35f159f495b24d",
+    "bytes": 3573
+   },
+   "install_addons.sh": {
+    "sha256": "f112e74b726dad249433fd4e75436feaf0d1571db10cd3e54dea54cc35da7b2a",
+    "blob": "342c2fa2013fa4565e7ff7b9402647ba0af43cee",
+    "bytes": 838
+   },
+   "project/canopy_sway.gdshader": {
+    "sha256": "f4ef48a862ea19b14cbe7e1ba27c151db4eab7f118218d2553279d1ee714c432",
+    "blob": "1368e187e2ff4a8a822b117c939124639cef55dd",
+    "bytes": 854
+   },
+   "project/main.gd": {
+    "sha256": "699820a7e51c5d7460d5e60b3bbdfdb240348820d16779f156127552195f4e17",
+    "blob": "2ad1dd204f6ea0a8c0cc8ba15a857b66a5f2cf26",
+    "bytes": 22850
+   },
+   "project/main.tscn": {
+    "sha256": "48971a17ee0abd76395bab44e7aac161dbc796058ef8654fd6319c959e817452",
+    "blob": "f91f34155fc19fc4c56c909a6d9d7f45e5ed5c0d",
+    "bytes": 181
+   },
+   "project/planet_presets.json": {
+    "sha256": "439cb66b4c251c1bbfb6dc2ff86b66662292becf71bb8e7751b9f20bde69af50",
+    "blob": "6483a3ef09e6bee24e8d10f3848c6e3475d2605b",
+    "bytes": 14729
+   },
+   "project/project.godot": {
+    "sha256": "d9747144e0b951555053854d8e873199ce2f44dff3d87f198f3672ecc117398d",
+    "blob": "a32939cd3e3dd0bde1ecf5df33cc652412b4804b",
+    "bytes": 1157
+   },
+   "project/telemetry.json": {
+    "sha256": "4036e9a54805aac8245ad9b2c8a517526c3922d65926a7e0804ad5e41d31b5d4",
+    "blob": "68a2c979ffdb5e64914670a93a435d85e5a54ec0",
+    "bytes": 2455
+   },
+   "project/water_fallback.gdshader": {
+    "sha256": "037c1280d42486fa764e58bb22e11a9a43dff4938807a1a8d2df7d08b234c146",
+    "blob": "3b79ab6c548b486b50de8d344c5f4603eb92760e",
+    "bytes": 2244
+   },
+   "sidebyside.jpg": {
+    "sha256": "e130af44e3376851214d52f96c398d7754e482b1f228b9ac7a5afb89f07b1f49",
+    "blob": "01aca69adc64975b5c07c3f48063cc9979ba2af7",
+    "bytes": 109036
+   }
+  }
+ },
+ "items": [
+  {
+   "id": "gta_vi_openvi",
+   "named": "GTA VI / OpenVI",
+   "status": "owned_not_in_hand",
+   "held_exact": "Xbox GTA VI Ultimate owned (encrypted, not Play Anywhere); 0 readable RPF9/RAGE/meshes/textures/animation clips/solver values held. OpenVI source ~/workspace/openvi-pull-dec20/OpenVI/ (25M dir, ROUTE.md) + toolchain ~/workspace/openvi-toolchain/ (3.0G); gta6 tools ~/workspace/gta6-source-pull-dec20/tools/{SixNG,gta6-explorer,openRAGE,vicerpf}, ~/workspace/gta6-xbox-readable-dec20/ (213M). Held GTA = saves/layout/catalogue/schema only.",
+   "license": "OpenVI GPL-3.0 (LICENSE read); GTA VI proprietary, own-account only, no files copied",
+   "wired_where": "Export pipeline ready, waiting readable own-copy; Leonida layout in God Molecule / So Real scenes, labelled layout only",
+   "unlock_next": "Readable own-copy GTA VI folder (PC release / readable export) -> OpenVI export local-only, source-labelled, never committed"
+  },
+  {
+   "id": "gta_v_fivem_cfx",
+   "named": "GTA V / FiveM / Cfx key Mars_FMMG",
+   "status": "owned_not_in_hand",
+   "held_exact": "Cfx account Mars_FMMG created Dec20, free FiveM server key in portal (value NOT in registry/repo/chat). ~/workspace/fivem-pull-dec20/ 822M: citizenfx/fivem source, FXServer build 38435 boots txAdmin, server-data/server.cfg scaffold with NO key written, stack ox_lib/ox_inventory/qb-core/qbx_core/esx_core/vMenu/bob74_ipl/pma-voice. GTA V: physical + Xbox digital on inaccessible account, NOT Steam-owned; 0 readable .rpf held (only 0-byte streaming_surrogate.rpf placeholder). Tools ~/workspace/gta5-pull-dec20/tools/{CodeWalker,rpfd,HikariHopper} 168M, Sollumz in ~/workspace/xbox-steam-connect-dec20/.",
+   "license": "FiveM source-available Rockstar Creator Platform License (not OSI); txAdmin MIT; stack MIT/GPL/LGPL per MANIFEST_FIVEM_STACK_DEC20.md; CodeWalker license unverified in clone",
+   "wired_where": "FiveM systems reference (jobs/inventory/voice/targeting/interiors/weather-time machinima) for Leonida/Western Heart; CodeWalker/rpfd/Sollumz export route ready",
+   "unlock_next": "Owner/parent enters Cfx key locally into server.cfg (never chat/repo) -> FXServer full boot proof; readable GTA V PC own copy -> export + client join"
+  },
+  {
+   "id": "nms_gamepass",
+   "named": "No Man's Sky / Game Pass Ultimate",
+   "status": "owned_not_in_hand",
+   "held_exact": "Game Pass Ultimate to Jan 12 2027, NMS included PC/Xbox/cloud + physical copy owner-stated; 0 GAMEDATA/PCBANKS/.mbin/.exml held, cloud stream-only, PC install Windows-only. Tools ~/workspace/god-molecule-gta-nms-dec20/tools/{HGPAKTool,MBINCompiler} + nms_extract_pipeline.py (exits BLOCKED-EXACT without readable path); route reports ~/workspace/god-molecule-nms-gamepass-dec20/ (flag: .pem/key files there, not read, secure/sweep by parent). Seeded generation own code ~/workspace/god-molecule-nms/planetgen.py.",
+   "license": "NMS proprietary own-account only; HGPAKTool/MBINCompiler open modding tools per prior build docs",
+   "wired_where": "planetgen seeded planets + physics registry tuned by design, NOT by extracted NMS tables",
+   "unlock_next": "Entitled-account Game Pass PC install on cloud Windows -> copy generation PCBANKS subset local-only -> pipeline -> tune planetgen from real tables"
+  },
+  {
+   "id": "gaussian_splat_nested",
+   "named": "Gaussian splat nested worlds",
+   "status": "held",
+   "held_exact": "gsplat metadata blobless ~/workspace/god-molecule-pull-registry-dec21/pulls-metadata/gsplat/ 148K commit 512d366b67073d77ca099ede742683c165dfc23b (full 63M clone previously swept, commit/license recorded); SuperSplat held ~/workspace/god-molecule-inventory-pull-dec21/pulls/supersplat/ 7.8M ad944eb8aca6eb0eff8c8e9f0e1848b269761b13, not run",
+   "license": "gsplat Apache-2.0; SuperSplat MIT (PlayCanvas)",
+   "wired_where": "Nested splat layers inside Mars head: gsplat offline train/render, SuperSplat inspect/edit/optimize/publish; runtime in show splat path",
+   "unlock_next": "Owner yes to run quarantined SuperSplat on one real capture; capture source scenes for nested layers"
+  },
+  {
+   "id": "seeded_planets_physics",
+   "named": "Seeded planets physics",
+   "status": "held",
+   "held_exact": "World v4 registry ~/workspace/god-molecule-world-v4-dec21/{PHYSICS_REGISTRY.md,EQUIVALENTS_REGISTRY.md,src/planet_physics.py,pack/} PR #107 main 6f85c388; Godot physics pack landed PR #108 merge d566c357 (see landing). 6 presets Luph-73/Simidr-19/Thokaor-23/Ylaeio-2/Lukaph-62/Ekmi-9, gate 76/76.",
+   "license": "Own code/registry; equivalents MIT/Apache as listed",
+   "wired_where": "Godot project episode1-dec20/godot-physics/project/ keys 1-6, gravity/wind/weather/waves/flora/birds from registry",
+   "unlock_next": "GPU Forward+ FFT proof + real fps; Kevin/Mars in world; per-planet terrain seed geometry"
+  },
+  {
+   "id": "leonida",
+   "named": "Leonida",
+   "status": "held",
+   "held_exact": "Layout/footprints + catalogue/schema only, 0 GTA meshes/textures/clips. Work dirs ~/workspace/god-molecule-leonida-living-dec20/, god-molecule-leonida-upgrade-dec20b, so-real-leonida* ; CC0 ground/HDRI wired, dual-scale wet shader, bay water (open equivalents, labelled).",
+   "license": "Layout own-held; textures CC0; no Rockstar material copied",
+   "wired_where": "God Molecule Leonida scenes + So Real Leonida living world; temporary CC0 stays until replacement lands",
+   "unlock_next": "Readable GTA material unlock (above) or CC0 facade/car/palm sets sized to shot; Forward+ volumetrics"
+  },
+  {
+   "id": "western_heart_cape_pantera",
+   "named": "Western Heart / Cape Jones / Pantera",
+   "status": "held",
+   "held_exact": "Western Heart repo mhvnsnt/western-heart, announcer pack merged Dec21 (121 uploads/104 clips), board PR #1940; God Molecule western-heart dirs ~/workspace/god-molecule-western-heart-dec20/ etc. Cape/Pantera scale perfect in original Western Heart scene, never rescale; cape industry cloth, facing Pantera keep. Cape Jones Ep1 = 3D BEFORE temple arena cut, 2D AFTER reference only.",
+   "license": "Own show material; announcer own recordings",
+   "wired_where": "Western Heart arena/crowd/lighting/ring standard = 2K26 create-arena class open-built; Cape/Pantera in God Molecule/Western Heart scenes at exact before scale",
+   "unlock_next": "Arena crowd/checkout yes + device playtest (Western Heart); Cape Ep1 verdicts; Tekken/WWE own-copy animation reference via Steam QR"
+  },
+  {
+   "id": "steam_owned",
+   "named": "Steam owned: TEKKEN 7 / WWE 2K19/20/22 / Wrestling Empire / Fire Pro / Gang Beasts / Brawlhalla (+ Gladio and Glory, Half Sword Tech Demo $0 claimed)",
+   "status": "owned_not_in_hand",
+   "held_exact": "Steam vil3m 90 licenses verified Dec21 (inventory lane: 88 games Dec20), incl TEKKEN 7 (389730), WWE 2K19 (817130), 2K20 (1015500), 2K22 (1255630), Wrestling Empire, Fire Pro, Gang Beasts, Brawlhalla; no GTA/NMS on Steam. 0 game files downloaded. DepotDownloader + filelists + WrestleMINUS/repak/FModel in ~/workspace/steam-owned-pull-dec20/ 99M.",
+   "license": "Proprietary own-account; DepotDownloader/WrestleMINUS MIT, repak Apache/MIT, FModel GPL-3.0",
+   "wired_where": "Selective animation/model reference for Western Heart/Bannon/God Molecule once pulled, local-only source-labelled",
+   "unlock_next": "Owner Steam QR scan -> manifest-only then selective depot download per filelists, size-capped; token cache after"
+  },
+  {
+   "id": "xbox_owned",
+   "named": "Xbox: GTA VI Ultimate / WWE 2K26 Monday Night War+passes / UFC 6 Ultimate / Game Pass Ultimate to Jan 12 2027 / Series X",
+   "status": "owned_not_in_hand",
+   "held_exact": "Verified Dec21 inventory; also GTA V, AEW Fight Forever, No Man's Sky physical+Game Pass. Encrypted installs, 0 readable archives on VM. Save Garage slot SARC0014, V32 uploaded verified Dec20, in-game verdict pending.",
+   "license": "Proprietary own-account/physical",
+   "wired_where": "Reference standard + save editing route; never re-present as buy candidates",
+   "unlock_next": "In-game V32 verdict, V33 decision; readable export routes only as they lawfully appear"
+  },
+  {
+   "id": "epic_free",
+   "named": "Epic free",
+   "status": "route_only",
+   "held_exact": "Epic free-claim route named; no Epic library inventory verified in this audit, 0 Epic game files held on VM. Do not claim titles.",
+   "license": "Epic account terms, own-account only",
+   "wired_where": "Free-claim standing go-ahead lane when titles named/verified",
+   "unlock_next": "Parent/browser lane verifies Epic library + claims free titles, records exact titles here"
+  },
+  {
+   "id": "terrain3d",
+   "named": "Terrain3D equivalent",
+   "status": "held",
+   "held_exact": "Metadata blobless ~/workspace/god-molecule-pull-registry-dec21/pulls-metadata/Terrain3D/ 136K ea9067bfcecf8f91d2db0cf96697b4ff7010f5a7; release v1.1.0-stable referenced in godot-physics install_addons.sh; prior clone swept",
+   "license": "MIT",
+   "wired_where": "Clipmap terrain/flora instancing for Leonida + planet ground in Godot",
+   "unlock_next": "Owner yes checkout addons source only -> heightmap import test with CC0 sets"
+  },
+  {
+   "id": "oceanfft",
+   "named": "OceanFFT equivalents (GodotOceanWaves + godot4-oceanfft)",
+   "status": "held",
+   "held_exact": "GodotOceanWaves metadata blobless pulls-metadata/GodotOceanWaves/ 124K a171446f8174348895aaafc426576c26261058b9; tessarakkt godot4-oceanfft held ~/workspace/god-molecule-inventory-pull-dec21/pulls/godot4-oceanfft/ 144M 01f32d7151a71c898e286b6f6049e6f32ff665bb not run. FFT did NOT execute in physics pack (no Vulkan), Gerstner fallback shipped.",
+   "license": "Both MIT (tessarakkt MIT-style grant read in clone)",
+   "wired_where": "Hero FFT ocean role; physics pack water_fallback.gdshader is registry Gerstner",
+   "unlock_next": "GPU Forward+ A/B OceanFFT vs GodotOceanWaves, prune demo assets"
+  },
+  {
+   "id": "sky3d",
+   "named": "Sky3D equivalent",
+   "status": "held",
+   "held_exact": "Held ~/workspace/god-molecule-inventory-pull-dec21/pulls/Sky3D/ 25M 6924a09043b021814f96e0e98b63fe4012c7fe59 not run; physics pack used own ProceduralSkyMaterial (addon clone blocked that session)",
+   "license": "MIT LICENSE.txt; assets/thirdparty separate licenses check before shipping",
+   "wired_where": "Sun/moon/stars/atmosphere/fog/clouds/exposure driver + Forward+ volumetric godrays",
+   "unlock_next": "Owner yes run -> Sky3D+Terrain3D dawn shot A/B"
+  },
+  {
+   "id": "scatter",
+   "named": "ProtonScatter equivalent",
+   "status": "held",
+   "held_exact": "Held quarantined ~/workspace/god-molecule-pulls/systems/scatter/ 23M 7198cc00078ebde61307578137c3f35223c6e438 not run/imported",
+   "license": "MIT; demo textures Textures.com-derived, not redistributable alone",
+   "wired_where": "Flora/fauna/prop distribution by biome seed; meshes must be CC0/original",
+   "unlock_next": "Owner yes clear quarantine or Terrain3D instancing substitute proof"
+  },
+  {
+   "id": "gsplat",
+   "named": "gsplat equivalent",
+   "status": "held",
+   "held_exact": "See gaussian_splat_nested: metadata 148K 512d366, Apache-2.0",
+   "license": "Apache-2.0",
+   "wired_where": "Offline splat training/rasterization",
+   "unlock_next": "Checkout on owner yes when capture ready"
+  },
+  {
+   "id": "supersplat",
+   "named": "SuperSplat equivalent",
+   "status": "held",
+   "held_exact": "Held pulls/supersplat 7.8M ad944eb not run",
+   "license": "MIT",
+   "wired_where": "Splat cleanup/optimize/publish",
+   "unlock_next": "Owner yes, one capture proof"
+  },
+  {
+   "id": "cuberact",
+   "named": "Cuberact planet equivalent",
+   "status": "held",
+   "held_exact": "Held ~/workspace/god-molecule-inventory-pull-dec21/pulls/cuberact-planet/ 29M ec074118e9a6e49f274b708e8ae3640fb447a9ca not run",
+   "license": "MIT",
+   "wired_where": "Seeded planet orbit-to-ground chunked LOD dive",
+   "unlock_next": "Owner yes -> dive joined to Terrain3D ground scale"
+  },
+  {
+   "id": "cc0_polyhaven",
+   "named": "CC0 Poly Haven (+ambientCG route)",
+   "status": "held",
+   "held_exact": "Held ~/workspace/god-molecule-pulls/textures/{brown_mud_03,rocky_terrain_03,asphalt_03}/ 2K 5-map sets + aerial_grass_rock + HDRI in leonida upgrade; world-v4 manifest ~/workspace/god-molecule-world-v4-dec21/pack/polyhaven_cc0_2k_manifest.json (leafy_grass, cracked_red_ground etc, MD5 ok). Physics pack REPORT honest: no CC0 texture files held locally in that pack, generated texture used.",
+   "license": "CC0 1.0 Poly Haven/ambientCG, commercial, no attribution for downloaded files",
+   "wired_where": "Ground/road/mud PBR slots Godot+Blender, wet multipliers, texel gate 1024px/m hero",
+   "unlock_next": "Pull 4K hero mud/asphalt + grass/sand/bark/concrete at wiring, sized to shot; real CC0 tree meshes"
+  },
+  {
+   "id": "kevin_static_v6",
+   "named": "Kevin static_v6_approved ONLY",
+   "status": "held",
+   "held_exact": "~/workspace/god-molecule-kevin-approved-rig-dec20/static_v6_approved/{cols,lv,skin,tri}.bin + skin.json/meta.txt, registry REGISTRY_KEVIN_APPROVED_RIG_DEC20.md, old rigs deleted PR #78. Perfect Dec20, only rig.",
+   "license": "Own show material",
+   "wired_where": "God Molecule Kevin in Mars head / world; voice Kokoro am_michael approved",
+   "unlock_next": "Kevin in Godot physics world with walk collision; shoulder/trap triangles fix on this rig only"
+  },
+  {
+   "id": "mars_floating_head",
+   "named": "Mars floating head",
+   "status": "held",
+   "held_exact": "Canon: floating head, no body ever; second large Mars head = dimensional thought projection FEATURE, never removed; Mars voice own recorded lines never TTS, God Voice chains on. Ep1 YouTube youtu.be/S7nCM2DOVkI unchanged.",
+   "license": "Own show material",
+   "wired_where": "God Molecule every scene; mountains far background never covering Mars",
+   "unlock_next": "Exact upgrades around feature scenes, side-by-side vs before plate"
+  },
+  {
+   "id": "godot_physics_pack",
+   "named": "Godot physics pack landing Dec21",
+   "status": "held",
+   "held_exact": "Landed episode1-dec20/godot-physics/ 15 files 504K pack, MANIFEST.sha256 verified 14/14, PR #108 https://github.com/mhvnsnt/God-Molecule-Show-Studio/pull/108 commit becf55db1d04a27e4294c1af135e9082a79ae65c merge/main d566c357185b54a9717fa5978cf3f6fb76ef25e1, origin/main tree read-back blob SHAs match local all 15. Staged source ~/workspace/god-molecule-godot-physics-dec21/pack/ retained (proof.mp4 etc outside pack not landed). Gate 76/76.",
+   "license": "Own code; addons MIT via install_addons.sh (Sky3D 6924a09, GodotOceanWaves a171446, Terrain3D v1.1.0)",
+   "wired_where": "Playable Godot 4.7.2, keys 1-6 planets, WASD/QE fly",
+   "unlock_next": "Owner verdict; GPU FFT proof; sweep staged clone verified (none left, API landing used)"
+  }
+ ],
+ "ranked_next": [
+  "1 Steam QR selective pull (only route to real owned material today, $0)",
+  "2 NMS entitled Game Pass PC install -> PCBANKS subset -> planetgen tables",
+  "3 Cfx key local entry -> FXServer boot proof",
+  "4 Owner yes clear quarantined equivalents -> one A/B proof per system",
+  "5 GPU Forward+ FFT ocean + Sky3D/Terrain3D shot",
+  "6 Kevin static_v6 + Mars head in physics world"
+ ]
+}

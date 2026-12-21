@@ -1,0 +1,26 @@
+{
+ "kevin": {
+  "src_verts": 389329,
+  "src_tris": 775630,
+  "dec_verts": 26031,
+  "dec_tris": 58153,
+  "cell_m": 0.011,
+  "height_m": 1.7658367156982422
+ },
+ "mars": {
+  "src_verts": 185099,
+  "src_tris": 367829,
+  "dec_verts": 22995,
+  "dec_tris": 46817,
+  "cell_m": 0.014,
+  "height_m": 0.8418046832084656
+ },
+ "tree_lod0": {
+  "tris": 12858,
+  "cell_m": 0.085
+ },
+ "tree_lod1": {
+  "tris": 3177,
+  "cell_m": 0.17
+ }
+}
