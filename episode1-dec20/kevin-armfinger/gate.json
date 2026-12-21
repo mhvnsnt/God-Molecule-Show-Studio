@@ -1,0 +1,37 @@
+{
+ "rig": "static_v6_approved",
+ "fps": 24,
+ "frames": 384,
+ "clearance_min_mm": 5.1,
+ "knee_deg": {
+  "min": 5.0,
+  "max": 62.0,
+  "hyperextension_frames": 0
+ },
+ "arm_swing": {
+  "Left": {
+   "hand_forward_excursion_m": 0.217,
+   "corr_handfwd_vs_same_side_hipflex": -0.961,
+   "counter_phase": true
+  },
+  "Right": {
+   "hand_forward_excursion_m": 0.196,
+   "corr_handfwd_vs_same_side_hipflex": -0.956,
+   "counter_phase": true
+  }
+ },
+ "finger_fold": {
+  "Left": {
+   "open_tipjoint_to_palm_m": 0.139,
+   "relaxed_tipjoint_to_palm_m": 0.126,
+   "fist_tipjoint_to_palm_m": 0.065,
+   "fist_closes": true
+  },
+  "Right": {
+   "open_tipjoint_to_palm_m": 0.139,
+   "relaxed_tipjoint_to_palm_m": 0.126,
+   "fist_tipjoint_to_palm_m": 0.065,
+   "fist_closes": true
+  }
+ }
+}

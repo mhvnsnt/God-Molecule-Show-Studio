@@ -1,0 +1,141 @@
+{
+  "seeded_planets": [
+    {
+      "seed": 20261,
+      "family": "lush",
+      "name": "Luph-73",
+      "sea": 0.431,
+      "cloud": 0.436,
+      "temp": 0.109,
+      "ring": false,
+      "flora_kind": "mushroom",
+      "moons": 1,
+      "water_fraction": 0.297,
+      "height_mean": 0.528,
+      "deterministic_rerun": true,
+      "texture_sha256": "05dd94e146a1100731bd5c705bdc285e93ec1f5085be34077d6d46359a3b8713"
+    },
+    {
+      "seed": 20262,
+      "family": "savanna",
+      "name": "Simidr-19",
+      "sea": 0.549,
+      "cloud": 0.531,
+      "temp": 0.145,
+      "ring": false,
+      "flora_kind": "coral",
+      "moons": 1,
+      "water_fraction": 0.752,
+      "height_mean": 0.421,
+      "deterministic_rerun": true,
+      "texture_sha256": "f41b520f6b9a253b97731c6a19653cef96c0a30c36abb324f84fd4ee8cd5516d"
+    },
+    {
+      "seed": 20263,
+      "family": "violet_ocean",
+      "name": "Thokaor-23",
+      "sea": 0.555,
+      "cloud": 0.269,
+      "temp": 0.13,
+      "ring": false,
+      "flora_kind": "crystal",
+      "moons": 2,
+      "water_fraction": 0.525,
+      "height_mean": 0.55,
+      "deterministic_rerun": true,
+      "texture_sha256": "277c2ddfd97cbdab22385dcb033455044ef4dd38cdd5ab025481004aefe9e422"
+    },
+    {
+      "seed": 20264,
+      "family": "crystal",
+      "name": "Ylaeio-2",
+      "sea": 0.497,
+      "cloud": 0.273,
+      "temp": 0.319,
+      "ring": false,
+      "flora_kind": "crystal",
+      "moons": 1,
+      "water_fraction": 0.594,
+      "height_mean": 0.453,
+      "deterministic_rerun": true,
+      "texture_sha256": "abacce72d003c19cb29baa17503dc792910c9c28c144d7404ddb02468fc2d21e"
+    },
+    {
+      "seed": 20265,
+      "family": "ember",
+      "name": "Lukaph-62",
+      "sea": 0.467,
+      "cloud": 0.485,
+      "temp": -0.019,
+      "ring": true,
+      "flora_kind": "coral",
+      "moons": 0,
+      "water_fraction": 0.587,
+      "height_mean": 0.441,
+      "deterministic_rerun": true,
+      "texture_sha256": "d5c477c7501ecfed5e67a4273e636ed23c2942020c522f1eb97abe9be073706e"
+    },
+    {
+      "seed": 20266,
+      "family": "frost",
+      "name": "Ekmi-9",
+      "sea": 0.449,
+      "cloud": 0.596,
+      "temp": 0.325,
+      "ring": true,
+      "flora_kind": "coral",
+      "moons": 1,
+      "water_fraction": 0.357,
+      "height_mean": 0.52,
+      "deterministic_rerun": true,
+      "texture_sha256": "d0884f30ee050afa0921fe3c068646191ba0f0da6dac2e109b3b15318e04fefe"
+    }
+  ],
+  "splat_world": {
+    "total_splats": 1113883,
+    "levels": {
+      "0": 369430,
+      "1": 569753,
+      "2": 105100,
+      "3": 19800,
+      "4": 49800
+    },
+    "views": [
+      {
+        "view": "front",
+        "az": 0,
+        "el": 8,
+        "dist": 34,
+        "splats_in_frame": 1111272,
+        "mean_lum": 0.1887
+      },
+      {
+        "view": "orbit60",
+        "az": 60,
+        "el": 18,
+        "dist": 34,
+        "splats_in_frame": 1110790,
+        "mean_lum": 0.1883
+      },
+      {
+        "view": "dive-close",
+        "az": -35,
+        "el": 4,
+        "dist": 15,
+        "splats_in_frame": 1082220,
+        "mean_lum": 0.1396
+      }
+    ],
+    "source": "god-molecule-dec19/work/god_molecule_world.npz"
+  },
+  "leonida_held": {
+    "terrain_grid": [
+      434,
+      304
+    ],
+    "buildings": 40750,
+    "height_max": 452.0,
+    "height_mean": 38.71,
+    "note": "save-derived layout only; 0 GTA meshes/textures/RAGE held"
+  }
+}
