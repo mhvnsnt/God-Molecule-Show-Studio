@@ -1,0 +1,234 @@
+{
+ "exact_region": "TOP of shoulder above clavicle to trapezius neck-shoulder connection: z 0.50-0.635, |y| 0.03-0.32, ForeArm/Hand-dominant excluded, Arm-dominant cap INCLUDED",
+ "exact_region_verts": 23112,
+ "exact_region_edges": 68128,
+ "band": "z 0.38-0.635, |y|<0.32, core(Spine1/2,Neck,Head,Shoulders)>0.5, arm/hand-dominant excluded",
+ "band_verts": 40157,
+ "band_edges": 118293,
+ "poses": "down_solver=B2 down+0.25 push-out; raise=down+1.35 arm, clavicle follow -0.18; head_turn=yaw comp1 0.55; head_nod=comp0 0.35; shrug=Shoulder comp0 +0.30",
+ "before_B2": {
+  "weight_grad_band": {
+   "mean": 0.0349,
+   "p99": 0.324,
+   "p999": 1.793
+  },
+  "weight_grad_exact_region": {
+   "mean": 0.0365,
+   "p99": 0.297,
+   "p999": 1.812
+  },
+  "exact_region_top_shoulder": {
+   "down_solver": {
+    "p99": 2.63,
+    "p999": 4.867,
+    "frac_gt2": 0.02134,
+    "frac_gt3": 0.00646,
+    "max": 13.28
+   },
+   "raise": {
+    "p99": 1.703,
+    "p999": 3.997,
+    "frac_gt2": 0.00625,
+    "frac_gt3": 0.00219,
+    "max": 12.92
+   },
+   "head_turn": {
+    "p99": 4.001,
+    "p999": 27.403,
+    "frac_gt2": 0.03593,
+    "frac_gt3": 0.01666,
+    "max": 97.52
+   },
+   "head_nod": {
+    "p99": 3.315,
+    "p999": 14.843,
+    "frac_gt2": 0.02997,
+    "frac_gt3": 0.01227,
+    "max": 61.28
+   },
+   "shrug": {
+    "p99": 2.569,
+    "p999": 6.044,
+    "frac_gt2": 0.01776,
+    "frac_gt3": 0.00677,
+    "max": 24.24
+   }
+  },
+  "band": {
+   "down_solver": {
+    "p99": 2.057,
+    "p999": 3.935,
+    "frac_gt2": 0.01106,
+    "frac_gt3": 0.00277,
+    "max": 11.13
+   },
+   "raise": {
+    "p99": 1.766,
+    "p999": 3.492,
+    "frac_gt2": 0.00626,
+    "frac_gt3": 0.00169,
+    "max": 12.92
+   },
+   "head_turn": {
+    "p99": 2.811,
+    "p999": 22.571,
+    "frac_gt2": 0.01939,
+    "frac_gt3": 0.00888,
+    "max": 97.52
+   },
+   "head_nod": {
+    "p99": 2.425,
+    "p999": 10.535,
+    "frac_gt2": 0.01603,
+    "frac_gt3": 0.00642,
+    "max": 61.28
+   },
+   "shrug": {
+    "p99": 2.1,
+    "p999": 5.33,
+    "frac_gt2": 0.01124,
+    "frac_gt3": 0.00451,
+    "max": 24.24
+   }
+  },
+  "penetration_choreo": {
+   "frames": 240,
+   "max_pen_mm": 0,
+   "vert_frames_gt2mm": 0,
+   "frames_with_pen_gt2mm": 0,
+   "note": "every 3rd arm vert, sleeve-root |y|<0.21 excluded, occupancy rebuilt from same weights, B2 delta schedule"
+  },
+  "head_part_stray_arm_shoulder": {
+   "verts_amt_gt0.5": 384,
+   "verts_amt_gt0.01": 384,
+   "max_amt": 1.0,
+   "note": "before: 32 Arm=1.0 verts at z 0.619-0.625 |y| 0.105-0.11 + 352 Shoulder=1.0 neck-side verts in KEVIN_head"
+  }
+ },
+ "after_v4": {
+  "weight_grad_band": {
+   "mean": 0.021,
+   "p99": 0.124,
+   "p999": 0.237
+  },
+  "weight_grad_exact_region": {
+   "mean": 0.0224,
+   "p99": 0.118,
+   "p999": 0.194
+  },
+  "exact_region_top_shoulder": {
+   "down_solver": {
+    "p99": 1.601,
+    "p999": 2.252,
+    "frac_gt2": 0.00197,
+    "frac_gt3": 0.00012,
+    "max": 5.03
+   },
+   "raise": {
+    "p99": 1.251,
+    "p999": 1.56,
+    "frac_gt2": 0.00018,
+    "frac_gt3": 0.0,
+    "max": 2.97
+   },
+   "head_turn": {
+    "p99": 1.639,
+    "p999": 2.292,
+    "frac_gt2": 0.00241,
+    "frac_gt3": 0.00012,
+    "max": 5.03
+   },
+   "head_nod": {
+    "p99": 1.607,
+    "p999": 2.252,
+    "frac_gt2": 0.00201,
+    "frac_gt3": 0.00012,
+    "max": 5.03
+   },
+   "shrug": {
+    "p99": 1.403,
+    "p999": 1.739,
+    "frac_gt2": 0.00025,
+    "frac_gt3": 1e-05,
+    "max": 3.04
+   }
+  },
+  "band": {
+   "down_solver": {
+    "p99": 1.602,
+    "p999": 2.373,
+    "frac_gt2": 0.00275,
+    "frac_gt3": 0.00019,
+    "max": 5.03
+   },
+   "raise": {
+    "p99": 1.434,
+    "p999": 2.132,
+    "frac_gt2": 0.00141,
+    "frac_gt3": 5e-05,
+    "max": 3.83
+   },
+   "head_turn": {
+    "p99": 1.62,
+    "p999": 2.408,
+    "frac_gt2": 0.00292,
+    "frac_gt3": 0.00019,
+    "max": 5.03
+   },
+   "head_nod": {
+    "p99": 1.605,
+    "p999": 2.373,
+    "frac_gt2": 0.00276,
+    "frac_gt3": 0.00019,
+    "max": 5.03
+   },
+   "shrug": {
+    "p99": 1.411,
+    "p999": 1.93,
+    "frac_gt2": 0.00085,
+    "frac_gt3": 8e-05,
+    "max": 4.66
+   }
+  },
+  "penetration_choreo": {
+   "frames": 240,
+   "max_pen_mm": 0,
+   "vert_frames_gt2mm": 0,
+   "frames_with_pen_gt2mm": 0,
+   "note": "every 3rd arm vert, sleeve-root |y|<0.21 excluded, occupancy rebuilt from same weights, B2 delta schedule"
+  },
+  "head_part_stray_arm_shoulder": {
+   "verts_amt_gt0.5": 0,
+   "verts_amt_gt0.01": 0,
+   "max_amt": 0.0,
+   "note": "before: 32 Arm=1.0 verts at z 0.619-0.625 |y| 0.105-0.11 + 352 Shoulder=1.0 neck-side verts in KEVIN_head"
+  }
+ },
+ "disp_change_mm": {
+  "down_solver": {
+   "mean": 0.64,
+   "p99": 11.52,
+   "max": 32.7
+  },
+  "raise": {
+   "mean": 0.54,
+   "p99": 6.39,
+   "max": 12.63
+  },
+  "head_turn": {
+   "mean": 1.49,
+   "p99": 16.36,
+   "max": 68.09
+  },
+  "head_nod": {
+   "mean": 1.08,
+   "p99": 13.62,
+   "max": 32.9
+  },
+  "shrug": {
+   "mean": 0.96,
+   "p99": 9.69,
+   "max": 28.32
+  }
+ }
+}
