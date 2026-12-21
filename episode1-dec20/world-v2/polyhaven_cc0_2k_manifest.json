@@ -1,0 +1,182 @@
+{
+  "leafy_grass": {
+    "Diffuse": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_diff_2k.jpg",
+      "bytes": 4766204,
+      "md5_api": "8014f4dace676a62ed71b3dd76119dae",
+      "md5_ok": true,
+      "license": "CC0 (Poly Haven)"
+    },
+    "nor_gl": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_nor_gl_2k.jpg",
+      "bytes": 6047262,
+      "md5_api": "ea5e91abe01dc5e5d7028c68c3bc9194",
+      "md5_ok": true,
+      "license": "CC0 (Poly Haven)"
+    },
+    "Rough": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_rough_2k.jpg",
+      "bytes": 2274652,
+      "md5_api": "b5c551ed91162aab5afbfb03b73ae3f5",
+      "md5_ok": true,
+      "license": "CC0 (Poly Haven)"
+    },
+    "Displacement": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_disp_2k.jpg",
+      "bytes": 2545281,
+      "md5_api": "9c0a5f6c375be590bda0c28e2c1dfa2a",
+      "md5_ok": true,
+      "license": "CC0 (Poly Haven)"
+    }
+  },
+  "cracked_red_ground": {
+    "Diffuse": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cracked_red_ground/cracked_red_ground_diff_2k.jpg",
+      "bytes": 2849587,
+      "md5_api": "b77c2d8940687b9a5723c4c6db767962",
+      "md5_ok": true,
+      "license": "CC0 (Poly Haven)"
+    },
+    "nor_gl": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cracked_red_ground/cracked_red_ground_nor_gl_2k.jpg",
+      "bytes": 4271462,
+      "md5_api": "2e7f8c1daf7e83961f4ea45a4407b94f",
+      "md5_ok": true,
+      "license": "CC0 (Poly Haven)"
+    },
+    "Rough": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cracked_red_ground/cracked_red_ground_rough_2k.jpg",
+      "bytes": 2159311,
+      "md5_api": "8809d573ecd1038eb349a91a4ec1c0f3",
+      "md5_ok": true,
+      "license": "CC0 (Poly Haven)"
+    },
+    "Displacement": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cracked_red_ground/cracked_red_ground_disp_2k.jpg",
+      "bytes": 1222962,
+      "md5_api": "f56999bead8c4276323349bba5d2ac5b",
+      "md5_ok": true,
+      "license": "CC0 (Poly Haven)"
+    }
+  },
+  "coral_ground_02": {
+    "Diffuse": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/coral_ground_02/coral_ground_02_diff_2k.jpg",
+      "bytes": 2728909,
+      "md5_api": "6a58b6b0e4d4f61312f250329374942c",
+      "md5_ok": true,
+      "license": "CC0 (Poly Haven)"
+    },
+    "nor_gl": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/coral_ground_02/coral_ground_02_nor_gl_2k.jpg",
+      "bytes": 4453312,
+      "md5_api": "e1da040405f1020510eb4916808a4029",
+      "md5_ok": true,
+      "license": "CC0 (Poly Haven)"
+    },
+    "Rough": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/coral_ground_02/coral_ground_02_rough_2k.jpg",
+      "bytes": 2127529,
+      "md5_api": "88a90b9508f916079ca63d9e7c9ea713",
+      "md5_ok": true,
+      "license": "CC0 (Poly Haven)"
+    },
+    "Displacement": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/coral_ground_02/coral_ground_02_disp_2k.jpg",
+      "bytes": 646624,
+      "md5_api": "b0c49e116b9ebbe44c40ad45120170b3",
+      "md5_ok": true,
+      "license": "CC0 (Poly Haven)"
+    }
+  },
+  "rock_face": {
+    "Diffuse": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_face/rock_face_diff_2k.jpg",
+      "bytes": 2971109,
+      "md5_api": "e3964bcefad9a2a758263b077b47ed64",
+      "md5_ok": true,
+      "license": "CC0 (Poly Haven)"
+    },
+    "nor_gl": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_face/rock_face_nor_gl_2k.jpg",
+      "bytes": 4158538,
+      "md5_api": "75d644e0c6a9d2534cafe783602d6c41",
+      "md5_ok": true,
+      "license": "CC0 (Poly Haven)"
+    },
+    "Rough": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_face/rock_face_rough_2k.jpg",
+      "bytes": 980027,
+      "md5_api": "72bdf484361d84d661a99af4f0b93bea",
+      "md5_ok": true,
+      "license": "CC0 (Poly Haven)"
+    },
+    "Displacement": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_face/rock_face_disp_2k.jpg",
+      "bytes": 879369,
+      "md5_api": "f14c4adb840d4ff2c13ca5a5bd5f26bb",
+      "md5_ok": true,
+      "license": "CC0 (Poly Haven)"
+    }
+  },
+  "red_dirt_mud_01": {
+    "Diffuse": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/red_dirt_mud_01/red_dirt_mud_01_diff_2k.jpg",
+      "bytes": 3246646,
+      "md5_api": "60f9448199841fade37e2d9cbf137cf9",
+      "md5_ok": true,
+      "license": "CC0 (Poly Haven)"
+    },
+    "nor_gl": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/red_dirt_mud_01/red_dirt_mud_01_nor_gl_2k.jpg",
+      "bytes": 3096204,
+      "md5_api": "fb25b38248e9da0a789bc3c91564a804",
+      "md5_ok": true,
+      "license": "CC0 (Poly Haven)"
+    },
+    "Rough": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/red_dirt_mud_01/red_dirt_mud_01_rough_2k.jpg",
+      "bytes": 2541902,
+      "md5_api": "0b53e313d2c283260762f94a4c366e0d",
+      "md5_ok": true,
+      "license": "CC0 (Poly Haven)"
+    },
+    "Displacement": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/red_dirt_mud_01/red_dirt_mud_01_disp_2k.jpg",
+      "bytes": 714487,
+      "md5_api": "9124e8f63325e681785ecb2ed23426c2",
+      "md5_ok": true,
+      "license": "CC0 (Poly Haven)"
+    }
+  },
+  "snow_02": {
+    "Diffuse": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/snow_02/snow_02_diff_2k.jpg",
+      "bytes": 1314409,
+      "md5_api": "5541e5601951b071691238ddc70632c0",
+      "md5_ok": true,
+      "license": "CC0 (Poly Haven)"
+    },
+    "nor_gl": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/snow_02/snow_02_nor_gl_2k.jpg",
+      "bytes": 4761595,
+      "md5_api": "ef128fbdf1b31932c792eb6472c84574",
+      "md5_ok": true,
+      "license": "CC0 (Poly Haven)"
+    },
+    "Rough": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/snow_02/snow_02_rough_2k.jpg",
+      "bytes": 628467,
+      "md5_api": "8b9787b4c7b1d7390a4b4a1ae67728b1",
+      "md5_ok": true,
+      "license": "CC0 (Poly Haven)"
+    },
+    "Displacement": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/snow_02/snow_02_disp_2k.jpg",
+      "bytes": 432399,
+      "md5_api": "c7c8e7848b76819012cbac660a90a61c",
+      "md5_ok": true,
+      "license": "CC0 (Poly Haven)"
+    }
+  }
+}
