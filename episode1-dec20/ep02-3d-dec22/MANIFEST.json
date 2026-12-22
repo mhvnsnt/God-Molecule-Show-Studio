@@ -1,0 +1,1271 @@
+{
+  "generated": "2026-12-22",
+  "lane": "God Molecule Ep2 3D upgrade asset lane",
+  "policy": "Lawful CC0/free only. No pirated game files, no paid. Poly Haven CC0, Kenney Food Kit CC0, vulture CC BY 4.0 (attribution required, flagged).",
+  "farm_kevins_rule": "Farm Kevins must be actual approved 3D Kevin instanced, NOT assets/sprites. Held: ~/workspace/god-molecule-kevin-approved-rig-dec20/static_v6_approved/ (cols/lv/skin/tri bins + skin.json) and decimated Godot GLB ~/workspace/god-molecule-godot-world-v2-dec21/project/assets/kevin_dec.glb sha256 ca93141ff02474e182b648a8bad51bacfc6225a52da27a0405a6d604e13d06a8. Instance that mesh (MultiMesh/instancing) for farm rows; do not use kevin-sprite.png rows from Ep2 chunk pack.",
+  "held_before_pull": {
+    "kevin_approved_rig": "~/workspace/god-molecule-kevin-approved-rig-dec20/static_v6_approved/",
+    "kevin_godot_glb": "~/workspace/god-molecule-godot-world-v2-dec21/project/assets/kevin_dec.glb (1740216 bytes)",
+    "mars_godot_glb": "~/workspace/god-molecule-godot-world-v2-dec21/project/assets/mars_dec.glb (1482740 bytes)",
+    "island_tree_02": "~/workspace/god-molecule-godot-world-v2-dec21/project/assets/island_tree_02/tree_lod0.glb (+lod1/lod2, 1k textures) Poly Haven CC0",
+    "grass_rock_packed": "~/workspace/god-molecule-godot-world-v2-dec21/project/assets/grass_ground_*_packed.png, rock_face_03_*_packed.png",
+    "fence_planks_scatter": "~/workspace/god-molecule-pulls/systems/scatter/addons/proton_scatter/demos/assets/models/fence_planks.glb (7364 bytes, ProtonScatter demo, MIT system)",
+    "chainlink_fence": "~/workspace/universal-walk-leonida-v13/work/assets/modular_chainlink_fence/modular_chainlink_fence_1k.gltf + 1k textures (Poly Haven CC0) - NOT re-downloaded",
+    "textures_held": "~/workspace/god-molecule-pulls/textures/{asphalt_03,brown_mud_03,rocky_terrain_03} 2k Poly Haven CC0; world-v3/v4 manifests list leafy_grass/cracked_red_ground/coral_ground_02/rock_face/red_dirt_mud_01/snow_02 2k but texture files not in those local dirs (manifest only)",
+    "vulture_sfx_only": "~/workspace/god-molecule-ep02-chunks-dec21/work/sfx/vulture.wav (audio, no vulture model held)",
+    "not_held_before": "No sandwich/burger/bread/cheese/tomato/lettuce/restaurant/diner/barn/wheat/corn/crop/vulture/waiter/farm/food 3D model filenames in god-molecule*/so-real*/3d-show* scan (0 hits except unrelated code/template names). Ep2 chunk props were flat drawn overlays per pack/REPORT.md."
+  },
+  "assets": [
+    {
+      "id": "hamburger_buns",
+      "name": "Hamburger Buns",
+      "category_use": "desert-sandwich",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/hamburger_buns",
+      "license": "CC0 1.0",
+      "authors": {
+        "Alexander Shulha": "All"
+      },
+      "format": "glTF 1k (gltf+bin+textures)",
+      "files": [
+        {
+          "path": "polyhaven/desert-sandwich/hamburger_buns/hamburger_buns_1k.gltf",
+          "bytes": 5815,
+          "sha256": "2936b4d34ffc31b688e181a5067c407297b22c052e4086a1f8fbcb7d9f227ca9"
+        },
+        {
+          "path": "polyhaven/desert-sandwich/hamburger_buns/textures/hamburger_buns_nor_gl_1k.jpg",
+          "bytes": 684295,
+          "sha256": "68b38b45a76c40a08dc363d423c0200fc1415d8bb1ec9bdebbacddb0632ab9d1"
+        },
+        {
+          "path": "polyhaven/desert-sandwich/hamburger_buns/textures/hamburger_buns_diff_1k.jpg",
+          "bytes": 639484,
+          "sha256": "fa8cf2d812c7e33b34b7ab72d661301c9b2f36d61758216e49f06aa02cf464c0"
+        },
+        {
+          "path": "polyhaven/desert-sandwich/hamburger_buns/textures/hamburger_buns_arm_1k.jpg",
+          "bytes": 720509,
+          "sha256": "2db00bb8308c2f679e8e8b5d8a51bfe95b08c547d05de68002dc1553e3f9bdfd"
+        },
+        {
+          "path": "polyhaven/desert-sandwich/hamburger_buns/hamburger_buns.bin",
+          "bytes": 262744,
+          "sha256": "68b7bf0aad373d4a8588120919bbc3d0e20391f330513b884a4df4298cc044db"
+        }
+      ],
+      "total_bytes": 2312847
+    },
+    {
+      "id": "food_apple_01",
+      "name": "Food Apple 01",
+      "category_use": "desert-sandwich",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/food_apple_01",
+      "license": "CC0 1.0",
+      "authors": {
+        "Oliver Harries": "All"
+      },
+      "format": "glTF 1k (gltf+bin+textures)",
+      "files": [
+        {
+          "path": "polyhaven/desert-sandwich/food_apple_01/food_apple_01_1k.gltf",
+          "bytes": 2705,
+          "sha256": "6a7dc1cda1271c8b08e36e2b9fd44371b7149cca6262c71bc36d971cdac4325f"
+        },
+        {
+          "path": "polyhaven/desert-sandwich/food_apple_01/textures/food_apple_01_diff_1k.jpg",
+          "bytes": 183791,
+          "sha256": "b7fc17cfb5013958167bbc089ea4d1c193fb1c61ea4f3c974a9894ed9ba82e8a"
+        },
+        {
+          "path": "polyhaven/desert-sandwich/food_apple_01/food_apple_01.bin",
+          "bytes": 170680,
+          "sha256": "f14ff9647fdd9f5a59ef325f94154e91f1f14cc2563cd3fb572c4fe9ce5756ca"
+        },
+        {
+          "path": "polyhaven/desert-sandwich/food_apple_01/textures/food_apple_01_nor_gl_1k.jpg",
+          "bytes": 63513,
+          "sha256": "c81b1e51ce7e789b65bfde2f046dcb5ba5773b5c6be3e572313be0600c51721b"
+        },
+        {
+          "path": "polyhaven/desert-sandwich/food_apple_01/textures/food_apple_01_rough_1k.jpg",
+          "bytes": 53123,
+          "sha256": "2e5a503af38df7b570b0e81cc9563125f0913b466e01140d4e24ea5ebdbec587"
+        }
+      ],
+      "total_bytes": 473812
+    },
+    {
+      "id": "food_avocado_01",
+      "name": "Food Avocado 01",
+      "category_use": "desert-sandwich",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/food_avocado_01",
+      "license": "CC0 1.0",
+      "authors": {
+        "Oliver Harries": "All"
+      },
+      "format": "glTF 1k (gltf+bin+textures)",
+      "files": [
+        {
+          "path": "polyhaven/desert-sandwich/food_avocado_01/food_avocado_01_1k.gltf",
+          "bytes": 2735,
+          "sha256": "cce51afb7dcdc6c19371806993e2c1096788a10accf453fda1198875e59f7846"
+        },
+        {
+          "path": "polyhaven/desert-sandwich/food_avocado_01/textures/food_avocado_01_diff_1k.jpg",
+          "bytes": 120451,
+          "sha256": "b6953e91378f491d7aadde14f6dd9e83b22d37b160dcdb944c3f7b35454bae44"
+        },
+        {
+          "path": "polyhaven/desert-sandwich/food_avocado_01/textures/food_avocado_01_nor_gl_1k.jpg",
+          "bytes": 148148,
+          "sha256": "325b29fb90b621687507eb099993597dd160a43666c2556f0bd717d217902231"
+        },
+        {
+          "path": "polyhaven/desert-sandwich/food_avocado_01/textures/food_avocado_01_rough_1k.jpg",
+          "bytes": 133935,
+          "sha256": "c830a9276d3069fb0a587d8630b0d8771724279e0e105afb67bf63ab923ca5e0"
+        },
+        {
+          "path": "polyhaven/desert-sandwich/food_avocado_01/food_avocado_01.bin",
+          "bytes": 179900,
+          "sha256": "72503b157d307643cc7dc05102d9a8921a091de512c8c42c5a7a1716f99e113f"
+        }
+      ],
+      "total_bytes": 585169
+    },
+    {
+      "id": "yellow_onion",
+      "name": "Yellow Onion",
+      "category_use": "desert-sandwich",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/yellow_onion",
+      "license": "CC0 1.0",
+      "authors": {
+        "Kuutti Siitonen": "All"
+      },
+      "format": "glTF 1k (gltf+bin+textures)",
+      "files": [
+        {
+          "path": "polyhaven/desert-sandwich/yellow_onion/yellow_onion_1k.gltf",
+          "bytes": 2785,
+          "sha256": "0d4aaa4046c5b471ea7f9197c453f3d48699bc85e06fd13606c8ea09a1dce699"
+        },
+        {
+          "path": "polyhaven/desert-sandwich/yellow_onion/textures/yellow_onion_nor_gl_1k.jpg",
+          "bytes": 715114,
+          "sha256": "f471dbeb82baaf3d743f28a254ed94587f83bd6131f03e656655c6d48717f137"
+        },
+        {
+          "path": "polyhaven/desert-sandwich/yellow_onion/textures/yellow_onion_diff_1k.jpg",
+          "bytes": 455175,
+          "sha256": "ad28b9926c9190398f1006fcf0b89c44255eb41aee5d52391a41ad5fc0f13e80"
+        },
+        {
+          "path": "polyhaven/desert-sandwich/yellow_onion/textures/yellow_onion_arm_1k.jpg",
+          "bytes": 492495,
+          "sha256": "77398ea7072602555a86510bfe37a7427a22932efc13de799c6fe2bbe62d2b8d"
+        },
+        {
+          "path": "polyhaven/desert-sandwich/yellow_onion/yellow_onion.bin",
+          "bytes": 139832,
+          "sha256": "586c1e459e31e0647d090df4497e88c4e905e598607e9632590fb74cce7ef5f5"
+        }
+      ],
+      "total_bytes": 1805401
+    },
+    {
+      "id": "carrot_cake",
+      "name": "Carrot Cake",
+      "category_use": "desert-sandwich",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/carrot_cake",
+      "license": "CC0 1.0",
+      "authors": {
+        "Greg Zaal": "photography",
+        "James Ray Cock": "processing"
+      },
+      "format": "glTF 1k (gltf+bin+textures)",
+      "files": [
+        {
+          "path": "polyhaven/desert-sandwich/carrot_cake/carrot_cake_1k.gltf",
+          "bytes": 2682,
+          "sha256": "b0a743a0283bb2aea67d6d88bfb92b0afc5a2b5199f48ca4b9240330a28a87f6"
+        },
+        {
+          "path": "polyhaven/desert-sandwich/carrot_cake/textures/carrot_cake_nor_gl_1k.jpg",
+          "bytes": 1212755,
+          "sha256": "f85528c98f07a3270f0eccabca5ebc0e3b74e7d02e1d2d262d270baaf1888c80"
+        },
+        {
+          "path": "polyhaven/desert-sandwich/carrot_cake/textures/carrot_cake_diff_1k.jpg",
+          "bytes": 731484,
+          "sha256": "1a1b7d88eb89f7243e605760fcbb53c6aa3d1e19d3b28049bb7b8e43158ca667"
+        },
+        {
+          "path": "polyhaven/desert-sandwich/carrot_cake/carrot_cake.bin",
+          "bytes": 377492,
+          "sha256": "4390df681a8e7d1c1ec8640addb94e422073ccb88d0b1e73971e13cd48bb12cb"
+        },
+        {
+          "path": "polyhaven/desert-sandwich/carrot_cake/textures/carrot_cake_arm_1k.jpg",
+          "bytes": 1038430,
+          "sha256": "26405096b38d90dca735cf4e0f2ee39a337100a887e3d819804d19e86c92e7f7"
+        }
+      ],
+      "total_bytes": 3362843
+    },
+    {
+      "id": "carved_wooden_plate",
+      "name": "Carved Wooden Plate",
+      "category_use": "desert-sandwich",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/carved_wooden_plate",
+      "license": "CC0 1.0",
+      "authors": {
+        "Jan Martens": "All"
+      },
+      "format": "glTF 1k (gltf+bin+textures)",
+      "files": [
+        {
+          "path": "polyhaven/desert-sandwich/carved_wooden_plate/carved_wooden_plate_1k.gltf",
+          "bytes": 2836,
+          "sha256": "90ec83004a3fd256fb846c7b04fbf0b2514f0e99b2bb7aeb586f62b844ed9219"
+        },
+        {
+          "path": "polyhaven/desert-sandwich/carved_wooden_plate/textures/carved_wooden_plate_diff_1k.jpg",
+          "bytes": 476516,
+          "sha256": "ae95d5de9e1dc18e5102d648b589f2043b1c712ac4103f624e1a9c5c5f05a7da"
+        },
+        {
+          "path": "polyhaven/desert-sandwich/carved_wooden_plate/textures/carved_wooden_plate_arm_1k.jpg",
+          "bytes": 450417,
+          "sha256": "54f106d208fd68e93d8f0f8da30284189bf0796e9e04425296719a9dc71dd6e8"
+        },
+        {
+          "path": "polyhaven/desert-sandwich/carved_wooden_plate/textures/carved_wooden_plate_nor_gl_1k.jpg",
+          "bytes": 582309,
+          "sha256": "3a6c6dc2f9a7def9e6a02847743f448bd855d47dbbc36cc0b80a557faf633b61"
+        },
+        {
+          "path": "polyhaven/desert-sandwich/carved_wooden_plate/carved_wooden_plate.bin",
+          "bytes": 52160,
+          "sha256": "4a605b576b1e79968f668c8624733e2e0fff073ae9fc1107b55ad4d976b99787"
+        }
+      ],
+      "total_bytes": 1564238
+    },
+    {
+      "id": "wooden_cutting_board",
+      "name": "Wooden Cutting Board",
+      "category_use": "desert-sandwich",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/wooden_cutting_board",
+      "license": "CC0 1.0",
+      "authors": {
+        "Kuutti Siitonen": "All"
+      },
+      "format": "glTF 1k (gltf+bin+textures)",
+      "files": [
+        {
+          "path": "polyhaven/desert-sandwich/wooden_cutting_board/wooden_cutting_board_1k.gltf",
+          "bytes": 2852,
+          "sha256": "89fa89f6987c5087c0c7a8ac8ccbe451cfa8976ae46377d83a423e658cff9de4"
+        },
+        {
+          "path": "polyhaven/desert-sandwich/wooden_cutting_board/textures/wooden_cutting_board_arm_1k.jpg",
+          "bytes": 401619,
+          "sha256": "f35dec51ff94e279a9d43a4ee64b75235cc3d6701107ae22a1eea797e3d236d3"
+        },
+        {
+          "path": "polyhaven/desert-sandwich/wooden_cutting_board/textures/wooden_cutting_board_diff_1k.jpg",
+          "bytes": 788732,
+          "sha256": "79274fb86cc7f62363e4448b4597f06933d640a79c746ff6f823d2e4e27ad143"
+        },
+        {
+          "path": "polyhaven/desert-sandwich/wooden_cutting_board/textures/wooden_cutting_board_nor_gl_1k.jpg",
+          "bytes": 677881,
+          "sha256": "b123d7ca0d0be01a31686240c925e85a1d2499172586f119482924b06b0b0c93"
+        },
+        {
+          "path": "polyhaven/desert-sandwich/wooden_cutting_board/wooden_cutting_board.bin",
+          "bytes": 94688,
+          "sha256": "d7fa7549afcae99eb4739dfb13039f1e56f03327c2936cb021bfd05c3afad839"
+        }
+      ],
+      "total_bytes": 1965772
+    },
+    {
+      "id": "dining_table",
+      "name": "Dining Table",
+      "category_use": "restaurant",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/dining_table",
+      "license": "CC0 1.0",
+      "authors": {
+        "Aron \u0141yczek": "All"
+      },
+      "format": "glTF 1k (gltf+bin+textures)",
+      "files": [
+        {
+          "path": "polyhaven/restaurant/dining_table/dining_table_1k.gltf",
+          "bytes": 4165,
+          "sha256": "6af2b850b0524d364b4c89869c6c70112b8d340317a256cf35fbe739040654c7"
+        },
+        {
+          "path": "polyhaven/restaurant/dining_table/textures/dining_table_nor_gl_1k.jpg",
+          "bytes": 707020,
+          "sha256": "156d4bd665864b806973290c1c702dda3fc80736c91623311992f2ca2e773d84"
+        },
+        {
+          "path": "polyhaven/restaurant/dining_table/textures/dining_table_diff_1k.jpg",
+          "bytes": 852259,
+          "sha256": "af239dc33b8444c5d9ca653d502ee1a1f0bac1845a7a522a00eae6c3a0d62b97"
+        },
+        {
+          "path": "polyhaven/restaurant/dining_table/textures/dining_table_arm_1k.jpg",
+          "bytes": 689497,
+          "sha256": "f50a5105bb4c25985c726b1fa65b04bbfc5972794d08a970bd1a97c435159ad4"
+        },
+        {
+          "path": "polyhaven/restaurant/dining_table/dining_table.bin",
+          "bytes": 30992,
+          "sha256": "63a493a0bf2eeea4ecc94e5e4cb90c7780fd6cb79e82feed1d3db89ed2b63305"
+        }
+      ],
+      "total_bytes": 2283933
+    },
+    {
+      "id": "dining_chair_02",
+      "name": "Dining Chair 02",
+      "category_use": "restaurant",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/dining_chair_02",
+      "license": "CC0 1.0",
+      "authors": {
+        "James Ray Cock": "All"
+      },
+      "format": "glTF 1k (gltf+bin+textures)",
+      "files": [
+        {
+          "path": "polyhaven/restaurant/dining_chair_02/dining_chair_02_1k.gltf",
+          "bytes": 2723,
+          "sha256": "88352a44a17319846f61fe03ce75c79fb1849aa508b6a262366c149c1bbd06b8"
+        },
+        {
+          "path": "polyhaven/restaurant/dining_chair_02/dining_chair_02.bin",
+          "bytes": 544592,
+          "sha256": "c7f1ef858f73815176d2ab304472a69ccf6097e971e5258eb924a75f841d4af5"
+        },
+        {
+          "path": "polyhaven/restaurant/dining_chair_02/textures/dining_chair_02_nor_gl_1k.jpg",
+          "bytes": 119612,
+          "sha256": "348703512ca1215f8389e9108419c2d1a46537663db25f423c3ef900d20cfe61"
+        },
+        {
+          "path": "polyhaven/restaurant/dining_chair_02/textures/dining_chair_02_diff_1k.jpg",
+          "bytes": 91518,
+          "sha256": "343990f764790da1149485a422dee2bc6797945a6af06a37d02d7a7de041acf5"
+        },
+        {
+          "path": "polyhaven/restaurant/dining_chair_02/textures/dining_chair_02_arm_1k.jpg",
+          "bytes": 162630,
+          "sha256": "0a81c0c886baa1e65d94fb6fb90ab4751bee319888ecf1c428ae62042d8a5b15"
+        }
+      ],
+      "total_bytes": 921075
+    },
+    {
+      "id": "outdoor_table_chair_set_01",
+      "name": "Outdoor Table Chair Set 01",
+      "category_use": "restaurant",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/outdoor_table_chair_set_01",
+      "license": "CC0 1.0",
+      "authors": {
+        "James Ray Cock": "All"
+      },
+      "format": "glTF 1k (gltf+bin+textures)",
+      "files": [
+        {
+          "path": "polyhaven/restaurant/outdoor_table_chair_set_01/outdoor_table_chair_set_01_1k.gltf",
+          "bytes": 6826,
+          "sha256": "1b718deb56a9f07b260a5f95926fb7caa5fd27918cacca283414c840e46415f2"
+        },
+        {
+          "path": "polyhaven/restaurant/outdoor_table_chair_set_01/textures/outdoor_table_chair_set_01_table_nor_gl_1k.jpg",
+          "bytes": 43095,
+          "sha256": "e30e3f639bea22013149e73bcbaeb95805bf831c7b93b80ab83a33e42672b044"
+        },
+        {
+          "path": "polyhaven/restaurant/outdoor_table_chair_set_01/textures/outdoor_table_chair_set_01_chair_arm_1k.jpg",
+          "bytes": 179920,
+          "sha256": "71ac20bb124af45c3ff2fc5eee11d7c9d277ac245ac14ee4ba87291bb768937d"
+        },
+        {
+          "path": "polyhaven/restaurant/outdoor_table_chair_set_01/textures/outdoor_table_chair_set_01_table_arm_1k.jpg",
+          "bytes": 201642,
+          "sha256": "fecbe0e42db83d6f0ee8186afece1fd5c3a5834ff07926c00ac18468757d4377"
+        },
+        {
+          "path": "polyhaven/restaurant/outdoor_table_chair_set_01/textures/outdoor_table_chair_set_01_table_diff_1k.jpg",
+          "bytes": 151897,
+          "sha256": "7743a55a3a646ebdd9969e72594cb8b94e318d38956f2172a5e6934609a68bf4"
+        },
+        {
+          "path": "polyhaven/restaurant/outdoor_table_chair_set_01/outdoor_table_chair_set_01.bin",
+          "bytes": 456856,
+          "sha256": "d62458c79c6c902d1195bff875e42bf7579c6b309c6b96f9cd7543af43170220"
+        },
+        {
+          "path": "polyhaven/restaurant/outdoor_table_chair_set_01/textures/outdoor_table_chair_set_01_chair_nor_gl_1k.jpg",
+          "bytes": 46772,
+          "sha256": "9b57cd67775146b0865f3e5409b54661080625789042846569f7f65ab37258b3"
+        },
+        {
+          "path": "polyhaven/restaurant/outdoor_table_chair_set_01/textures/outdoor_table_chair_set_01_chair_diff_1k.jpg",
+          "bytes": 155372,
+          "sha256": "60ed02a2c36098069235ad82937b2602e8940346f1d6a75c6386e78e03dbacb3"
+        }
+      ],
+      "total_bytes": 1242380
+    },
+    {
+      "id": "standing_chalkboard_01",
+      "name": "Standing Chalkboard 01",
+      "category_use": "restaurant",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/standing_chalkboard_01",
+      "license": "CC0 1.0",
+      "authors": {
+        "ParzivalCG": "All"
+      },
+      "format": "glTF 1k (gltf+bin+textures)",
+      "files": [
+        {
+          "path": "polyhaven/restaurant/standing_chalkboard_01/standing_chalkboard_01_1k.gltf",
+          "bytes": 5145,
+          "sha256": "95e3a825067d6a96adf1e732ff088485bc8edc1f87e79f707c97a44702be0574"
+        },
+        {
+          "path": "polyhaven/restaurant/standing_chalkboard_01/standing_chalkboard_01.bin",
+          "bytes": 100120,
+          "sha256": "5d848d6ed6dd5c69a99620bbddc7516b2175cbc4b1fdefc02538c27dd8ddeb69"
+        },
+        {
+          "path": "polyhaven/restaurant/standing_chalkboard_01/textures/standing_chalkboard_01_frame_nor_gl_1k.jpg",
+          "bytes": 503632,
+          "sha256": "941c640d2d9aa63fe78302569868ceb1277bdd85a503faf5ac5a14fef6c85ef7"
+        },
+        {
+          "path": "polyhaven/restaurant/standing_chalkboard_01/textures/standing_chalkboard_01_board_arm_1k.jpg",
+          "bytes": 491057,
+          "sha256": "090e2f7e70170e2d22c710ff19fb368a78c1c010cf59a51bde9b8647d6cf3b4d"
+        },
+        {
+          "path": "polyhaven/restaurant/standing_chalkboard_01/textures/standing_chalkboard_01_board_diff_1k.jpg",
+          "bytes": 142727,
+          "sha256": "27a77bb4472385470469a2dcc25c2dc4e3ce303d46ba2fb60f5e6b1f6242fc4f"
+        },
+        {
+          "path": "polyhaven/restaurant/standing_chalkboard_01/textures/standing_chalkboard_01_frame_arm_1k.jpg",
+          "bytes": 671800,
+          "sha256": "a2922087465730645fbf32724fa4c44a276d91d339e5c97ff421826de171ec4a"
+        },
+        {
+          "path": "polyhaven/restaurant/standing_chalkboard_01/textures/standing_chalkboard_01_board_nor_gl_1k.jpg",
+          "bytes": 164130,
+          "sha256": "3ac29c09203e61c4d96eded3f90c4247a0178214913a94cffb7dfd55a5f4b9f3"
+        },
+        {
+          "path": "polyhaven/restaurant/standing_chalkboard_01/textures/standing_chalkboard_01_frame_diff_1k.jpg",
+          "bytes": 538645,
+          "sha256": "37bb9789728b29eb30d02f82ad96d8a123d7dda14438314f40d2721ce8ab7617"
+        }
+      ],
+      "total_bytes": 2617256
+    },
+    {
+      "id": "CashRegister_01",
+      "name": "Cash Register 01",
+      "category_use": "restaurant",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/CashRegister_01",
+      "license": "CC0 1.0",
+      "authors": {
+        "Joe Seabuhr": "All"
+      },
+      "format": "glTF 1k (gltf+bin+textures)",
+      "files": [
+        {
+          "path": "polyhaven/restaurant/CashRegister_01/CashRegister_01_1k.gltf",
+          "bytes": 6300,
+          "sha256": "323992ca49ac5527e62029ec8e554d2bd74b618784209b5abdf2abf50b941559"
+        },
+        {
+          "path": "polyhaven/restaurant/CashRegister_01/textures/CashRegister_01_arm_1k.jpg",
+          "bytes": 207527,
+          "sha256": "b2d66b5fcb70ebba6803265936302889fe9d952dca904fb4a8dcd8d884af6d53"
+        },
+        {
+          "path": "polyhaven/restaurant/CashRegister_01/textures/CashRegister_01_nor_gl_1k.jpg",
+          "bytes": 146745,
+          "sha256": "80e75c35d47e2eb4910932866e66e921d38cd8fc88753eaca4b70f86252c8638"
+        },
+        {
+          "path": "polyhaven/restaurant/CashRegister_01/textures/CashRegister_01_diff_1k.jpg",
+          "bytes": 133109,
+          "sha256": "0f048e68054f480d773a6d997a5a853610fde80ecb5bae1c3994ed434c02ce84"
+        },
+        {
+          "path": "polyhaven/restaurant/CashRegister_01/textures/CashRegister_01_glass_arm_1k.jpg",
+          "bytes": 72642,
+          "sha256": "bba4ed60cc9cf3df8862fc4ce6ed18d911013545b0928f3f8c20319819c14497"
+        },
+        {
+          "path": "polyhaven/restaurant/CashRegister_01/CashRegister_01.bin",
+          "bytes": 356396,
+          "sha256": "51cfd1329ae1700faaf4d1ce6116f73e795b6a31af7e86fbbb1047b57aa0fe3f"
+        },
+        {
+          "path": "polyhaven/restaurant/CashRegister_01/textures/CashRegister_01_glass_nor_gl_1k.jpg",
+          "bytes": 17077,
+          "sha256": "312e24f0f5d025a82bfb2fbc989ac239099ff8b4c46d3cd0125f07da18bd228a"
+        },
+        {
+          "path": "polyhaven/restaurant/CashRegister_01/textures/CashRegister_01_glass_diff_1k.jpg",
+          "bytes": 99676,
+          "sha256": "25607764f4956a2c59657b0eb4384a1623040ff7fa55acf18d69b2d6facfc1ec"
+        }
+      ],
+      "total_bytes": 1039472
+    },
+    {
+      "id": "Chandelier_01",
+      "name": "Chandelier 01",
+      "category_use": "restaurant",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/Chandelier_01",
+      "license": "CC0 1.0",
+      "authors": {
+        "Kirill Sannikov": "All"
+      },
+      "format": "glTF 1k (gltf+bin+textures)",
+      "files": [
+        {
+          "path": "polyhaven/restaurant/Chandelier_01/Chandelier_01_1k.gltf",
+          "bytes": 4438,
+          "sha256": "19a63453965dde6ace3159e2059c30adee81905e95a6beaf62b7f47d9283e724"
+        },
+        {
+          "path": "polyhaven/restaurant/Chandelier_01/textures/Chandelier_01_nor_gl_1k.jpg",
+          "bytes": 171686,
+          "sha256": "0830646c51d8d7a8af90b716768052aba973f9b2e43ac40fdaf7e5aeacbe0244"
+        },
+        {
+          "path": "polyhaven/restaurant/Chandelier_01/Chandelier_01.bin",
+          "bytes": 892104,
+          "sha256": "f476cc0c0eed8ccc31c49fc797e00ac6a0c8666c345aa933a9accd5762c06cd1"
+        },
+        {
+          "path": "polyhaven/restaurant/Chandelier_01/textures/Chandelier_01_arm_1k.jpg",
+          "bytes": 151301,
+          "sha256": "f557f4872ed9a586728df285b5ee7d1e4a48aef81d8040d1e423a7fc02602e4e"
+        },
+        {
+          "path": "polyhaven/restaurant/Chandelier_01/textures/Chandelier_01_diff_1k.jpg",
+          "bytes": 86766,
+          "sha256": "b52eaa35e990d61842006ee8c4a24e08c82e36d87e9ff7a751a6400547a0eba2"
+        }
+      ],
+      "total_bytes": 1306295
+    },
+    {
+      "id": "rollershutter_window_01",
+      "name": "Rollershutter Window 01",
+      "category_use": "restaurant",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/rollershutter_window_01",
+      "license": "CC0 1.0",
+      "authors": {
+        "MP": "All"
+      },
+      "format": "glTF 1k (gltf+bin+textures)",
+      "files": [
+        {
+          "path": "polyhaven/restaurant/rollershutter_window_01/rollershutter_window_01_1k.gltf",
+          "bytes": 4991,
+          "sha256": "fc80494f223d65c4c62ff3b163f8e51dd8d4d769ae1ad183383c0b6139495f42"
+        },
+        {
+          "path": "polyhaven/restaurant/rollershutter_window_01/textures/rollershutter_window_01_arm_1k.jpg",
+          "bytes": 592481,
+          "sha256": "2b13244dbcfa52dde2475bc6a5b088789ec96600e980d2048504a16cc302844b"
+        },
+        {
+          "path": "polyhaven/restaurant/rollershutter_window_01/rollershutter_window_01.bin",
+          "bytes": 54432,
+          "sha256": "a866c874c77c0f7600cd79b0af502d5f6333257e6ee86a2f00c4752ef50e2fbb"
+        },
+        {
+          "path": "polyhaven/restaurant/rollershutter_window_01/textures/rollershutter_window_01_graffiti_diff_1k.jpg",
+          "bytes": 660597,
+          "sha256": "6e8abb45823ad3eb125df82e5d3468151a703aee90a4a812ff34d7e9c32fcb8d"
+        },
+        {
+          "path": "polyhaven/restaurant/rollershutter_window_01/textures/rollershutter_window_01_nor_gl_1k.jpg",
+          "bytes": 360410,
+          "sha256": "3acc1e7a93e2dcc8b64fac3a8d6342e4af7ca67b2823178460418a535812ebeb"
+        },
+        {
+          "path": "polyhaven/restaurant/rollershutter_window_01/textures/rollershutter_window_01_diff_1k.jpg",
+          "bytes": 563314,
+          "sha256": "485d89e887227324c40479a7f759d733cfa4206493f3bbe2170e8dfbc69ae1dd"
+        }
+      ],
+      "total_bytes": 2236225
+    },
+    {
+      "id": "wooden_crate_01",
+      "name": "Wooden Crate 01",
+      "category_use": "farm",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/wooden_crate_01",
+      "license": "CC0 1.0",
+      "authors": {
+        "James Ray Cock": "All"
+      },
+      "format": "glTF 1k (gltf+bin+textures)",
+      "files": [
+        {
+          "path": "polyhaven/farm/wooden_crate_01/wooden_crate_01_1k.gltf",
+          "bytes": 5612,
+          "sha256": "fd9c6073acfc671e12b64666053f2805ae33aff5d3dbbcfe5c97c08c06644927"
+        },
+        {
+          "path": "polyhaven/farm/wooden_crate_01/textures/wooden_crate_01_diff_1k.jpg",
+          "bytes": 711292,
+          "sha256": "16653f4abaf4c1d9bca94bde3bd8c54d0ea9a5298d1648abcf57de1f7ecc34cc"
+        },
+        {
+          "path": "polyhaven/farm/wooden_crate_01/textures/wooden_crate_01_nor_gl_1k.jpg",
+          "bytes": 594076,
+          "sha256": "f4ea44c7dc1686123d337039cb713d74e8a2dbc6d1bd2beeac276d06f5df3fab"
+        },
+        {
+          "path": "polyhaven/farm/wooden_crate_01/wooden_crate_01.bin",
+          "bytes": 189408,
+          "sha256": "85f381f8035f7a6f2f3b848640894c6d3333b261946dd8a338c0fe19e0bea21e"
+        },
+        {
+          "path": "polyhaven/farm/wooden_crate_01/textures/wooden_crate_01_arm_1k.jpg",
+          "bytes": 776699,
+          "sha256": "cd0b031c3924905e16ffd78ead062c2cc274148c4104d09635310097738b4679"
+        }
+      ],
+      "total_bytes": 2277087
+    },
+    {
+      "id": "wine_barrel_01",
+      "name": "Wine Barrel 01",
+      "category_use": "farm",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/wine_barrel_01",
+      "license": "CC0 1.0",
+      "authors": {
+        "James Ray Cock": "All"
+      },
+      "format": "glTF 1k (gltf+bin+textures)",
+      "files": [
+        {
+          "path": "polyhaven/farm/wine_barrel_01/wine_barrel_01_1k.gltf",
+          "bytes": 6673,
+          "sha256": "503d3339677217c3241a3cdbc1c803ed1eb82d1a48f51436d1545ec5745ae8d8"
+        },
+        {
+          "path": "polyhaven/farm/wine_barrel_01/wine_barrel_01.bin",
+          "bytes": 385912,
+          "sha256": "d827c31afed824b923ea9168462c93ab3ad3a88c4a68b155bd35efb1a02cbf00"
+        },
+        {
+          "path": "polyhaven/farm/wine_barrel_01/textures/wine_barrel_01_diff_1k.jpg",
+          "bytes": 195980,
+          "sha256": "6bea25b4fadda0636b6b7e46e0cc15153eda21ef62c823d5ee2e06a5a7589214"
+        },
+        {
+          "path": "polyhaven/farm/wine_barrel_01/textures/wine_barrel_01_arm_1k.jpg",
+          "bytes": 172531,
+          "sha256": "be658e1389dbe8669e847b8fc7df8affdce46d6582f01ac701555b6446a40b9d"
+        },
+        {
+          "path": "polyhaven/farm/wine_barrel_01/textures/wine_barrel_01_nor_gl_1k.jpg",
+          "bytes": 163587,
+          "sha256": "86cdb0729b44d1687c75d895e6d0ef650f7580d70f3bcb52bce6fedc5fd79b6f"
+        }
+      ],
+      "total_bytes": 924683
+    },
+    {
+      "id": "grass_medium_01",
+      "name": "Grass Medium 01",
+      "category_use": "farm",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/grass_medium_01",
+      "license": "CC0 1.0",
+      "authors": {
+        "Rob Tuytel": "Photography",
+        "Rico Cilliers": "Modeling"
+      },
+      "format": "glTF 1k (gltf+bin+textures)",
+      "files": [
+        {
+          "path": "polyhaven/farm/grass_medium_01/grass_medium_01_1k.gltf",
+          "bytes": 27110,
+          "sha256": "3e5e2a314c94e16de54fd7c28e41709731fbd2b1613ab539f1544f622ddb6a85"
+        },
+        {
+          "path": "polyhaven/farm/grass_medium_01/textures/grass_medium_01_nor_gl_1k.jpg",
+          "bytes": 956166,
+          "sha256": "cae298d3d1d7ff7c7e210ad8ac772b96706e356f9315a6b04fde373ce01ccf1e"
+        },
+        {
+          "path": "polyhaven/farm/grass_medium_01/textures/grass_medium_01_diff_1k.jpg",
+          "bytes": 395673,
+          "sha256": "71495bd6a11fddcab0aaff38246fea1a7b802a705483f1c7cbca53955daa8050"
+        },
+        {
+          "path": "polyhaven/farm/grass_medium_01/textures/grass_medium_01_arm_1k.jpg",
+          "bytes": 679518,
+          "sha256": "9a3a30f72bc02f4398967c5b08f2d20cce30bd423a2613b42a727034296fa3ae"
+        },
+        {
+          "path": "polyhaven/farm/grass_medium_01/grass_medium_01.bin",
+          "bytes": 1006632,
+          "sha256": "f4587cabdb96a2e96d8be644923dc954a248edfaaa717a0ff224cacb898bee1f"
+        }
+      ],
+      "total_bytes": 3065099
+    },
+    {
+      "id": "seeding_tray_01",
+      "name": "Seedling Tray 01",
+      "category_use": "farm",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/seeding_tray_01",
+      "license": "CC0 1.0",
+      "authors": {
+        "Satyaki Mandal": "All"
+      },
+      "format": "glTF 1k (gltf+bin+textures)",
+      "files": [
+        {
+          "path": "polyhaven/farm/seeding_tray_01/seeding_tray_01_1k.gltf",
+          "bytes": 2796,
+          "sha256": "fee95dd272e869ef7f005f296124f42413682307683e16087b2ddd4162fce52d"
+        },
+        {
+          "path": "polyhaven/farm/seeding_tray_01/textures/seeding_tray_01_nor_gl_1k.jpg",
+          "bytes": 529459,
+          "sha256": "e5f4e74a2ee0f2a8f16f66121777f2e4d52229503d8bf44dc3b457d295c73401"
+        },
+        {
+          "path": "polyhaven/farm/seeding_tray_01/textures/seeding_tray_01_diff_1k.jpg",
+          "bytes": 461454,
+          "sha256": "2241196859ec2c70efbf993fd2d5a6456b5df1635d7479288abd80c96a82ce3b"
+        },
+        {
+          "path": "polyhaven/farm/seeding_tray_01/seeding_tray_01.bin",
+          "bytes": 236180,
+          "sha256": "7de298c9c9f2e0c4f59088223a98a4f370b2e1ea3ffd62ab4e09769eba3dc644"
+        },
+        {
+          "path": "polyhaven/farm/seeding_tray_01/textures/seeding_tray_01_arm_1k.jpg",
+          "bytes": 801168,
+          "sha256": "fdd026768fa96151f0fd38e689d1ac73785a96170fa073b0941e4273d28ffcf6"
+        }
+      ],
+      "total_bytes": 2031057
+    },
+    {
+      "id": "wicker_basket_01",
+      "name": "Wicker Basket 01",
+      "category_use": "farm",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/wicker_basket_01",
+      "license": "CC0 1.0",
+      "authors": {
+        "Kuutti Siitonen": "All"
+      },
+      "format": "glTF 1k (gltf+bin+textures)",
+      "files": [
+        {
+          "path": "polyhaven/farm/wicker_basket_01/wicker_basket_01_1k.gltf",
+          "bytes": 2792,
+          "sha256": "9ad86c33f00f46a18c9bc8bfc28c0036090ee819f7270d0028ec408512c04094"
+        },
+        {
+          "path": "polyhaven/farm/wicker_basket_01/textures/wicker_basket_01_arm_1k.jpg",
+          "bytes": 874111,
+          "sha256": "5150638cbcd8f1bc07b76af3b60b31a4c5e7d38ce66ac8906b9c3192f3283b9a"
+        },
+        {
+          "path": "polyhaven/farm/wicker_basket_01/textures/wicker_basket_01_nor_gl_1k.jpg",
+          "bytes": 549218,
+          "sha256": "d06024a37ef330d05bf128b8488f72769af05e72d266ffbc810d7f09ea2b32f9"
+        },
+        {
+          "path": "polyhaven/farm/wicker_basket_01/textures/wicker_basket_01_diff_1k.jpg",
+          "bytes": 679110,
+          "sha256": "15156c7855d5642f6bb594edfad5bcdcfe11f87f3e109956cb9e8fdb15fef921"
+        },
+        {
+          "path": "polyhaven/farm/wicker_basket_01/wicker_basket_01.bin",
+          "bytes": 624920,
+          "sha256": "8e96025ffcdc64a7e75d1aa980f2491b1219912a4554272cd1e192a966c399f8"
+        }
+      ],
+      "total_bytes": 2730151
+    },
+    {
+      "id": "rock_07",
+      "name": "Rock 07",
+      "category_use": "desert",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/rock_07",
+      "license": "CC0 1.0",
+      "authors": {
+        "Jenelle van Heerden": "All"
+      },
+      "format": "glTF 1k (gltf+bin+textures)",
+      "files": [
+        {
+          "path": "polyhaven/desert/rock_07/rock_07_1k.gltf",
+          "bytes": 2979,
+          "sha256": "efcc2dcaa133ff8ad5c865dc2135772e8f5dbc83fa38db2ee2cf25382436b6e6"
+        },
+        {
+          "path": "polyhaven/desert/rock_07/rock_07.bin",
+          "bytes": 468936,
+          "sha256": "e4a532a6d6cf4a08c288f501b790f32cba0528136a29959ce774c3cd39369e7e"
+        },
+        {
+          "path": "polyhaven/desert/rock_07/textures/rock_07_arm_1k.jpg",
+          "bytes": 309735,
+          "sha256": "1ed76e9a8542c76bdc6b7b018720ae1f52cd75d9f5ae719f613de3f5032cf4da"
+        },
+        {
+          "path": "polyhaven/desert/rock_07/textures/rock_07_diff_1k.jpg",
+          "bytes": 635452,
+          "sha256": "8ff1965aa1664cc4abcc0131c44ee2b97ab14d6e131d7a51429ff261eeb101c8"
+        },
+        {
+          "path": "polyhaven/desert/rock_07/textures/rock_07_nor_gl_1k.jpg",
+          "bytes": 766986,
+          "sha256": "57cb2210951aeb376164fce5f7c65f03e5599def04873b56cad0f173c275d78d"
+        }
+      ],
+      "total_bytes": 2184088
+    },
+    {
+      "id": "dead_quiver_branch_01",
+      "name": "Dead Quiver Branch 01",
+      "category_use": "desert",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/dead_quiver_branch_01",
+      "license": "CC0 1.0",
+      "authors": {
+        "Greg Zaal": "Photography",
+        "Jenelle van Heerden": "modeling"
+      },
+      "format": "glTF 1k (gltf+bin+textures)",
+      "files": [
+        {
+          "path": "polyhaven/desert/dead_quiver_branch_01/dead_quiver_branch_01_1k.gltf",
+          "bytes": 2866,
+          "sha256": "120a9bae2f367b414852fce40d28935db0559e66634827d2e7dc045764fd4b47"
+        },
+        {
+          "path": "polyhaven/desert/dead_quiver_branch_01/textures/dead_quiver_branch_01_nor_gl_1k.jpg",
+          "bytes": 1023490,
+          "sha256": "1d6603df36d0dd711d73e0ae2f067cd96f63d5e3ab0681d4a85bcb8df2049388"
+        },
+        {
+          "path": "polyhaven/desert/dead_quiver_branch_01/textures/dead_quiver_branch_01_diff_1k.jpg",
+          "bytes": 720703,
+          "sha256": "2da1b4bdd5ea430d7ad1ba2fb547bf4f18d9def6f711781be89972e004757d2a"
+        },
+        {
+          "path": "polyhaven/desert/dead_quiver_branch_01/dead_quiver_branch_01.bin",
+          "bytes": 363116,
+          "sha256": "d1a9890a4f83d7ac2ff62b98e46380ac48b72dd3290218daccf3cfa6d64ae4c8"
+        },
+        {
+          "path": "polyhaven/desert/dead_quiver_branch_01/textures/dead_quiver_branch_01_arm_1k.jpg",
+          "bytes": 595028,
+          "sha256": "9fc47d37b740a409fea889edc7f2d7bedac3d970a3a506092e18cfca10d2ed82"
+        }
+      ],
+      "total_bytes": 2705203
+    },
+    {
+      "id": "cheiridopsis_succulent",
+      "name": "Cheiridopsis Succulent",
+      "category_use": "desert",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/cheiridopsis_succulent",
+      "license": "CC0 1.0",
+      "authors": {
+        "James Ray Cock": "modeling",
+        "Jenelle van Heerden": "Photography"
+      },
+      "format": "glTF 1k (gltf+bin+textures)",
+      "files": [
+        {
+          "path": "polyhaven/desert/cheiridopsis_succulent/cheiridopsis_succulent_1k.gltf",
+          "bytes": 21966,
+          "sha256": "4db4005db3e8fea6fc7b99cddbd0904fd3f5f5ddceccbabe05b7fa04ede9bcd8"
+        },
+        {
+          "path": "polyhaven/desert/cheiridopsis_succulent/textures/cheiridopsis_succulent_nor_gl_1k.jpg",
+          "bytes": 724619,
+          "sha256": "aa2167206898b59410af2d7823c77a8b1f5409a659121ff4c7c82978a7b9f2b4"
+        },
+        {
+          "path": "polyhaven/desert/cheiridopsis_succulent/textures/cheiridopsis_succulent_diff_1k.jpg",
+          "bytes": 526293,
+          "sha256": "b58531b626a09af4e74e5c9763f5133cf92bed1ade2801936ebc901b54b4f245"
+        },
+        {
+          "path": "polyhaven/desert/cheiridopsis_succulent/textures/cheiridopsis_succulent_arm_1k.jpg",
+          "bytes": 484264,
+          "sha256": "f008b584bec837d7b6472cf682c31e2a3620d180070d61c79f4adb5dbb9a2269"
+        },
+        {
+          "path": "polyhaven/desert/cheiridopsis_succulent/cheiridopsis_succulent.bin",
+          "bytes": 2504328,
+          "sha256": "9f6dcd10acd9799d0cfe17edbaf3350f10028f2ecde152aafde86bd95513d347"
+        }
+      ],
+      "total_bytes": 4261470
+    },
+    {
+      "id": "red_sand",
+      "category_use": "desert",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/red_sand",
+      "license": "CC0 1.0",
+      "format": "PBR texture 1k jpg Diffuse/nor_gl/Rough/arm",
+      "files": [
+        {
+          "path": "polyhaven/textures/red_sand/red_sand_diff_1k.jpg",
+          "bytes": 506972,
+          "sha256": "bac024c281b5a03f95bd22c89207d188fa62a41ed22e8615535f0e1ce5885fbc"
+        },
+        {
+          "path": "polyhaven/textures/red_sand/red_sand_nor_gl_1k.jpg",
+          "bytes": 1142017,
+          "sha256": "b94d696ead345a8be6286a6597ba6ca1b75c549f466ece4211f2d6306569f9e3"
+        },
+        {
+          "path": "polyhaven/textures/red_sand/red_sand_rough_1k.jpg",
+          "bytes": 510252,
+          "sha256": "00daa43633a790fae4b33ca8c2b845843bb4d08a255733fb094b2f83dc56e762"
+        },
+        {
+          "path": "polyhaven/textures/red_sand/red_sand_arm_1k.jpg",
+          "bytes": 684472,
+          "sha256": "1bc5a154be585d096e5c72199f6072e970e57d98ca9f87f63c91dc692e36610e"
+        }
+      ],
+      "total_bytes": 2843713
+    },
+    {
+      "id": "wood_planks",
+      "category_use": "farm-barn",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/wood_planks",
+      "license": "CC0 1.0",
+      "format": "PBR texture 1k jpg Diffuse/nor_gl/Rough/arm",
+      "files": [
+        {
+          "path": "polyhaven/textures/wood_planks/wood_planks_diff_1k.jpg",
+          "bytes": 609525,
+          "sha256": "3b0669f683e4bf10f5a55a381cfa9669a7b8dfd921901829daa3b35acc2bbdec"
+        },
+        {
+          "path": "polyhaven/textures/wood_planks/wood_planks_nor_gl_1k.jpg",
+          "bytes": 652441,
+          "sha256": "d02abf113e17a8abe97e1be3e9d6d88add242e8c2291e2200d37aa8c68909f25"
+        },
+        {
+          "path": "polyhaven/textures/wood_planks/wood_planks_rough_1k.jpg",
+          "bytes": 299757,
+          "sha256": "1b7f115bfa25619b0a2db554eb1ab88a6fc5ef0b74ba4890611eae04d00b9829"
+        },
+        {
+          "path": "polyhaven/textures/wood_planks/wood_planks_arm_1k.jpg",
+          "bytes": 383696,
+          "sha256": "42ffe7f755e1a74c051342e8e5d48e573b6640f4313549f04ea127f19248babd"
+        }
+      ],
+      "total_bytes": 1945419
+    },
+    {
+      "id": "farm_furrows",
+      "category_use": "farm-barn",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/farm_furrows",
+      "license": "CC0 1.0",
+      "format": "PBR texture 1k jpg Diffuse/nor_gl/Rough/arm",
+      "files": [
+        {
+          "path": "polyhaven/textures/farm_furrows/farm_furrows_diff_1k.jpg",
+          "bytes": 717703,
+          "sha256": "991caba24cc555a968b98092bd0dd3a35da849e553012830062eab158c32bb22"
+        },
+        {
+          "path": "polyhaven/textures/farm_furrows/farm_furrows_nor_gl_1k.jpg",
+          "bytes": 1247756,
+          "sha256": "5e65f903ca3c4ab6199cb31b47fc76dbb247ea6e76027cc0708d72c166b20268"
+        },
+        {
+          "path": "polyhaven/textures/farm_furrows/farm_furrows_rough_1k.jpg",
+          "bytes": 455217,
+          "sha256": "00ce3484b9688847af234451c3b041d153ee8bb9e1ac1b50fafefb789ba668d8"
+        },
+        {
+          "path": "polyhaven/textures/farm_furrows/farm_furrows_arm_1k.jpg",
+          "bytes": 802555,
+          "sha256": "fee69ce8660796e1eb30d3244cb75d9d92b928b7b58389c3c119cfc2f82b242a"
+        }
+      ],
+      "total_bytes": 3223231
+    },
+    {
+      "id": "clay_roof_tiles",
+      "category_use": "farm-barn",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/clay_roof_tiles",
+      "license": "CC0 1.0",
+      "format": "PBR texture 1k jpg Diffuse/nor_gl/Rough/arm",
+      "files": [
+        {
+          "path": "polyhaven/textures/clay_roof_tiles/clay_roof_tiles_diff_1k.jpg",
+          "bytes": 878367,
+          "sha256": "aac0f4e742a2cce21afb5dfb523b47c720c6a8e2782a312b823608fe3f80eae6"
+        },
+        {
+          "path": "polyhaven/textures/clay_roof_tiles/clay_roof_tiles_nor_gl_1k.jpg",
+          "bytes": 1101177,
+          "sha256": "e6b364661f6c3045bf5268f684047968fc6550e5fa9b22b4b1266df47b495faa"
+        },
+        {
+          "path": "polyhaven/textures/clay_roof_tiles/clay_roof_tiles_rough_1k.jpg",
+          "bytes": 306665,
+          "sha256": "9dbddfda928ea582e520d5e6fe7fadcfb886a169df9aa8ecaefa689363679b58"
+        },
+        {
+          "path": "polyhaven/textures/clay_roof_tiles/clay_roof_tiles_arm_1k.jpg",
+          "bytes": 644850,
+          "sha256": "dc86408a71ded3d94b1ff1a7bf2253647118b07b83b611fea37a528dc41791cb"
+        }
+      ],
+      "total_bytes": 2931059
+    },
+    {
+      "id": "brick_wall_02",
+      "category_use": "restaurant",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/brick_wall_02",
+      "license": "CC0 1.0",
+      "format": "PBR texture 1k jpg Diffuse/nor_gl/Rough/arm",
+      "files": [
+        {
+          "path": "polyhaven/textures/brick_wall_02/brick_wall_02_diff_1k.jpg",
+          "bytes": 1032279,
+          "sha256": "e80aad85ff49b70af5e554d28adf1009adca409fe5d89c2647595254f972df9c"
+        },
+        {
+          "path": "polyhaven/textures/brick_wall_02/brick_wall_02_nor_gl_1k.jpg",
+          "bytes": 1121130,
+          "sha256": "ee1d7b11786a6c26245c02d6041aef0cda03431fc06a7509111575ce12bf422c"
+        },
+        {
+          "path": "polyhaven/textures/brick_wall_02/brick_wall_02_rough_1k.jpg",
+          "bytes": 391526,
+          "sha256": "0567ea80ad98578f7160ed7880352b3b84d877afe8abbb538c1bb02586aa6e64"
+        },
+        {
+          "path": "polyhaven/textures/brick_wall_02/brick_wall_02_arm_1k.jpg",
+          "bytes": 827713,
+          "sha256": "e93bd9b66d51317ca7016997df7aa345702366ae6c8f2b486677fa9075c88241"
+        }
+      ],
+      "total_bytes": 3372648
+    },
+    {
+      "id": "interior_tiles",
+      "category_use": "restaurant",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/interior_tiles",
+      "license": "CC0 1.0",
+      "format": "PBR texture 1k jpg Diffuse/nor_gl/Rough/arm",
+      "files": [
+        {
+          "path": "polyhaven/textures/interior_tiles/interior_tiles_diff_1k.jpg",
+          "bytes": 694562,
+          "sha256": "f267c4357e629f5ca2ab86f30da4fb0ae8c655a566cec6d81278df8d78dcca4a"
+        },
+        {
+          "path": "polyhaven/textures/interior_tiles/interior_tiles_nor_gl_1k.jpg",
+          "bytes": 414639,
+          "sha256": "fdfb9fe192d438176508290fe873e181d88c5e6444a43bbab2ec156c9a78aa33"
+        },
+        {
+          "path": "polyhaven/textures/interior_tiles/interior_tiles_rough_1k.jpg",
+          "bytes": 521038,
+          "sha256": "478b5cad03a064b9b25369223f8334d26c1bdc2cba08e3398c16234a4b2a1aaf"
+        },
+        {
+          "path": "polyhaven/textures/interior_tiles/interior_tiles_arm_1k.jpg",
+          "bytes": 564996,
+          "sha256": "e21a6758bb84ffce7baf0dd5937f77fa9e40c94d4d6b779097b1c5dd6189d81b"
+        }
+      ],
+      "total_bytes": 2195235
+    },
+    {
+      "id": "kenney_food-kit_selected",
+      "name": "Kenney Food Kit 2.0 selected sandwich ingredients (low-poly layer shapes; sandwich.glb nodes: lettuce/meat/bun/bun - separable layers for mirage build, retexture/scale giant; cabbage = lettuce stand-in, label honestly)",
+      "category_use": "desert-sandwich/food-concept",
+      "source": "Kenney",
+      "source_url": "https://kenney.nl/assets/food-kit",
+      "download_url": "https://kenney.nl/media/pages/assets/food-kit/83086fa91c-1719418518/kenney_food-kit.zip",
+      "archive_sha256": "cdad90853682499b94c9fda2f87678b24bfd8f3264e0ed323f6b6a27fd7c6f6f",
+      "license": "CC0 1.0",
+      "format": "GLB + Textures/colormap.png (external, keep relative path)",
+      "files": [
+        {
+          "path": "kenney-food-kit/sandwich-ingredients/sandwich.glb",
+          "bytes": 19724,
+          "sha256": "eba221f9fc24bdaad73467e58ce9c09ec4134baeec01f178e7bb3e87ce3b941e"
+        },
+        {
+          "path": "kenney-food-kit/sandwich-ingredients/bread.glb",
+          "bytes": 9468,
+          "sha256": "9bd9db117db654cf1157439d1257a8fc5915ea77a94fb876a5056522b9e49f46"
+        },
+        {
+          "path": "kenney-food-kit/sandwich-ingredients/cheese.glb",
+          "bytes": 60976,
+          "sha256": "092c9326a27fc51edfaa0353c411875993ac109ee5e8923b681cc39fbb6312d1"
+        },
+        {
+          "path": "kenney-food-kit/sandwich-ingredients/cheese-cut.glb",
+          "bytes": 13456,
+          "sha256": "3937390f5d3cf21434844d7aab87a9c9d1ce75a38e71177959ca5cbdc7a4db14"
+        },
+        {
+          "path": "kenney-food-kit/sandwich-ingredients/tomato.glb",
+          "bytes": 14084,
+          "sha256": "c2179712b2fd4f5832f79f09f7188c4bc92f05798229d0e58264e1ca2558f4cc"
+        },
+        {
+          "path": "kenney-food-kit/sandwich-ingredients/tomato-slice.glb",
+          "bytes": 12348,
+          "sha256": "fd9329c4fb881710e2d3029b703db9ad77151faafad5f2029913252275055ab1"
+        },
+        {
+          "path": "kenney-food-kit/sandwich-ingredients/cabbage.glb",
+          "bytes": 15360,
+          "sha256": "6ec1db20d0d1900ed72ff66cb836fe0b0b6bcf63387fb0ff1c15ff80b7647a5c"
+        },
+        {
+          "path": "kenney-food-kit/sandwich-ingredients/bacon.glb",
+          "bytes": 5696,
+          "sha256": "4b31e93d9bf20616edeab9bc7fe1e840fa0d8c53beaf81d303c70cd03d7d5c27"
+        },
+        {
+          "path": "kenney-food-kit/sandwich-ingredients/meat-patty.glb",
+          "bytes": 9092,
+          "sha256": "7f4e82eed617530fa0ff583f27aa68f19632124fd0160c81354680d928f662e3"
+        },
+        {
+          "path": "kenney-food-kit/sandwich-ingredients/egg-cooked.glb",
+          "bytes": 6752,
+          "sha256": "f33c84a8126b947b06f6433bb55e508aaa6e1c9ec2ee3c401251d5acf7456bf7"
+        },
+        {
+          "path": "kenney-food-kit/sandwich-ingredients/onion.glb",
+          "bytes": 8356,
+          "sha256": "fffc1da48e9dceaa6a3527d913d75f8e5169e75f27c944e4977be4959c247f39"
+        },
+        {
+          "path": "kenney-food-kit/sandwich-ingredients/carrot.glb",
+          "bytes": 16364,
+          "sha256": "621949f7fb7947a810a3f6adca7d6166c8f7ef5a1016737cd0d245d12d60ab4e"
+        },
+        {
+          "path": "kenney-food-kit/sandwich-ingredients/corn.glb",
+          "bytes": 14284,
+          "sha256": "81c5b7734ec740980d792eeebb39fe06bcbe8e098c625fe2311a5cea0dff8b7a"
+        },
+        {
+          "path": "kenney-food-kit/sandwich-ingredients/plate-dinner.glb",
+          "bytes": 27908,
+          "sha256": "f6085c9caae201e0d2f0e6ea816ba3ed38e22df0eb08b10c0b9356b0212ad18f"
+        },
+        {
+          "path": "kenney-food-kit/sandwich-ingredients/burger.glb",
+          "bytes": 34536,
+          "sha256": "b982f15d980ef49f3aa295fda03b1926b0b9a29d3d000d139e111d734474c99b"
+        },
+        {
+          "path": "kenney-food-kit/sandwich-ingredients/burger-cheese.glb",
+          "bytes": 25900,
+          "sha256": "1797e8031017d9d8ebdad93103f59e8ad56482b58665dcb2c6376172f997ef5b"
+        },
+        {
+          "path": "kenney-food-kit/sandwich-ingredients/Textures/colormap.png",
+          "bytes": 10715,
+          "sha256": "75baf74d9483a0fc56ac21ceba346fbe16fc24a2a1bf0524c53e6bbe802e1153"
+        },
+        {
+          "path": "kenney-food-kit/License.txt",
+          "bytes": 711,
+          "sha256": "32a081c2035dd4db47d850c83244da048165f0e53d71c076b76c1afc0590bc7f"
+        }
+      ],
+      "total_bytes": 305730
+    },
+    {
+      "id": "turkey-vulture",
+      "name": "Turkey Vulture (rigged, animated Idle/Walk/Peck/Call/Fly/Glide per source; waiter body base - bow tie/tray to add in build, not in file)",
+      "category_use": "vulture-waiter",
+      "source": "vinish.dev",
+      "source_url": "https://vinish.dev/free-3d-models/eagles-hawks-and-owls",
+      "download_url": "https://vinish-models.pages.dev/eagles-hawks-and-owls/turkey-vulture.glb",
+      "license": "CC BY 4.0 - ATTRIBUTION REQUIRED (not CC0)",
+      "attribution": "\"Turkey Vulture\" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0 - state changes if modified",
+      "format": "GLB",
+      "files": [
+        {
+          "path": "vulture-waiter/turkey-vulture.glb",
+          "bytes": 2732536,
+          "sha256": "e2259910d7d53094510af257ab4304750b8fd0f26421b9ce84f50d5e486ffa71"
+        }
+      ],
+      "total_bytes": 2732536
+    }
+  ],
+  "not_downloaded_honest": [
+    "Restaurant building shell / barn building: no small high-quality CC0 building GLTF on Poly Haven (modular_urban_apartments_facade 16.49MB 1k, modular_factory_facade 17.63MB 1k - skipped for size/look). Build shell in-engine from brick_wall_02 + interior_tiles + wood_planks + clay_roof_tiles + rollershutter_window_01 + dining/chalkboard/register/chandelier props. Quaternius/Kenney low-poly barn/restaurant kits exist CC0 but low-poly style clash + Quaternius out per standing collection rules, not pulled.",
+    "Wheat/corn crop rows: no Poly Haven wheat/corn model. Kenney corn.glb (single cob) + farm_furrows ground + grass_medium_01 + seeding_tray_01 pulled; crop rows = instanced grass/corn/Kevin per farm rule, or build wheat cards from grass texture in render lane.",
+    "Wooden farm fence: held fence_planks.glb (scatter demo) + held modular_chainlink_fence (leonida v13) - not re-downloaded. Wood_planks texture pulled for building proper post-and-rail fence in-engine.",
+    "Cheese/tomato/lettuce PBR hero models: none on Poly Haven. Kenney CC0 layer GLBs pulled for shapes; Poly Haven hamburger_buns/apple/avocado/onion/carrot_cake are the PBR hero food.",
+    "Mint griffon-vulture CC0 static AI-generated model found but NOT pulled: static statue, AI-generated, no rig - inferior to rigged CC BY turkey vulture for waiter performance."
+  ],
+  "total_bytes": 63445127
+}

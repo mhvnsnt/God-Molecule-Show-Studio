@@ -1,0 +1,1510 @@
+{
+ "episode": "God Molecule Ep2 THE CUSTOMER IS ALWAYS RIGHT",
+ "canvas": [
+  854,
+  480
+ ],
+ "fps": 24,
+ "chunk_totals_s": {
+  "1": 72.0,
+  "2": 72.0,
+  "3": 72.0,
+  "4": 72.0,
+  "5": 72.0,
+  "6": 50.0
+ },
+ "full_total_s": 410.0,
+ "hard_3d_no_flat_fallback": [
+  "restaurant",
+  "waiter"
+ ],
+ "hard_3d_occurrences": [
+  {
+   "chunk": 2,
+   "seg": 9,
+   "prop": "restaurant",
+   "t_start": 40.0,
+   "t_end": 44.0,
+   "dur": 4.0,
+   "frames": 96,
+   "src": "w4",
+   "framing": "wide",
+   "flags": [
+    "restaurant"
+   ],
+   "hard_3d": true
+  },
+  {
+   "chunk": 2,
+   "seg": 10,
+   "prop": "restaurant",
+   "t_start": 44.0,
+   "t_end": 49.0,
+   "dur": 5.0,
+   "frames": 120,
+   "src": "static",
+   "framing": "wide",
+   "flags": [
+    "paper",
+    "restaurant",
+    "thought"
+   ],
+   "hard_3d": true
+  },
+  {
+   "chunk": 2,
+   "seg": 11,
+   "prop": "restaurant",
+   "t_start": 49.0,
+   "t_end": 52.4,
+   "dur": 3.4,
+   "frames": 82,
+   "src": "hair",
+   "framing": "mars",
+   "flags": [
+    "restaurant"
+   ],
+   "hard_3d": true
+  },
+  {
+   "chunk": 2,
+   "seg": 13,
+   "prop": "restaurant",
+   "t_start": 58.0,
+   "t_end": 61.6,
+   "dur": 3.6,
+   "frames": 86,
+   "src": "static",
+   "framing": "mars",
+   "flags": [
+    "restaurant"
+   ],
+   "hard_3d": true
+  },
+  {
+   "chunk": 2,
+   "seg": 14,
+   "prop": "restaurant",
+   "t_start": 61.6,
+   "t_end": 67.0,
+   "dur": 5.4,
+   "frames": 130,
+   "src": "hair",
+   "framing": "wide",
+   "flags": [
+    "restaurant",
+    "thought",
+    "waiter"
+   ],
+   "hard_3d": true
+  },
+  {
+   "chunk": 2,
+   "seg": 14,
+   "prop": "waiter",
+   "t_start": 61.6,
+   "t_end": 67.0,
+   "dur": 5.4,
+   "frames": 130,
+   "src": "hair",
+   "framing": "wide",
+   "flags": [
+    "restaurant",
+    "thought",
+    "waiter"
+   ],
+   "hard_3d": true
+  },
+  {
+   "chunk": 2,
+   "seg": 15,
+   "prop": "restaurant",
+   "t_start": 67.0,
+   "t_end": 72.0,
+   "dur": 5.0,
+   "frames": 120,
+   "src": "next",
+   "framing": "nextwide",
+   "flags": [
+    "restaurant",
+    "thought",
+    "waiter"
+   ],
+   "hard_3d": true
+  },
+  {
+   "chunk": 2,
+   "seg": 15,
+   "prop": "waiter",
+   "t_start": 67.0,
+   "t_end": 72.0,
+   "dur": 5.0,
+   "frames": 120,
+   "src": "next",
+   "framing": "nextwide",
+   "flags": [
+    "restaurant",
+    "thought",
+    "waiter"
+   ],
+   "hard_3d": true
+  },
+  {
+   "chunk": 3,
+   "seg": 0,
+   "prop": "waiter",
+   "t_start": 0.0,
+   "t_end": 3.2,
+   "dur": 3.2,
+   "frames": 77,
+   "src": "next",
+   "framing": "kevin",
+   "flags": [
+    "waiter"
+   ],
+   "hard_3d": true
+  },
+  {
+   "chunk": 3,
+   "seg": 1,
+   "prop": "restaurant",
+   "t_start": 3.2,
+   "t_end": 8.6,
+   "dur": 5.4,
+   "frames": 130,
+   "src": "static",
+   "framing": "wide",
+   "flags": [
+    "restaurant",
+    "thought",
+    "waiter"
+   ],
+   "hard_3d": true
+  },
+  {
+   "chunk": 3,
+   "seg": 1,
+   "prop": "waiter",
+   "t_start": 3.2,
+   "t_end": 8.6,
+   "dur": 5.4,
+   "frames": 130,
+   "src": "static",
+   "framing": "wide",
+   "flags": [
+    "restaurant",
+    "thought",
+    "waiter"
+   ],
+   "hard_3d": true
+  },
+  {
+   "chunk": 3,
+   "seg": 2,
+   "prop": "restaurant",
+   "t_start": 8.6,
+   "t_end": 12.8,
+   "dur": 4.2,
+   "frames": 101,
+   "src": "hair",
+   "framing": "mars",
+   "flags": [
+    "restaurant"
+   ],
+   "hard_3d": true
+  },
+  {
+   "chunk": 3,
+   "seg": 3,
+   "prop": "restaurant",
+   "t_start": 12.8,
+   "t_end": 18.8,
+   "dur": 6.0,
+   "frames": 144,
+   "src": "next",
+   "framing": "nextwide",
+   "flags": [
+    "restaurant",
+    "thought",
+    "waiter"
+   ],
+   "hard_3d": true
+  },
+  {
+   "chunk": 3,
+   "seg": 3,
+   "prop": "waiter",
+   "t_start": 12.8,
+   "t_end": 18.8,
+   "dur": 6.0,
+   "frames": 144,
+   "src": "next",
+   "framing": "nextwide",
+   "flags": [
+    "restaurant",
+    "thought",
+    "waiter"
+   ],
+   "hard_3d": true
+  },
+  {
+   "chunk": 3,
+   "seg": 4,
+   "prop": "restaurant",
+   "t_start": 18.8,
+   "t_end": 25.8,
+   "dur": 7.0,
+   "frames": 168,
+   "src": "static",
+   "framing": "wide",
+   "flags": [
+    "restaurant",
+    "thought",
+    "waiter"
+   ],
+   "hard_3d": true
+  },
+  {
+   "chunk": 3,
+   "seg": 4,
+   "prop": "waiter",
+   "t_start": 18.8,
+   "t_end": 25.8,
+   "dur": 7.0,
+   "frames": 168,
+   "src": "static",
+   "framing": "wide",
+   "flags": [
+    "restaurant",
+    "thought",
+    "waiter"
+   ],
+   "hard_3d": true
+  },
+  {
+   "chunk": 3,
+   "seg": 5,
+   "prop": "restaurant",
+   "t_start": 25.8,
+   "t_end": 31.0,
+   "dur": 5.2,
+   "frames": 125,
+   "src": "hair",
+   "framing": "kevin",
+   "flags": [
+    "restaurant"
+   ],
+   "hard_3d": true
+  },
+  {
+   "chunk": 5,
+   "seg": 4,
+   "prop": "restaurant",
+   "t_start": 24.2,
+   "t_end": 31.2,
+   "dur": 7.0,
+   "frames": 168,
+   "src": "next",
+   "framing": "nextwide",
+   "flags": [
+    "concept",
+    "eaten",
+    "restaurant",
+    "thought"
+   ],
+   "hard_3d": true
+  }
+ ],
+ "all_prop_occurrences": [
+  {
+   "chunk": 1,
+   "seg": 1,
+   "prop": "bell",
+   "t_start": 0.9,
+   "t_end": 2.6,
+   "dur": 1.7,
+   "frames": 41,
+   "src": "w4",
+   "framing": "wide",
+   "flags": [
+    "bell",
+    "speed"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 1,
+   "seg": 3,
+   "prop": "bell",
+   "t_start": 5.2,
+   "t_end": 12.7,
+   "dur": 7.5,
+   "frames": 180,
+   "src": "static",
+   "framing": "mars",
+   "flags": [
+    "bell",
+    "thought"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 1,
+   "seg": 5,
+   "prop": "door",
+   "t_start": 19.2,
+   "t_end": 22.2,
+   "dur": 3.0,
+   "frames": 72,
+   "src": "hair",
+   "framing": "mars",
+   "flags": [
+    "door"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 1,
+   "seg": 17,
+   "prop": "bell",
+   "t_start": 61.2,
+   "t_end": 67.6,
+   "dur": 6.4,
+   "frames": 154,
+   "src": "static",
+   "framing": "wide",
+   "flags": [
+    "bell",
+    "thought"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 1,
+   "seg": 18,
+   "prop": "bell",
+   "t_start": 67.6,
+   "t_end": 72.0,
+   "dur": 4.4,
+   "frames": 106,
+   "src": "next",
+   "framing": "nextwide",
+   "flags": [
+    "bell",
+    "fadeout",
+    "thought"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 2,
+   "seg": 0,
+   "prop": "door",
+   "t_start": 0.0,
+   "t_end": 4.0,
+   "dur": 4.0,
+   "frames": 96,
+   "src": "hair",
+   "framing": "mars",
+   "flags": [
+    "door"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 2,
+   "seg": 1,
+   "prop": "sandwich",
+   "t_start": 4.0,
+   "t_end": 9.0,
+   "dur": 5.0,
+   "frames": 120,
+   "src": "static",
+   "framing": "wide",
+   "flags": [
+    "sandwich",
+    "thought"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 2,
+   "seg": 2,
+   "prop": "sandwich",
+   "t_start": 9.0,
+   "t_end": 14.4,
+   "dur": 5.4,
+   "frames": 130,
+   "src": "next",
+   "framing": "kevin",
+   "flags": [
+    "bite",
+    "sandwich"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 2,
+   "seg": 3,
+   "prop": "glass",
+   "t_start": 14.4,
+   "t_end": 17.8,
+   "dur": 3.4,
+   "frames": 82,
+   "src": "static",
+   "framing": "kevin",
+   "flags": [
+    "glass"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 2,
+   "seg": 5,
+   "prop": "glass",
+   "t_start": 22.4,
+   "t_end": 26.0,
+   "dur": 3.6,
+   "frames": 86,
+   "src": "next",
+   "framing": "kevin",
+   "flags": [
+    "glass"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 2,
+   "seg": 7,
+   "prop": "glass",
+   "t_start": 30.4,
+   "t_end": 35.4,
+   "dur": 5.0,
+   "frames": 120,
+   "src": "hair",
+   "framing": "kevin",
+   "flags": [
+    "glass"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 2,
+   "seg": 9,
+   "prop": "restaurant",
+   "t_start": 40.0,
+   "t_end": 44.0,
+   "dur": 4.0,
+   "frames": 96,
+   "src": "w4",
+   "framing": "wide",
+   "flags": [
+    "restaurant"
+   ],
+   "hard_3d": true
+  },
+  {
+   "chunk": 2,
+   "seg": 10,
+   "prop": "paper",
+   "t_start": 44.0,
+   "t_end": 49.0,
+   "dur": 5.0,
+   "frames": 120,
+   "src": "static",
+   "framing": "wide",
+   "flags": [
+    "paper",
+    "restaurant",
+    "thought"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 2,
+   "seg": 10,
+   "prop": "restaurant",
+   "t_start": 44.0,
+   "t_end": 49.0,
+   "dur": 5.0,
+   "frames": 120,
+   "src": "static",
+   "framing": "wide",
+   "flags": [
+    "paper",
+    "restaurant",
+    "thought"
+   ],
+   "hard_3d": true
+  },
+  {
+   "chunk": 2,
+   "seg": 11,
+   "prop": "restaurant",
+   "t_start": 49.0,
+   "t_end": 52.4,
+   "dur": 3.4,
+   "frames": 82,
+   "src": "hair",
+   "framing": "mars",
+   "flags": [
+    "restaurant"
+   ],
+   "hard_3d": true
+  },
+  {
+   "chunk": 2,
+   "seg": 12,
+   "prop": "paper",
+   "t_start": 52.4,
+   "t_end": 58.0,
+   "dur": 5.6,
+   "frames": 134,
+   "src": "next",
+   "framing": "kevin",
+   "flags": [
+    "paper"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 2,
+   "seg": 13,
+   "prop": "restaurant",
+   "t_start": 58.0,
+   "t_end": 61.6,
+   "dur": 3.6,
+   "frames": 86,
+   "src": "static",
+   "framing": "mars",
+   "flags": [
+    "restaurant"
+   ],
+   "hard_3d": true
+  },
+  {
+   "chunk": 2,
+   "seg": 14,
+   "prop": "restaurant",
+   "t_start": 61.6,
+   "t_end": 67.0,
+   "dur": 5.4,
+   "frames": 130,
+   "src": "hair",
+   "framing": "wide",
+   "flags": [
+    "restaurant",
+    "thought",
+    "waiter"
+   ],
+   "hard_3d": true
+  },
+  {
+   "chunk": 2,
+   "seg": 14,
+   "prop": "waiter",
+   "t_start": 61.6,
+   "t_end": 67.0,
+   "dur": 5.4,
+   "frames": 130,
+   "src": "hair",
+   "framing": "wide",
+   "flags": [
+    "restaurant",
+    "thought",
+    "waiter"
+   ],
+   "hard_3d": true
+  },
+  {
+   "chunk": 2,
+   "seg": 15,
+   "prop": "restaurant",
+   "t_start": 67.0,
+   "t_end": 72.0,
+   "dur": 5.0,
+   "frames": 120,
+   "src": "next",
+   "framing": "nextwide",
+   "flags": [
+    "restaurant",
+    "thought",
+    "waiter"
+   ],
+   "hard_3d": true
+  },
+  {
+   "chunk": 2,
+   "seg": 15,
+   "prop": "waiter",
+   "t_start": 67.0,
+   "t_end": 72.0,
+   "dur": 5.0,
+   "frames": 120,
+   "src": "next",
+   "framing": "nextwide",
+   "flags": [
+    "restaurant",
+    "thought",
+    "waiter"
+   ],
+   "hard_3d": true
+  },
+  {
+   "chunk": 3,
+   "seg": 0,
+   "prop": "waiter",
+   "t_start": 0.0,
+   "t_end": 3.2,
+   "dur": 3.2,
+   "frames": 77,
+   "src": "next",
+   "framing": "kevin",
+   "flags": [
+    "waiter"
+   ],
+   "hard_3d": true
+  },
+  {
+   "chunk": 3,
+   "seg": 1,
+   "prop": "restaurant",
+   "t_start": 3.2,
+   "t_end": 8.6,
+   "dur": 5.4,
+   "frames": 130,
+   "src": "static",
+   "framing": "wide",
+   "flags": [
+    "restaurant",
+    "thought",
+    "waiter"
+   ],
+   "hard_3d": true
+  },
+  {
+   "chunk": 3,
+   "seg": 1,
+   "prop": "waiter",
+   "t_start": 3.2,
+   "t_end": 8.6,
+   "dur": 5.4,
+   "frames": 130,
+   "src": "static",
+   "framing": "wide",
+   "flags": [
+    "restaurant",
+    "thought",
+    "waiter"
+   ],
+   "hard_3d": true
+  },
+  {
+   "chunk": 3,
+   "seg": 2,
+   "prop": "restaurant",
+   "t_start": 8.6,
+   "t_end": 12.8,
+   "dur": 4.2,
+   "frames": 101,
+   "src": "hair",
+   "framing": "mars",
+   "flags": [
+    "restaurant"
+   ],
+   "hard_3d": true
+  },
+  {
+   "chunk": 3,
+   "seg": 3,
+   "prop": "restaurant",
+   "t_start": 12.8,
+   "t_end": 18.8,
+   "dur": 6.0,
+   "frames": 144,
+   "src": "next",
+   "framing": "nextwide",
+   "flags": [
+    "restaurant",
+    "thought",
+    "waiter"
+   ],
+   "hard_3d": true
+  },
+  {
+   "chunk": 3,
+   "seg": 3,
+   "prop": "waiter",
+   "t_start": 12.8,
+   "t_end": 18.8,
+   "dur": 6.0,
+   "frames": 144,
+   "src": "next",
+   "framing": "nextwide",
+   "flags": [
+    "restaurant",
+    "thought",
+    "waiter"
+   ],
+   "hard_3d": true
+  },
+  {
+   "chunk": 3,
+   "seg": 4,
+   "prop": "restaurant",
+   "t_start": 18.8,
+   "t_end": 25.8,
+   "dur": 7.0,
+   "frames": 168,
+   "src": "static",
+   "framing": "wide",
+   "flags": [
+    "restaurant",
+    "thought",
+    "waiter"
+   ],
+   "hard_3d": true
+  },
+  {
+   "chunk": 3,
+   "seg": 4,
+   "prop": "waiter",
+   "t_start": 18.8,
+   "t_end": 25.8,
+   "dur": 7.0,
+   "frames": 168,
+   "src": "static",
+   "framing": "wide",
+   "flags": [
+    "restaurant",
+    "thought",
+    "waiter"
+   ],
+   "hard_3d": true
+  },
+  {
+   "chunk": 3,
+   "seg": 5,
+   "prop": "restaurant",
+   "t_start": 25.8,
+   "t_end": 31.0,
+   "dur": 5.2,
+   "frames": 125,
+   "src": "hair",
+   "framing": "kevin",
+   "flags": [
+    "restaurant"
+   ],
+   "hard_3d": true
+  },
+  {
+   "chunk": 3,
+   "seg": 7,
+   "prop": "farm",
+   "t_start": 36.6,
+   "t_end": 41.0,
+   "dur": 4.4,
+   "frames": 106,
+   "src": "w4",
+   "framing": "wide",
+   "flags": [
+    "farm",
+    "rise"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 3,
+   "seg": 8,
+   "prop": "farm",
+   "t_start": 41.0,
+   "t_end": 47.0,
+   "dur": 6.0,
+   "frames": 144,
+   "src": "static",
+   "framing": "wide",
+   "flags": [
+    "farm",
+    "thought"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 3,
+   "seg": 9,
+   "prop": "farm",
+   "t_start": 47.0,
+   "t_end": 50.6,
+   "dur": 3.6,
+   "frames": 86,
+   "src": "next",
+   "framing": "kevin",
+   "flags": [
+    "farm"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 3,
+   "seg": 10,
+   "prop": "farm",
+   "t_start": 50.6,
+   "t_end": 55.2,
+   "dur": 4.6,
+   "frames": 110,
+   "src": "hair",
+   "framing": "mars",
+   "flags": [
+    "farm"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 3,
+   "seg": 11,
+   "prop": "farm",
+   "t_start": 55.2,
+   "t_end": 61.4,
+   "dur": 6.2,
+   "frames": 149,
+   "src": "static",
+   "framing": "kevin",
+   "flags": [
+    "farm"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 3,
+   "seg": 12,
+   "prop": "farm",
+   "t_start": 61.4,
+   "t_end": 69.0,
+   "dur": 7.6,
+   "frames": 182,
+   "src": "next",
+   "framing": "nextwide",
+   "flags": [
+    "farm",
+    "thought"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 3,
+   "seg": 13,
+   "prop": "farm",
+   "t_start": 69.0,
+   "t_end": 72.0,
+   "dur": 3.0,
+   "frames": 72,
+   "src": "hair",
+   "framing": "wide",
+   "flags": [
+    "farm",
+    "flag",
+    "thought"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 4,
+   "seg": 0,
+   "prop": "farm",
+   "t_start": 0.0,
+   "t_end": 3.8,
+   "dur": 3.8,
+   "frames": 91,
+   "src": "next",
+   "framing": "kevin",
+   "flags": [
+    "farm",
+    "flag"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 4,
+   "seg": 1,
+   "prop": "farm",
+   "t_start": 3.8,
+   "t_end": 10.2,
+   "dur": 6.4,
+   "frames": 154,
+   "src": "static",
+   "framing": "mars",
+   "flags": [
+    "farm"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 4,
+   "seg": 2,
+   "prop": "farm",
+   "t_start": 10.2,
+   "t_end": 13.8,
+   "dur": 3.6,
+   "frames": 86,
+   "src": "hair",
+   "framing": "kevin",
+   "flags": [
+    "farm"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 4,
+   "seg": 3,
+   "prop": "farm",
+   "t_start": 13.8,
+   "t_end": 20.0,
+   "dur": 6.2,
+   "frames": 149,
+   "src": "next",
+   "framing": "nextwide",
+   "flags": [
+    "farm",
+    "thought"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 4,
+   "seg": 4,
+   "prop": "farm",
+   "t_start": 20.0,
+   "t_end": 26.0,
+   "dur": 6.0,
+   "frames": 144,
+   "src": "static",
+   "framing": "mars",
+   "flags": [
+    "farm"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 4,
+   "seg": 5,
+   "prop": "window",
+   "t_start": 26.0,
+   "t_end": 31.0,
+   "dur": 5.0,
+   "frames": 120,
+   "src": "hair",
+   "framing": "mars",
+   "flags": [
+    "window"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 4,
+   "seg": 6,
+   "prop": "paper",
+   "t_start": 31.0,
+   "t_end": 40.0,
+   "dur": 9.0,
+   "frames": 216,
+   "src": "static",
+   "framing": "wide",
+   "flags": [
+    "nibble",
+    "paper",
+    "thought",
+    "window"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 4,
+   "seg": 6,
+   "prop": "window",
+   "t_start": 31.0,
+   "t_end": 40.0,
+   "dur": 9.0,
+   "frames": 216,
+   "src": "static",
+   "framing": "wide",
+   "flags": [
+    "nibble",
+    "paper",
+    "thought",
+    "window"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 4,
+   "seg": 7,
+   "prop": "window",
+   "t_start": 40.0,
+   "t_end": 46.0,
+   "dur": 6.0,
+   "frames": 144,
+   "src": "next",
+   "framing": "nextwide",
+   "flags": [
+    "thought",
+    "window"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 4,
+   "seg": 8,
+   "prop": "paper",
+   "t_start": 46.0,
+   "t_end": 51.4,
+   "dur": 5.4,
+   "frames": 130,
+   "src": "next",
+   "framing": "kevin",
+   "flags": [
+    "nibble",
+    "paper"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 4,
+   "seg": 9,
+   "prop": "window",
+   "t_start": 51.4,
+   "t_end": 57.0,
+   "dur": 5.6,
+   "frames": 134,
+   "src": "hair",
+   "framing": "mars",
+   "flags": [
+    "window"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 4,
+   "seg": 10,
+   "prop": "bell",
+   "t_start": 57.0,
+   "t_end": 64.0,
+   "dur": 7.0,
+   "frames": 168,
+   "src": "static",
+   "framing": "wide",
+   "flags": [
+    "bell",
+    "thought",
+    "window"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 4,
+   "seg": 10,
+   "prop": "window",
+   "t_start": 57.0,
+   "t_end": 64.0,
+   "dur": 7.0,
+   "frames": 168,
+   "src": "static",
+   "framing": "wide",
+   "flags": [
+    "bell",
+    "thought",
+    "window"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 5,
+   "seg": 0,
+   "prop": "concept",
+   "t_start": 0.0,
+   "t_end": 4.6,
+   "dur": 4.6,
+   "frames": 110,
+   "src": "w4",
+   "framing": "wide",
+   "flags": [
+    "concept"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 5,
+   "seg": 1,
+   "prop": "concept",
+   "t_start": 4.6,
+   "t_end": 9.2,
+   "dur": 4.6,
+   "frames": 110,
+   "src": "next",
+   "framing": "kevin",
+   "flags": [
+    "concept"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 5,
+   "seg": 2,
+   "prop": "concept",
+   "t_start": 9.2,
+   "t_end": 16.2,
+   "dur": 7.0,
+   "frames": 168,
+   "src": "hair",
+   "framing": "mars",
+   "flags": [
+    "concept"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 5,
+   "seg": 3,
+   "prop": "concept",
+   "t_start": 16.2,
+   "t_end": 24.2,
+   "dur": 8.0,
+   "frames": 192,
+   "src": "static",
+   "framing": "wide",
+   "flags": [
+    "concept",
+    "eatfarm",
+    "farm",
+    "thought"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 5,
+   "seg": 3,
+   "prop": "farm",
+   "t_start": 16.2,
+   "t_end": 24.2,
+   "dur": 8.0,
+   "frames": 192,
+   "src": "static",
+   "framing": "wide",
+   "flags": [
+    "concept",
+    "eatfarm",
+    "farm",
+    "thought"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 5,
+   "seg": 4,
+   "prop": "concept",
+   "t_start": 24.2,
+   "t_end": 31.2,
+   "dur": 7.0,
+   "frames": 168,
+   "src": "next",
+   "framing": "nextwide",
+   "flags": [
+    "concept",
+    "eaten",
+    "restaurant",
+    "thought"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 5,
+   "seg": 4,
+   "prop": "restaurant",
+   "t_start": 24.2,
+   "t_end": 31.2,
+   "dur": 7.0,
+   "frames": 168,
+   "src": "next",
+   "framing": "nextwide",
+   "flags": [
+    "concept",
+    "eaten",
+    "restaurant",
+    "thought"
+   ],
+   "hard_3d": true
+  },
+  {
+   "chunk": 5,
+   "seg": 5,
+   "prop": "concept",
+   "t_start": 31.2,
+   "t_end": 37.2,
+   "dur": 6.0,
+   "frames": 144,
+   "src": "static",
+   "framing": "wide",
+   "flags": [
+    "concept",
+    "sandwich",
+    "thought"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 5,
+   "seg": 5,
+   "prop": "sandwich",
+   "t_start": 31.2,
+   "t_end": 37.2,
+   "dur": 6.0,
+   "frames": 144,
+   "src": "static",
+   "framing": "wide",
+   "flags": [
+    "concept",
+    "sandwich",
+    "thought"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 5,
+   "seg": 6,
+   "prop": "paper",
+   "t_start": 37.2,
+   "t_end": 42.6,
+   "dur": 5.4,
+   "frames": 130,
+   "src": "hair",
+   "framing": "kevin",
+   "flags": [
+    "paper"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 5,
+   "seg": 8,
+   "prop": "concept",
+   "t_start": 48.0,
+   "t_end": 54.0,
+   "dur": 6.0,
+   "frames": 144,
+   "src": "static",
+   "framing": "mars",
+   "flags": [
+    "concept"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 5,
+   "seg": 10,
+   "prop": "bell",
+   "t_start": 57.6,
+   "t_end": 65.0,
+   "dur": 7.4,
+   "frames": 178,
+   "src": "next",
+   "framing": "nextwide",
+   "flags": [
+    "bell",
+    "concept",
+    "thought"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 5,
+   "seg": 10,
+   "prop": "concept",
+   "t_start": 57.6,
+   "t_end": 65.0,
+   "dur": 7.4,
+   "frames": 178,
+   "src": "next",
+   "framing": "nextwide",
+   "flags": [
+    "bell",
+    "concept",
+    "thought"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 5,
+   "seg": 11,
+   "prop": "bell",
+   "t_start": 65.0,
+   "t_end": 72.0,
+   "dur": 7.0,
+   "frames": 168,
+   "src": "w4",
+   "framing": "wide",
+   "flags": [
+    "bell",
+    "fadeout"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 6,
+   "seg": 0,
+   "prop": "bell",
+   "t_start": 0.0,
+   "t_end": 8.0,
+   "dur": 8.0,
+   "frames": 192,
+   "src": "static",
+   "framing": "wide",
+   "flags": [
+    "bell",
+    "fadein",
+    "thought",
+    "void"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 6,
+   "seg": 1,
+   "prop": "glass",
+   "t_start": 8.0,
+   "t_end": 12.0,
+   "dur": 4.0,
+   "frames": 96,
+   "src": "next",
+   "framing": "kevin",
+   "flags": [
+    "glass",
+    "void"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 6,
+   "seg": 3,
+   "prop": "bell",
+   "t_start": 18.0,
+   "t_end": 26.0,
+   "dur": 8.0,
+   "frames": 192,
+   "src": "static",
+   "framing": "wide",
+   "flags": [
+    "bell",
+    "thought",
+    "void"
+   ],
+   "hard_3d": false
+  },
+  {
+   "chunk": 6,
+   "seg": 5,
+   "prop": "bell",
+   "t_start": 30.0,
+   "t_end": 40.0,
+   "dur": 10.0,
+   "frames": 240,
+   "src": "next",
+   "framing": "nextwide",
+   "flags": [
+    "bell",
+    "fadeout",
+    "thought",
+    "void"
+   ],
+   "hard_3d": false
+  }
+ ],
+ "anchors_854x480": {
+  "sandwich": [
+   425,
+   200,
+   615,
+   360
+  ],
+  "restaurant": [
+   476,
+   118,
+   834,
+   452
+  ],
+  "waiter": [
+   501,
+   122,
+   719,
+   378
+  ],
+  "farm": [
+   0,
+   142,
+   854,
+   480
+  ],
+  "concept": [
+   370,
+   40,
+   670,
+   330
+  ],
+  "bell": [
+   690,
+   348,
+   794,
+   408
+  ],
+  "paper": [
+   470,
+   404,
+   688,
+   456
+  ],
+  "glass": [
+   416,
+   272,
+   654,
+   480
+  ],
+  "door": [
+   300,
+   60,
+   430,
+   290
+  ],
+  "window": [
+   300,
+   60,
+   430,
+   290
+  ]
+ },
+ "z_order": [
+  "door",
+  "window",
+  "sandwich",
+  "glass",
+  "restaurant",
+  "paper",
+  "waiter",
+  "farm",
+  "concept",
+  "bell"
+ ],
+ "ass_files": {
+  "1": "/home/hatch/workspace/god-molecule-ep02-cut-dec21/work/ep02-clean.ass",
+  "2": "/home/hatch/workspace/god-molecule-ep02-chunks-dec21/pack/ep02-chunk2.ass",
+  "3": "/home/hatch/workspace/god-molecule-ep02-chunks-dec21/pack/ep02-chunk3.ass",
+  "4": "/home/hatch/workspace/god-molecule-ep02-chunks-dec21/pack/ep02-chunk4.ass",
+  "5": "/home/hatch/workspace/god-molecule-ep02-chunks-dec21/pack/ep02-chunk5.ass",
+  "6": "/home/hatch/workspace/god-molecule-ep02-chunks-dec21/pack/ep02-chunk6.ass"
+ },
+ "delivered_audio_source": {
+  "1": "/home/hatch/workspace/your_files/god-molecule-ep02-cut-dec21-clean.mp4",
+  "2": "/home/hatch/workspace/your_files/god-molecule-ep02-chunk2-dec21.mp4",
+  "3": "/home/hatch/workspace/your_files/god-molecule-ep02-chunk3-dec21.mp4",
+  "4": "/home/hatch/workspace/your_files/god-molecule-ep02-chunk4-dec21.mp4",
+  "5": "/home/hatch/workspace/your_files/god-molecule-ep02-chunk5-dec21.mp4",
+  "6": "/home/hatch/workspace/your_files/god-molecule-ep02-chunk6-dec21.mp4"
+ }
+}

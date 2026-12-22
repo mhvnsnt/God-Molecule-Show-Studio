@@ -1,0 +1,1 @@
+Owner Dec22: bell full 3D; Mars corner square crop removed clean alpha floating; no square crops anywhere. Thought-head region paste in build_chunks overlays must be replaced with clean-alpha Mars head render (mars_skel.glb), feathered alpha only, no rectangular window.
