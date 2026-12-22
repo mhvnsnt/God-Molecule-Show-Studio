@@ -1,0 +1,262 @@
+{
+  "registry": "God Molecule planet color presets",
+  "date": "2026-12-21",
+  "owner_direction": "Save each world as the default (regular) colors and the noncanonical colors; worlds stay default regular, noncanonical only when we want to go noncanonical (Dec 21 22:58 CST).",
+  "default_mode": "regular",
+  "toggle_key": "C",
+  "toggle": "key C switches regular default <-> noncanonical intentional, per planet, physics unchanged",
+  "modes": {
+    "regular": {
+      "label": "DEFAULT regular colors",
+      "canon": "default",
+      "source": "planet_presets.json palette (world-v4 physics registry palette, PR #109 palette)"
+    },
+    "noncanonical": {
+      "label": "NONCANONICAL INTENTIONAL designed colors",
+      "canon": "noncanonical intentional, opt-in only",
+      "source": "planet_colors_registry.json designed palettes (pink ground, green skies, scientific but cartoony)"
+    }
+  },
+  "planets": [
+    {
+      "seed": 20261,
+      "name": "Luph-73",
+      "biome": "lush",
+      "default_mode": "regular",
+      "regular": {
+        "sky_zenith": "#2961A8",
+        "sky_horizon": "#B8E0D1",
+        "atmosphere_fog": "#94C2B0",
+        "ground_grass": "#294C1C",
+        "ground_dark": "#122B0F",
+        "flora_canopy": "#14471A",
+        "trunk": "#472E1A",
+        "water_deep": "#031A29",
+        "water_shallow": "#09424D",
+        "sun": "#FFF5E0",
+        "sun_energy": 1.15,
+        "particle": "#BFD9F2"
+      },
+      "noncanonical": {
+        "ground": "#E86AA8",
+        "ground_shadow": "#9E3A6E",
+        "sky_zenith": "#14965E",
+        "sky_horizon": "#8FE3A8",
+        "atmosphere_fog": "#CFF7D8",
+        "water": "#12B5C9",
+        "flora": "#0E7A4D",
+        "flora_accent": "#FFD23F",
+        "fauna_body": "#FFF3D6",
+        "fauna_accent": "#7A2E8F",
+        "fauna_eye": "#1A1023"
+      },
+      "noncanonical_mechanisms": {
+        "sky": "Rayleigh scattering (N2/O2, blue) carved into a green window: ozone Chappuis band absorbs orange-red, trace NO2 + spore/pollen Mie haze absorbs blue-violet; what survives to the eye is green. Real version = pale mint at horizon (seen on Earth in severe storms); cartoon pushes it to full canopy green.",
+        "ground": "Pink ground: rhodochrosite (MnCO3) + rose-quartz sand + bacteriorhodopsin halophile mats in wet soil. Bacteriorhodopsin is a real purple-pink photosynthetic pigment (retinal-based, pre-chlorophyll Earth). Wet rain climate spreads the mats as ground cover, not patches.",
+        "water": "Cyan water: pure-water absorption (red absorbed first) + dissolved copper carbonate traces shifting blue toward teal.",
+        "flora": "Deep green flora keeps chlorophyll; yellow accent flowers read against pink ground (complementary pop)."
+      },
+      "cartoony_exaggeration_factor": 2.6
+    },
+    {
+      "seed": 20262,
+      "name": "Simidr-19",
+      "biome": "savanna",
+      "default_mode": "regular",
+      "regular": {
+        "sky_zenith": "#3370C7",
+        "sky_horizon": "#F2D99E",
+        "atmosphere_fog": "#DBBF8C",
+        "ground_grass": "#736B2E",
+        "ground_dark": "#47421A",
+        "flora_canopy": "#4C5C21",
+        "trunk": "#5C4024",
+        "water_deep": "#052447",
+        "water_shallow": "#124D65",
+        "sun": "#FFEBC7",
+        "sun_energy": 1.3,
+        "particle": "#D9B873"
+      },
+      "noncanonical": {
+        "ground": "#E87A8A",
+        "ground_shadow": "#9E3A4A",
+        "sky_zenith": "#3A9E3A",
+        "sky_horizon": "#E8F2A0",
+        "atmosphere_fog": "#F2E8B8",
+        "water": "#1FA8A0",
+        "flora": "#A85A12",
+        "flora_accent": "#5A7A1E",
+        "fauna_body": "#E8D8B0",
+        "fauna_accent": "#8A3A1E",
+        "fauna_eye": "#1A1023"
+      },
+      "noncanonical_mechanisms": {
+        "sky": "Dust Mie scattering: sub-micron iron-oxide dust forward-scatters and reddens direct sun, while the diffuse sky away from sun loses blue to dust absorption and red to ozone Chappuis -> yellow-green savanna sky. Dustier = greener-yellow, so weather drives sky color.",
+        "ground": "Peach-pink ground: hematite (Fe2O3) diluted in pale quartz sand = pink-orange, same pigment family as Mars red but washed out by rain seasons and pale parent rock.",
+        "water": "Teal waterholes: shallow water over pale pink sand mixes cyan absorption with pink bottom reflectance.",
+        "flora": "Amber dry grass (carotenoids after chlorophyll shutdown in dry season) + olive shrubs; amber on peach-pink separates by value, not hue."
+      },
+      "cartoony_exaggeration_factor": 2.2
+    },
+    {
+      "seed": 20263,
+      "name": "Thokaor-23",
+      "biome": "violet_ocean",
+      "default_mode": "regular",
+      "regular": {
+        "sky_zenith": "#45338C",
+        "sky_horizon": "#C299D9",
+        "atmosphere_fog": "#8778B8",
+        "ground_grass": "#29474C",
+        "ground_dark": "#142633",
+        "flora_canopy": "#333D6B",
+        "trunk": "#38293D",
+        "water_deep": "#1A0D4C",
+        "water_shallow": "#462872",
+        "sun": "#EBD9FF",
+        "sun_energy": 1.0,
+        "particle": "#CCD1FF"
+      },
+      "noncanonical": {
+        "ground": "#C94F8E",
+        "ground_shadow": "#6E2450",
+        "sky_zenith": "#6FCF3A",
+        "sky_horizon": "#D8F7A8",
+        "atmosphere_fog": "#E8F7C9",
+        "water": "#7A3AE0",
+        "flora": "#12C9B0",
+        "flora_accent": "#FF5A8A",
+        "fauna_body": "#B8F7FF",
+        "fauna_accent": "#FF5A8A",
+        "fauna_eye": "#140A24"
+      },
+      "noncanonical_mechanisms": {
+        "sky": "Chartreuse sky: thick humid air (1.14g, deep Rayleigh column) + dense ozone layer absorbing orange-red (Chappuis) + water-vapour continuum absorbing deep red; blue is eaten by Mie rain haze, leaving lime green. Heaviest air of the six = most saturated green.",
+        "ground": "Magenta-pink shores: purple sulfur bacteria + rhodochrosite muds at the violet-ocean edge; ground is the ocean pigment's land cousin, designed as one family.",
+        "water": "Violet ocean (kept from world-v4 identity): retinal/bacteriorhodopsin plankton blooms absorb green, reflect red+blue = violet. Real halophile blooms turn lakes exactly this pink-violet.",
+        "flora": "Cyan-teal flora: phycocyanin-dominant photosynthesis (blue-green algae pigment) harvesting the green sky light the ocean rejects."
+      },
+      "cartoony_exaggeration_factor": 2.8
+    },
+    {
+      "seed": 20264,
+      "name": "Ylaeio-2",
+      "biome": "crystal",
+      "default_mode": "regular",
+      "regular": {
+        "sky_zenith": "#73A8E6",
+        "sky_horizon": "#E6F2FF",
+        "atmosphere_fog": "#CCDEF2",
+        "ground_grass": "#668A99",
+        "ground_dark": "#527A8C",
+        "flora_canopy": "#8CD9E0",
+        "trunk": "#738C9E",
+        "water_deep": "#0D4061",
+        "water_shallow": "#538F9C",
+        "sun": "#F2FAFF",
+        "sun_energy": 1.2,
+        "particle": "#D9F2FF"
+      },
+      "noncanonical": {
+        "ground": "#E87AA8",
+        "ground_shadow": "#9E4470",
+        "sky_zenith": "#0E8A6E",
+        "sky_horizon": "#A8F2D0",
+        "atmosphere_fog": "#D8F7EA",
+        "water": "#3AC9E8",
+        "flora": "#D95F9E",
+        "flora_accent": "#8A6AE0",
+        "fauna_body": "#E8F7FF",
+        "fauna_accent": "#E86AA8",
+        "fauna_eye": "#10202A"
+      },
+      "noncanonical_mechanisms": {
+        "sky": "Deep teal-green sky: thin air = weak Rayleigh (dark zenith like high altitude), plus permanent oxygen airglow at 557.7nm (the exact green of aurora) and argon emission lines; low gravity lets the airglow layer sit visible all day.",
+        "ground": "Pale rose crystal ground: rose quartz + kunzite (pink spodumene, manganese-tinted) crystal fields; pink is mineral, not soil, so it sparkles and stays clean in thin air.",
+        "water": "Icy cyan meltwater: pure-water red absorption, no plankton tint in thin cold air.",
+        "flora": "Pink crystal flora: kunzite/rose-quartz growths as the 'plants', lavender amethyst accent tips; flora and ground are one crystal family so the whole landmass reads pink against cyan water and teal-green sky."
+      },
+      "cartoony_exaggeration_factor": 2.0
+    },
+    {
+      "seed": 20265,
+      "name": "Lukaph-62",
+      "biome": "ember",
+      "default_mode": "regular",
+      "regular": {
+        "sky_zenith": "#613326",
+        "sky_horizon": "#E08547",
+        "atmosphere_fog": "#A86642",
+        "ground_grass": "#4C3324",
+        "ground_dark": "#1F140F",
+        "flora_canopy": "#331A12",
+        "trunk": "#291A12",
+        "water_deep": "#140A0D",
+        "water_shallow": "#65280F",
+        "sun": "#FFB880",
+        "sun_energy": 1.05,
+        "particle": "#8C807A"
+      },
+      "noncanonical": {
+        "ground": "#D94F6A",
+        "ground_shadow": "#7A1E2E",
+        "sky_zenith": "#8AC91A",
+        "sky_horizon": "#F2E86A",
+        "atmosphere_fog": "#F7F2B8",
+        "water": "#0E6E6E",
+        "flora": "#F27A1A",
+        "flora_accent": "#FFD23F",
+        "fauna_body": "#2A1A12",
+        "fauna_accent": "#FFD23F",
+        "fauna_eye": "#FF3A2E"
+      },
+      "noncanonical_mechanisms": {
+        "sky": "Acid green-yellow sky: SO2 absorbs blue/UV strongly, sulfur aerosol Mie haze scatters yellow-green, CO2 column deepens it (1.28g). Same family as Venus yellow + sulfur chemistry, pushed green. Ash falls tint the horizon sulfur-yellow.",
+        "ground": "Ember pink-red ground: hematite ash + sulfur-stained basalt; pink-red is iron oxide at high concentration, darkened by fresh ash in shadow areas.",
+        "water": "Dark teal acid lakes: dissolved copper/iron sulfates (copper sulfate is blue, iron sulfate green) in acid water = deep teal, steaming edges.",
+        "flora": "Ember-orange flora: carotenoid-heavy heat flora, orange against pink-red ground separates by saturation + dark fauna silhouettes carry readability."
+      },
+      "cartoony_exaggeration_factor": 2.4
+    },
+    {
+      "seed": 20266,
+      "name": "Ekmi-9",
+      "biome": "frost",
+      "default_mode": "regular",
+      "regular": {
+        "sky_zenith": "#5780B8",
+        "sky_horizon": "#EBF5FF",
+        "atmosphere_fog": "#D4E6F5",
+        "ground_grass": "#99ADC7",
+        "ground_dark": "#8CA6C7",
+        "flora_canopy": "#295257",
+        "trunk": "#3D332E",
+        "water_deep": "#08294C",
+        "water_shallow": "#406E8F",
+        "sun": "#EBF5FF",
+        "sun_energy": 1.1,
+        "particle": "#F7FAFF"
+      },
+      "noncanonical": {
+        "ground": "#F2A8C4",
+        "ground_shadow": "#B86A8E",
+        "sky_zenith": "#1FA88A",
+        "sky_horizon": "#C9F7E8",
+        "atmosphere_fog": "#E8F7F2",
+        "water": "#1A5AC9",
+        "flora": "#1E7A66",
+        "flora_accent": "#E88AB0",
+        "fauna_body": "#FFFFFF",
+        "fauna_accent": "#3A6EA8",
+        "fauna_eye": "#0A1420"
+      },
+      "noncanonical_mechanisms": {
+        "sky": "Mint-green sky: methane absorbs red (CH4 bands, why Neptune/Uranus are blue-green and Titan haze is orange); here cold N2/CH4 air with ice-crystal Mie scattering flips Titan orange to mint. Ring shadow bands cross the sky pale.",
+        "ground": "Pink snow: snow algae (Chlamydomonas nivalis, real 'watermelon snow' on Earth) blooms pink-red in the snowpack; designed as full pink snowfields, not patches. Coldest planet, softest pink.",
+        "water": "Deep blue melt lakes: pure-water absorption at depth, no sediment, strongest blue of the six against pink snow.",
+        "flora": "Frost-teal flora + pink coral accents: teal conifer-analogues with algae-pink new growth matching the snow."
+      },
+      "cartoony_exaggeration_factor": 2.3
+    }
+  ]
+}

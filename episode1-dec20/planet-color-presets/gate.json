@@ -1,0 +1,16 @@
+{
+  "diffs": {
+    "Luph-73": 47.74,
+    "Simidr-19": 44.47,
+    "Thokaor-23": 62.66,
+    "Ylaeio-2": 47.27,
+    "Lukaph-62": 56.12,
+    "Ekmi-9": 42.57
+  },
+  "checks": {
+    "default_mode_regular": true,
+    "six_planets": true,
+    "both_palettes_each": true,
+    "toggle_visibly_changes_all": true
+  }
+}
