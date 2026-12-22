@@ -1,0 +1,33 @@
+{
+  "show": "God Molecule",
+  "episode": "Ep2 THE CUSTOMER IS ALWAYS RIGHT",
+  "updated": "2026-12-22",
+  "voices": {
+    "mars": {
+      "source": "owner recordings only",
+      "tts": "never",
+      "lines": "M2-01..30",
+      "next": "chunk 1 M2-01..09",
+      "treatment": "God Voice chain in post, record dry"
+    },
+    "kevin": {
+      "source": "Kokoro am_michael 0.95 locked",
+      "lines": "K2-01..21 + chant",
+      "status": "complete"
+    },
+    "waiter_vulture": {
+      "source": "owner recordings",
+      "ai_voice": "no, owner declined AI waiter voice",
+      "decision": "2026-12-22 09:44 CST owner: I'll record waiter lines myself along with Mars chunk 1",
+      "lines": [
+        "W2-01 I serve who waits.",
+        "W2-02 Then you are being served.",
+        "W2-03 You are in it. This is the wait. Enjoy the wait.",
+        "W2-04 The manager is also waiting. Everyone here is waiting. That is the menu."
+      ],
+      "record_with": "Mars chunk 1 session, separate files W2-01..04, dry plain recording",
+      "slots": "timed silent subtitle slots already in cut, drop in without picture re-edit",
+      "rig": "official vulture waiter rig locked, jaw lip-sync timing pass after recordings land"
+    }
+  }
+}
