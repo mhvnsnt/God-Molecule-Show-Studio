@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Sub,DejaVu Sans,23,&H00FFFFFF,&H00000000,&H00000000,-1,1,2,1,2,36,36,24
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:04.60,0:00:08.00,Sub,Desert sandwich. Very on-theme.
+Dialogue: 0,0:00:09.60,0:00:13.50,Sub,Munch. Munch. ...It is crunchy in a way that feels permanent.
+Dialogue: 0,0:00:18.30,0:00:21.90,Sub,You see? You are becoming transparent. That is growth.
+Dialogue: 0,0:00:22.90,0:00:25.00,Sub,My teeth are windows now.
+Dialogue: 0,0:00:26.50,0:00:29.90,Sub,Then look through them and tell me what you see.
+Dialogue: 0,0:00:30.90,0:00:34.80,Sub,I see... my own tongue. From the front. I do not like it.
+Dialogue: 0,0:00:35.90,0:00:39.50,Sub,Noted. The customer has spoken. We escalate.
+Dialogue: 0,0:00:44.60,0:00:47.70,Sub,Unauthorized existence. It is suing you.
+Dialogue: 0,0:00:49.50,0:00:52.10,Sub,It cannot sue me. I made it.
+Dialogue: 0,0:00:53.00,0:00:57.40,Sub,It says you made it without asking it. It says that is the whole case.
+Dialogue: 0,0:00:58.50,0:01:01.10,Sub,...That is a strong case.
+Dialogue: 0,0:01:02.40,0:01:05.80,Sub,I serve who waits.
+Dialogue: 0,0:01:07.50,0:01:09.40,Sub,We are waiting.
+Dialogue: 0,0:01:09.70,0:01:11.80,Sub,Then you are being served.
