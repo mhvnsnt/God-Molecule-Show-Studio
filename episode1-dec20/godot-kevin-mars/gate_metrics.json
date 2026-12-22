@@ -1,0 +1,7 @@
+{
+ "pass": 55,
+ "total": 55,
+ "fails": [],
+ "fk_sole_min_mm": 7.5,
+ "fk_arm_clearance_min_mm": 25.6
+}
