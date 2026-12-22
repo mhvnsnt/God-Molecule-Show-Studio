@@ -1,0 +1,19 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Sub,DejaVu Sans,23,&H00FFFFFF,&H00000000,&H00000000,-1,1,2,1,2,36,36,24
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:00.50,0:00:03.10,Sub,Finders keepers is the oldest law.
+Dialogue: 0,0:00:04.30,0:00:09.70,Sub,That is... actually the oldest law. Older than gravity.\NGravity had to find something first.
+Dialogue: 0,0:00:10.70,0:00:13.10,Sub,Do not encourage me. Them. Us.
+Dialogue: 0,0:00:20.50,0:00:25.50,Sub,The farm is not the answer. The farm is a question with\Noveralls. We go higher. We go to the idea itself.
+Dialogue: 0,0:00:31.60,0:00:39.60,Sub,Manager of reality. This is the customer. I have a complaint\Nabout hunger. It is everywhere. It is in my Kevin. It is in hundreds\Nof my Kevin. It is in the paper now.
+Dialogue: 0,0:00:46.50,0:00:50.70,Sub,That was my stomach. In your head. It sounds important in there.
+Dialogue: 0,0:00:51.90,0:00:56.50,Sub,Everything sounds important in there. That is the problem with headquarters.
+Dialogue: 0,0:00:57.60,0:01:03.60,Sub,The manager is not answering. So the customer will handle it.\NThe customer will order the concept itself.
