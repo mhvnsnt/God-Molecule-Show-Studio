@@ -1,0 +1,179 @@
+{
+  "repo": "mhvnsnt/God-Molecule-Show-Studio",
+  "base": "world/god_molecule_nested (1,113,883 splats, GATE W1 PASS)",
+  "today": [
+    "world v4 physics src/render.c",
+    "Godot physics pack 6 planet presets gate 76/76",
+    "Godot world pack + pull registry"
+  ],
+  "render": {
+    "engine": "Godot 4 web export / WebGL viewer (Spark three.js for splats)",
+    "gpu": "free only: local/web GPU, Colab/Kaggle backup, $0",
+    "cpu_fallback": "forbidden for final renders per TOP LAW"
+  },
+  "levels": [
+    {
+      "id": "L0",
+      "name": "Mars in canon starfield",
+      "container": "space",
+      "radius": 0.6,
+      "lighting": {
+        "key": "#5BBCF9",
+        "fill": "#F7A5F8",
+        "rim": "#B9FAFC",
+        "ambient": 0.18,
+        "god_rays": 0.35
+      },
+      "water": null,
+      "weather": {
+        "type": "starfield_drift",
+        "density": 0.6
+      },
+      "vegetation": null,
+      "particles": {
+        "type": "star_dust",
+        "count": 4000
+      },
+      "physics": {
+        "preset": "zero_g",
+        "breakable": []
+      },
+      "set": "modelled: Mars head hero + starfield shell"
+    },
+    {
+      "id": "L1",
+      "name": "Inside Mars head / Kevin district",
+      "container": "Mars skull",
+      "radius": 0.27,
+      "lighting": {
+        "key": "#FFD9A0",
+        "fill": "#6173F4",
+        "rim": "#B9FAFC",
+        "ambient": 0.35,
+        "god_rays": 0.8
+      },
+      "water": {
+        "type": "thought_lake",
+        "level": 0.12,
+        "flow": 0.3
+      },
+      "weather": {
+        "type": "dawn_mist_rain",
+        "density": 0.45
+      },
+      "vegetation": {
+        "type": "neuron_vines_island_grass",
+        "instances": 900
+      },
+      "particles": {
+        "type": "spores_fireflies",
+        "count": 2500
+      },
+      "physics": {
+        "preset": "earth_like",
+        "breakable": [
+          "thought_tower_crystals",
+          "island_bridges"
+        ]
+      },
+      "set": "modelled: 9 islands, thought towers, Kevin house (lit window/porch)"
+    },
+    {
+      "id": "L2",
+      "name": "Inside Kevin head / small planet",
+      "container": "Kevin head",
+      "radius": 0.0009,
+      "lighting": {
+        "key": "#B9FAFC",
+        "fill": "#2A2A72",
+        "rim": "#F7A5F8",
+        "ambient": 0.22,
+        "god_rays": 0.5
+      },
+      "water": {
+        "type": "planet_ocean",
+        "level": 0.4,
+        "flow": 0.6
+      },
+      "weather": {
+        "type": "night_clouds",
+        "density": 0.55
+      },
+      "vegetation": {
+        "type": "bubble_moss",
+        "instances": 300
+      },
+      "particles": {
+        "type": "thought_bubble_threads",
+        "count": 700
+      },
+      "physics": {
+        "preset": "low_g_moon",
+        "breakable": [
+          "thought_bubbles"
+        ]
+      },
+      "set": "modelled: planet+atmosphere, 7 thought bubbles on threads"
+    },
+    {
+      "id": "L3",
+      "name": "Concept lattice",
+      "container": "thought bubble 0",
+      "radius": 8.6e-05,
+      "lighting": {
+        "key": "#FFFFFF",
+        "fill": "#5BBCF9",
+        "rim": "#F7A5F8",
+        "ambient": 0.4,
+        "god_rays": 1.0
+      },
+      "water": null,
+      "weather": {
+        "type": "ribbon_current",
+        "density": 0.3
+      },
+      "vegetation": null,
+      "particles": {
+        "type": "concept_motes",
+        "count": 1200
+      },
+      "physics": {
+        "preset": "concept_no_gravity",
+        "breakable": [
+          "lattice_ribbons"
+        ]
+      },
+      "set": "modelled: 3 nested icosahedra + ribbons"
+    },
+    {
+      "id": "L4",
+      "name": "God Molecule N,N-DMT",
+      "container": "concept",
+      "radius": 4.3e-05,
+      "lighting": {
+        "key": "#B9FAFC",
+        "fill": "#6173F4",
+        "rim": "#FFFFFF",
+        "ambient": 0.5,
+        "god_rays": 0.65
+      },
+      "water": null,
+      "weather": {
+        "type": "electron_haze",
+        "density": 0.7
+      },
+      "vegetation": null,
+      "particles": {
+        "type": "electrons",
+        "count": 900
+      },
+      "physics": {
+        "preset": "molecular_vibration",
+        "breakable": [
+          "h_bonds_visual_only"
+        ]
+      },
+      "set": "modelled: indole ring, ethyl chain, N(CH3)2, H, bonds, electron haze"
+    }
+  ]
+}
