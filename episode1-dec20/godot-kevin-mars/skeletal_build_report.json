@@ -1,0 +1,183 @@
+{
+ "source": "static_v6_approved only (Kevin rig 1, Mars rig 0 floating head)",
+ "kevin": {
+  "file": "kevin_skel.glb",
+  "bytes": 4693804,
+  "src_verts": 389329,
+  "src_tris": 775630,
+  "dec_verts": 25742,
+  "dec_tris": 54934,
+  "cell_m": 0.011,
+  "bones": [
+   "Hips",
+   "Spine",
+   "Spine1",
+   "Spine2",
+   "Neck",
+   "Head",
+   "Jaw",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "LeftHandThumb1",
+   "LeftHandThumb2",
+   "LeftHandThumb3",
+   "LeftHandIndex1",
+   "LeftHandIndex2",
+   "LeftHandIndex3",
+   "LeftHandMiddle1",
+   "LeftHandMiddle2",
+   "LeftHandMiddle3",
+   "LeftHandRing1",
+   "LeftHandRing2",
+   "LeftHandRing3",
+   "LeftHandPinky1",
+   "LeftHandPinky2",
+   "LeftHandPinky3",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "RightHandThumb1",
+   "RightHandThumb2",
+   "RightHandThumb3",
+   "RightHandIndex1",
+   "RightHandIndex2",
+   "RightHandIndex3",
+   "RightHandMiddle1",
+   "RightHandMiddle2",
+   "RightHandMiddle3",
+   "RightHandRing1",
+   "RightHandRing2",
+   "RightHandRing3",
+   "RightHandPinky1",
+   "RightHandPinky2",
+   "RightHandPinky3",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase"
+  ],
+  "morphs": {
+   "blink_R": {
+    "src_max_mm": 7.06,
+    "dec_max_mm": 7.06,
+    "src_verts": 558
+   },
+   "blink_L": {
+    "src_max_mm": 8.58,
+    "dec_max_mm": 8.58,
+    "src_verts": 708
+   },
+   "AA": {
+    "src_max_mm": 1.51,
+    "dec_max_mm": 1.51,
+    "src_verts": 1062
+   },
+   "OH": {
+    "src_max_mm": 6.71,
+    "dec_max_mm": 6.71,
+    "src_verts": 1067
+   },
+   "EE": {
+    "src_max_mm": 3.79,
+    "dec_max_mm": 3.79,
+    "src_verts": 1062
+   },
+   "MM": {
+    "src_max_mm": 1.81,
+    "dec_max_mm": 1.81,
+    "src_verts": 1062
+   },
+   "FV": {
+    "src_max_mm": 3.51,
+    "dec_max_mm": 3.51,
+    "src_verts": 143
+   },
+   "smile": {
+    "src_max_mm": 7.45,
+    "dec_max_mm": 7.45,
+    "src_verts": 1395
+   }
+  },
+  "weight_sum_min": 0.9999998807907104,
+  "height_m": 1.7991766929626465
+ },
+ "mars": {
+  "file": "mars_skel.glb",
+  "bytes": 4432312,
+  "src_verts": 185099,
+  "src_tris": 367829,
+  "dec_verts": 22995,
+  "dec_tris": 46817,
+  "cell_m": 0.014,
+  "bones": [
+   "root",
+   "neck",
+   "head",
+   "jaw",
+   "eye.L",
+   "eye.R",
+   "dread_T",
+   "dread_L",
+   "dread_R",
+   "dread_BL",
+   "dread_BR",
+   "dread_B"
+  ],
+  "morphs": {
+   "blink_L": {
+    "src_max_mm": 32.07,
+    "dec_max_mm": 32.07,
+    "src_verts": 845
+   },
+   "blink_R": {
+    "src_max_mm": 28.29,
+    "dec_max_mm": 28.29,
+    "src_verts": 727
+   },
+   "AA": {
+    "src_max_mm": 12.16,
+    "dec_max_mm": 12.16,
+    "src_verts": 2078
+   },
+   "OH": {
+    "src_max_mm": 13.12,
+    "dec_max_mm": 13.12,
+    "src_verts": 2078
+   },
+   "EE": {
+    "src_max_mm": 12.47,
+    "dec_max_mm": 12.47,
+    "src_verts": 2078
+   },
+   "MM": {
+    "src_max_mm": 4.01,
+    "dec_max_mm": 4.01,
+    "src_verts": 2077
+   },
+   "smile": {
+    "src_max_mm": 11.57,
+    "dec_max_mm": 11.57,
+    "src_verts": 1003
+   },
+   "tongue_up": {
+    "src_max_mm": 14.86,
+    "dec_max_mm": 14.86,
+    "src_verts": 5015
+   },
+   "tongue_out": {
+    "src_max_mm": 24.85,
+    "dec_max_mm": 24.85,
+    "src_verts": 5015
+   }
+  },
+  "weight_sum_min": 1.0,
+  "height_m": 0.8418046832084656
+ }
+}

@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Sub,DejaVu Sans,23,&H00FFFFFF,&H00000000,&H00000000,-1,1,2,1,2,36,36,24
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:03.00,0:00:04.90,Sub,Oh, hey.
+Dialogue: 0,0:00:05.60,0:00:12.30,Sub,They say the customer is always right. But who is the customer\Nof existence? I am. And I would like to speak to the manager of reality.
+Dialogue: 0,0:00:13.10,0:00:17.30,Sub,...I will wait. I am very good at waiting. I invented waiting.\NBefore me, everything just happened immediately and nobody appreciated it.
+Dialogue: 0,0:00:25.80,0:00:30.47,Sub,Okay. New place. Quick question. Where is the food part of this place?
+Dialogue: 0,0:00:31.10,0:00:32.70,Sub,This is a desert, Kevin.
+Dialogue: 0,0:00:33.40,0:00:35.34,Sub,Right. And the food part is...
+Dialogue: 0,0:00:36.00,0:00:41.00,Sub,There is no food part. There is sand, and the idea of sand, and\Nunder that, more sand that is shy.
+Dialogue: 0,0:00:41.80,0:00:44.45,Sub,I am so hungry I could eat a concept.
+Dialogue: 0,0:00:45.20,0:00:49.00,Sub,Hunger is the body remembering it was once empty. I will fix this.
+Dialogue: 0,0:00:49.80,0:00:51.14,Sub,What about soup?
+Dialogue: 0,0:00:51.70,0:00:53.60,Sub,Soup is the only honest food.
+Dialogue: 0,0:00:54.40,0:00:58.40,Sub,I do not know what that means either. I just felt it was true\Nwhen I said it.
+Dialogue: 0,0:00:59.20,0:01:00.78,Sub,Then fix it with soup.
+Dialogue: 0,0:01:01.60,0:01:07.20,Sub,No. Soup must come to you. That is the law of soup. We will do\Nthis properly. We will do this like a customer.
