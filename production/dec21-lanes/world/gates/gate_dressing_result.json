@@ -1,0 +1,38 @@
+{
+  "gate": "DRESSING D1-D3",
+  "pass": true,
+  "checks": [
+    {
+      "name": "L0 lighting+weather+particles+physics+set",
+      "pass": true
+    },
+    {
+      "name": "L1 lighting+weather+particles+physics+set",
+      "pass": true
+    },
+    {
+      "name": "L2 lighting+weather+particles+physics+set",
+      "pass": true
+    },
+    {
+      "name": "L3 lighting+weather+particles+physics+set",
+      "pass": true
+    },
+    {
+      "name": "L4 lighting+weather+particles+physics+set",
+      "pass": true
+    },
+    {
+      "name": "D2 radii decreasing",
+      "pass": true
+    },
+    {
+      "name": "D2 particle budget <=10000",
+      "pass": true
+    },
+    {
+      "name": "D3 viewer stops+toggles",
+      "pass": true
+    }
+  ]
+}
