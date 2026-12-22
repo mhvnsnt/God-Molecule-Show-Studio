@@ -1,0 +1,14 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Sub,DejaVu Sans,23,&H00FFFFFF,&H00000000,&H00000000,-1,1,2,1,2,36,36,24
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:08.50,0:00:10.10,Sub,I am still hungry.
+Dialogue: 0,0:00:12.50,0:00:17.10,Sub,Hunger is the body way of saying the episode is over.
+Dialogue: 0,0:00:26.60,0:00:28.50,Sub,Oh, hey.
