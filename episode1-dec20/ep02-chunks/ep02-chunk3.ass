@@ -1,0 +1,22 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Sub,DejaVu Sans,23,&H00FFFFFF,&H00000000,&H00000000,-1,1,2,1,2,36,36,24
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:00.50,0:00:02.10,Sub,How long is the wait?
+Dialogue: 0,0:00:03.80,0:00:08.00,Sub,You are in it. This is the wait. Enjoy the wait.
+Dialogue: 0,0:00:09.10,0:00:12.30,Sub,I would like to speak to the manager.
+Dialogue: 0,0:00:13.40,0:00:18.40,Sub,The manager is also waiting. Everyone here is waiting. That is the menu.
+Dialogue: 0,0:00:26.30,0:00:30.30,Sub,I am still hungry, but now I am hungry in a building shape.
+Dialogue: 0,0:00:31.50,0:00:36.10,Sub,The customer has spoken again. We escalate further.\NWe go to the source. We go to the farm.
+Dialogue: 0,0:00:41.60,0:00:46.00,Sub,Munch. Munch. Munch. Munch.
+Dialogue: 0,0:00:47.50,0:00:49.40,Sub,Oh no. I am in season.
+Dialogue: 0,0:00:51.10,0:00:54.70,Sub,You see? The problem has been diversified.
+Dialogue: 0,0:00:55.70,0:01:00.70,Sub,Now there are hundreds of me and we are all still hungry.\NYou made more problem.
+Dialogue: 0,0:01:01.90,0:01:08.50,Sub,I made more customer. The customer is always right. Now we are\Nright hundreds of times. Reality has to listen now. It is outnumbered.

@@ -1,0 +1,17 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Sub,DejaVu Sans,23,&H00FFFFFF,&H00000000,&H00000000,-1,1,2,1,2,36,36,24
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:05.10,0:00:08.50,Sub,Oh. Oh, it is looking at us like we are the menu.
+Dialogue: 0,0:00:09.70,0:00:15.70,Sub,Concepts are high in fiber and low in meaning. Terrible macros.\NBut this one is honest. Watch.
+Dialogue: 0,0:00:43.10,0:00:47.20,Sub,It ate everything and I am still here. That feels like winning.
+Dialogue: 0,0:00:48.50,0:00:53.50,Sub,You are the customer. The concept could not eat the customer.\NThat would be bad business.
+Dialogue: 0,0:00:54.50,0:00:56.80,Sub,So I am safe because I am right?
+Dialogue: 0,0:00:58.20,0:01:04.60,Sub,You are safe because you are the one who is hungry. Hunger is\Nthe receipt. Nobody eats the receipt.
