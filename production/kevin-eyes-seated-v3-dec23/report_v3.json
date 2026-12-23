@@ -1,0 +1,199 @@
+{
+ "landmarks_mm": {
+  "mouth_centroid": [
+   114.0,
+   -3.6,
+   699.0
+  ],
+  "mouth_width": 55.70238269865513,
+  "mouth_height": 9.933114051818848,
+  "face_midline_y": -3.5765827553022014,
+  "nose_tip": [
+   157.0,
+   0.8,
+   730.8
+  ],
+  "chin_z": 639.8705840110779,
+  "crown_z": 905.5555462837219,
+  "bizygomatic_width": 182.3786199092865
+ },
+ "painted_fissure": {
+  "L": {
+   "n": 93,
+   "y_extent_mm": [
+    12.177617400884628,
+    46.50874227285385
+   ],
+   "z_extent_mm": [
+    769.8922514915466,
+    777.6708006858826
+   ],
+   "center_y_mm": 29.343179836869236,
+   "center_z_mm": 773.7815260887146,
+   "width_mm": 34.33112487196922,
+   "height_mm": 7.77854919433596
+  },
+  "R": {
+   "n": 116,
+   "y_extent_mm": [
+    -53.527024015784264,
+    -19.050874188542366
+   ],
+   "z_extent_mm": [
+    769.8428183794022,
+    777.6708006858826
+   ],
+   "center_y_mm": -36.288949102163315,
+   "center_z_mm": 773.7568095326424,
+   "width_mm": 34.4761498272419,
+   "height_mm": 7.827982306480408
+  }
+ },
+ "gnm_ratios": {
+  "ipd_mm": 61.7160758199279,
+  "eye_above_nose_tip_mm": 34.78290900182168,
+  "nose_tip_above_mouth_mm": 32.36060725350684,
+  "eye_above_mouth_mm": 67.14351625532852
+ },
+ "v2_centers_mm": {
+  "L": [
+   107.9,
+   27.2,
+   776.9
+  ],
+  "R": [
+   102.9,
+   -35.4,
+   775.8
+  ]
+ },
+ "v2_ipd_mm": 62.5666328211964,
+ "painted_sclera": {
+  "L": {
+   "n": 6,
+   "center_mm": [
+    110.6,
+    27.8,
+    773.2
+   ]
+  },
+  "R": {
+   "n": 6,
+   "center_mm": [
+    102.2,
+    -47.4,
+    769.6
+   ]
+  }
+ },
+ "seat_anchors_mm": {
+  "canthi_ipd": 65.63212893903255,
+  "sclera_ipd": 75.2,
+  "canon_ipd_0.40_bizygo": 72.9514479637146,
+  "gnm_scaled_eye_z": 764.8969844559086,
+  "sclera_z": 771.4000000000001,
+  "canthi_z": 773.7691678106785
+ },
+ "target": {
+  "half_ipd_mm": 35.630596150457855,
+  "ipd_mm": 71.26119230091571,
+  "eye_z_mm": 768.6887174221957,
+  "ipd_over_bizygomatic": 0.3907321611291959,
+  "ipd_over_mouth_width": 1.2793203602515952,
+  "eye_height_frac_chin_crown": 0.4848529337498806,
+  "eye_above_nose_tip_mm": 37.93094449967982,
+  "eye_above_mouth_mm": 69.69268174594222
+ },
+ "eye_L": {
+  "center_mm": [
+   104.2,
+   32.1,
+   768.7
+  ],
+  "R_mm": 10.0,
+  "lid_plane_x_mm": 115.4172345995903,
+  "apex_recessed_mm": 1.2,
+  "iris_dia_mm": 11.0,
+  "pupil_dia_mm": 4.2,
+  "iris_color_linear": [
+   0.07080878241778596,
+   0.02755125195585411,
+   0.015793318581129076
+  ],
+  "moved_from_v2_mm": [
+   -3.7,
+   4.9,
+   -8.2
+  ]
+ },
+ "eye_R": {
+  "center_mm": [
+   100.5,
+   -39.2,
+   768.7
+  ],
+  "R_mm": 10.0,
+  "lid_plane_x_mm": 111.73669621348381,
+  "apex_recessed_mm": 1.2,
+  "iris_dia_mm": 11.0,
+  "pupil_dia_mm": 4.2,
+  "iris_color_linear": [
+   0.066502053518619,
+   0.026702687880506032,
+   0.014666174310821525
+  ],
+  "moved_from_v2_mm": [
+   -2.3,
+   -3.8,
+   -7.1
+  ]
+ },
+ "eye_aperture_cut_tris": 369,
+ "fissure_cut_mm": [
+  29.0,
+  7.0
+ ],
+ "lid_drape_L": {
+  "verts": 42,
+  "max_move_mm": 0.9376146344588203
+ },
+ "lid_drape_R": {
+  "verts": 47,
+  "max_move_mm": 1.4715557840667262
+ },
+ "blink_L_max_travel_mm": 10.139151476323605,
+ "blink_R_max_travel_mm": 12.331819161772728,
+ "expr_brow_raise_L": {
+  "verts": 471,
+  "max_mm": 3.2555055804550648
+ },
+ "expr_brow_furrow_L": {
+  "verts": 471,
+  "max_mm": 3.896483685821295
+ },
+ "expr_squint_L": {
+  "verts": 454,
+  "max_mm": 2.283732173964381
+ },
+ "expr_brow_raise_R": {
+  "verts": 464,
+  "max_mm": 3.241203259676695
+ },
+ "expr_brow_furrow_R": {
+  "verts": 464,
+  "max_mm": 3.8361893966794014
+ },
+ "expr_squint_R": {
+  "verts": 377,
+  "max_mm": 2.3872023448348045
+ },
+ "expr_nose_wrinkle": {
+  "verts": 699,
+  "max_mm": 2.1931356750428677
+ },
+ "mouth_loop_smooth_max_mm": 2.296572085469961,
+ "expr_mouth_seal": {
+  "verts": 728,
+  "max_mm": 1.5010608073828116
+ }
+}
