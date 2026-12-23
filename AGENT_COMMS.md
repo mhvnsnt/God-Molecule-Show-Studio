@@ -17,3 +17,6 @@ Mars dread pack NOT landed: owner correction Dec 23 — forehead indentations an
 
 ## 2026-12-23 — Mars rig RESTORED landed; held dread pack superseded/replaced
 Owner correction fixed: forehead indentations + mouth/jaw weird in dread proof root-caused (jaw rotation sign reversed vs prior driver, chin up 72.7mm vs prior down 50.2mm; shipped 49k proxy displaced forehead mean 3.10mm/max 7.39mm; boundary hair dread weight mean 0.82 vs skin 0; pink tint bake). Corrected pack `mars-restored-dec23/`: perfect prior MARS_rig_v2 talk rig restored exact (non-hair 98,583 verts 0 changed weights, forehead/mouth ROI 0 changed, side-by-side pixel max diff 1/255), ONLY dread clump physics added, boundary-welded (boundary dread weight max 0.0). Candidate NOT APPROVED pending owner verdict. Held dread pack superseded, do not land it. Episode 1 untouched.
+
+## Dec 23 2026 Kevin eyes reseated v3 candidate NOT APPROVED
+Owner: v2 eyes too close/high. Root cause measured: v2 seated on dark brow/lash/nose-shadow centroid. V3 multi-anchor seat IPD 62.6->71.3mm, eye line z776->768.7, blink whole-eye both, mouth seal, GNM-named brow/squint/wrinkle drivers, walk/breathe/gesture proof. Pack production/kevin-eyes-seated-v3-dec23/ report+gates+proof+registry. Approved static_v6_approved, Kokoro am_michael, Ep1 untouched. Pending owner verdict.
