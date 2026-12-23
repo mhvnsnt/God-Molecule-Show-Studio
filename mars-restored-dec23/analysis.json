@@ -1,0 +1,118 @@
+{
+ "forehead_nonhair": {
+  "n": 6282,
+  "proxy_disp_mean_mm": 3.0995186525586513,
+  "proxy_disp_p95_mm": 5.259293369206075,
+  "proxy_disp_max_mm": 7.386363497727496
+ },
+ "mouth_jaw_nonhair": {
+  "n": 13680,
+  "proxy_disp_mean_mm": 3.1062061556649825,
+  "proxy_disp_p95_mm": 5.109579654249202,
+  "proxy_disp_max_mm": 8.01477844483494
+ },
+ "all": {
+  "n": 161528,
+  "proxy_disp_mean_mm": 3.0989874168844858,
+  "proxy_disp_p95_mm": 5.079121166087508,
+  "proxy_disp_max_mm": 8.492491590610292
+ },
+ "hair": {
+  "n": 62945,
+  "proxy_disp_mean_mm": 3.0864696145621893,
+  "proxy_disp_p95_mm": 5.100592318458653,
+  "proxy_disp_max_mm": 8.492491590610292
+ },
+ "verts_full": 161528,
+ "verts_proxy": 49006,
+ "tris_full": 322615,
+ "tris_proxy": 98689,
+ "boundary_hair": {
+  "n": 1420,
+  "dread_w_mean": 0.8210352661318192,
+  "dread_w_max": 0.9500000355765224,
+  "head_w_mean": 0.17896473396464552,
+  "src_dread_w_mean": 0.4000000059604645
+ },
+ "front_high_hair": {
+  "n": 5180,
+  "dread_w_mean": 0.23421280896062907,
+  "dread_w_max": 0.7368008308112621,
+  "head_w_mean": 0.7657871883118015,
+  "src_dread_w_mean": 0.4000000059604645
+ },
+ "hair_all": {
+  "n": 62945,
+  "dread_w_mean": 0.5022783132350667,
+  "dread_w_max": 0.9500000376719981,
+  "head_w_mean": 0.49772168595469,
+  "src_dread_w_mean": 0.4000000059604645
+ },
+ "nonhair_weight_maxdiff": 0.0004991888999938965,
+ "nonhair_changed_gt1e-4": 237,
+ "mouth_jaw_w_quant_err_max": 0.004998878799378872,
+ "jaw_w_dropped_le0.005_n": 376,
+ "prior_drivers": [
+  [
+   "pose.bones[\"jaw\"].rotation_euler",
+   0,
+   "jaw_open * 0.261799"
+  ],
+  [
+   "pose.bones[\"jaw\"].location",
+   2,
+   "-0.045 * jaw_open"
+  ]
+ ],
+ "prior_bones": [
+  "root",
+  "neck",
+  "head",
+  "jaw",
+  "eye.L",
+  "eye.R",
+  "dread_T",
+  "dread_L",
+  "dread_R",
+  "dread_BL",
+  "dread_BR",
+  "dread_B"
+ ],
+ "chin_point": [
+  -0.008249999955296516,
+  -0.47486361861228943,
+  0.042150404304265976
+ ],
+ "prior_chin_disp_jawopen0.25_mm": 23.91716199777532,
+ "prior_chin_dz_jawopen0.25_mm": -21.895999237661222,
+ "prior_chin_disp_jawopen0.6_mm": 56.224777192228665,
+ "prior_chin_dz_jawopen0.6_mm": -50.158349386757564,
+ "prior_chin_disp_jawopen1.0_mm": 91.43239744110893,
+ "prior_chin_dz_jawopen1.0_mm": -78.76745550658887,
+ "dread_chin_disp_jawa0.45_mm": 62.36034554993582,
+ "dread_chin_dz_jawa0.45_mm": 49.21632319419689,
+ "dread_chin_disp_jawa0.65_mm": 90.00173775405176,
+ "dread_chin_dz_jawa0.65_mm": 72.65749567976013,
+ "dread_chin_disp_jawa0.85_mm": 117.56213446912412,
+ "dread_chin_dz_jawa0.85_mm": 96.94510574839177,
+ "tint_hair_factor": [
+  2.4,
+  0.55,
+  1.7
+ ],
+ "tint_skin_factor": [
+  0.5,
+  0.85,
+  1.75
+ ],
+ "vc_median_hair": [
+  0.0011129323005055387,
+  0.04543420051534971,
+  0.40197786688804626
+ ],
+ "vc_median_skin": [
+  0.0006070539820939302,
+  0.042311422526836395,
+  0.3864295184612274
+ ]
+}
