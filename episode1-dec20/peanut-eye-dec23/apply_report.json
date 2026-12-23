@@ -1,0 +1,74 @@
+{
+ "params": {
+  "globe_sx": 1.12,
+  "globe_sy": 1.06,
+  "globe_sz": 1.1,
+  "globe_fwd": 0.016,
+  "filler_fx": 1.48,
+  "filler_fy": 1.22,
+  "filler_fz": 1.52,
+  "filler_back": 0.018
+ },
+ "eyes": {
+  "GNM_Eye_L": {
+   "center_before": [
+    0.1276,
+    -0.1683,
+    0.0165
+   ],
+   "size_before": [
+    0.0972,
+    0.1025,
+    0.0972
+   ],
+   "globe_front_y_before": -0.2196,
+   "globe_front_y_after": -0.2387,
+   "globe_size_after": [
+    0.1089,
+    0.1087,
+    0.1069
+   ],
+   "filler_center": [
+    0.1276,
+    -0.1663,
+    0.0165
+   ],
+   "filler_radii": [
+    0.0719,
+    0.0625,
+    0.0739
+   ],
+   "filler_front_y": -0.2289
+  },
+  "GNM_Eye_R": {
+   "center_before": [
+    -0.1414,
+    -0.1644,
+    0.0186
+   ],
+   "size_before": [
+    0.1046,
+    0.1103,
+    0.1046
+   ],
+   "globe_front_y_before": -0.2196,
+   "globe_front_y_after": -0.2389,
+   "globe_size_after": [
+    0.1172,
+    0.1169,
+    0.1151
+   ],
+   "filler_center": [
+    -0.1414,
+    -0.1624,
+    0.0186
+   ],
+   "filler_radii": [
+    0.0774,
+    0.0673,
+    0.0795
+   ],
+   "filler_front_y": -0.2297
+  }
+ }
+}

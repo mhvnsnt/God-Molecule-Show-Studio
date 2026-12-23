@@ -1,0 +1,42 @@
+{
+ "jaw1": {
+  "chin_d_mm": [
+   0.0,
+   27.6,
+   -32.1
+  ],
+  "upper_teeth_max_move_mm": 0.0,
+  "lower_teeth_dz_mm": -43.3,
+  "skin_keys": 73
+ },
+ "talk": {
+  "chin_d_mm": [
+   -0.0,
+   34.9,
+   -39.4
+  ],
+  "upper_teeth_max_move_mm": 0.0,
+  "lower_teeth_dz_mm": -49.2,
+  "skin_keys": 73
+ },
+ "AA": {
+  "chin_d_mm": [
+   0.0,
+   23.2,
+   -27.6
+  ],
+  "upper_teeth_max_move_mm": 0.0,
+  "lower_teeth_dz_mm": -32.3,
+  "skin_keys": 73
+ },
+ "blink": {
+  "chin_d_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "upper_teeth_max_move_mm": 0.0,
+  "lower_teeth_dz_mm": 0.0,
+  "skin_keys": 73
+ }
+}
