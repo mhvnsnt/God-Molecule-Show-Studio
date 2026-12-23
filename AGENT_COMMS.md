@@ -10,3 +10,7 @@ Standing rules applied: finished work lands on main same session, verified read-
 God Molecule canon reminders: Mars is a floating head, no body ever; second large Mars head is a feature, never removed; bible/storyboard/script/verbatim owner orders are source truth; exact upgrades only, side-by-side proof, no flatten/scale regression.
 
 This file was created Dec 21, 2026 during the full landing sweep because this repo had handoffs but no AGENT_COMMS.md; conversation knowledge must not stay hostage in chat.
+
+## 2026-12-23 — SoReal-systems quality pack APPROVED and landed; Mars dread pack HELD
+Owner APPROVED SoReal quality Dec 23. Landed as approved base `world/soreal-quality-dec23/` (27 files, gate 73/73, MANIFEST.sha256 verified before landing; proof media as b64 chunks, excluded asset binaries listed in manifest for re-pull/rebuild).
+Mars dread pack NOT landed: owner correction Dec 23 — forehead indentations and mouth/jaw regression seen in dread proof; restore perfect prior talk rig, hair/dread physics only, touch nothing else. Held until face-restoration lane verifies no regressed face rig / corrected pack ready.
