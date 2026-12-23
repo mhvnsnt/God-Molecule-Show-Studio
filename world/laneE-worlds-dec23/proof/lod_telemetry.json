@@ -1,0 +1,48 @@
+{
+	"lod_rule": "beetles<55m bugs<70m motes<80m npcs<120m grazers<130m birds<220m; tree LOD 34/170/340 MultiMesh",
+	"occlusion": "BoxOccluder3D x3 + project occlusion culling on; renderer culls behind-hill instances",
+	"rows": [
+		{
+			"distance_m": 25.0,
+			"draw_calls": 839,
+			"lod_visible": {
+				"beetles": 18,
+				"birds": 18,
+				"butterflies": 30,
+				"dragonflies": 19,
+				"grazers": 12,
+				"motes": 90,
+				"npcs": 4
+			},
+			"primitives": 4205221
+		},
+		{
+			"distance_m": 60.0,
+			"draw_calls": 759,
+			"lod_visible": {
+				"beetles": 4,
+				"birds": 18,
+				"butterflies": 15,
+				"dragonflies": 7,
+				"grazers": 12,
+				"motes": 62,
+				"npcs": 4
+			},
+			"primitives": 4144955
+		},
+		{
+			"distance_m": 120.0,
+			"draw_calls": 293,
+			"lod_visible": {
+				"beetles": 0,
+				"birds": 18,
+				"butterflies": 0,
+				"dragonflies": 0,
+				"grazers": 4,
+				"motes": 0,
+				"npcs": 0
+			},
+			"primitives": 2539125
+		}
+	]
+}

@@ -1,0 +1,152 @@
+{
+ "splats_total": 1113883,
+ "levels": 5,
+ "frames": [
+  {
+   "frame": 0,
+   "label": "L0 Mars head",
+   "distance": 1.5499999999999998,
+   "splats_drawn": 389917
+  },
+  {
+   "frame": 1,
+   "label": "L0 Mars head",
+   "distance": 1.3870419873416187,
+   "splats_drawn": 392203
+  },
+  {
+   "frame": 2,
+   "label": "L0 Mars head",
+   "distance": 1.071691629970878,
+   "splats_drawn": 398099
+  },
+  {
+   "frame": 3,
+   "label": "L1 inside Mars head",
+   "distance": 0.800446194001175,
+   "splats_drawn": 401079
+  },
+  {
+   "frame": 4,
+   "label": "L1 inside Mars head",
+   "distance": 0.6470476676386892,
+   "splats_drawn": 397239
+  },
+  {
+   "frame": 5,
+   "label": "L1 inside Mars head",
+   "distance": 0.6104563112384636,
+   "splats_drawn": 394913
+  },
+  {
+   "frame": 6,
+   "label": "L1 inside Mars head",
+   "distance": 0.5279089707591827,
+   "splats_drawn": 380457
+  },
+  {
+   "frame": 7,
+   "label": "L1 Kevin house",
+   "distance": 0.4211942099663974,
+   "splats_drawn": 346784
+  },
+  {
+   "frame": 8,
+   "label": "L1 Kevin house",
+   "distance": 0.3390724717074234,
+   "splats_drawn": 289959
+  },
+  {
+   "frame": 9,
+   "label": "L1 Kevin house",
+   "distance": 0.30120165506822655,
+   "splats_drawn": 233993
+  },
+  {
+   "frame": 10,
+   "label": "L1 Kevin house",
+   "distance": 0.252507652083533,
+   "splats_drawn": 209279
+  },
+  {
+   "frame": 11,
+   "label": "L1 Kevin house",
+   "distance": 0.144652656998173,
+   "splats_drawn": 185772
+  },
+  {
+   "frame": 12,
+   "label": "L2 inside Kevin head",
+   "distance": 0.07258767462620903,
+   "splats_drawn": 162403
+  },
+  {
+   "frame": 13,
+   "label": "L2 inside Kevin head",
+   "distance": 0.04158289823441259,
+   "splats_drawn": 151915
+  },
+  {
+   "frame": 14,
+   "label": "L2 inside Kevin head",
+   "distance": 0.03433944441048389,
+   "splats_drawn": 169167
+  },
+  {
+   "frame": 15,
+   "label": "L2 inside Kevin head",
+   "distance": 0.019527087251779544,
+   "splats_drawn": 253663
+  },
+  {
+   "frame": 16,
+   "label": "L2 inside Kevin head",
+   "distance": 0.006945440132127666,
+   "splats_drawn": 358528
+  },
+  {
+   "frame": 17,
+   "label": "L3 concept lattice",
+   "distance": 0.0023672081670744975,
+   "splats_drawn": 294454
+  },
+  {
+   "frame": 18,
+   "label": "L3 concept lattice",
+   "distance": 0.0011844146539615032,
+   "splats_drawn": 174464
+  },
+  {
+   "frame": 19,
+   "label": "L3 concept lattice",
+   "distance": 0.001005482583412346,
+   "splats_drawn": 152009
+  },
+  {
+   "frame": 20,
+   "label": "L3 concept lattice",
+   "distance": 0.0006426463401365661,
+   "splats_drawn": 109074
+  },
+  {
+   "frame": 21,
+   "label": "L4 God Molecule",
+   "distance": 0.0003477873034248575,
+   "splats_drawn": 86885
+  },
+  {
+   "frame": 22,
+   "label": "L4 God Molecule",
+   "distance": 0.00020212599931986695,
+   "splats_drawn": 79389
+  },
+  {
+   "frame": 23,
+   "label": "L4 God Molecule",
+   "distance": 0.00016,
+   "splats_drawn": 76709
+  }
+ ],
+ "method": "depth-sorted alpha discs, opacity floor 0.30, disc radius x2.6, two-pass fill, unsharp clarity",
+ "honest": "CPU preview renderer, not a true Gaussian rasterizer; PLY in Spark is the real splat look"
+}
