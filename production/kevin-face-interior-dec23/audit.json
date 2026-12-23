@@ -1,0 +1,213 @@
+{
+ "parts": {
+  "KEVIN_body": {
+   "nv": 323966,
+   "keys": []
+  },
+  "KEVIN_head": {
+   "nv": 61212,
+   "keys": [
+    "blink_R",
+    "blink_L",
+    "AA",
+    "OH",
+    "EE",
+    "MM",
+    "FV",
+    "smile"
+   ]
+  },
+  "KEVIN_TEETH_UPPER": {
+   "nv": 738,
+   "keys": []
+  },
+  "KEVIN_TEETH_LOWER": {
+   "nv": 738,
+   "keys": []
+  },
+  "KEVIN_GUMS_UPPER": {
+   "nv": 702,
+   "keys": []
+  },
+  "KEVIN_GUMS_LOWER": {
+   "nv": 702,
+   "keys": []
+  },
+  "KEVIN_TONGUE": {
+   "nv": 933,
+   "keys": []
+  },
+  "KEVIN_MOUTH_SOCK": {
+   "nv": 338,
+   "keys": []
+  }
+ },
+ "bones": [
+  "Hips",
+  "Spine",
+  "Spine1",
+  "Spine2",
+  "Neck",
+  "Head",
+  "Jaw",
+  "LeftShoulder",
+  "LeftArm",
+  "LeftForeArm",
+  "LeftHand",
+  "LeftHandThumb1",
+  "LeftHandThumb2",
+  "LeftHandThumb3",
+  "LeftHandIndex1",
+  "LeftHandIndex2",
+  "LeftHandIndex3",
+  "LeftHandMiddle1",
+  "LeftHandMiddle2",
+  "LeftHandMiddle3",
+  "LeftHandRing1",
+  "LeftHandRing2",
+  "LeftHandRing3",
+  "LeftHandPinky1",
+  "LeftHandPinky2",
+  "LeftHandPinky3",
+  "RightShoulder",
+  "RightArm",
+  "RightForeArm",
+  "RightHand",
+  "RightHandThumb1",
+  "RightHandThumb2",
+  "RightHandThumb3",
+  "RightHandIndex1",
+  "RightHandIndex2",
+  "RightHandIndex3",
+  "RightHandMiddle1",
+  "RightHandMiddle2",
+  "RightHandMiddle3",
+  "RightHandRing1",
+  "RightHandRing2",
+  "RightHandRing3",
+  "RightHandPinky1",
+  "RightHandPinky2",
+  "RightHandPinky3",
+  "LeftUpLeg",
+  "LeftLeg",
+  "LeftFoot",
+  "LeftToeBase",
+  "RightUpLeg",
+  "RightLeg",
+  "RightFoot",
+  "RightToeBase"
+ ],
+ "jaw_pivot": [
+  0.052072130143642426,
+  0.009399951435625553,
+  0.7443227767944336
+ ],
+ "missing": [
+  "eyeballs (no eye part, eyes painted on head skin, no eye aperture boundary)",
+  "palate",
+  "throat",
+  "uvula",
+  "skull",
+  "brain",
+  "tongue speech keys (tongue rigid Jaw only)",
+  "whole-face keys brow/nostril/cheek/jawline (only blink/AA/OH/EE/MM/FV/smile)"
+ ],
+ "present": [
+  "TEETH_UPPER/LOWER 738v each (Head/Jaw)",
+  "GUMS_UPPER/LOWER 702v each",
+  "TONGUE 933v = GNM donor tongue vert count, Jaw-rigid",
+  "MOUTH_SOCK 338v cavity",
+  "Jaw bone, 5927 head verts jaw-w>0.5, chin jaw-w 0.90"
+ ],
+ "eye_L": {
+  "centroid": [
+   0.11846179289477213,
+   0.028228818295257432,
+   0.7783215091909681
+  ],
+  "bbox_min": [
+   0.09998096525669098,
+   0.009338663890957832,
+   0.7676729559898376
+  ],
+  "bbox_max": [
+   0.130194291472435,
+   0.052076783031225204,
+   0.7876686453819275
+  ],
+  "iris_color_linear": [
+   0.07080878241778596,
+   0.02755125195585411,
+   0.015793318581129076
+  ],
+  "n": 350
+ },
+ "eye_R": {
+  "centroid": [
+   0.11487357968400265,
+   -0.034351507163253324,
+   0.7773851316550683
+  ],
+  "bbox_min": [
+   0.09448763728141785,
+   -0.05855891853570938,
+   0.767343282699585
+  ],
+  "bbox_max": [
+   0.12755750119686127,
+   -0.01669972762465477,
+   0.7864601016044617
+  ],
+  "iris_color_linear": [
+   0.066502053518619,
+   0.026702687880506032,
+   0.014666174310821525
+  ],
+  "n": 290
+ },
+ "sclera_color_linear": [
+  0.55,
+  0.52,
+  0.48
+ ],
+ "key_blink_R": {
+  "n": 558,
+  "max_mm": 7.056252099573612,
+  "dz_min_mm": -5.460858345031738
+ },
+ "key_blink_L": {
+  "n": 708,
+  "max_mm": 8.581845089793205,
+  "dz_min_mm": -6.405651569366455
+ },
+ "key_AA": {
+  "n": 1062,
+  "max_mm": 1.5058255521580577,
+  "dz_min_mm": -0.5514621734619141
+ },
+ "key_OH": {
+  "n": 1067,
+  "max_mm": 6.710169371217489,
+  "dz_min_mm": -0.6723999977111816
+ },
+ "key_EE": {
+  "n": 1062,
+  "max_mm": 3.7867939099669456,
+  "dz_min_mm": -0.006496906280517578
+ },
+ "key_MM": {
+  "n": 1062,
+  "max_mm": 1.8067044438794255,
+  "dz_min_mm": -1.003861427307129
+ },
+ "key_FV": {
+  "n": 143,
+  "max_mm": 3.5097990185022354,
+  "dz_min_mm": 0.01621246337890625
+ },
+ "key_smile": {
+  "n": 1395,
+  "max_mm": 7.452448830008507,
+  "dz_min_mm": 0.003159046173095703
+ }
+}
