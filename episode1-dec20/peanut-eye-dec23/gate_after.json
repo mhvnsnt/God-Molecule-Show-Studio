@@ -1,0 +1,295 @@
+{
+ "rest": {
+  "GNM_Eye_L": {
+   "front": {
+    "skin": 1470,
+    "filler": 1205,
+    "skin_back": 10,
+    "globe": 2770
+   },
+   "side": {
+    "skin": 2018,
+    "skin_back": 289,
+    "filler": 2136,
+    "globe": 1012
+   },
+   "3q": {
+    "skin": 1469,
+    "skin_back": 579,
+    "filler": 825,
+    "globe": 2581
+   },
+   "top": {
+    "skin": 1773,
+    "skin_back": 1130,
+    "filler": 1365,
+    "globe": 1186
+   },
+   "bottom": {
+    "skin": 1570,
+    "skin_back": 1268,
+    "filler": 1462,
+    "globe": 1154
+   },
+   "inner": {
+    "filler": 789,
+    "skin": 1778,
+    "globe": 2538,
+    "skin_back": 336,
+    "none": 13
+   }
+  },
+  "GNM_Eye_R": {
+   "front": {
+    "filler": 1680,
+    "skin": 1215,
+    "skin_back": 19,
+    "globe": 2540
+   },
+   "side": {
+    "globe": 1129,
+    "skin": 1895,
+    "filler": 2088,
+    "skin_back": 343
+   },
+   "3q": {
+    "filler": 1194,
+    "skin": 1306,
+    "globe": 2446,
+    "skin_back": 508
+   },
+   "top": {
+    "skin": 1606,
+    "skin_back": 705,
+    "filler": 1899,
+    "globe": 1245
+   },
+   "bottom": {
+    "skin": 1496,
+    "filler": 2078,
+    "skin_back": 706,
+    "globe": 1174
+   },
+   "inner": {
+    "none": 76,
+    "skin": 1592,
+    "skin_back": 259,
+    "filler": 1117,
+    "globe": 2410
+   }
+  }
+ },
+ "blink": {
+  "GNM_Eye_L": {
+   "front": {
+    "skin": 5453,
+    "skin_back": 1
+   },
+   "side": {
+    "skin": 5278,
+    "skin_back": 177
+   },
+   "3q": {
+    "skin": 5439,
+    "skin_back": 15
+   },
+   "top": {
+    "skin": 5454
+   },
+   "bottom": {
+    "skin": 5362,
+    "skin_back": 92
+   },
+   "inner": {
+    "skin": 5437,
+    "skin_back": 17
+   }
+  },
+  "GNM_Eye_R": {
+   "front": {
+    "skin": 5446,
+    "skin_back": 9
+   },
+   "side": {
+    "skin": 5444,
+    "skin_back": 11
+   },
+   "3q": {
+    "skin": 5435,
+    "skin_back": 20
+   },
+   "top": {
+    "skin": 5454
+   },
+   "bottom": {
+    "skin": 5380,
+    "skin_back": 27,
+    "filler": 47
+   },
+   "inner": {
+    "skin": 5444,
+    "skin_back": 11
+   }
+  }
+ },
+ "talk": {
+  "GNM_Eye_L": {
+   "front": {
+    "skin": 1906,
+    "filler": 1038,
+    "skin_back": 54,
+    "globe": 2456
+   },
+   "side": {
+    "skin": 2346,
+    "skin_back": 269,
+    "filler": 2016,
+    "globe": 824
+   },
+   "3q": {
+    "skin": 1823,
+    "skin_back": 665,
+    "filler": 703,
+    "globe": 2263
+   },
+   "top": {
+    "skin": 2583,
+    "skin_back": 1276,
+    "filler": 1046,
+    "globe": 550
+   },
+   "bottom": {
+    "skin": 1701,
+    "skin_back": 994,
+    "filler": 1471,
+    "globe": 1288
+   },
+   "inner": {
+    "skin": 2152,
+    "filler": 672,
+    "skin_back": 252,
+    "globe": 2373,
+    "none": 5
+   }
+  },
+  "GNM_Eye_R": {
+   "front": {
+    "skin": 1759,
+    "filler": 1398,
+    "skin_back": 63,
+    "globe": 2233
+   },
+   "side": {
+    "globe": 959,
+    "skin": 2160,
+    "filler": 1997,
+    "skin_back": 339
+   },
+   "3q": {
+    "filler": 991,
+    "skin": 1724,
+    "globe": 2190,
+    "skin_back": 549
+   },
+   "top": {
+    "skin": 2461,
+    "skin_back": 929,
+    "filler": 1480,
+    "globe": 585
+   },
+   "bottom": {
+    "skin": 1696,
+    "filler": 2059,
+    "skin_back": 398,
+    "globe": 1302
+   },
+   "inner": {
+    "none": 53,
+    "skin": 2076,
+    "skin_back": 216,
+    "filler": 928,
+    "globe": 2182
+   }
+  }
+ },
+ "squint_smile": {
+  "GNM_Eye_L": {
+   "front": {
+    "skin": 1873,
+    "filler": 1114,
+    "skin_back": 17,
+    "globe": 2450
+   },
+   "side": {
+    "skin": 2376,
+    "skin_back": 303,
+    "filler": 1796,
+    "globe": 980
+   },
+   "3q": {
+    "skin": 1888,
+    "skin_back": 542,
+    "filler": 717,
+    "globe": 2307
+   },
+   "top": {
+    "skin": 1861,
+    "skin_back": 1087,
+    "filler": 1350,
+    "globe": 1156
+   },
+   "bottom": {
+    "skin": 2149,
+    "skin_back": 1254,
+    "filler": 1395,
+    "globe": 656
+   },
+   "inner": {
+    "filler": 693,
+    "skin": 2174,
+    "globe": 2258,
+    "skin_back": 317,
+    "none": 13
+   }
+  },
+  "GNM_Eye_R": {
+   "front": {
+    "filler": 1544,
+    "skin": 1656,
+    "skin_back": 16,
+    "globe": 2238
+   },
+   "side": {
+    "globe": 1100,
+    "skin": 2281,
+    "filler": 1731,
+    "skin_back": 343
+   },
+   "3q": {
+    "filler": 1040,
+    "skin": 1762,
+    "globe": 2169,
+    "skin_back": 484
+   },
+   "top": {
+    "skin": 1763,
+    "skin_back": 637,
+    "filler": 1838,
+    "globe": 1217
+   },
+   "bottom": {
+    "skin": 2074,
+    "filler": 1997,
+    "skin_back": 688,
+    "globe": 696
+   },
+   "inner": {
+    "none": 76,
+    "skin": 2007,
+    "skin_back": 238,
+    "filler": 1015,
+    "globe": 2117
+   }
+  }
+ }
+}

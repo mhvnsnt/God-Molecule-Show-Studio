@@ -1,0 +1,4 @@
+{"note":"aperture-disc ray gate, disc area 5458mm2/eye, gap=skin_back mm2; rest/blink/talk from baseline run Dec23",
+"rest":{"GNM_Eye_L":{"front":{"skin":1473,"skin_back":207,"globe":3779},"side":{"skin":2022,"skin_back":287,"other":3149},"3q":{"skin":1477,"skin_back":1770,"globe":2211},"top":{"skin":1778,"skin_back":3539,"globe":142},"bottom":{"skin":1574,"skin_back":3787,"globe":97},"inner":{"globe":2123,"skin":1779,"skin_back":1542,"none":14}},
+"GNM_Eye_R":{"front":{"skin_back":212,"skin":1222,"globe":4025},"side":{"other":3218,"skin":1899,"skin_back":341},"3q":{"globe":2390,"skin":1315,"skin_back":1753},"top":{"skin":1607,"skin_back":3588,"globe":264},"bottom":{"skin":1497,"skin_back":3763,"globe":198},"inner":{"none":77,"skin":1625,"skin_back":1447,"globe":2310}}},
+"blink":{"GNM_Eye_L":{"front":{"skin":5457,"skin_back":2}},"GNM_Eye_R":{"front":{"skin":5450,"skin_back":9}}}}
