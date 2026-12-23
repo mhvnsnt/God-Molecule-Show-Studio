@@ -1,0 +1,99 @@
+{
+ "mouth_aperture_loop": {
+  "verts": 76,
+  "width_mm": 55.70238269865513,
+  "height_mm": 9.933114051818848,
+  "depth_x_mm": [
+   98.68124127388,
+   122.20660597085953
+  ],
+  "centroid": [
+   0.1140231896976107,
+   -0.0035765827553022015,
+   0.6989960356762535
+  ]
+ },
+ "eye_aperture_boundary": "none (no boundary loop at eyes; painted)",
+ "lip_front_x_mm": 130.194291472435,
+ "upper_teeth_front_x_mm": 123.74643236398697,
+ "teeth_behind_lip_mm": 6.447859108448029,
+ "eye_L": {
+  "center": [
+   0.1079188242673874,
+   0.027188661924535125,
+   0.7768719670382414
+  ],
+  "R_mm": 9.5,
+  "lid_plane_x_mm": 118.21882426738739,
+  "apex_proud_of_lid_mm": -0.8,
+  "iris_dia_mm": 10.0,
+  "pupil_dia_mm": 4.0,
+  "iris_color_linear": [
+   0.07080878241778596,
+   0.02755125195585411,
+   0.015793318581129076
+  ],
+  "sclera_linear": [
+   0.17,
+   0.155,
+   0.135
+  ],
+  "verts": 12147,
+  "faces": 24192
+ },
+ "eye_R": {
+  "center": [
+   0.10286496878862382,
+   -0.03537797089666128,
+   0.7757832015037537
+  ],
+  "R_mm": 9.5,
+  "lid_plane_x_mm": 113.16496878862381,
+  "apex_proud_of_lid_mm": -0.8,
+  "iris_dia_mm": 10.0,
+  "pupil_dia_mm": 4.0,
+  "iris_color_linear": [
+   0.066502053518619,
+   0.026702687880506032,
+   0.014666174310821525
+  ],
+  "sclera_linear": [
+   0.17,
+   0.155,
+   0.135
+  ],
+  "verts": 12147,
+  "faces": 24192
+ },
+ "eye_aperture_cut_tris": 297,
+ "fissure_mm": [
+  26.0,
+  6.0
+ ],
+ "lid_drape_L": {
+  "verts": 46,
+  "max_move_mm": 3.5963670886576686
+ },
+ "lid_drape_R": {
+  "verts": 6,
+  "max_move_mm": 0.6162073558663569
+ },
+ "blink_L_max_travel_mm": 13.351774774491787,
+ "blink_R_max_travel_mm": 9.27447434514761,
+ "gnm_sock": {
+  "verts": 406,
+  "faces": 752,
+  "kevin_sock_verts": 338,
+  "fit": "affine bbox to measured Kevin sock seat",
+  "bbox_min": [
+   0.06233695149421692,
+   -0.030104923993349075,
+   0.6816827058792114
+  ],
+  "bbox_max": [
+   0.12041817605495453,
+   0.04100082814693451,
+   0.7174969911575317
+  ]
+ }
+}

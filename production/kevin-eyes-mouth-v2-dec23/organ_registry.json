@@ -1,0 +1,249 @@
+{
+ "source": "BodyParts3D 4.0, (c) The Database Center for Life Science, CC BY-SA 2.1 Japan (LSDB archive lists CC BY); official isa_BP3D_4.0_obj_99.zip sha256 ac7d9ab0b3d75b4c75445f0f39e3782f309bbb321d2191f449773107ae504793; brain via held interior_skull_brain.obj (same BP3D source)",
+ "gnm": "Google GNM donor (Apache-2.0) eyeballs + mouth sock; Kevin teeth/gums/tongue already GNM donor split",
+ "parts": [
+  {
+   "part": "Frontal bone",
+   "file": "FJ3200.obj",
+   "sha256": "c1b6006a7512f12a5ced0a16bfd51d937599d48855aedb31b8329c22c6c4cbbf",
+   "verts": 8472,
+   "faces": 14510
+  },
+  {
+   "part": "Left parietal bone",
+   "file": "FJ3274.obj",
+   "sha256": "3ea548705f605b2aaa3f958fb38f338a41ceda2dd265ac1facf387a14d48b869",
+   "verts": 8367,
+   "faces": 13210
+  },
+  {
+   "part": "Right parietal bone",
+   "file": "FJ3380.obj",
+   "sha256": "9d80649d038eb8882735f8606791f0ccd20da7ad2bc2523889b13a568c46f23b",
+   "verts": 8028,
+   "faces": 13002
+  },
+  {
+   "part": "Left temporal bone",
+   "file": "FJ3281.obj",
+   "sha256": "3340dc4438cfff074a847aab6c61ff260e67f5f2a28782d78b467036551b5228",
+   "verts": 3013,
+   "faces": 4936
+  },
+  {
+   "part": "Right temporal bone",
+   "file": "FJ3386.obj",
+   "sha256": "6afc99cc5def21a5241cf2dd73a8df98df02039a0643a10b710472b00faff168",
+   "verts": 3102,
+   "faces": 4928
+  },
+  {
+   "part": "Occipital bone",
+   "file": "FJ3309.obj",
+   "sha256": "cb22e220bdaa561cc823995fd60687ffedd28b27bc153bd8e6e08d08b9f1787d",
+   "verts": 6995,
+   "faces": 12450
+  },
+  {
+   "part": "Sphenoid bone",
+   "file": "FJ3394.obj",
+   "sha256": "a26bc20212d6be9d94f59b9dd73f52fe243084542008041abe559e8eb1fe70aa",
+   "verts": 4957,
+   "faces": 8154
+  },
+  {
+   "part": "Ethmoid",
+   "file": "FJ3199.obj",
+   "sha256": "695b3068a1baa854723d94aa8351469d0b47f3fff076aec8bfb67234a3f74913",
+   "verts": 12484,
+   "faces": 22276
+  },
+  {
+   "part": "Left zygomatic bone",
+   "file": "FJ3287.obj",
+   "sha256": "f980079df389bd6022ee8c62ee6a86fd7295a7de4df04c6c86161d05fec9404c",
+   "verts": 929,
+   "faces": 1434
+  },
+  {
+   "part": "Right zygomatic bone",
+   "file": "FJ3392.obj",
+   "sha256": "f57ad5a328448831906197c664eb6f867a5129686118ec13ad2fe266397af263",
+   "verts": 934,
+   "faces": 1556
+  },
+  {
+   "part": "Left nasal bone",
+   "file": "FJ3272.obj",
+   "sha256": "3d2d6e0108168bea26afe6ecbc67ac071ac9d36554c779537d458a91beab6798",
+   "verts": 263,
+   "faces": 438
+  },
+  {
+   "part": "Right nasal bone",
+   "file": "FJ3378.obj",
+   "sha256": "0f520a998385d99a6690ae1210ef772ff42668290f7cb9f680663d9ba859dd1c",
+   "verts": 265,
+   "faces": 416
+  },
+  {
+   "part": "Left palatine bone",
+   "file": "FJ3273.obj",
+   "sha256": "6cc647347d365728a110aecdeee0b04c7e2942e222f11943584114e5153739a4",
+   "verts": 1164,
+   "faces": 1938
+  },
+  {
+   "part": "Right palatine bone",
+   "file": "FJ3379.obj",
+   "sha256": "1afc5cf78d1e04ba48644f19c2cf160cc2aaaf214c6a0b3701cd75ba5f27689e",
+   "verts": 1132,
+   "faces": 1736
+  },
+  {
+   "part": "Vomer",
+   "file": "FJ3395.obj",
+   "sha256": "eb7803276cf5a8b22cad6f06110d22167f175c6b6fc36c8d29ba64a6ba30740d",
+   "verts": 3660,
+   "faces": 7218
+  },
+  {
+   "part": "Left maxilla",
+   "file": "FJ3269.obj",
+   "sha256": "4b2fc7ca9807f2ff698356bd6db32d4eb784fd399c0aa14b032bb8c01ce34626",
+   "verts": 3577,
+   "faces": 5198
+  },
+  {
+   "part": "Right maxilla",
+   "file": "FJ3375.obj",
+   "sha256": "57c6fc64a4de7ee70888609dae3e61304e6fafb0cbd103b40133e8f2dcb47f9c",
+   "verts": 3513,
+   "faces": 5324
+  },
+  {
+   "part": "Mandible",
+   "file": "FJ3289.obj",
+   "sha256": "9719365b56b7d2fd93d7aa443e97b284dfc6163d81075ea70c6b175d84fbaf55",
+   "verts": 2845,
+   "faces": 5576
+  },
+  {
+   "part": "Left inferior nasal concha",
+   "file": "FJ3263.obj",
+   "sha256": "eba01cebd67ce1a8eda1694c090fb1120216adcc6478c81babbc6053f03e605f",
+   "verts": 482,
+   "faces": 738
+  },
+  {
+   "part": "Right inferior nasal concha",
+   "file": "FJ3369.obj",
+   "sha256": "523538d3ba0fdfa8424e17448358a300c77b3b2025aaf56f7c0fde66fe702758",
+   "verts": 572,
+   "faces": 714
+  },
+  {
+   "part": "Brain (114 BP3D gyri/structures, held interior_skull_brain.obj)",
+   "verts": 140904,
+   "faces": 270639
+  },
+  {
+   "part": "Uvular muscle",
+   "file": "FJ2762.obj",
+   "sha256": "b0828f4dd37038f6475b1307c34919b4a63be73f0fbc6724365ddd43b1703a40",
+   "verts": 894,
+   "faces": 1632
+  },
+  {
+   "part": "Left palatopharyngeus",
+   "file": "FJ2743.obj",
+   "sha256": "29f97979fb835663a5a1c540af57acd60075611d676c4370b13638734c06c6d4",
+   "verts": 20760,
+   "faces": 41400
+  },
+  {
+   "part": "Right palatopharyngeus",
+   "file": "FJ2755.obj",
+   "sha256": "e8d15c7f4ee2acad395132e2dfb2bd54f3b183fbd4c013748dba46e481b84b36",
+   "verts": 20746,
+   "faces": 41400
+  },
+  {
+   "part": "Left levator veli palatini",
+   "file": "FJ2741.obj",
+   "sha256": "ed697de0599143e3bdecdd3f6e59a1f14c773d48fa9d81a23bb2a40274c92be1",
+   "verts": 6821,
+   "faces": 12318
+  },
+  {
+   "part": "Right levator veli palatini",
+   "file": "FJ2753.obj",
+   "sha256": "ca013de322fb3492603f23fb9fdc874282f172fb90555f449e638698b493e738",
+   "verts": 6835,
+   "faces": 12312
+  },
+  {
+   "part": "Left tensor veli palatini",
+   "file": "FJ2748.obj",
+   "sha256": "d71a280616fe4df783fa54dfd1b33360e0463c8624f09fb4d02b5173f6dc1458",
+   "verts": 7523,
+   "faces": 13872
+  },
+  {
+   "part": "Right tensor veli palatini",
+   "file": "FJ2760.obj",
+   "sha256": "a9664a02de05fa6120c6e9369e6ec2f541dead1423f549bb4bd71ea24bc43978",
+   "verts": 7464,
+   "faces": 13872
+  },
+  {
+   "part": "Left superior pharyngeal constrictor",
+   "file": "FJ2747.obj",
+   "sha256": "7ba1eecef8550b33021919d99ba417f0cb29646cf87e5f1aa20694a81b1c8cac",
+   "verts": 6380,
+   "faces": 10702
+  },
+  {
+   "part": "Right superior pharyngeal constrictor",
+   "file": "FJ2759.obj",
+   "sha256": "802218b90f78962e5164bd4081ba81998d84a28e0aa09f02b7c80c202df9503d",
+   "verts": 6403,
+   "faces": 10702
+  },
+  {
+   "part": "Left middle pharyngeal constrictor",
+   "file": "FJ2754.obj",
+   "sha256": "6aa67026dec5522adb84b6e69a32ad941a4f4b052281043ec60b303f6ea8674e",
+   "verts": 3454,
+   "faces": 5912
+  },
+  {
+   "part": "Right middle pharyngeal constrictor",
+   "file": "FJ2742.obj",
+   "sha256": "777687ad380182058aee853fb826525392f38669442b3642c4a90bb98ee49e30",
+   "verts": 3497,
+   "faces": 5904
+  },
+  {
+   "part": "Left inferior pharyngeal constrictor",
+   "file": "FJ2740.obj",
+   "sha256": "e4a63f8d03d2a489a1749ba656df500a89be61401bf8575c6017918baaec1181",
+   "verts": 4424,
+   "faces": 7422
+  },
+  {
+   "part": "Right inferior pharyngeal constrictor",
+   "file": "FJ2752.obj",
+   "sha256": "508019e0b72c6d505a423e9e2ddd4c60e983faa4abb6191b3d702dac91b1d506",
+   "verts": 4406,
+   "faces": 7448
+  }
+ ],
+ "counts": {
+  "skull_verts": 24787,
+  "brain_verts": 46062,
+  "soft_palate_verts": 3403,
+  "pharynx_verts": 6242,
+  "uvula_verts": 894
+ }
+}

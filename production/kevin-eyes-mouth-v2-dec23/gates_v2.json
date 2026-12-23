@@ -1,0 +1,111 @@
+{
+ "eye_L_skin_verts_inside_globe_outside_aperture": 14,
+ "eye_L_center": [
+  0.10791882127523422,
+  0.027188662439584732,
+  0.7768719792366028
+ ],
+ "blink_L_margin_min_z": 0.7672515688464046,
+ "blink_L_lower_fissure_z": 0.7736719792366028,
+ "blink_L_closes_below_lower_fissure": true,
+ "eye_R_skin_verts_inside_globe_outside_aperture": 0,
+ "eye_R_center": [
+  0.10286496579647064,
+  -0.035377971827983856,
+  0.7757831811904907
+ ],
+ "blink_R_margin_min_z": 0.7676246631890535,
+ "blink_R_lower_fissure_z": 0.7725831811904907,
+ "blink_R_closes_below_lower_fissure": true,
+ "lip_upper_teeth_min_dist_rest_mm": 0.22505738794523322,
+ "lip_lower_teeth_min_dist_rest_mm": 1.4590243345907958,
+ "lip_upper_teeth_min_dist_AA_jaw20_mm": 0.6148040218939504,
+ "lip_lower_teeth_min_dist_AA_jaw20_mm": 1.7760146275425133,
+ "lip_upper_teeth_min_dist_OH_jaw18_mm": 0.21292862412847396,
+ "lip_lower_teeth_min_dist_OH_jaw18_mm": 1.3104947986476367,
+ "lip_upper_teeth_min_dist_EE_mm": 0.059362119850059625,
+ "lip_lower_teeth_min_dist_EE_mm": 1.0637129182991822,
+ "lip_upper_teeth_min_dist_MM_mm": 0.24023313672462202,
+ "lip_lower_teeth_min_dist_MM_mm": 0.24525627687710247,
+ "lip_upper_teeth_min_dist_FV_mm": 0.22505738794523322,
+ "lip_lower_teeth_min_dist_FV_mm": 1.4590243345907958,
+ "tongue_up_min_dist_soft_palate_mm": 8.581065649719392,
+ "tongue_up_min_dist_uvula_mm": 2.2991120347472633,
+ "tongue_up_min_dist_upper_teeth_mm": 1.0320727842234143,
+ "tongue_out_min_dist_soft_palate_mm": 10.498267948384441,
+ "tongue_out_min_dist_uvula_mm": 2.308034946149148,
+ "tongue_out_min_dist_upper_teeth_mm": 1.7773153532401698,
+ "tongue_groove_min_dist_soft_palate_mm": 10.438601812435445,
+ "tongue_groove_min_dist_uvula_mm": 2.315741279477701,
+ "tongue_groove_min_dist_upper_teeth_mm": 2.283344662493804,
+ "tongue_retract_min_dist_soft_palate_mm": 6.343927676711114,
+ "tongue_retract_min_dist_uvula_mm": 1.4828571173736673,
+ "tongue_retract_min_dist_upper_teeth_mm": 3.7679430290535896,
+ "skull_min_dist_to_head_skin_mm": 0.37030747797795444,
+ "skull_bbox_min": [
+  -0.10499999672174454,
+  -0.0820000022649765,
+  0.6550107002258301
+ ],
+ "skull_bbox_max": [
+  0.12486729025840759,
+  0.0820000022649765,
+  0.8849838972091675
+ ],
+ "brain_min_dist_to_head_skin_mm": 10.116246927555636,
+ "brain_bbox_min": [
+  -0.08799999952316284,
+  -0.06599999964237213,
+  0.7352834939956665
+ ],
+ "brain_bbox_max": [
+  0.0820000022649765,
+  0.06599999964237213,
+  0.8679999709129333
+ ],
+ "soft_palate_min_dist_to_head_skin_mm": 25.420024386029194,
+ "soft_palate_bbox_min": [
+  0.030445894226431847,
+  -0.02968383952975273,
+  0.6880486011505127
+ ],
+ "soft_palate_bbox_max": [
+  0.08184881508350372,
+  0.029999999329447746,
+  0.717894434928894
+ ],
+ "pharynx_min_dist_to_head_skin_mm": 19.721487988070447,
+ "pharynx_bbox_min": [
+  -0.004906534682959318,
+  -0.03394331410527229,
+  0.6151772141456604
+ ],
+ "pharynx_bbox_max": [
+  0.054796505719423294,
+  0.033831752836704254,
+  0.7148204445838928
+ ],
+ "uvula_min_dist_to_head_skin_mm": 47.018016204646344,
+ "uvula_bbox_min": [
+  0.04399999976158142,
+  -0.004999999888241291,
+  0.6840000152587891
+ ],
+ "uvula_bbox_max": [
+  0.0560000017285347,
+  0.004999999888241291,
+  0.7080000042915344
+ ],
+ "upper_teeth_min_dist_gnm_sock_mm": 0.32785732501186104,
+ "approved_carried": {
+  "knee_deg": [
+   5,
+   62
+  ],
+  "hyperextension_frames": 0,
+  "fullanim_clearance_min_mm": 16.1,
+  "facing_dot_velocity": 1.0,
+  "voice": "Kokoro am_michael untouched",
+  "note": "body/legs/weights byte-unchanged; candidate face additions only"
+ }
+}
