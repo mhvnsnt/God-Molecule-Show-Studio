@@ -1,0 +1,400 @@
+{
+  "lane": "God Molecule lane D - planet colors",
+  "date": "2026-12-21",
+  "owner_direction": "planet colors like pink ground, green skies, atmosphere scientific but cartoony, noncanonical intentional (Dec 21)",
+  "canon_status": "NONCANONICAL INTENTIONAL pending owner verdict; designed palettes replace accidental pink patches (killed PR #109) with intentional designed color",
+  "method": "segmented luminance-preserving palette map on world-v4 surface stills (sky gradient by height + cloud detail, water/flora by source hue, ground shadow->base by value); renderer preset = palette hex + mechanisms below",
+  "source_still": "/home/hatch/workspace/your_files/god-molecule-world-v4-contact-dec21.jpg",
+  "planets": [
+    {
+      "seed": 20261,
+      "name": "Luph-73",
+      "family": "lush",
+      "gravity_g": 0.97,
+      "atmosphere": "N2/O2",
+      "weather": "rain",
+      "ring": false,
+      "palette": {
+        "ground": "#E86AA8",
+        "ground_shadow": "#9E3A6E",
+        "sky_zenith": "#14965E",
+        "sky_horizon": "#8FE3A8",
+        "atmosphere_fog": "#CFF7D8",
+        "water": "#12B5C9",
+        "flora": "#0E7A4D",
+        "flora_accent": "#FFD23F",
+        "fauna_body": "#FFF3D6",
+        "fauna_accent": "#7A2E8F",
+        "fauna_eye": "#1A1023"
+      },
+      "mechanisms": {
+        "sky": "Rayleigh scattering (N2/O2, blue) carved into a green window: ozone Chappuis band absorbs orange-red, trace NO2 + spore/pollen Mie haze absorbs blue-violet; what survives to the eye is green. Real version = pale mint at horizon (seen on Earth in severe storms); cartoon pushes it to full canopy green.",
+        "ground": "Pink ground: rhodochrosite (MnCO3) + rose-quartz sand + bacteriorhodopsin halophile mats in wet soil. Bacteriorhodopsin is a real purple-pink photosynthetic pigment (retinal-based, pre-chlorophyll Earth). Wet rain climate spreads the mats as ground cover, not patches.",
+        "water": "Cyan water: pure-water absorption (red absorbed first) + dissolved copper carbonate traces shifting blue toward teal.",
+        "flora": "Deep green flora keeps chlorophyll; yellow accent flowers read against pink ground (complementary pop)."
+      },
+      "cartoony_exaggeration_factor": 2.6,
+      "readability": {
+        "fauna_vs_ground_contrast": 2.7,
+        "fauna_accent_vs_sky_contrast": 2.12,
+        "note": "Kevin/Mars silhouettes: keep dark outline + pale rim; fauna body chosen to contrast pink ground, accent to contrast green sky."
+      },
+      "saturation_targets": {
+        "mean_sat_min": 0.32,
+        "sat_p90_min": 0.55,
+        "rule": "no-flatten: recolored mean saturation >= 92% of world-v4 still; measured green-sky vs pink-ground pixel RGB dist >= 65 (horizon fog intentionally pale)"
+      },
+      "measured": {
+        "before": {
+          "mean_sat": 0.359,
+          "mean_val": 0.58,
+          "green_sky_frac": 0.0,
+          "pink_ground_frac": 0.221,
+          "sat_p90": 0.604
+        },
+        "after": {
+          "mean_sat": 0.58,
+          "mean_val": 0.69,
+          "green_sky_frac": 1.0,
+          "pink_ground_frac": 0.384,
+          "sat_p90": 0.906
+        },
+        "sky_ground_rgb_dist": 165.9,
+        "sky_ground_lum_ratio": 1.16,
+        "gate": {
+          "no_flatten_sat": true,
+          "green_sky": true,
+          "pink_ground": true,
+          "sky_ground_separation": true
+        },
+        "gate_pass": true
+      },
+      "canon_status": "NONCANONICAL INTENTIONAL - owner direction Dec 21 (pink ground, green skies, scientific but cartoony), pending owner verdict. Designed palettes, NOT the accidental pink patches killed in Godot PR #109."
+    },
+    {
+      "seed": 20262,
+      "name": "Simidr-19",
+      "family": "savanna",
+      "gravity_g": 0.84,
+      "atmosphere": "N2/O2 + dust",
+      "weather": "dust",
+      "ring": false,
+      "palette": {
+        "ground": "#E87A8A",
+        "ground_shadow": "#9E3A4A",
+        "sky_zenith": "#3A9E3A",
+        "sky_horizon": "#E8F2A0",
+        "atmosphere_fog": "#F2E8B8",
+        "water": "#1FA8A0",
+        "flora": "#A85A12",
+        "flora_accent": "#5A7A1E",
+        "fauna_body": "#E8D8B0",
+        "fauna_accent": "#8A3A1E",
+        "fauna_eye": "#1A1023"
+      },
+      "mechanisms": {
+        "sky": "Dust Mie scattering: sub-micron iron-oxide dust forward-scatters and reddens direct sun, while the diffuse sky away from sun loses blue to dust absorption and red to ozone Chappuis -> yellow-green savanna sky. Dustier = greener-yellow, so weather drives sky color.",
+        "ground": "Peach-pink ground: hematite (Fe2O3) diluted in pale quartz sand = pink-orange, same pigment family as Mars red but washed out by rain seasons and pale parent rock.",
+        "water": "Teal waterholes: shallow water over pale pink sand mixes cyan absorption with pink bottom reflectance.",
+        "flora": "Amber dry grass (carotenoids after chlorophyll shutdown in dry season) + olive shrubs; amber on peach-pink separates by value, not hue."
+      },
+      "cartoony_exaggeration_factor": 2.2,
+      "readability": {
+        "fauna_vs_ground_contrast": 1.96,
+        "fauna_accent_vs_sky_contrast": 2.27,
+        "note": "Kevin/Mars silhouettes: keep dark outline + pale rim; fauna body chosen to contrast pink ground, accent to contrast green sky."
+      },
+      "saturation_targets": {
+        "mean_sat_min": 0.32,
+        "sat_p90_min": 0.55,
+        "rule": "no-flatten: recolored mean saturation >= 92% of world-v4 still; measured green-sky vs pink-ground pixel RGB dist >= 65 (horizon fog intentionally pale)"
+      },
+      "measured": {
+        "before": {
+          "mean_sat": 0.33,
+          "mean_val": 0.576,
+          "green_sky_frac": 0.0,
+          "pink_ground_frac": 0.01,
+          "sat_p90": 0.678
+        },
+        "after": {
+          "mean_sat": 0.501,
+          "mean_val": 0.766,
+          "green_sky_frac": 1.0,
+          "pink_ground_frac": 0.774,
+          "sat_p90": 0.635
+        },
+        "sky_ground_rgb_dist": 127.0,
+        "sky_ground_lum_ratio": 1.28,
+        "gate": {
+          "no_flatten_sat": true,
+          "green_sky": true,
+          "pink_ground": true,
+          "sky_ground_separation": true
+        },
+        "gate_pass": true
+      },
+      "canon_status": "NONCANONICAL INTENTIONAL - owner direction Dec 21 (pink ground, green skies, scientific but cartoony), pending owner verdict. Designed palettes, NOT the accidental pink patches killed in Godot PR #109."
+    },
+    {
+      "seed": 20263,
+      "name": "Thokaor-23",
+      "family": "violet ocean",
+      "gravity_g": 1.14,
+      "atmosphere": "N2/O2 heavy, humid",
+      "weather": "heavy rain",
+      "ring": false,
+      "palette": {
+        "ground": "#C94F8E",
+        "ground_shadow": "#6E2450",
+        "sky_zenith": "#6FCF3A",
+        "sky_horizon": "#D8F7A8",
+        "atmosphere_fog": "#E8F7C9",
+        "water": "#7A3AE0",
+        "flora": "#12C9B0",
+        "flora_accent": "#FF5A8A",
+        "fauna_body": "#B8F7FF",
+        "fauna_accent": "#FF5A8A",
+        "fauna_eye": "#140A24"
+      },
+      "mechanisms": {
+        "sky": "Chartreuse sky: thick humid air (1.14g, deep Rayleigh column) + dense ozone layer absorbing orange-red (Chappuis) + water-vapour continuum absorbing deep red; blue is eaten by Mie rain haze, leaving lime green. Heaviest air of the six = most saturated green.",
+        "ground": "Magenta-pink shores: purple sulfur bacteria + rhodochrosite muds at the violet-ocean edge; ground is the ocean pigment's land cousin, designed as one family.",
+        "water": "Violet ocean (kept from world-v4 identity): retinal/bacteriorhodopsin plankton blooms absorb green, reflect red+blue = violet. Real halophile blooms turn lakes exactly this pink-violet.",
+        "flora": "Cyan-teal flora: phycocyanin-dominant photosynthesis (blue-green algae pigment) harvesting the green sky light the ocean rejects."
+      },
+      "cartoony_exaggeration_factor": 2.8,
+      "readability": {
+        "fauna_vs_ground_contrast": 3.56,
+        "fauna_accent_vs_sky_contrast": 1.51,
+        "note": "Kevin/Mars silhouettes: keep dark outline + pale rim; fauna body chosen to contrast pink ground, accent to contrast green sky."
+      },
+      "saturation_targets": {
+        "mean_sat_min": 0.32,
+        "sat_p90_min": 0.55,
+        "rule": "no-flatten: recolored mean saturation >= 92% of world-v4 still; measured green-sky vs pink-ground pixel RGB dist >= 65 (horizon fog intentionally pale)"
+      },
+      "measured": {
+        "before": {
+          "mean_sat": 0.417,
+          "mean_val": 0.632,
+          "green_sky_frac": 0.0,
+          "pink_ground_frac": 0.011,
+          "sat_p90": 0.635
+        },
+        "after": {
+          "mean_sat": 0.544,
+          "mean_val": 0.717,
+          "green_sky_frac": 1.0,
+          "pink_ground_frac": 0.423,
+          "sat_p90": 0.788
+        },
+        "sky_ground_rgb_dist": 140.9,
+        "sky_ground_lum_ratio": 1.74,
+        "gate": {
+          "no_flatten_sat": true,
+          "green_sky": true,
+          "pink_ground": true,
+          "sky_ground_separation": true
+        },
+        "gate_pass": true
+      },
+      "canon_status": "NONCANONICAL INTENTIONAL - owner direction Dec 21 (pink ground, green skies, scientific but cartoony), pending owner verdict. Designed palettes, NOT the accidental pink patches killed in Godot PR #109."
+    },
+    {
+      "seed": 20264,
+      "name": "Ylaeio-2",
+      "family": "crystal",
+      "gravity_g": 0.65,
+      "atmosphere": "thin CO2/Ar/He",
+      "weather": "thin, clear",
+      "ring": false,
+      "palette": {
+        "ground": "#E87AA8",
+        "ground_shadow": "#9E4470",
+        "sky_zenith": "#0E8A6E",
+        "sky_horizon": "#A8F2D0",
+        "atmosphere_fog": "#D8F7EA",
+        "water": "#3AC9E8",
+        "flora": "#D95F9E",
+        "flora_accent": "#8A6AE0",
+        "fauna_body": "#E8F7FF",
+        "fauna_accent": "#E86AA8",
+        "fauna_eye": "#10202A"
+      },
+      "mechanisms": {
+        "sky": "Deep teal-green sky: thin air = weak Rayleigh (dark zenith like high altitude), plus permanent oxygen airglow at 557.7nm (the exact green of aurora) and argon emission lines; low gravity lets the airglow layer sit visible all day.",
+        "ground": "Pale rose crystal ground: rose quartz + kunzite (pink spodumene, manganese-tinted) crystal fields; pink is mineral, not soil, so it sparkles and stays clean in thin air.",
+        "water": "Icy cyan meltwater: pure-water red absorption, no plankton tint in thin cold air.",
+        "flora": "Pink crystal flora: kunzite/rose-quartz growths as the 'plants', lavender amethyst accent tips; flora and ground are one crystal family so the whole landmass reads pink against cyan water and teal-green sky."
+      },
+      "cartoony_exaggeration_factor": 2.0,
+      "readability": {
+        "fauna_vs_ground_contrast": 2.47,
+        "fauna_accent_vs_sky_contrast": 1.45,
+        "note": "Kevin/Mars silhouettes: keep dark outline + pale rim; fauna body chosen to contrast pink ground, accent to contrast green sky."
+      },
+      "saturation_targets": {
+        "mean_sat_min": 0.32,
+        "sat_p90_min": 0.55,
+        "rule": "no-flatten: recolored mean saturation >= 92% of world-v4 still; measured green-sky vs pink-ground pixel RGB dist >= 65 (horizon fog intentionally pale)"
+      },
+      "measured": {
+        "before": {
+          "mean_sat": 0.444,
+          "mean_val": 0.543,
+          "green_sky_frac": 0.0,
+          "pink_ground_frac": 0.002,
+          "sat_p90": 0.776
+        },
+        "after": {
+          "mean_sat": 0.54,
+          "mean_val": 0.674,
+          "green_sky_frac": 1.0,
+          "pink_ground_frac": 0.328,
+          "sat_p90": 0.863
+        },
+        "sky_ground_rgb_dist": 125.4,
+        "sky_ground_lum_ratio": 1.57,
+        "gate": {
+          "no_flatten_sat": true,
+          "green_sky": true,
+          "pink_ground": true,
+          "sky_ground_separation": true
+        },
+        "gate_pass": true
+      },
+      "canon_status": "NONCANONICAL INTENTIONAL - owner direction Dec 21 (pink ground, green skies, scientific but cartoony), pending owner verdict. Designed palettes, NOT the accidental pink patches killed in Godot PR #109."
+    },
+    {
+      "seed": 20265,
+      "name": "Lukaph-62",
+      "family": "ember ringed",
+      "gravity_g": 1.28,
+      "atmosphere": "CO2/SO2",
+      "weather": "ash",
+      "ring": true,
+      "palette": {
+        "ground": "#D94F6A",
+        "ground_shadow": "#7A1E2E",
+        "sky_zenith": "#8AC91A",
+        "sky_horizon": "#F2E86A",
+        "atmosphere_fog": "#F7F2B8",
+        "water": "#0E6E6E",
+        "flora": "#F27A1A",
+        "flora_accent": "#FFD23F",
+        "fauna_body": "#2A1A12",
+        "fauna_accent": "#FFD23F",
+        "fauna_eye": "#FF3A2E"
+      },
+      "mechanisms": {
+        "sky": "Acid green-yellow sky: SO2 absorbs blue/UV strongly, sulfur aerosol Mie haze scatters yellow-green, CO2 column deepens it (1.28g). Same family as Venus yellow + sulfur chemistry, pushed green. Ash falls tint the horizon sulfur-yellow.",
+        "ground": "Ember pink-red ground: hematite ash + sulfur-stained basalt; pink-red is iron oxide at high concentration, darkened by fresh ash in shadow areas.",
+        "water": "Dark teal acid lakes: dissolved copper/iron sulfates (copper sulfate is blue, iron sulfate green) in acid water = deep teal, steaming edges.",
+        "flora": "Ember-orange flora: carotenoid-heavy heat flora, orange against pink-red ground separates by saturation + dark fauna silhouettes carry readability."
+      },
+      "cartoony_exaggeration_factor": 2.4,
+      "readability": {
+        "fauna_vs_ground_contrast": 4.2,
+        "fauna_accent_vs_sky_contrast": 1.39,
+        "note": "Kevin/Mars silhouettes: keep dark outline + pale rim; fauna body chosen to contrast pink ground, accent to contrast green sky."
+      },
+      "saturation_targets": {
+        "mean_sat_min": 0.32,
+        "sat_p90_min": 0.55,
+        "rule": "no-flatten: recolored mean saturation >= 92% of world-v4 still; measured green-sky vs pink-ground pixel RGB dist >= 65 (horizon fog intentionally pale)"
+      },
+      "measured": {
+        "before": {
+          "mean_sat": 0.732,
+          "mean_val": 0.592,
+          "green_sky_frac": 0.0,
+          "pink_ground_frac": 0.012,
+          "sat_p90": 0.969
+        },
+        "after": {
+          "mean_sat": 0.7,
+          "mean_val": 0.718,
+          "green_sky_frac": 0.769,
+          "pink_ground_frac": 0.74,
+          "sat_p90": 0.89
+        },
+        "sky_ground_rgb_dist": 154.9,
+        "sky_ground_lum_ratio": 2.24,
+        "gate": {
+          "no_flatten_sat": true,
+          "green_sky": true,
+          "pink_ground": true,
+          "sky_ground_separation": true
+        },
+        "gate_pass": true
+      },
+      "canon_status": "NONCANONICAL INTENTIONAL - owner direction Dec 21 (pink ground, green skies, scientific but cartoony), pending owner verdict. Designed palettes, NOT the accidental pink patches killed in Godot PR #109."
+    },
+    {
+      "seed": 20266,
+      "name": "Ekmi-9",
+      "family": "frost ringed",
+      "gravity_g": 0.72,
+      "atmosphere": "N2/CH4",
+      "weather": "snow",
+      "ring": true,
+      "palette": {
+        "ground": "#F2A8C4",
+        "ground_shadow": "#B86A8E",
+        "sky_zenith": "#1FA88A",
+        "sky_horizon": "#C9F7E8",
+        "atmosphere_fog": "#E8F7F2",
+        "water": "#1A5AC9",
+        "flora": "#1E7A66",
+        "flora_accent": "#E88AB0",
+        "fauna_body": "#FFFFFF",
+        "fauna_accent": "#3A6EA8",
+        "fauna_eye": "#0A1420"
+      },
+      "mechanisms": {
+        "sky": "Mint-green sky: methane absorbs red (CH4 bands, why Neptune/Uranus are blue-green and Titan haze is orange); here cold N2/CH4 air with ice-crystal Mie scattering flips Titan orange to mint. Ring shadow bands cross the sky pale.",
+        "ground": "Pink snow: snow algae (Chlamydomonas nivalis, real 'watermelon snow' on Earth) blooms pink-red in the snowpack; designed as full pink snowfields, not patches. Coldest planet, softest pink.",
+        "water": "Deep blue melt lakes: pure-water absorption at depth, no sediment, strongest blue of the six against pink snow.",
+        "flora": "Frost-teal flora + pink coral accents: teal conifer-analogues with algae-pink new growth matching the snow."
+      },
+      "cartoony_exaggeration_factor": 2.3,
+      "readability": {
+        "fauna_vs_ground_contrast": 1.88,
+        "fauna_accent_vs_sky_contrast": 1.77,
+        "note": "Kevin/Mars silhouettes: keep dark outline + pale rim; fauna body chosen to contrast pink ground, accent to contrast green sky."
+      },
+      "saturation_targets": {
+        "mean_sat_min": 0.32,
+        "sat_p90_min": 0.55,
+        "rule": "no-flatten: recolored mean saturation >= 92% of world-v4 still; measured green-sky vs pink-ground pixel RGB dist >= 65 (horizon fog intentionally pale)"
+      },
+      "measured": {
+        "before": {
+          "mean_sat": 0.267,
+          "mean_val": 0.642,
+          "green_sky_frac": 0.0,
+          "pink_ground_frac": 0.111,
+          "sat_p90": 0.537
+        },
+        "after": {
+          "mean_sat": 0.473,
+          "mean_val": 0.819,
+          "green_sky_frac": 0.977,
+          "pink_ground_frac": 0.493,
+          "sat_p90": 0.875
+        },
+        "sky_ground_rgb_dist": 150.4,
+        "sky_ground_lum_ratio": 1.02,
+        "gate": {
+          "no_flatten_sat": true,
+          "green_sky": true,
+          "pink_ground": true,
+          "sky_ground_separation": true
+        },
+        "gate_pass": true
+      },
+      "canon_status": "NONCANONICAL INTENTIONAL - owner direction Dec 21 (pink ground, green skies, scientific but cartoony), pending owner verdict. Designed palettes, NOT the accidental pink patches killed in Godot PR #109."
+    }
+  ]
+}

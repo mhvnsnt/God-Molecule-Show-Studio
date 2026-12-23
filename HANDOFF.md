@@ -106,3 +106,6 @@ The God Molecule show, built to the TRIPPEDD studio standard: rigs that actually
 
 Tools/accounts registry: docs/higgsfield-anime-pipeline/TOOLS_AND_ACCOUNTS.md in show repos (Flow Pro primary incl. Marquise Whitaker Gmail Pro pool, Higgsfield free 10cr held). Anti-slop: locked model sheets, storyboard start/end frames, Frames-to-Video + Ingredients, one action per short shot, draft-select-retake, Grease Pencil cleanup, edit/sound/captions; never one-prompt text-to-video as finished shot.
 <!-- /STANDING-RULES-2026-12-16 -->
+
+## Flora/fauna Dec 23 2026
+See world/flora-fauna-dec23/REPORT.md + FLORA_FAUNA_REGISTRY_DEC23.json. NOT APPROVED. Next: owner verdict; rig/articulate static fauna or pull rigged CC0 fauna; lower proof camera for creature closeups; Mars grade desaturate.
