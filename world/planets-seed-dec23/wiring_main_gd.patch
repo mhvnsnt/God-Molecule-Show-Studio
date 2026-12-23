@@ -1,0 +1,78 @@
+--- /home/hatch/workspace/god-molecule-worlds-laneE-dec23/project/main.gd	2026-12-23 17:16:36.220529910 +0000
++++ godot_project/main.gd	2026-12-23 21:17:57.156942630 +0000
+@@ -1,4 +1,5 @@
+ extends Node3D
++const PlanetSeed := preload("res://planet_seed.gd")
+ # God Molecule world quality wave Dec 23 2026 — So Real systems pull.
+ # Fresh clean build. Systems wired (non-model, owner order):
+ #  HDRI CC0 sky + reflections, full-PBR ground + grime macro variation,
+@@ -73,6 +74,19 @@
+ 			out_dir = a.trim_prefix("--out=")
+ 	universes = JSON.parse_string(FileAccess.get_file_as_string("res://universes.json"))
+ 	presets = JSON.parse_string(FileAccess.get_file_as_string("res://planet_presets.json"))
++	# Seeded planet system (exactly 18,500,000,001 planets, Dec 23):
++	# --seed-indices=6,1955560,... generates presets on demand via
++	# planet_seed.gd; pinned indices 0-5 keep registry presets.
++	for a in OS.get_cmdline_user_args():
++		if a.begins_with("--seed-indices="):
++			var gen: Array = []
++			for part in a.trim_prefix("--seed-indices=").split(","):
++				var idx := int(part)
++				if idx >= 0 and idx < 6:
++					gen.append(presets[idx])
++				else:
++					gen.append(PlanetSeed.preset_for_godot(idx))
++			presets = gen
+ 	colors_reg = JSON.parse_string(FileAccess.get_file_as_string("res://planet_colors_registry.json"))
+ 	_build_world()
+ 	apply_planet(0)
+@@ -899,7 +913,15 @@
+ 	var water_deep := _col(pal["water_deep"])
+ 	var water_shallow := _col(pal["water_shallow"])
+ 	var flora := Color(1, 1, 1)
+-	if noncanonical:
++	if noncanonical and p.has("palette_noncanonical"):
++		var cp: Dictionary = p["palette_noncanonical"]
++		grass_tint = _col(cp["grass"]) * 2.2
++		sky_tint = _col(cp["sky_top"]) * 1.9
++		fog_c = _col(cp["fog"])
++		water_deep = _col(cp["water_deep"])
++		water_shallow = _col(cp["water_shallow"])
++		flora = _col(cp["canopy"]) * 1.9
++	elif noncanonical:
+ 		var cp: Dictionary = colors_reg["planets"][idx]["palette"]
+ 		grass_tint = Color.html(cp["ground"]) * 1.15
+ 		sky_tint = Color.html(cp["sky_zenith"]) * 1.6
+@@ -1099,14 +1121,15 @@
+ 
+ func _run_shots() -> void:
+ 	set_process(false)
+-	for i in 6:
++	var after_only := "--after-only" in OS.get_cmdline_user_args()
++	for i in (0 if after_only else presets.size()):
+ 		after_mode = true
+ 		upgrade_mode = false
+ 		apply_planet(i)
+ 		_place_camera(0.0)
+ 		_advance(0.5)
+ 		await _capture(out_dir + "/before_" + presets[i]["name"] + ".png")
+-	for i in 6:
++	for i in presets.size():
+ 		after_mode = true
+ 		upgrade_mode = true
+ 		apply_planet(i)
+@@ -1119,9 +1142,13 @@
+ 	noncanonical = true
+ 	apply_planet(0)
+ 	_place_camera(0.0)
+-	await _capture(out_dir + "/after_noncanonical_Luph-73.png")
++	await _capture(out_dir + "/after_noncanonical_" + presets[0]["name"] + ".png")
+ 	noncanonical = false
+ 	apply_planet(0)
++	if after_only:
++		print("SHOTS DONE")
++		get_tree().quit()
++		return
+ 	# LOD / distance rendering measurement at 3 camera distances
+ 	var lod_rows := []
+ 	for dist in [25.0, 60.0, 120.0]:
