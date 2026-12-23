@@ -1,0 +1,78 @@
+{
+ "pack": "production/kevin-eyes-v4-dec23",
+ "candidate": "v4 NOT APPROVED",
+ "files": {
+  "KEVIN_EYES_V4_DEC23.md": {
+   "bytes": 2610,
+   "sha256": "25c3ae2870d9933cdd69046b6c521ef1f02b9ad9100d503e34b79931547d1797"
+  },
+  "EYE_SEATING_STANDARD.md": {
+   "bytes": 3616,
+   "sha256": "c7545e5547bdefd2da1edeb1ef0f7bee9a15a1e4a28653b0c015252a5d447c68"
+  },
+  "build_v4.py": {
+   "bytes": 22801,
+   "sha256": "7fa212f615c2418cc86629ce57b234e5f994a1690d43f07444ecb47ee04e966f"
+  },
+  "render_v4.py": {
+   "bytes": 813,
+   "sha256": "59923ded4186759323afa0eb7cbbcf608338244b7af30922016d78e5d0d4d34b"
+  },
+  "proof_v4.py": {
+   "bytes": 2314,
+   "sha256": "81e686d85d82017e9a8e43733443900c9512901197e009331f9415d85e13b29d"
+  },
+  "video_v4.py": {
+   "bytes": 695,
+   "sha256": "ef669e1791aa600ca1b70d01e8a8f9ea9335b555e7a951ee01a632e0a1729959"
+  },
+  "gates_v4.py": {
+   "bytes": 2700,
+   "sha256": "22c1aa657e661f0a9568be5f4492036baa36620d2581fb7e18918cfb1d1cf7b8"
+  },
+  "report_v4.json": {
+   "bytes": 3781,
+   "sha256": "727e5af6757165ed3694981f50d191fab3e6aa0f8dd62172155ab564f90ebefb"
+  },
+  "gates_v4.json": {
+   "bytes": 732,
+   "sha256": "f2076bccf8078eb1328084b21648c95c4eb8984b6809953e37ad4c40227c649c"
+  },
+  "kevin_v4_additions.npz": {
+   "bytes": 828406,
+   "sha256": "f181bc31e09bc6cb1657442ce7f4d08b3d68d16e1eef8a085c45506d845cfe84"
+  },
+  "proof/v4_01_orig_zoom.png": {
+   "bytes": 206176,
+   "sha256": "a7e63ac35b938b95d329f69d07f9972c94d0dc27f9fa1acc9579b610e0897653"
+  },
+  "proof/v4_02_rest_zoom.png": {
+   "bytes": 208895,
+   "sha256": "ef4c46820f8574b83a890cd032c086376ddbcbb07defc83c5c0b099f6f9ba41b"
+  },
+  "proof/v4_03_blink_zoom.png": {
+   "bytes": 203980,
+   "sha256": "97bcd50705e2e16ed5c4103132fd18c9ae8abf8a01335cc245e0cb5be6067c74"
+  },
+  "proof/v4_04_talk_zoom.png": {
+   "bytes": 207046,
+   "sha256": "ec35b5f9f29f2209679c714c5645c3ec073afcbe70646f3c8003afab72ef5b8b"
+  },
+  "proof/v4_05_face.png": {
+   "bytes": 157851,
+   "sha256": "e49c083de8d52c8c5d15fa19d3990fa478dcbafd378d6c616f78c9e9e108d3ee"
+  },
+  "proof/v4_06_side.png": {
+   "bytes": 164985,
+   "sha256": "b0d9ed965989c67acadcdafc6f8e1c448dac02b12d07b2b6b37aa076d3a301cf"
+  },
+  "proof/contact_v4.jpg": {
+   "bytes": 353982,
+   "sha256": "ecffa2d923778fc637c555541dc14806fd8f9a43ac6e34068b49382ff60db0c6"
+  },
+  "proof/kevin_eyes_v4_proof.mp4": {
+   "bytes": 56700,
+   "sha256": "f4d99e0b69813fc8644823b0189816228509fe37329047e5e01744bdfca96a18"
+  }
+ }
+}
