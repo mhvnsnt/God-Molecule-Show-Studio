@@ -1,0 +1,38 @@
+{
+ "L_center_vs_painted_mm": {
+  "dy": 0.0,
+  "dz": -0.012
+ },
+ "L_painted_fissure_covered_frac": 0.9785,
+ "L_residual_dark_painted_eye_verts_rendered": 0,
+ "L_iris_color_linear": [
+  0.07080878241778596,
+  0.02755125195585411,
+  0.015793318581129076
+ ],
+ "R_center_vs_painted_mm": {
+  "dy": -0.0,
+  "dz": 0.012
+ },
+ "R_painted_fissure_covered_frac": 0.9828,
+ "R_residual_dark_painted_eye_verts_rendered": 0,
+ "R_iris_color_linear": [
+  0.066502053518619,
+  0.026702687880506032,
+  0.014666174310821525
+ ],
+ "ipd_mm": 65.63,
+ "eye_z_mm": 773.77,
+ "eye_height_frac_chin_crown": 0.504,
+ "aperture_mm": [
+  33.0,
+  10.5
+ ],
+ "cut_tris": 488,
+ "inpaint_verts": 390,
+ "blink_travel_mm": [
+  14.62,
+  12.55
+ ],
+ "four_eyes_gate": "PASS"
+}
