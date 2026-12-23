@@ -1,0 +1,229 @@
+{
+	"atmosphere_science": {
+		"composition": {
+			"CO2": 0.01,
+			"H2O": 0.01,
+			"N2": 0.76,
+			"O2": 0.22
+		},
+		"mean_molar_mass": 28.94,
+		"mie_beta_rel": 1.734,
+		"pressure_kpa": 101.0,
+		"rayleigh_beta_rel": 0.977853441894893,
+		"scale_height_km": 8.98594223984287
+	},
+	"beetles": 20,
+	"birds": 18,
+	"butterflies": 30,
+	"creatures": {
+		"flora_counts": {
+			"anthurium_botany_01": 18,
+			"calathea_orbifolia_01": 22,
+			"dandelion_01": 14,
+			"pachira_aquatica_01": 14,
+			"shrub_01": 18
+		},
+		"genomes_this_planet": [
+			{
+				"appendages": [
+					"butterfly",
+					"bee"
+				],
+				"body": "tapir",
+				"hue": 0.931614875793457,
+				"planet": 0,
+				"scale": 1.13513040542603
+			},
+			{
+				"appendages": [
+					"scorpion",
+					"hornbill"
+				],
+				"body": "hippo",
+				"hue": 0.385817021131516,
+				"planet": 0,
+				"scale": 1.13787245750427
+			},
+			{
+				"appendages": [
+					"blue_jay",
+					"snail"
+				],
+				"body": "zebra",
+				"hue": 0.272929459810257,
+				"planet": 0,
+				"scale": 1.01328551769257
+			},
+			{
+				"appendages": [
+					"mantis",
+					"scorpion"
+				],
+				"body": "wallaroo",
+				"hue": 0.486662268638611,
+				"planet": 0,
+				"scale": 0.810776174068451
+			},
+			{
+				"appendages": [
+					"bee",
+					"snail"
+				],
+				"body": "ostrich",
+				"hue": 0.508594155311584,
+				"planet": 0,
+				"scale": 1.02033293247223
+			},
+			{
+				"appendages": [
+					"blue_jay",
+					"frog"
+				],
+				"body": "wallaroo",
+				"hue": 0.192186817526817,
+				"planet": 0,
+				"scale": 0.873809337615967
+			}
+		],
+		"lod_visible": {
+			"bugs": 0,
+			"composites": 4,
+			"flyers": 10,
+			"land": 17,
+			"swimmers": 11
+		},
+		"real_model_agents_land": 46,
+		"real_model_flyers": 10,
+		"real_model_swimmers": 11,
+		"roster": [
+			"hippo x3",
+			"tapir x3",
+			"deer x4",
+			"fox x2",
+			"crocodile x2",
+			"frog x4",
+			"parrot x4",
+			"blue_jay x4",
+			"hornbill x2",
+			"clownfish x6",
+			"goldfish x5",
+			"blue_crab x4",
+			"butterfly x6",
+			"bee x5",
+			"snail x4",
+			"mantis x3",
+			"spore_composites x6"
+		],
+		"spore_composites": 6,
+		"states": [
+			"hippo:wander",
+			"hippo:wander",
+			"hippo:wander",
+			"tapir:graze",
+			"tapir:wander",
+			"tapir:wander",
+			"deer:wander",
+			"deer:wander",
+			"deer:flee",
+			"deer:flee",
+			"fox:chase",
+			"fox:chase",
+			"crocodile:wander",
+			"crocodile:wander",
+			"frog:wander",
+			"frog:graze",
+			"frog:flee",
+			"frog:flee",
+			"blue_crab:wander",
+			"blue_crab:wander",
+			"blue_crab:wander",
+			"blue_crab:wander",
+			"butterfly:wander",
+			"butterfly:wander",
+			"butterfly:wander",
+			"butterfly:wander",
+			"butterfly:wander",
+			"butterfly:wander",
+			"bee:wander",
+			"bee:wander",
+			"bee:wander",
+			"bee:wander",
+			"bee:wander",
+			"snail:wander",
+			"snail:wander",
+			"snail:wander",
+			"snail:wander",
+			"mantis:wander",
+			"mantis:wander",
+			"mantis:wander",
+			"spore_tapir+butterfly+bee:graze",
+			"spore_hippo+scorpion+hornbill:flee",
+			"spore_zebra+blue_jay+snail:wander",
+			"spore_wallaroo+mantis+scorpion:graze",
+			"spore_ostrich+bee+snail:wander",
+			"spore_wallaroo+blue_jay+frog:wander"
+		]
+	},
+	"dragonflies": 24,
+	"draw_calls": 437,
+	"extra_prop_total": 180,
+	"extra_props": {
+		"fern_02": 70,
+		"grass_medium_01": 90,
+		"rock_moss_set_01": 20
+	},
+	"fauna_mode": "real_models",
+	"fft_executed": false,
+	"fft_note": "VM has no Vulkan ICD, FFT compute did not execute",
+	"fog": "exponential_sky_affect0_sun_scatter0.55",
+	"grade": "filmic_exposure1.12_saturation1.22_contrast1.06_glow0.35",
+	"grazers": 12,
+	"gta_nms_files": 0,
+	"kevin": "static_v6_approved_dec_glb_unchanged_scale2.3",
+	"laneE_upgrade": true,
+	"leaves": 36,
+	"leaves_landed": 17,
+	"lod_visible": {
+		"beetles": 15,
+		"birds": 18,
+		"butterflies": 26,
+		"dragonflies": 17,
+		"grazers": 12,
+		"motes": 90,
+		"npcs": 4
+	},
+	"mars": "floating_head_dec_glb_unchanged_double_head_feature",
+	"mists": 16,
+	"mode": "shots",
+	"moonlight": "second directional light, blue, energy from day factor",
+	"motes": 90,
+	"npc_background": 4,
+	"planet_color_active_mode": "regular",
+	"planet_color_default_mode": "regular",
+	"planet_colors_on": false,
+	"precip_amount": 900,
+	"primitives": 2899848,
+	"prop_min_clearance_m": 7.42046928405762,
+	"prop_total": 263,
+	"prop_tris": 703006,
+	"props": {
+		"dead_tree_trunk_02": 8,
+		"fern_02": 90,
+		"grass_medium_01": 120,
+		"rock_moss_set_01": 45
+	},
+	"quality_wave_dec23": "soreal_v15_v17_systems_hdri_sky_cc0+scanned_props+grime_macro+grade+leaves+cloud_dim",
+	"renderer": "gl_compatibility (llvmpipe, no Vulkan ICD)",
+	"shafts": 8,
+	"sky": "polyhaven_cc0_kloofendal_48d_partly_cloudy_puresky_2k_hdri_tinted_per_planet_reflection_source_sky",
+	"time_of_day": 0.32,
+	"tree_total": 544,
+	"tree_tris": 1071102,
+	"trees": {
+		"far": 340,
+		"mid": 170,
+		"near": 34
+	},
+	"volumetric_note": "Compatibility renderer: no volumetric fog; shafts+mist+exp fog carry volume",
+	"water_model": "gerstner_4wave_registry+foam_shore_whitecap_jacobian_proxy; FFT NOT executed (no Vulkan)"
+}
