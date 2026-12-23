@@ -1,0 +1,78 @@
+{
+ "correctives": [
+  "coll_jaw_open",
+  "coll_mouth_AA",
+  "coll_mouth_OH",
+  "coll_mouth_OO",
+  "coll_mouth_EE",
+  "coll_mouth_MM",
+  "coll_mouth_FV",
+  "coll_smile",
+  "coll_upper_lip_raise",
+  "coll_lower_lip_depress",
+  "coll_lip_tighten",
+  "coll_dimpler",
+  "coll_cheek_puff",
+  "coll_cheek_suck",
+  "coll_frown",
+  "coll_jaw_open_x_mouth_AA",
+  "coll_jaw_open_x_mouth_OH",
+  "coll_mouth_AA_x_upper_lip_raise",
+  "coll_mouth_EE_x_smile",
+  "coll_mouth_MM_x_cheek_puff",
+  "coll_jaw_open_x_smile",
+  "coll_mouth_OO_x_cheek_suck",
+  "coll_mouth_FV_x_lower_lip_depress",
+  "coll_jaw_open_x_mouth_OO",
+  "coll_jaw_open_x_mouth_EE",
+  "coll_jaw_open_x_mouth_MM",
+  "coll_jaw_open_x_mouth_FV",
+  "coll_mouth_AA_x_smile",
+  "coll_mouth_OH_x_upper_lip_raise",
+  "coll_jaw_open_x_upper_lip_raise",
+  "coll_mouth_AA_x_cheek_suck",
+  "coll_mouth_OO_x_smile",
+  "coll_jaw_open_x_cheek_suck",
+  "coll_mouth_EE_x_dimpler",
+  "coll_jaw_open_x_mouth_OO_b",
+  "coll_jaw_open_x_mouth_AA_b",
+  "coll_jaw_open_x_mouth_OH_b",
+  "coll_jaw_open_x_smile_b"
+ ],
+ "theta": 0.111,
+ "pivot": [
+  0.0,
+  0.03,
+  -0.14
+ ],
+ "trans": [
+  0.0,
+  -0.013,
+  -0.003
+ ],
+ "coef": {
+  "jaw_open": 1.0,
+  "mouth_AA": 0.85,
+  "mouth_OH": 0.55,
+  "mouth_OO": 0.18
+ },
+ "alphas": {
+  "jaw_open": {
+   "lowerlip": 1.0,
+   "chin": 0.012470405759875708
+  },
+  "mouth_AA": {
+   "lowerlip": 0.9983334284141346,
+   "chin": 0.010639120370136371
+  },
+  "mouth_OH": {
+   "lowerlip": 0.9445572331650204,
+   "chin": 0.006858590604750561
+  },
+  "mouth_OO": {
+   "lowerlip": 0.5414118711041539,
+   "chin": 0.001996573273879032
+  }
+ },
+ "combo_driver": "sqrt(a*b)"
+}
