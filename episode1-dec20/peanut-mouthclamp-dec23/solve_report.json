@@ -1,0 +1,133 @@
+{
+ "skin": {
+  "verts": 106164,
+  "weld_groups": 96628,
+  "dup_groups": 9084,
+  "verts_in_dup": 18620,
+  "roi_verts": 17251,
+  "components": 211,
+  "basis_move_mm": {
+   "mean_roi": 1.16,
+   "max": 3.0
+  },
+  "wgrad_before": {
+   "p95_dW": 0.0614,
+   "max_dW": 0.2794,
+   "edges_dW_gt_0.25": 3,
+   "p95_grad_per_mm": 0.0154
+  },
+  "wgrad_after": {
+   "p95_dW": 0.0555,
+   "max_dW": 0.2716,
+   "edges_dW_gt_0.25": 2,
+   "p95_grad_per_mm": 0.0136
+  },
+  "w_change": {
+   "max": 0.1526,
+   "mean_roi": 0.0061,
+   "upper_lip_max_w": 0.0
+  },
+  "blink_delta_unchanged": true
+ },
+ "GNM_Teeth": {
+  "bbox_mm": [
+   179.37,
+   163.68,
+   56.16
+  ],
+  "upper_bbox_mm": [
+   172.37,
+   163.68,
+   31.79
+  ],
+  "lower_bbox_mm": [
+   179.37,
+   140.84,
+   29.5
+  ],
+  "keys": {
+   "jaw_open": {
+    "rigid_fit_resid_mm_mean": 2.642,
+    "max": 5.471,
+    "upper_delta_max_mm": 0.0
+   },
+   "mouth_AA": {
+    "rigid_fit_resid_mm_mean": 1.884,
+    "max": 3.453,
+    "upper_delta_max_mm": 0.0
+   },
+   "mouth_OH": {
+    "rigid_fit_resid_mm_mean": 0.672,
+    "max": 2.133,
+    "upper_delta_max_mm": 0.0
+   },
+   "mouth_OO": {
+    "rigid_fit_resid_mm_mean": 0.22,
+    "max": 0.698,
+    "upper_delta_max_mm": 0.0
+   }
+  }
+ },
+ "GNM_Gums": {
+  "bbox_mm": [
+   182.05,
+   166.59,
+   102.27
+  ],
+  "upper_bbox_mm": [
+   144.94,
+   166.59,
+   51.03
+  ],
+  "lower_bbox_mm": [
+   182.05,
+   144.42,
+   38.19
+  ],
+  "keys": {
+   "jaw_open": {
+    "rigid_fit_resid_mm_mean": 2.683,
+    "max": 5.848,
+    "upper_delta_max_mm": 0.0
+   },
+   "mouth_AA": {
+    "rigid_fit_resid_mm_mean": 2.135,
+    "max": 4.756,
+    "upper_delta_max_mm": 0.0
+   },
+   "mouth_OH": {
+    "rigid_fit_resid_mm_mean": 0.996,
+    "max": 3.582,
+    "upper_delta_max_mm": 0.0
+   },
+   "mouth_OO": {
+    "rigid_fit_resid_mm_mean": 0.326,
+    "max": 1.172,
+    "upper_delta_max_mm": 0.0
+   }
+  }
+ },
+ "GNM_Tongue": {
+  "bbox_mm": [
+   51.02,
+   90.51,
+   25.29
+  ]
+ },
+ "GNM_MouthSock": {
+  "bbox_mm": [
+   236.0,
+   303.0,
+   112.0
+  ],
+  "wgrad_before": {
+   "p95_dW": 0.2703,
+   "max_dW": 0.972
+  },
+  "wgrad_after": {
+   "p95_dW": 0.0937,
+   "max_dW": 0.2575
+  },
+  "w_change_max": 0.498
+ }
+}
