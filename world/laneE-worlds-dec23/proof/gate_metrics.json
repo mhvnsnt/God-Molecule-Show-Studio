@@ -1,0 +1,235 @@
+{
+ "pass": 52,
+ "total": 52,
+ "fails": [],
+ "rows": [
+  {
+   "planet": "Luph-73",
+   "before": {
+    "mean_sat": 0.5702949702687754,
+    "mean_val": 0.593433180649309,
+    "grad_detail": 0.142824153063567,
+    "sky_std": 0.26392505752414147,
+    "ground_std": 0.25406075820241447,
+    "colorfulness": 0.3553366897952125
+   },
+   "after": {
+    "mean_sat": 0.5447282020575455,
+    "mean_val": 0.6653399898210651,
+    "grad_detail": 0.14103110331687757,
+    "sky_std": 0.26691323761299496,
+    "ground_std": 0.26100766702413525,
+    "colorfulness": 0.36167678099086714
+   },
+   "checks": {
+    "sat_not_flattened_92pct": true,
+    "detail_not_flattened_90pct": true,
+    "not_darkened_88pct": true,
+    "not_blown_115pct": true,
+    "sky_detail_kept_85pct": true,
+    "ground_detail_kept_85pct": true,
+    "colorfulness_kept_90pct": true
+   }
+  },
+  {
+   "planet": "Simidr-19",
+   "before": {
+    "mean_sat": 0.6019108933810963,
+    "mean_val": 0.6737304648635412,
+    "grad_detail": 0.14527687681340323,
+    "sky_std": 0.2691057799934614,
+    "ground_std": 0.31640153979464253,
+    "colorfulness": 0.42968457347137023
+   },
+   "after": {
+    "mean_sat": 0.5539184181110441,
+    "mean_val": 0.7101638865928885,
+    "grad_detail": 0.1435742397256252,
+    "sky_std": 0.26471977094928384,
+    "ground_std": 0.33345240874421733,
+    "colorfulness": 0.4353775447565223
+   },
+   "checks": {
+    "sat_not_flattened_92pct": true,
+    "detail_not_flattened_90pct": true,
+    "not_darkened_88pct": true,
+    "not_blown_115pct": true,
+    "sky_detail_kept_85pct": true,
+    "ground_detail_kept_85pct": true,
+    "colorfulness_kept_90pct": true
+   }
+  },
+  {
+   "planet": "Thokaor-23",
+   "before": {
+    "mean_sat": 0.4198520780181431,
+    "mean_val": 0.5496803393488544,
+    "grad_detail": 0.14646173376128804,
+    "sky_std": 0.26178523906660506,
+    "ground_std": 0.1930907300610311,
+    "colorfulness": 0.2426279090769362
+   },
+   "after": {
+    "mean_sat": 0.39975451019820296,
+    "mean_val": 0.6320693851311018,
+    "grad_detail": 0.13668200520347887,
+    "sky_std": 0.26866780668694623,
+    "ground_std": 0.18449596100746388,
+    "colorfulness": 0.25198990859376535
+   },
+   "checks": {
+    "sat_not_flattened_92pct": true,
+    "detail_not_flattened_90pct": true,
+    "not_darkened_88pct": true,
+    "not_blown_115pct": true,
+    "sky_detail_kept_85pct": true,
+    "ground_detail_kept_85pct": true,
+    "colorfulness_kept_90pct": true
+   }
+  },
+  {
+   "planet": "Ylaeio-2",
+   "before": {
+    "mean_sat": 0.4086328873385758,
+    "mean_val": 0.6666054208568676,
+    "grad_detail": 0.16324804760705106,
+    "sky_std": 0.27015866997224874,
+    "ground_std": 0.24743515517486525,
+    "colorfulness": 0.2611476121340063
+   },
+   "after": {
+    "mean_sat": 0.3961844839097107,
+    "mean_val": 0.7281390630022501,
+    "grad_detail": 0.16127815687235514,
+    "sky_std": 0.2768874715505209,
+    "ground_std": 0.25542575653268673,
+    "colorfulness": 0.2700239013737327
+   },
+   "checks": {
+    "sat_not_flattened_92pct": true,
+    "detail_not_flattened_90pct": true,
+    "not_darkened_88pct": true,
+    "not_blown_115pct": true,
+    "sky_detail_kept_85pct": true,
+    "ground_detail_kept_85pct": true,
+    "colorfulness_kept_90pct": true
+   }
+  },
+  {
+   "planet": "Lukaph-62",
+   "before": {
+    "mean_sat": 0.5871490724355448,
+    "mean_val": 0.5746354621083407,
+    "grad_detail": 0.13008668430946943,
+    "sky_std": 0.2460738724811946,
+    "ground_std": 0.2951277928448372,
+    "colorfulness": 0.4046156863128184
+   },
+   "after": {
+    "mean_sat": 0.6103186325568176,
+    "mean_val": 0.6302878897460624,
+    "grad_detail": 0.1330672414585442,
+    "sky_std": 0.23909251931049447,
+    "ground_std": 0.32322627042961,
+    "colorfulness": 0.44712971130532536
+   },
+   "checks": {
+    "sat_not_flattened_92pct": true,
+    "detail_not_flattened_90pct": true,
+    "not_darkened_88pct": true,
+    "not_blown_115pct": true,
+    "sky_detail_kept_85pct": true,
+    "ground_detail_kept_85pct": true,
+    "colorfulness_kept_90pct": true
+   }
+  },
+  {
+   "planet": "Ekmi-9",
+   "before": {
+    "mean_sat": 0.40094032351959785,
+    "mean_val": 0.6676599355589231,
+    "grad_detail": 0.1575090754030783,
+    "sky_std": 0.26344194135440896,
+    "ground_std": 0.26348249695047976,
+    "colorfulness": 0.25436362869602924
+   },
+   "after": {
+    "mean_sat": 0.36967050419316566,
+    "mean_val": 0.7290843933201696,
+    "grad_detail": 0.15207735700204655,
+    "sky_std": 0.27042695874361905,
+    "ground_std": 0.25778660238696693,
+    "colorfulness": 0.2545191746469636
+   },
+   "checks": {
+    "sat_not_flattened_92pct": true,
+    "detail_not_flattened_90pct": true,
+    "not_darkened_88pct": true,
+    "not_blown_115pct": true,
+    "sky_detail_kept_85pct": true,
+    "ground_detail_kept_85pct": true,
+    "colorfulness_kept_90pct": true
+   }
+  }
+ ],
+ "extra_checks": {
+  "extra_props_180": true,
+  "birds_18": true,
+  "grazers_12": true,
+  "bugs_74": true,
+  "npc_background_4": true,
+  "fft_honest_false": true,
+  "gta_nms_zero": true,
+  "palette_default_regular": true,
+  "lod_rows_3": true,
+  "lod_culls_far": true
+ },
+ "lod": {
+  "lod_rule": "beetles<55m bugs<70m motes<80m npcs<120m grazers<130m birds<220m; tree LOD 34/170/340 MultiMesh",
+  "occlusion": "BoxOccluder3D x3 + project occlusion culling on; renderer culls behind-hill instances",
+  "rows": [
+   {
+    "distance_m": 25.0,
+    "draw_calls": 839,
+    "lod_visible": {
+     "beetles": 18,
+     "birds": 18,
+     "butterflies": 30,
+     "dragonflies": 19,
+     "grazers": 12,
+     "motes": 90,
+     "npcs": 4
+    },
+    "primitives": 4205221
+   },
+   {
+    "distance_m": 60.0,
+    "draw_calls": 759,
+    "lod_visible": {
+     "beetles": 4,
+     "birds": 18,
+     "butterflies": 15,
+     "dragonflies": 7,
+     "grazers": 12,
+     "motes": 62,
+     "npcs": 4
+    },
+    "primitives": 4144955
+   },
+   {
+    "distance_m": 120.0,
+    "draw_calls": 293,
+    "lod_visible": {
+     "beetles": 0,
+     "birds": 18,
+     "butterflies": 0,
+     "dragonflies": 0,
+     "grazers": 4,
+     "motes": 0,
+     "npcs": 0
+    },
+    "primitives": 2539125
+   }
+  ]
+ }
+}

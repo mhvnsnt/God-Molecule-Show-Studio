@@ -1,0 +1,1465 @@
+{
+ "lane": "God Molecule Lane E worlds, Dec 23 2026",
+ "canon": "Mars floating head no body, Kevin inside head, nested worlds, double-head feature, two palette versions only, title only, Mars owner voice never TTS, Kevin Kokoro am_michael locked, main characters owner-made, background inhabitants background only",
+ "held_vs_route_vs_gap": {
+  "held": [
+   "6 seeded planets + physics registry",
+   "1,113,883 splat nested world PLY/NPZ",
+   "approved Dec 23 So Real quality Godot base (HDRI CC0, PBR, 263 scanned props, gate 73/73)",
+   "Ep2 official house/waiter rigs, sandwich, bell, farm Kevins",
+   "Kevin static_v6_approved, Mars floating head"
+  ],
+  "route_lawful": [
+   "Poly Haven CC0 fresh pulls with MD5 (used)",
+   "Godot MIT, Blender, own code",
+   "NMS own-copy: HGPAKTool + MBINCompiler built/run Dec 20, pipeline wired, waits readable GAMEDATA/PCBANKS",
+   "GTA VI own-copy: OpenVI route documented, waits readable RPF9 archives + fresh owner yes after execution-risk notice",
+   "Steam/Xbox own-account depots where readable, extracted decoded lawful material only"
+  ],
+  "gap_honest": [
+   "0 GTA VI meshes/textures/clips held, never claimed pulled",
+   "0 NMS GAMEDATA held, never claimed",
+   "FFT ocean NOT executed, no Vulkan ICD on VM; Gerstner registry water labelled",
+   "Compatibility renderer: no volumetric fog; shafts + mist + exponential fog carry volume",
+   "no realtime fps claimed, llvmpipe CPU rendering"
+  ]
+ },
+ "background_inhabitants": [
+  {
+   "name": "Rain Carrier",
+   "duty": "I CARRY RAIN",
+   "kind": "background side inhabitant, living-object alien, translucent droplet body, mushroom cap, bucket",
+   "main_character": false
+  },
+  {
+   "name": "Lantern Keeper",
+   "duty": "I KEEP THE DARK SMALL",
+   "kind": "background side inhabitant, living lantern, warm emissive core, real point light",
+   "main_character": false
+  },
+  {
+   "name": "Door Tender",
+   "duty": "I OPEN FOR WHO KNOCKS",
+   "kind": "background side inhabitant, living door, eye knocker, brass knob",
+   "main_character": false
+  },
+  {
+   "name": "Bell Cousin",
+   "duty": "I RING WHEN READY",
+   "kind": "background side inhabitant, living service bell cousin, red button crown",
+   "main_character": false
+  }
+ ],
+ "worlds": [
+  {
+   "id": "luph-73",
+   "name": "Luph-73",
+   "seed": 20261,
+   "biome": "lush",
+   "ringed": false,
+   "approval_state": "APPROVED base Dec 23 So Real quality; Lane E upgrade candidate pending owner verdict",
+   "palette_versions": {
+    "default_regular_startup": {
+     "sky_top": [
+      0.16,
+      0.38,
+      0.66
+     ],
+     "sky_horizon": [
+      0.72,
+      0.88,
+      0.82
+     ],
+     "fog": [
+      0.58,
+      0.76,
+      0.69
+     ],
+     "grass": [
+      0.16,
+      0.3,
+      0.11
+     ],
+     "grass_dark": [
+      0.07,
+      0.17,
+      0.06
+     ],
+     "canopy": [
+      0.08,
+      0.28,
+      0.1
+     ],
+     "trunk": [
+      0.28,
+      0.18,
+      0.1
+     ],
+     "water_deep": [
+      0.01,
+      0.1,
+      0.16
+     ],
+     "water_shallow": [
+      0.036,
+      0.2592,
+      0.3024
+     ],
+     "sun": [
+      1.0,
+      0.96,
+      0.88
+     ],
+     "sun_energy": 1.15,
+     "particle": [
+      0.75,
+      0.85,
+      0.95
+     ]
+    },
+    "noncanonical_cartoony_key_C": {
+     "ground": "#E86AA8",
+     "ground_shadow": "#9E3A6E",
+     "sky_zenith": "#14965E",
+     "sky_horizon": "#8FE3A8",
+     "atmosphere_fog": "#CFF7D8",
+     "water": "#12B5C9",
+     "flora": "#0E7A4D",
+     "flora_accent": "#FFD23F",
+     "fauna_body": "#FFF3D6",
+     "fauna_accent": "#7A2E8F",
+     "fauna_eye": "#1A1023"
+    },
+    "rule": "exactly two versions; default regular at startup, cartoony opt-in key C only"
+   },
+   "physics": {
+    "gravity_ms2": 9.5,
+    "g_rel": 0.9683995922528033,
+    "pressure_kpa": 101.0,
+    "temperature_c": 24.0,
+    "wind_ms": 6.5,
+    "wind_dir_deg": 70.0,
+    "gust_factor": 1.45,
+    "precip_type": "rain",
+    "precip_rate_mm_h": 4.2,
+    "humidity": 0.82,
+    "wave_hs_m": 0.9339473684210526,
+    "wave_period_s": 4.901962971453798,
+    "wave_wavelength_m": 36.33153855695518,
+    "whitecap_fraction": 0.002142144257253161,
+    "fog_extinction_per_m": 0.005986143597335302,
+    "fog_visibility_m": 653.5092144701314,
+    "flora_sway_hz": 0.200265578316458,
+    "bird_flap_hz": 2.382210006461913,
+    "fauna_stride_hz": 1.7230060940112777,
+    "atmosphere": {
+     "CO2": 0.01,
+     "H2O": 0.01,
+     "N2": 0.76,
+     "O2": 0.22
+    }
+   },
+   "inhabitants": [
+    "Kevin (inside Mars's head)",
+    "Mars floating head",
+    "second Mars head, thought projection feature",
+    "Rain Carrier (I CARRY RAIN, background)",
+    "Lantern Keeper (I KEEP THE DARK SMALL, background)",
+    "Door Tender (I OPEN FOR WHO KNOCKS, background)",
+    "Bell Cousin (I RING WHEN READY, background)"
+   ],
+   "fauna": [
+    "birds x18 orbiting flock, flap at registry bird_flap_hz, facing equals velocity",
+    "grazers x12 grounded herd, wander and graze head-bob, stride registry fauna_stride_hz",
+    "dragonflies x24 darting hover over shore and clearing, 4 clear wings",
+    "butterflies x30 flower-height wander, wing flap",
+    "beetles x20 glossy ground crawlers, grounded scuttle",
+    "pollen/firefly motes x90 in clearing light"
+   ],
+   "flora": [
+    "island_tree_02 forest x544 clustered LOD 34/170/340 (approved base, kept)",
+    "fern_02 scanned CC0 x90 base + x70 Lane E = x160",
+    "grass_medium_01 scanned CC0 x120 base + x90 Lane E = x210",
+    "rock_moss_set_01 scanned CC0 x45 base + x20 Lane E = x65",
+    "dead_tree_trunk_02 scanned CC0 x8",
+    "falling leaves x36 gust drift, land on terrain"
+   ],
+   "items_props": [
+    "Kevin static_v6_approved rig (only approved Kevin rig)",
+    "Mars floating head + double-head feature (dimensional thought projection, never removed)",
+    "HDRI CC0 sky kloofendal_48d_partly_cloudy_puresky 2k tinted per planet",
+    "full-PBR ground grass_ground + rock_face_03 with grime macro variation",
+    "Gerstner registry water, fresnel sky reflection, shore foam, whitecaps; FFT NOT executed, no Vulkan ICD"
+   ],
+   "save_paths": [
+    "project/planet_presets.json (seed 20261)",
+    "project/planet_colors_registry.json",
+    "project/main.gd apply_planet(0), keys 1-6, C toggles palette"
+   ]
+  },
+  {
+   "id": "simidr-19",
+   "name": "Simidr-19",
+   "seed": 20262,
+   "biome": "savanna",
+   "ringed": false,
+   "approval_state": "APPROVED base Dec 23 So Real quality; Lane E upgrade candidate pending owner verdict",
+   "palette_versions": {
+    "default_regular_startup": {
+     "sky_top": [
+      0.2,
+      0.44,
+      0.78
+     ],
+     "sky_horizon": [
+      0.95,
+      0.85,
+      0.62
+     ],
+     "fog": [
+      0.86,
+      0.75,
+      0.55
+     ],
+     "grass": [
+      0.45,
+      0.42,
+      0.18
+     ],
+     "grass_dark": [
+      0.28,
+      0.26,
+      0.1
+     ],
+     "canopy": [
+      0.3,
+      0.36,
+      0.13
+     ],
+     "trunk": [
+      0.36,
+      0.25,
+      0.14
+     ],
+     "water_deep": [
+      0.02,
+      0.14,
+      0.28
+     ],
+     "water_shallow": [
+      0.072,
+      0.3024,
+      0.396
+     ],
+     "sun": [
+      1.0,
+      0.92,
+      0.78
+     ],
+     "sun_energy": 1.3,
+     "particle": [
+      0.85,
+      0.72,
+      0.45
+     ]
+    },
+    "noncanonical_cartoony_key_C": {
+     "ground": "#E87A8A",
+     "ground_shadow": "#9E3A4A",
+     "sky_zenith": "#3A9E3A",
+     "sky_horizon": "#E8F2A0",
+     "atmosphere_fog": "#F2E8B8",
+     "water": "#1FA8A0",
+     "flora": "#A85A12",
+     "flora_accent": "#5A7A1E",
+     "fauna_body": "#E8D8B0",
+     "fauna_accent": "#8A3A1E",
+     "fauna_eye": "#1A1023"
+    },
+    "rule": "exactly two versions; default regular at startup, cartoony opt-in key C only"
+   },
+   "physics": {
+    "gravity_ms2": 8.2,
+    "g_rel": 0.8358817533129459,
+    "pressure_kpa": 94.0,
+    "temperature_c": 28.0,
+    "wind_ms": 8.8,
+    "wind_dir_deg": 115.0,
+    "gust_factor": 1.7,
+    "precip_type": "dust",
+    "precip_rate_mm_h": 0.6,
+    "humidity": 0.34,
+    "wave_hs_m": 1.9832195121951226,
+    "wave_period_s": 7.688632352974437,
+    "wave_wavelength_m": 77.14933261821555,
+    "whitecap_fraction": 0.005571453127958207,
+    "fog_extinction_per_m": 0.0009,
+    "fog_visibility_m": 4346.666666666667,
+    "flora_sway_hz": 0.18605932139454537,
+    "bird_flap_hz": 2.2384212744624836,
+    "fauna_stride_hz": 1.6007810593582121,
+    "atmosphere": {
+     "Ar": 0.02,
+     "CO2": 0.07,
+     "N2": 0.72,
+     "O2": 0.19
+    }
+   },
+   "inhabitants": [
+    "Kevin (inside Mars's head)",
+    "Mars floating head",
+    "second Mars head, thought projection feature",
+    "Rain Carrier (I CARRY RAIN, background)",
+    "Lantern Keeper (I KEEP THE DARK SMALL, background)",
+    "Door Tender (I OPEN FOR WHO KNOCKS, background)",
+    "Bell Cousin (I RING WHEN READY, background)"
+   ],
+   "fauna": [
+    "birds x18 orbiting flock, flap at registry bird_flap_hz, facing equals velocity",
+    "grazers x12 grounded herd, wander and graze head-bob, stride registry fauna_stride_hz",
+    "dragonflies x24 darting hover over shore and clearing, 4 clear wings",
+    "butterflies x30 flower-height wander, wing flap",
+    "beetles x20 glossy ground crawlers, grounded scuttle",
+    "pollen/firefly motes x90 in clearing light"
+   ],
+   "flora": [
+    "island_tree_02 forest x544 clustered LOD 34/170/340 (approved base, kept)",
+    "fern_02 scanned CC0 x90 base + x70 Lane E = x160",
+    "grass_medium_01 scanned CC0 x120 base + x90 Lane E = x210",
+    "rock_moss_set_01 scanned CC0 x45 base + x20 Lane E = x65",
+    "dead_tree_trunk_02 scanned CC0 x8",
+    "falling leaves x36 gust drift, land on terrain"
+   ],
+   "items_props": [
+    "Kevin static_v6_approved rig (only approved Kevin rig)",
+    "Mars floating head + double-head feature (dimensional thought projection, never removed)",
+    "HDRI CC0 sky kloofendal_48d_partly_cloudy_puresky 2k tinted per planet",
+    "full-PBR ground grass_ground + rock_face_03 with grime macro variation",
+    "Gerstner registry water, fresnel sky reflection, shore foam, whitecaps; FFT NOT executed, no Vulkan ICD"
+   ],
+   "save_paths": [
+    "project/planet_presets.json (seed 20262)",
+    "project/planet_colors_registry.json",
+    "project/main.gd apply_planet(1), keys 1-6, C toggles palette"
+   ]
+  },
+  {
+   "id": "thokaor-23",
+   "name": "Thokaor-23",
+   "seed": 20263,
+   "biome": "violet_ocean",
+   "ringed": false,
+   "approval_state": "APPROVED base Dec 23 So Real quality; Lane E upgrade candidate pending owner verdict",
+   "palette_versions": {
+    "default_regular_startup": {
+     "sky_top": [
+      0.27,
+      0.2,
+      0.55
+     ],
+     "sky_horizon": [
+      0.76,
+      0.6,
+      0.85
+     ],
+     "fog": [
+      0.53,
+      0.47,
+      0.72
+     ],
+     "grass": [
+      0.16,
+      0.28,
+      0.3
+     ],
+     "grass_dark": [
+      0.08,
+      0.15,
+      0.2
+     ],
+     "canopy": [
+      0.2,
+      0.24,
+      0.42
+     ],
+     "trunk": [
+      0.22,
+      0.16,
+      0.24
+     ],
+     "water_deep": [
+      0.1,
+      0.05,
+      0.3
+     ],
+     "water_shallow": [
+      0.2736,
+      0.15839999999999999,
+      0.44639999999999996
+     ],
+     "sun": [
+      0.92,
+      0.85,
+      1.0
+     ],
+     "sun_energy": 1.0,
+     "particle": [
+      0.8,
+      0.82,
+      1.0
+     ]
+    },
+    "noncanonical_cartoony_key_C": {
+     "ground": "#C94F8E",
+     "ground_shadow": "#6E2450",
+     "sky_zenith": "#6FCF3A",
+     "sky_horizon": "#D8F7A8",
+     "atmosphere_fog": "#E8F7C9",
+     "water": "#7A3AE0",
+     "flora": "#12C9B0",
+     "flora_accent": "#FF5A8A",
+     "fauna_body": "#B8F7FF",
+     "fauna_accent": "#FF5A8A",
+     "fauna_eye": "#140A24"
+    },
+    "rule": "exactly two versions; default regular at startup, cartoony opt-in key C only"
+   },
+   "physics": {
+    "gravity_ms2": 11.2,
+    "g_rel": 1.1416921508664626,
+    "pressure_kpa": 124.0,
+    "temperature_c": 19.0,
+    "wind_ms": 11.5,
+    "wind_dir_deg": 200.0,
+    "gust_factor": 1.55,
+    "precip_type": "rain",
+    "precip_rate_mm_h": 7.5,
+    "humidity": 0.9,
+    "wave_hs_m": 2.4796875,
+    "wave_period_s": 7.35631118999076,
+    "wave_wavelength_m": 96.46246144229616,
+    "whitecap_fraction": 0.022851170636746042,
+    "fog_extinction_per_m": 0.014516000104242921,
+    "fog_visibility_m": 269.4957269156089,
+    "flora_sway_hz": 0.21744704880290042,
+    "bird_flap_hz": 2.431518609893729,
+    "fauna_stride_hz": 1.8708286933869707,
+    "atmosphere": {
+     "Ar": 0.04,
+     "CO2": 0.08,
+     "H2O": 0.08,
+     "N2": 0.62,
+     "O2": 0.18
+    }
+   },
+   "inhabitants": [
+    "Kevin (inside Mars's head)",
+    "Mars floating head",
+    "second Mars head, thought projection feature",
+    "Rain Carrier (I CARRY RAIN, background)",
+    "Lantern Keeper (I KEEP THE DARK SMALL, background)",
+    "Door Tender (I OPEN FOR WHO KNOCKS, background)",
+    "Bell Cousin (I RING WHEN READY, background)"
+   ],
+   "fauna": [
+    "birds x18 orbiting flock, flap at registry bird_flap_hz, facing equals velocity",
+    "grazers x12 grounded herd, wander and graze head-bob, stride registry fauna_stride_hz",
+    "dragonflies x24 darting hover over shore and clearing, 4 clear wings",
+    "butterflies x30 flower-height wander, wing flap",
+    "beetles x20 glossy ground crawlers, grounded scuttle",
+    "pollen/firefly motes x90 in clearing light"
+   ],
+   "flora": [
+    "island_tree_02 forest x544 clustered LOD 34/170/340 (approved base, kept)",
+    "fern_02 scanned CC0 x90 base + x70 Lane E = x160",
+    "grass_medium_01 scanned CC0 x120 base + x90 Lane E = x210",
+    "rock_moss_set_01 scanned CC0 x45 base + x20 Lane E = x65",
+    "dead_tree_trunk_02 scanned CC0 x8",
+    "falling leaves x36 gust drift, land on terrain"
+   ],
+   "items_props": [
+    "Kevin static_v6_approved rig (only approved Kevin rig)",
+    "Mars floating head + double-head feature (dimensional thought projection, never removed)",
+    "HDRI CC0 sky kloofendal_48d_partly_cloudy_puresky 2k tinted per planet",
+    "full-PBR ground grass_ground + rock_face_03 with grime macro variation",
+    "Gerstner registry water, fresnel sky reflection, shore foam, whitecaps; FFT NOT executed, no Vulkan ICD"
+   ],
+   "save_paths": [
+    "project/planet_presets.json (seed 20263)",
+    "project/planet_colors_registry.json",
+    "project/main.gd apply_planet(2), keys 1-6, C toggles palette"
+   ]
+  },
+  {
+   "id": "ylaeio-2",
+   "name": "Ylaeio-2",
+   "seed": 20264,
+   "biome": "crystal",
+   "ringed": false,
+   "approval_state": "APPROVED base Dec 23 So Real quality; Lane E upgrade candidate pending owner verdict",
+   "palette_versions": {
+    "default_regular_startup": {
+     "sky_top": [
+      0.45,
+      0.66,
+      0.9
+     ],
+     "sky_horizon": [
+      0.9,
+      0.95,
+      1.0
+     ],
+     "fog": [
+      0.8,
+      0.87,
+      0.95
+     ],
+     "grass": [
+      0.4,
+      0.54,
+      0.6
+     ],
+     "grass_dark": [
+      0.32,
+      0.48,
+      0.55
+     ],
+     "canopy": [
+      0.55,
+      0.85,
+      0.88
+     ],
+     "trunk": [
+      0.45,
+      0.55,
+      0.62
+     ],
+     "water_deep": [
+      0.05,
+      0.25,
+      0.38
+     ],
+     "water_shallow": [
+      0.324,
+      0.5616,
+      0.612
+     ],
+     "sun": [
+      0.95,
+      0.98,
+      1.0
+     ],
+     "sun_energy": 1.2,
+     "particle": [
+      0.85,
+      0.95,
+      1.0
+     ]
+    },
+    "noncanonical_cartoony_key_C": {
+     "ground": "#E87AA8",
+     "ground_shadow": "#9E4470",
+     "sky_zenith": "#0E8A6E",
+     "sky_horizon": "#A8F2D0",
+     "atmosphere_fog": "#D8F7EA",
+     "water": "#3AC9E8",
+     "flora": "#D95F9E",
+     "flora_accent": "#8A6AE0",
+     "fauna_body": "#E8F7FF",
+     "fauna_accent": "#E86AA8",
+     "fauna_eye": "#10202A"
+    },
+    "rule": "exactly two versions; default regular at startup, cartoony opt-in key C only"
+   },
+   "physics": {
+    "gravity_ms2": 6.4,
+    "g_rel": 0.6523955147808359,
+    "pressure_kpa": 62.0,
+    "temperature_c": 8.0,
+    "wind_ms": 5.2,
+    "wind_dir_deg": 320.0,
+    "gust_factor": 1.35,
+    "precip_type": "crystal_dust",
+    "precip_rate_mm_h": 0.9,
+    "humidity": 0.48,
+    "wave_hs_m": 0.8872500000000001,
+    "wave_period_s": 5.821081028601384,
+    "wave_wavelength_m": 34.51496162910741,
+    "whitecap_fraction": 0.000572767624312278,
+    "fog_extinction_per_m": 0.00135,
+    "fog_visibility_m": 2897.7777777777774,
+    "flora_sway_hz": 0.16437451841639994,
+    "bird_flap_hz": 2.1220313375349313,
+    "fauna_stride_hz": 1.4142135623730951,
+    "atmosphere": {
+     "Ar": 0.1,
+     "CO2": 0.2,
+     "He": 0.03,
+     "N2": 0.55,
+     "O2": 0.12
+    }
+   },
+   "inhabitants": [
+    "Kevin (inside Mars's head)",
+    "Mars floating head",
+    "second Mars head, thought projection feature",
+    "Rain Carrier (I CARRY RAIN, background)",
+    "Lantern Keeper (I KEEP THE DARK SMALL, background)",
+    "Door Tender (I OPEN FOR WHO KNOCKS, background)",
+    "Bell Cousin (I RING WHEN READY, background)"
+   ],
+   "fauna": [
+    "birds x18 orbiting flock, flap at registry bird_flap_hz, facing equals velocity",
+    "grazers x12 grounded herd, wander and graze head-bob, stride registry fauna_stride_hz",
+    "dragonflies x24 darting hover over shore and clearing, 4 clear wings",
+    "butterflies x30 flower-height wander, wing flap",
+    "beetles x20 glossy ground crawlers, grounded scuttle",
+    "pollen/firefly motes x90 in clearing light"
+   ],
+   "flora": [
+    "island_tree_02 forest x544 clustered LOD 34/170/340 (approved base, kept)",
+    "fern_02 scanned CC0 x90 base + x70 Lane E = x160",
+    "grass_medium_01 scanned CC0 x120 base + x90 Lane E = x210",
+    "rock_moss_set_01 scanned CC0 x45 base + x20 Lane E = x65",
+    "dead_tree_trunk_02 scanned CC0 x8",
+    "falling leaves x36 gust drift, land on terrain"
+   ],
+   "items_props": [
+    "Kevin static_v6_approved rig (only approved Kevin rig)",
+    "Mars floating head + double-head feature (dimensional thought projection, never removed)",
+    "HDRI CC0 sky kloofendal_48d_partly_cloudy_puresky 2k tinted per planet",
+    "full-PBR ground grass_ground + rock_face_03 with grime macro variation",
+    "Gerstner registry water, fresnel sky reflection, shore foam, whitecaps; FFT NOT executed, no Vulkan ICD"
+   ],
+   "save_paths": [
+    "project/planet_presets.json (seed 20264)",
+    "project/planet_colors_registry.json",
+    "project/main.gd apply_planet(3), keys 1-6, C toggles palette"
+   ]
+  },
+  {
+   "id": "lukaph-62",
+   "name": "Lukaph-62",
+   "seed": 20265,
+   "biome": "ember",
+   "ringed": true,
+   "approval_state": "APPROVED base Dec 23 So Real quality; Lane E upgrade candidate pending owner verdict",
+   "palette_versions": {
+    "default_regular_startup": {
+     "sky_top": [
+      0.38,
+      0.2,
+      0.15
+     ],
+     "sky_horizon": [
+      0.88,
+      0.52,
+      0.28
+     ],
+     "fog": [
+      0.66,
+      0.4,
+      0.26
+     ],
+     "grass": [
+      0.3,
+      0.2,
+      0.14
+     ],
+     "grass_dark": [
+      0.12,
+      0.08,
+      0.06
+     ],
+     "canopy": [
+      0.2,
+      0.1,
+      0.07
+     ],
+     "trunk": [
+      0.16,
+      0.1,
+      0.07
+     ],
+     "water_deep": [
+      0.08,
+      0.04,
+      0.05
+     ],
+     "water_shallow": [
+      0.396,
+      0.15839999999999999,
+      0.0576
+     ],
+     "sun": [
+      1.0,
+      0.72,
+      0.5
+     ],
+     "sun_energy": 1.05,
+     "particle": [
+      0.55,
+      0.5,
+      0.48
+     ]
+    },
+    "noncanonical_cartoony_key_C": {
+     "ground": "#D94F6A",
+     "ground_shadow": "#7A1E2E",
+     "sky_zenith": "#8AC91A",
+     "sky_horizon": "#F2E86A",
+     "atmosphere_fog": "#F7F2B8",
+     "water": "#0E6E6E",
+     "flora": "#F27A1A",
+     "flora_accent": "#FFD23F",
+     "fauna_body": "#2A1A12",
+     "fauna_accent": "#FFD23F",
+     "fauna_eye": "#FF3A2E"
+    },
+    "rule": "exactly two versions; default regular at startup, cartoony opt-in key C only"
+   },
+   "physics": {
+    "gravity_ms2": 12.6,
+    "g_rel": 1.2844036697247705,
+    "pressure_kpa": 148.0,
+    "temperature_c": 46.0,
+    "wind_ms": 13.8,
+    "wind_dir_deg": 250.0,
+    "gust_factor": 1.9,
+    "precip_type": "ash",
+    "precip_rate_mm_h": 2.8,
+    "humidity": 0.14,
+    "wave_hs_m": 3.1740000000000004,
+    "wave_period_s": 7.846731935990144,
+    "wave_wavelength_m": 123.47195064613909,
+    "whitecap_fraction": 0.08021030123974149,
+    "fog_extinction_per_m": 0.0042,
+    "fog_visibility_m": 931.4285714285714,
+    "flora_sway_hz": 0.23063742413629956,
+    "bird_flap_hz": 2.3500943014341336,
+    "fauna_stride_hz": 1.9843134832984428,
+    "atmosphere": {
+     "Ar": 0.05,
+     "CO2": 0.55,
+     "N2": 0.3,
+     "O2": 0.05,
+     "SO2": 0.05
+    }
+   },
+   "inhabitants": [
+    "Kevin (inside Mars's head)",
+    "Mars floating head",
+    "second Mars head, thought projection feature",
+    "Rain Carrier (I CARRY RAIN, background)",
+    "Lantern Keeper (I KEEP THE DARK SMALL, background)",
+    "Door Tender (I OPEN FOR WHO KNOCKS, background)",
+    "Bell Cousin (I RING WHEN READY, background)"
+   ],
+   "fauna": [
+    "birds x18 orbiting flock, flap at registry bird_flap_hz, facing equals velocity",
+    "grazers x12 grounded herd, wander and graze head-bob, stride registry fauna_stride_hz",
+    "dragonflies x24 darting hover over shore and clearing, 4 clear wings",
+    "butterflies x30 flower-height wander, wing flap",
+    "beetles x20 glossy ground crawlers, grounded scuttle",
+    "pollen/firefly motes x90 in clearing light"
+   ],
+   "flora": [
+    "island_tree_02 forest x544 clustered LOD 34/170/340 (approved base, kept)",
+    "fern_02 scanned CC0 x90 base + x70 Lane E = x160",
+    "grass_medium_01 scanned CC0 x120 base + x90 Lane E = x210",
+    "rock_moss_set_01 scanned CC0 x45 base + x20 Lane E = x65",
+    "dead_tree_trunk_02 scanned CC0 x8",
+    "falling leaves x36 gust drift, land on terrain"
+   ],
+   "items_props": [
+    "Kevin static_v6_approved rig (only approved Kevin rig)",
+    "Mars floating head + double-head feature (dimensional thought projection, never removed)",
+    "HDRI CC0 sky kloofendal_48d_partly_cloudy_puresky 2k tinted per planet",
+    "full-PBR ground grass_ground + rock_face_03 with grime macro variation",
+    "Gerstner registry water, fresnel sky reflection, shore foam, whitecaps; FFT NOT executed, no Vulkan ICD"
+   ],
+   "save_paths": [
+    "project/planet_presets.json (seed 20265)",
+    "project/planet_colors_registry.json",
+    "project/main.gd apply_planet(4), keys 1-6, C toggles palette"
+   ]
+  },
+  {
+   "id": "ekmi-9",
+   "name": "Ekmi-9",
+   "seed": 20266,
+   "biome": "frost",
+   "ringed": true,
+   "approval_state": "APPROVED base Dec 23 So Real quality; Lane E upgrade candidate pending owner verdict",
+   "palette_versions": {
+    "default_regular_startup": {
+     "sky_top": [
+      0.34,
+      0.5,
+      0.72
+     ],
+     "sky_horizon": [
+      0.92,
+      0.96,
+      1.0
+     ],
+     "fog": [
+      0.83,
+      0.9,
+      0.96
+     ],
+     "grass": [
+      0.6,
+      0.68,
+      0.78
+     ],
+     "grass_dark": [
+      0.55,
+      0.65,
+      0.78
+     ],
+     "canopy": [
+      0.16,
+      0.32,
+      0.34
+     ],
+     "trunk": [
+      0.24,
+      0.2,
+      0.18
+     ],
+     "water_deep": [
+      0.03,
+      0.16,
+      0.3
+     ],
+     "water_shallow": [
+      0.252,
+      0.432,
+      0.5616
+     ],
+     "sun": [
+      0.92,
+      0.96,
+      1.0
+     ],
+     "sun_energy": 1.1,
+     "particle": [
+      0.97,
+      0.98,
+      1.0
+     ]
+    },
+    "noncanonical_cartoony_key_C": {
+     "ground": "#F2A8C4",
+     "ground_shadow": "#B86A8E",
+     "sky_zenith": "#1FA88A",
+     "sky_horizon": "#C9F7E8",
+     "atmosphere_fog": "#E8F7F2",
+     "water": "#1A5AC9",
+     "flora": "#1E7A66",
+     "flora_accent": "#E88AB0",
+     "fauna_body": "#FFFFFF",
+     "fauna_accent": "#3A6EA8",
+     "fauna_eye": "#0A1420"
+    },
+    "rule": "exactly two versions; default regular at startup, cartoony opt-in key C only"
+   },
+   "physics": {
+    "gravity_ms2": 7.1,
+    "g_rel": 0.7237512742099897,
+    "pressure_kpa": 78.0,
+    "temperature_c": -18.0,
+    "wind_ms": 9.6,
+    "wind_dir_deg": 15.0,
+    "gust_factor": 1.6,
+    "precip_type": "snow",
+    "precip_rate_mm_h": 3.1,
+    "humidity": 0.66,
+    "wave_hs_m": 2.7258591549295774,
+    "wave_period_s": 9.687086088766767,
+    "wave_wavelength_m": 106.03879869117556,
+    "whitecap_fraction": 0.006498418210665469,
+    "fog_extinction_per_m": 0.003944878792217115,
+    "fog_visibility_m": 991.6654493207798,
+    "flora_sway_hz": 0.1731305388837902,
+    "bird_flap_hz": 2.126952972855724,
+    "fauna_stride_hz": 1.489546910976623,
+    "atmosphere": {
+     "Ar": 0.05,
+     "CH4": 0.1,
+     "CO2": 0.03,
+     "N2": 0.72,
+     "O2": 0.1
+    }
+   },
+   "inhabitants": [
+    "Kevin (inside Mars's head)",
+    "Mars floating head",
+    "second Mars head, thought projection feature",
+    "Rain Carrier (I CARRY RAIN, background)",
+    "Lantern Keeper (I KEEP THE DARK SMALL, background)",
+    "Door Tender (I OPEN FOR WHO KNOCKS, background)",
+    "Bell Cousin (I RING WHEN READY, background)"
+   ],
+   "fauna": [
+    "birds x18 orbiting flock, flap at registry bird_flap_hz, facing equals velocity",
+    "grazers x12 grounded herd, wander and graze head-bob, stride registry fauna_stride_hz",
+    "dragonflies x24 darting hover over shore and clearing, 4 clear wings",
+    "butterflies x30 flower-height wander, wing flap",
+    "beetles x20 glossy ground crawlers, grounded scuttle",
+    "pollen/firefly motes x90 in clearing light"
+   ],
+   "flora": [
+    "island_tree_02 forest x544 clustered LOD 34/170/340 (approved base, kept)",
+    "fern_02 scanned CC0 x90 base + x70 Lane E = x160",
+    "grass_medium_01 scanned CC0 x120 base + x90 Lane E = x210",
+    "rock_moss_set_01 scanned CC0 x45 base + x20 Lane E = x65",
+    "dead_tree_trunk_02 scanned CC0 x8",
+    "falling leaves x36 gust drift, land on terrain"
+   ],
+   "items_props": [
+    "Kevin static_v6_approved rig (only approved Kevin rig)",
+    "Mars floating head + double-head feature (dimensional thought projection, never removed)",
+    "HDRI CC0 sky kloofendal_48d_partly_cloudy_puresky 2k tinted per planet",
+    "full-PBR ground grass_ground + rock_face_03 with grime macro variation",
+    "Gerstner registry water, fresnel sky reflection, shore foam, whitecaps; FFT NOT executed, no Vulkan ICD"
+   ],
+   "save_paths": [
+    "project/planet_presets.json (seed 20266)",
+    "project/planet_colors_registry.json",
+    "project/main.gd apply_planet(5), keys 1-6, C toggles palette"
+   ]
+  }
+ ],
+ "episode_worlds": [
+  {
+   "id": "episode2-customer-desire",
+   "name": "Episode 2 CUSTOMER (Desire reality)",
+   "seed": null,
+   "approval_state": "house + waiter OFFICIAL rigs locked Dec 22, do not upgrade/redraw; Ep2 v2 fix verdict pending; Mars recordings M2-01..30 and waiter W2-01..04 owed by owner",
+   "inhabitants": [
+    "Kevin",
+    "Mars floating head, corner clean alpha circular fade, no square crop",
+    "vulture waiter, OFFICIAL rig, duty plaque I SERVE WHO WAITS",
+    "living restaurant house, OFFICIAL rig, mouth sign, window eyes",
+    "farm Kevins x21 actual Kevin mesh instanced rows 5/7/9, chant bob"
+   ],
+   "fauna": [
+    "vulture waiter (inhabitant, official rig)"
+   ],
+   "flora": [
+    "desert set dressing as built Dec 22, grounded in scene"
+   ],
+   "items_props": [
+    "desert sandwich mirage, full 3D layered sandwich, heat shimmer duplicate, DESERT SANDWICH flag",
+    "service bell, full 3D metal dome, red button, expanding ring waves",
+    "concept of food, glowing lips/cavity/teeth/tongue, molecule umbrella",
+    "Kevin farm: barn, silo, fences, furrows, hay bales, scarecrow"
+   ],
+   "save_paths": [
+    "~/workspace/god-molecule-ep02-3d-dec22/props/ (blend + GLB + alpha loops)",
+    "repo pack PR #114/#115 main"
+   ],
+   "hashes_sha256_recorded_dec22": {
+    "living-restaurant.glb": "be8ee0dc16ac6402b6c7bb21cece13b33cf158da21b96b68286362851e9a6a4d",
+    "vulture-waiter.glb": "4ba9746249a648c780880d62ed17ca9e24f2ca69c43b3e45e8d026db781ffc74",
+    "sandwich-mirage.glb": "aa79d34cfe372538dab95481c962d2064d22c75d372f4c3bca55af679aef0d10",
+    "service-bell.glb": "6590b4d0efcb6da13f3779cad2e733582cb6698a588567917fab071b886c65fe",
+    "kevin-farm.glb": "b65f68b1beda0c91dad8661c4fdde64501fd660fcf15bdf76f6bcffd5c50b694"
+   }
+  }
+ ],
+ "nested_splat_world": {
+  "id": "gaussian-splat-nested",
+  "name": "Gaussian splat nested world, 5 levels",
+  "seed": null,
+  "splats": 1113883,
+  "approval_state": "held material, dive v3 shown Dec 19; Lane E solidity/clarity preview candidate pending verdict",
+  "levels": [
+   {
+    "level": "L0",
+    "world": "Mars head in canon starfield",
+    "splats": 369430,
+    "inhabitants": [
+     "Mars"
+    ]
+   },
+   {
+    "level": "L1",
+    "world": "inside Mars head, dome sky, 9 floating islands, thought towers, neuron filaments, Kevin house",
+    "splats": 569753,
+    "inhabitants": [
+     "Kevin",
+     "Kevin house, lit window, porch light"
+    ]
+   },
+   {
+    "level": "L2",
+    "world": "inside Kevin head, night sky, small planet, 7 thought bubbles",
+    "splats": 105100,
+    "inhabitants": [
+     "thought bubbles"
+    ]
+   },
+   {
+    "level": "L3",
+    "world": "inside thought bubble, concept lattice, nested icosahedra",
+    "splats": 19800,
+    "inhabitants": [
+     "concept"
+    ]
+   },
+   {
+    "level": "L4",
+    "world": "God Molecule N,N-DMT, rings, chain, hydrogens, electron haze",
+    "splats": 49800,
+    "inhabitants": [
+     "molecule"
+    ]
+   }
+  ],
+  "save_paths": [
+   "world/god_molecule_nested/data/god_molecule_world.ply (repo)",
+   "world/god_molecule_nested/data/god_molecule_world.npz (repo)"
+  ],
+  "local_npz_sha256": "3b878c17ae91573731435ebaaa997833f9f964f70fd268768b6bd9e1c7e03e7b"
+ },
+ "draft_universes": [
+  {
+   "id": "draft-empty",
+   "name": "The Empty",
+   "seed": 202701,
+   "tagline": "A world with almost nothing in it, and the nothing is listening.",
+   "approval_state": "DRAFT not canon until owner approves",
+   "settings": {
+    "id": "empty",
+    "name": "The Empty",
+    "seed": 202701,
+    "tagline": "A world with almost nothing in it, and the nothing is listening.",
+    "sky_tint": "#B9C4CC",
+    "sky_energy": 0.9,
+    "fog": "#C9D2D8",
+    "fog_density": 0.0016,
+    "ground_tint": "#8A8F8C",
+    "water_deep": "#22303A",
+    "water_shallow": "#4A606C",
+    "sun": "#E8EEF2",
+    "sun_energy": 0.95,
+    "saturation": 0.72,
+    "exposure": 1.05,
+    "shaft": 0.05,
+    "mist": 0.34,
+    "precip_amount": 120
+   },
+   "inhabitants": [
+    "Kevin",
+    "Mars floating head + double-head feature",
+    "Rain Carrier (background)",
+    "Lantern Keeper (background)",
+    "Door Tender (background)",
+    "Bell Cousin (background)"
+   ],
+   "fauna": [
+    "birds x18 orbiting flock, flap at registry bird_flap_hz, facing equals velocity",
+    "grazers x12 grounded herd, wander and graze head-bob, stride registry fauna_stride_hz",
+    "dragonflies x24 darting hover over shore and clearing, 4 clear wings",
+    "butterflies x30 flower-height wander, wing flap",
+    "beetles x20 glossy ground crawlers, grounded scuttle",
+    "pollen/firefly motes x90 in clearing light"
+   ],
+   "flora": [
+    "island_tree_02 forest x544 clustered LOD 34/170/340 (approved base, kept)",
+    "fern_02 scanned CC0 x90 base + x70 Lane E = x160",
+    "grass_medium_01 scanned CC0 x120 base + x90 Lane E = x210",
+    "rock_moss_set_01 scanned CC0 x45 base + x20 Lane E = x65",
+    "dead_tree_trunk_02 scanned CC0 x8",
+    "falling leaves x36 gust drift, land on terrain"
+   ],
+   "items_props": [
+    "Kevin static_v6_approved rig (only approved Kevin rig)",
+    "Mars floating head + double-head feature (dimensional thought projection, never removed)",
+    "HDRI CC0 sky kloofendal_48d_partly_cloudy_puresky 2k tinted per planet",
+    "full-PBR ground grass_ground + rock_face_03 with grime macro variation",
+    "Gerstner registry water, fresnel sky reflection, shore foam, whitecaps; FFT NOT executed, no Vulkan ICD"
+   ],
+   "save_paths": [
+    "project/universes.json seed 202701",
+    "scripts_pack/NEW_WORLDS_EPISODES_SCRIPTS_DEC23.md"
+   ]
+  },
+  {
+   "id": "draft-liminal",
+   "name": "The Liminal",
+   "seed": 202702,
+   "tagline": "The hallway between thoughts, where Kevin keeps almost arriving.",
+   "approval_state": "DRAFT not canon until owner approves",
+   "settings": {
+    "id": "liminal",
+    "name": "The Liminal",
+    "seed": 202702,
+    "tagline": "The hallway between thoughts, where Kevin keeps almost arriving.",
+    "sky_tint": "#FFE3B3",
+    "sky_energy": 0.95,
+    "fog": "#F2D8A8",
+    "fog_density": 0.0011,
+    "ground_tint": "#C9A86A",
+    "water_deep": "#3A3A2E",
+    "water_shallow": "#7A7A52",
+    "sun": "#FFD9A0",
+    "sun_energy": 1.25,
+    "saturation": 0.95,
+    "exposure": 1.08,
+    "shaft": 0.22,
+    "mist": 0.18,
+    "precip_amount": 200
+   },
+   "inhabitants": [
+    "Kevin",
+    "Mars floating head + double-head feature",
+    "Rain Carrier (background)",
+    "Lantern Keeper (background)",
+    "Door Tender (background)",
+    "Bell Cousin (background)"
+   ],
+   "fauna": [
+    "birds x18 orbiting flock, flap at registry bird_flap_hz, facing equals velocity",
+    "grazers x12 grounded herd, wander and graze head-bob, stride registry fauna_stride_hz",
+    "dragonflies x24 darting hover over shore and clearing, 4 clear wings",
+    "butterflies x30 flower-height wander, wing flap",
+    "beetles x20 glossy ground crawlers, grounded scuttle",
+    "pollen/firefly motes x90 in clearing light"
+   ],
+   "flora": [
+    "island_tree_02 forest x544 clustered LOD 34/170/340 (approved base, kept)",
+    "fern_02 scanned CC0 x90 base + x70 Lane E = x160",
+    "grass_medium_01 scanned CC0 x120 base + x90 Lane E = x210",
+    "rock_moss_set_01 scanned CC0 x45 base + x20 Lane E = x65",
+    "dead_tree_trunk_02 scanned CC0 x8",
+    "falling leaves x36 gust drift, land on terrain"
+   ],
+   "items_props": [
+    "Kevin static_v6_approved rig (only approved Kevin rig)",
+    "Mars floating head + double-head feature (dimensional thought projection, never removed)",
+    "HDRI CC0 sky kloofendal_48d_partly_cloudy_puresky 2k tinted per planet",
+    "full-PBR ground grass_ground + rock_face_03 with grime macro variation",
+    "Gerstner registry water, fresnel sky reflection, shore foam, whitecaps; FFT NOT executed, no Vulkan ICD"
+   ],
+   "save_paths": [
+    "project/universes.json seed 202702",
+    "scripts_pack/NEW_WORLDS_EPISODES_SCRIPTS_DEC23.md"
+   ]
+  },
+  {
+   "id": "draft-nightmare",
+   "name": "The Nightmare",
+   "seed": 202703,
+   "tagline": "Kevin's fears with the lights left on, so he has to look.",
+   "approval_state": "DRAFT not canon until owner approves",
+   "settings": {
+    "id": "nightmare",
+    "name": "The Nightmare",
+    "seed": 202703,
+    "tagline": "Kevin's fears with the lights left on, so he has to look.",
+    "sky_tint": "#5A2438",
+    "sky_energy": 0.85,
+    "fog": "#3A1626",
+    "fog_density": 0.0022,
+    "ground_tint": "#4A2A30",
+    "water_deep": "#12060E",
+    "water_shallow": "#38142A",
+    "sun": "#FF5A4A",
+    "sun_energy": 0.9,
+    "saturation": 1.25,
+    "exposure": 1.0,
+    "shaft": 0.1,
+    "mist": 0.38,
+    "precip_amount": 650
+   },
+   "inhabitants": [
+    "Kevin",
+    "Mars floating head + double-head feature",
+    "Rain Carrier (background)",
+    "Lantern Keeper (background)",
+    "Door Tender (background)",
+    "Bell Cousin (background)"
+   ],
+   "fauna": [
+    "birds x18 orbiting flock, flap at registry bird_flap_hz, facing equals velocity",
+    "grazers x12 grounded herd, wander and graze head-bob, stride registry fauna_stride_hz",
+    "dragonflies x24 darting hover over shore and clearing, 4 clear wings",
+    "butterflies x30 flower-height wander, wing flap",
+    "beetles x20 glossy ground crawlers, grounded scuttle",
+    "pollen/firefly motes x90 in clearing light"
+   ],
+   "flora": [
+    "island_tree_02 forest x544 clustered LOD 34/170/340 (approved base, kept)",
+    "fern_02 scanned CC0 x90 base + x70 Lane E = x160",
+    "grass_medium_01 scanned CC0 x120 base + x90 Lane E = x210",
+    "rock_moss_set_01 scanned CC0 x45 base + x20 Lane E = x65",
+    "dead_tree_trunk_02 scanned CC0 x8",
+    "falling leaves x36 gust drift, land on terrain"
+   ],
+   "items_props": [
+    "Kevin static_v6_approved rig (only approved Kevin rig)",
+    "Mars floating head + double-head feature (dimensional thought projection, never removed)",
+    "HDRI CC0 sky kloofendal_48d_partly_cloudy_puresky 2k tinted per planet",
+    "full-PBR ground grass_ground + rock_face_03 with grime macro variation",
+    "Gerstner registry water, fresnel sky reflection, shore foam, whitecaps; FFT NOT executed, no Vulkan ICD"
+   ],
+   "save_paths": [
+    "project/universes.json seed 202703",
+    "scripts_pack/NEW_WORLDS_EPISODES_SCRIPTS_DEC23.md"
+   ]
+  },
+  {
+   "id": "draft-angelic",
+   "name": "The Angelic",
+   "seed": 202704,
+   "tagline": "Everything forgiven at once, which is its own kind of pressure.",
+   "approval_state": "DRAFT not canon until owner approves",
+   "settings": {
+    "id": "angelic",
+    "name": "The Angelic",
+    "seed": 202704,
+    "tagline": "Everything forgiven at once, which is its own kind of pressure.",
+    "sky_tint": "#FFF6DE",
+    "sky_energy": 1.15,
+    "fog": "#FFF0D0",
+    "fog_density": 0.0007,
+    "ground_tint": "#D8E8C8",
+    "water_deep": "#2E6E8E",
+    "water_shallow": "#8ED8E8",
+    "sun": "#FFF2CC",
+    "sun_energy": 1.5,
+    "saturation": 1.05,
+    "exposure": 1.18,
+    "shaft": 0.3,
+    "mist": 0.22,
+    "precip_amount": 300
+   },
+   "inhabitants": [
+    "Kevin",
+    "Mars floating head + double-head feature",
+    "Rain Carrier (background)",
+    "Lantern Keeper (background)",
+    "Door Tender (background)",
+    "Bell Cousin (background)"
+   ],
+   "fauna": [
+    "birds x18 orbiting flock, flap at registry bird_flap_hz, facing equals velocity",
+    "grazers x12 grounded herd, wander and graze head-bob, stride registry fauna_stride_hz",
+    "dragonflies x24 darting hover over shore and clearing, 4 clear wings",
+    "butterflies x30 flower-height wander, wing flap",
+    "beetles x20 glossy ground crawlers, grounded scuttle",
+    "pollen/firefly motes x90 in clearing light"
+   ],
+   "flora": [
+    "island_tree_02 forest x544 clustered LOD 34/170/340 (approved base, kept)",
+    "fern_02 scanned CC0 x90 base + x70 Lane E = x160",
+    "grass_medium_01 scanned CC0 x120 base + x90 Lane E = x210",
+    "rock_moss_set_01 scanned CC0 x45 base + x20 Lane E = x65",
+    "dead_tree_trunk_02 scanned CC0 x8",
+    "falling leaves x36 gust drift, land on terrain"
+   ],
+   "items_props": [
+    "Kevin static_v6_approved rig (only approved Kevin rig)",
+    "Mars floating head + double-head feature (dimensional thought projection, never removed)",
+    "HDRI CC0 sky kloofendal_48d_partly_cloudy_puresky 2k tinted per planet",
+    "full-PBR ground grass_ground + rock_face_03 with grime macro variation",
+    "Gerstner registry water, fresnel sky reflection, shore foam, whitecaps; FFT NOT executed, no Vulkan ICD"
+   ],
+   "save_paths": [
+    "project/universes.json seed 202704",
+    "scripts_pack/NEW_WORLDS_EPISODES_SCRIPTS_DEC23.md"
+   ]
+  },
+  {
+   "id": "draft-oasis",
+   "name": "The Oasis",
+   "seed": 202705,
+   "tagline": "Water in the middle of wanting, guarded by good manners.",
+   "approval_state": "DRAFT not canon until owner approves",
+   "settings": {
+    "id": "oasis",
+    "name": "The Oasis",
+    "seed": 202705,
+    "tagline": "Water in the middle of wanting, guarded by good manners.",
+    "sky_tint": "#BFE8FF",
+    "sky_energy": 1.05,
+    "fog": "#D8EBC8",
+    "fog_density": 0.0005,
+    "ground_tint": "#E8D29A",
+    "water_deep": "#0A5E6E",
+    "water_shallow": "#2EC4B6",
+    "sun": "#FFE8B0",
+    "sun_energy": 1.45,
+    "saturation": 1.3,
+    "exposure": 1.12,
+    "shaft": 0.18,
+    "mist": 0.08,
+    "precip_amount": 80
+   },
+   "inhabitants": [
+    "Kevin",
+    "Mars floating head + double-head feature",
+    "Rain Carrier (background)",
+    "Lantern Keeper (background)",
+    "Door Tender (background)",
+    "Bell Cousin (background)"
+   ],
+   "fauna": [
+    "birds x18 orbiting flock, flap at registry bird_flap_hz, facing equals velocity",
+    "grazers x12 grounded herd, wander and graze head-bob, stride registry fauna_stride_hz",
+    "dragonflies x24 darting hover over shore and clearing, 4 clear wings",
+    "butterflies x30 flower-height wander, wing flap",
+    "beetles x20 glossy ground crawlers, grounded scuttle",
+    "pollen/firefly motes x90 in clearing light"
+   ],
+   "flora": [
+    "island_tree_02 forest x544 clustered LOD 34/170/340 (approved base, kept)",
+    "fern_02 scanned CC0 x90 base + x70 Lane E = x160",
+    "grass_medium_01 scanned CC0 x120 base + x90 Lane E = x210",
+    "rock_moss_set_01 scanned CC0 x45 base + x20 Lane E = x65",
+    "dead_tree_trunk_02 scanned CC0 x8",
+    "falling leaves x36 gust drift, land on terrain"
+   ],
+   "items_props": [
+    "Kevin static_v6_approved rig (only approved Kevin rig)",
+    "Mars floating head + double-head feature (dimensional thought projection, never removed)",
+    "HDRI CC0 sky kloofendal_48d_partly_cloudy_puresky 2k tinted per planet",
+    "full-PBR ground grass_ground + rock_face_03 with grime macro variation",
+    "Gerstner registry water, fresnel sky reflection, shore foam, whitecaps; FFT NOT executed, no Vulkan ICD"
+   ],
+   "save_paths": [
+    "project/universes.json seed 202705",
+    "scripts_pack/NEW_WORLDS_EPISODES_SCRIPTS_DEC23.md"
+   ]
+  },
+  {
+   "id": "draft-desires",
+   "name": "The Desires",
+   "seed": 202706,
+   "tagline": "Every appetite Kevin ever had, open late, taking orders.",
+   "approval_state": "DRAFT not canon until owner approves",
+   "settings": {
+    "id": "desires",
+    "name": "The Desires",
+    "seed": 202706,
+    "tagline": "Every appetite Kevin ever had, open late, taking orders.",
+    "sky_tint": "#FFC4D6",
+    "sky_energy": 1.0,
+    "fog": "#F2B8C8",
+    "fog_density": 0.0013,
+    "ground_tint": "#B85A7A",
+    "water_deep": "#4A1030",
+    "water_shallow": "#C94A7A",
+    "sun": "#FFB37A",
+    "sun_energy": 1.2,
+    "saturation": 1.38,
+    "exposure": 1.1,
+    "shaft": 0.16,
+    "mist": 0.26,
+    "precip_amount": 420
+   },
+   "inhabitants": [
+    "Kevin",
+    "Mars floating head + double-head feature",
+    "Rain Carrier (background)",
+    "Lantern Keeper (background)",
+    "Door Tender (background)",
+    "Bell Cousin (background)"
+   ],
+   "fauna": [
+    "birds x18 orbiting flock, flap at registry bird_flap_hz, facing equals velocity",
+    "grazers x12 grounded herd, wander and graze head-bob, stride registry fauna_stride_hz",
+    "dragonflies x24 darting hover over shore and clearing, 4 clear wings",
+    "butterflies x30 flower-height wander, wing flap",
+    "beetles x20 glossy ground crawlers, grounded scuttle",
+    "pollen/firefly motes x90 in clearing light"
+   ],
+   "flora": [
+    "island_tree_02 forest x544 clustered LOD 34/170/340 (approved base, kept)",
+    "fern_02 scanned CC0 x90 base + x70 Lane E = x160",
+    "grass_medium_01 scanned CC0 x120 base + x90 Lane E = x210",
+    "rock_moss_set_01 scanned CC0 x45 base + x20 Lane E = x65",
+    "dead_tree_trunk_02 scanned CC0 x8",
+    "falling leaves x36 gust drift, land on terrain"
+   ],
+   "items_props": [
+    "Kevin static_v6_approved rig (only approved Kevin rig)",
+    "Mars floating head + double-head feature (dimensional thought projection, never removed)",
+    "HDRI CC0 sky kloofendal_48d_partly_cloudy_puresky 2k tinted per planet",
+    "full-PBR ground grass_ground + rock_face_03 with grime macro variation",
+    "Gerstner registry water, fresnel sky reflection, shore foam, whitecaps; FFT NOT executed, no Vulkan ICD"
+   ],
+   "save_paths": [
+    "project/universes.json seed 202706",
+    "scripts_pack/NEW_WORLDS_EPISODES_SCRIPTS_DEC23.md"
+   ]
+  },
+  {
+   "id": "draft-mad",
+   "name": "The Mad",
+   "seed": 202707,
+   "tagline": "Logic with its shoes on the wrong feet, running anyway.",
+   "approval_state": "DRAFT not canon until owner approves",
+   "settings": {
+    "id": "mad",
+    "name": "The Mad",
+    "seed": 202707,
+    "tagline": "Logic with its shoes on the wrong feet, running anyway.",
+    "sky_tint": "#A8FFD8",
+    "sky_energy": 1.1,
+    "fog": "#C8F2D8",
+    "fog_density": 0.0018,
+    "ground_tint": "#7AC94A",
+    "water_deep": "#103A5E",
+    "water_shallow": "#4AC9C9",
+    "sun": "#E8FF7A",
+    "sun_energy": 1.35,
+    "saturation": 1.45,
+    "exposure": 1.14,
+    "shaft": 0.26,
+    "mist": 0.3,
+    "precip_amount": 800
+   },
+   "inhabitants": [
+    "Kevin",
+    "Mars floating head + double-head feature",
+    "Rain Carrier (background)",
+    "Lantern Keeper (background)",
+    "Door Tender (background)",
+    "Bell Cousin (background)"
+   ],
+   "fauna": [
+    "birds x18 orbiting flock, flap at registry bird_flap_hz, facing equals velocity",
+    "grazers x12 grounded herd, wander and graze head-bob, stride registry fauna_stride_hz",
+    "dragonflies x24 darting hover over shore and clearing, 4 clear wings",
+    "butterflies x30 flower-height wander, wing flap",
+    "beetles x20 glossy ground crawlers, grounded scuttle",
+    "pollen/firefly motes x90 in clearing light"
+   ],
+   "flora": [
+    "island_tree_02 forest x544 clustered LOD 34/170/340 (approved base, kept)",
+    "fern_02 scanned CC0 x90 base + x70 Lane E = x160",
+    "grass_medium_01 scanned CC0 x120 base + x90 Lane E = x210",
+    "rock_moss_set_01 scanned CC0 x45 base + x20 Lane E = x65",
+    "dead_tree_trunk_02 scanned CC0 x8",
+    "falling leaves x36 gust drift, land on terrain"
+   ],
+   "items_props": [
+    "Kevin static_v6_approved rig (only approved Kevin rig)",
+    "Mars floating head + double-head feature (dimensional thought projection, never removed)",
+    "HDRI CC0 sky kloofendal_48d_partly_cloudy_puresky 2k tinted per planet",
+    "full-PBR ground grass_ground + rock_face_03 with grime macro variation",
+    "Gerstner registry water, fresnel sky reflection, shore foam, whitecaps; FFT NOT executed, no Vulkan ICD"
+   ],
+   "save_paths": [
+    "project/universes.json seed 202707",
+    "scripts_pack/NEW_WORLDS_EPISODES_SCRIPTS_DEC23.md"
+   ]
+  }
+ ],
+ "regenerate": "python3 registry/build_registry.py"
+}

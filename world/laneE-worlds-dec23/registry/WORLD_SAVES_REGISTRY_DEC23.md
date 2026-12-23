@@ -1,0 +1,513 @@
+# God Molecule organized world saves registry (Dec 23, 2026)
+
+Regenerable: `python3 registry/build_registry.py`. Machine-readable twin:
+`WORLD_SAVES_REGISTRY_DEC23.json`. Draft universes are not canon until
+the owner approves. Main characters are owner-made; background side
+inhabitants below are background only.
+
+## Held vs route vs gap (honest)
+
+### held
+- 6 seeded planets + physics registry
+- 1,113,883 splat nested world PLY/NPZ
+- approved Dec 23 So Real quality Godot base (HDRI CC0, PBR, 263 scanned props, gate 73/73)
+- Ep2 official house/waiter rigs, sandwich, bell, farm Kevins
+- Kevin static_v6_approved, Mars floating head
+
+### route_lawful
+- Poly Haven CC0 fresh pulls with MD5 (used)
+- Godot MIT, Blender, own code
+- NMS own-copy: HGPAKTool + MBINCompiler built/run Dec 20, pipeline wired, waits readable GAMEDATA/PCBANKS
+- GTA VI own-copy: OpenVI route documented, waits readable RPF9 archives + fresh owner yes after execution-risk notice
+- Steam/Xbox own-account depots where readable, extracted decoded lawful material only
+
+### gap_honest
+- 0 GTA VI meshes/textures/clips held, never claimed pulled
+- 0 NMS GAMEDATA held, never claimed
+- FFT ocean NOT executed, no Vulkan ICD on VM; Gerstner registry water labelled
+- Compatibility renderer: no volumetric fog; shafts + mist + exponential fog carry volume
+- no realtime fps claimed, llvmpipe CPU rendering
+
+## Background side inhabitants (waiter/house/sandwich style)
+
+- **Rain Carrier**, duty printed "I CARRY RAIN": background side inhabitant, living-object alien, translucent droplet body, mushroom cap, bucket
+- **Lantern Keeper**, duty printed "I KEEP THE DARK SMALL": background side inhabitant, living lantern, warm emissive core, real point light
+- **Door Tender**, duty printed "I OPEN FOR WHO KNOCKS": background side inhabitant, living door, eye knocker, brass knob
+- **Bell Cousin**, duty printed "I RING WHEN READY": background side inhabitant, living service bell cousin, red button crown
+
+## Luph-73 (seed 20261, lush)
+- Seed: 20261. Approval: APPROVED base Dec 23 So Real quality; Lane E upgrade candidate pending owner verdict
+- inhabitants:
+  - Kevin (inside Mars's head)
+  - Mars floating head
+  - second Mars head, thought projection feature
+  - Rain Carrier (I CARRY RAIN, background)
+  - Lantern Keeper (I KEEP THE DARK SMALL, background)
+  - Door Tender (I OPEN FOR WHO KNOCKS, background)
+  - Bell Cousin (I RING WHEN READY, background)
+- fauna:
+  - birds x18 orbiting flock, flap at registry bird_flap_hz, facing equals velocity
+  - grazers x12 grounded herd, wander and graze head-bob, stride registry fauna_stride_hz
+  - dragonflies x24 darting hover over shore and clearing, 4 clear wings
+  - butterflies x30 flower-height wander, wing flap
+  - beetles x20 glossy ground crawlers, grounded scuttle
+  - pollen/firefly motes x90 in clearing light
+- flora:
+  - island_tree_02 forest x544 clustered LOD 34/170/340 (approved base, kept)
+  - fern_02 scanned CC0 x90 base + x70 Lane E = x160
+  - grass_medium_01 scanned CC0 x120 base + x90 Lane E = x210
+  - rock_moss_set_01 scanned CC0 x45 base + x20 Lane E = x65
+  - dead_tree_trunk_02 scanned CC0 x8
+  - falling leaves x36 gust drift, land on terrain
+- items props:
+  - Kevin static_v6_approved rig (only approved Kevin rig)
+  - Mars floating head + double-head feature (dimensional thought projection, never removed)
+  - HDRI CC0 sky kloofendal_48d_partly_cloudy_puresky 2k tinted per planet
+  - full-PBR ground grass_ground + rock_face_03 with grime macro variation
+  - Gerstner registry water, fresnel sky reflection, shore foam, whitecaps; FFT NOT executed, no Vulkan ICD
+- save paths:
+  - project/planet_presets.json (seed 20261)
+  - project/planet_colors_registry.json
+  - project/main.gd apply_planet(0), keys 1-6, C toggles palette
+- Physics: 9.50 m/s2 (0.968g), wind 6.5 m/s, rain 4.2 mm/h, waves Hs 0.93 m Tp 4.90 s, whitecap 0.0021, fog visibility 654 m, palettes: default regular startup + noncanonical cartoony key C.
+
+## Simidr-19 (seed 20262, savanna)
+- Seed: 20262. Approval: APPROVED base Dec 23 So Real quality; Lane E upgrade candidate pending owner verdict
+- inhabitants:
+  - Kevin (inside Mars's head)
+  - Mars floating head
+  - second Mars head, thought projection feature
+  - Rain Carrier (I CARRY RAIN, background)
+  - Lantern Keeper (I KEEP THE DARK SMALL, background)
+  - Door Tender (I OPEN FOR WHO KNOCKS, background)
+  - Bell Cousin (I RING WHEN READY, background)
+- fauna:
+  - birds x18 orbiting flock, flap at registry bird_flap_hz, facing equals velocity
+  - grazers x12 grounded herd, wander and graze head-bob, stride registry fauna_stride_hz
+  - dragonflies x24 darting hover over shore and clearing, 4 clear wings
+  - butterflies x30 flower-height wander, wing flap
+  - beetles x20 glossy ground crawlers, grounded scuttle
+  - pollen/firefly motes x90 in clearing light
+- flora:
+  - island_tree_02 forest x544 clustered LOD 34/170/340 (approved base, kept)
+  - fern_02 scanned CC0 x90 base + x70 Lane E = x160
+  - grass_medium_01 scanned CC0 x120 base + x90 Lane E = x210
+  - rock_moss_set_01 scanned CC0 x45 base + x20 Lane E = x65
+  - dead_tree_trunk_02 scanned CC0 x8
+  - falling leaves x36 gust drift, land on terrain
+- items props:
+  - Kevin static_v6_approved rig (only approved Kevin rig)
+  - Mars floating head + double-head feature (dimensional thought projection, never removed)
+  - HDRI CC0 sky kloofendal_48d_partly_cloudy_puresky 2k tinted per planet
+  - full-PBR ground grass_ground + rock_face_03 with grime macro variation
+  - Gerstner registry water, fresnel sky reflection, shore foam, whitecaps; FFT NOT executed, no Vulkan ICD
+- save paths:
+  - project/planet_presets.json (seed 20262)
+  - project/planet_colors_registry.json
+  - project/main.gd apply_planet(1), keys 1-6, C toggles palette
+- Physics: 8.20 m/s2 (0.836g), wind 8.8 m/s, dust 0.6 mm/h, waves Hs 1.98 m Tp 7.69 s, whitecap 0.0056, fog visibility 4347 m, palettes: default regular startup + noncanonical cartoony key C.
+
+## Thokaor-23 (seed 20263, violet_ocean)
+- Seed: 20263. Approval: APPROVED base Dec 23 So Real quality; Lane E upgrade candidate pending owner verdict
+- inhabitants:
+  - Kevin (inside Mars's head)
+  - Mars floating head
+  - second Mars head, thought projection feature
+  - Rain Carrier (I CARRY RAIN, background)
+  - Lantern Keeper (I KEEP THE DARK SMALL, background)
+  - Door Tender (I OPEN FOR WHO KNOCKS, background)
+  - Bell Cousin (I RING WHEN READY, background)
+- fauna:
+  - birds x18 orbiting flock, flap at registry bird_flap_hz, facing equals velocity
+  - grazers x12 grounded herd, wander and graze head-bob, stride registry fauna_stride_hz
+  - dragonflies x24 darting hover over shore and clearing, 4 clear wings
+  - butterflies x30 flower-height wander, wing flap
+  - beetles x20 glossy ground crawlers, grounded scuttle
+  - pollen/firefly motes x90 in clearing light
+- flora:
+  - island_tree_02 forest x544 clustered LOD 34/170/340 (approved base, kept)
+  - fern_02 scanned CC0 x90 base + x70 Lane E = x160
+  - grass_medium_01 scanned CC0 x120 base + x90 Lane E = x210
+  - rock_moss_set_01 scanned CC0 x45 base + x20 Lane E = x65
+  - dead_tree_trunk_02 scanned CC0 x8
+  - falling leaves x36 gust drift, land on terrain
+- items props:
+  - Kevin static_v6_approved rig (only approved Kevin rig)
+  - Mars floating head + double-head feature (dimensional thought projection, never removed)
+  - HDRI CC0 sky kloofendal_48d_partly_cloudy_puresky 2k tinted per planet
+  - full-PBR ground grass_ground + rock_face_03 with grime macro variation
+  - Gerstner registry water, fresnel sky reflection, shore foam, whitecaps; FFT NOT executed, no Vulkan ICD
+- save paths:
+  - project/planet_presets.json (seed 20263)
+  - project/planet_colors_registry.json
+  - project/main.gd apply_planet(2), keys 1-6, C toggles palette
+- Physics: 11.20 m/s2 (1.142g), wind 11.5 m/s, rain 7.5 mm/h, waves Hs 2.48 m Tp 7.36 s, whitecap 0.0229, fog visibility 269 m, palettes: default regular startup + noncanonical cartoony key C.
+
+## Ylaeio-2 (seed 20264, crystal)
+- Seed: 20264. Approval: APPROVED base Dec 23 So Real quality; Lane E upgrade candidate pending owner verdict
+- inhabitants:
+  - Kevin (inside Mars's head)
+  - Mars floating head
+  - second Mars head, thought projection feature
+  - Rain Carrier (I CARRY RAIN, background)
+  - Lantern Keeper (I KEEP THE DARK SMALL, background)
+  - Door Tender (I OPEN FOR WHO KNOCKS, background)
+  - Bell Cousin (I RING WHEN READY, background)
+- fauna:
+  - birds x18 orbiting flock, flap at registry bird_flap_hz, facing equals velocity
+  - grazers x12 grounded herd, wander and graze head-bob, stride registry fauna_stride_hz
+  - dragonflies x24 darting hover over shore and clearing, 4 clear wings
+  - butterflies x30 flower-height wander, wing flap
+  - beetles x20 glossy ground crawlers, grounded scuttle
+  - pollen/firefly motes x90 in clearing light
+- flora:
+  - island_tree_02 forest x544 clustered LOD 34/170/340 (approved base, kept)
+  - fern_02 scanned CC0 x90 base + x70 Lane E = x160
+  - grass_medium_01 scanned CC0 x120 base + x90 Lane E = x210
+  - rock_moss_set_01 scanned CC0 x45 base + x20 Lane E = x65
+  - dead_tree_trunk_02 scanned CC0 x8
+  - falling leaves x36 gust drift, land on terrain
+- items props:
+  - Kevin static_v6_approved rig (only approved Kevin rig)
+  - Mars floating head + double-head feature (dimensional thought projection, never removed)
+  - HDRI CC0 sky kloofendal_48d_partly_cloudy_puresky 2k tinted per planet
+  - full-PBR ground grass_ground + rock_face_03 with grime macro variation
+  - Gerstner registry water, fresnel sky reflection, shore foam, whitecaps; FFT NOT executed, no Vulkan ICD
+- save paths:
+  - project/planet_presets.json (seed 20264)
+  - project/planet_colors_registry.json
+  - project/main.gd apply_planet(3), keys 1-6, C toggles palette
+- Physics: 6.40 m/s2 (0.652g), wind 5.2 m/s, crystal_dust 0.9 mm/h, waves Hs 0.89 m Tp 5.82 s, whitecap 0.0006, fog visibility 2898 m, palettes: default regular startup + noncanonical cartoony key C.
+
+## Lukaph-62 (seed 20265, ember, ringed)
+- Seed: 20265. Approval: APPROVED base Dec 23 So Real quality; Lane E upgrade candidate pending owner verdict
+- inhabitants:
+  - Kevin (inside Mars's head)
+  - Mars floating head
+  - second Mars head, thought projection feature
+  - Rain Carrier (I CARRY RAIN, background)
+  - Lantern Keeper (I KEEP THE DARK SMALL, background)
+  - Door Tender (I OPEN FOR WHO KNOCKS, background)
+  - Bell Cousin (I RING WHEN READY, background)
+- fauna:
+  - birds x18 orbiting flock, flap at registry bird_flap_hz, facing equals velocity
+  - grazers x12 grounded herd, wander and graze head-bob, stride registry fauna_stride_hz
+  - dragonflies x24 darting hover over shore and clearing, 4 clear wings
+  - butterflies x30 flower-height wander, wing flap
+  - beetles x20 glossy ground crawlers, grounded scuttle
+  - pollen/firefly motes x90 in clearing light
+- flora:
+  - island_tree_02 forest x544 clustered LOD 34/170/340 (approved base, kept)
+  - fern_02 scanned CC0 x90 base + x70 Lane E = x160
+  - grass_medium_01 scanned CC0 x120 base + x90 Lane E = x210
+  - rock_moss_set_01 scanned CC0 x45 base + x20 Lane E = x65
+  - dead_tree_trunk_02 scanned CC0 x8
+  - falling leaves x36 gust drift, land on terrain
+- items props:
+  - Kevin static_v6_approved rig (only approved Kevin rig)
+  - Mars floating head + double-head feature (dimensional thought projection, never removed)
+  - HDRI CC0 sky kloofendal_48d_partly_cloudy_puresky 2k tinted per planet
+  - full-PBR ground grass_ground + rock_face_03 with grime macro variation
+  - Gerstner registry water, fresnel sky reflection, shore foam, whitecaps; FFT NOT executed, no Vulkan ICD
+- save paths:
+  - project/planet_presets.json (seed 20265)
+  - project/planet_colors_registry.json
+  - project/main.gd apply_planet(4), keys 1-6, C toggles palette
+- Physics: 12.60 m/s2 (1.284g), wind 13.8 m/s, ash 2.8 mm/h, waves Hs 3.17 m Tp 7.85 s, whitecap 0.0802, fog visibility 931 m, palettes: default regular startup + noncanonical cartoony key C.
+
+## Ekmi-9 (seed 20266, frost, ringed)
+- Seed: 20266. Approval: APPROVED base Dec 23 So Real quality; Lane E upgrade candidate pending owner verdict
+- inhabitants:
+  - Kevin (inside Mars's head)
+  - Mars floating head
+  - second Mars head, thought projection feature
+  - Rain Carrier (I CARRY RAIN, background)
+  - Lantern Keeper (I KEEP THE DARK SMALL, background)
+  - Door Tender (I OPEN FOR WHO KNOCKS, background)
+  - Bell Cousin (I RING WHEN READY, background)
+- fauna:
+  - birds x18 orbiting flock, flap at registry bird_flap_hz, facing equals velocity
+  - grazers x12 grounded herd, wander and graze head-bob, stride registry fauna_stride_hz
+  - dragonflies x24 darting hover over shore and clearing, 4 clear wings
+  - butterflies x30 flower-height wander, wing flap
+  - beetles x20 glossy ground crawlers, grounded scuttle
+  - pollen/firefly motes x90 in clearing light
+- flora:
+  - island_tree_02 forest x544 clustered LOD 34/170/340 (approved base, kept)
+  - fern_02 scanned CC0 x90 base + x70 Lane E = x160
+  - grass_medium_01 scanned CC0 x120 base + x90 Lane E = x210
+  - rock_moss_set_01 scanned CC0 x45 base + x20 Lane E = x65
+  - dead_tree_trunk_02 scanned CC0 x8
+  - falling leaves x36 gust drift, land on terrain
+- items props:
+  - Kevin static_v6_approved rig (only approved Kevin rig)
+  - Mars floating head + double-head feature (dimensional thought projection, never removed)
+  - HDRI CC0 sky kloofendal_48d_partly_cloudy_puresky 2k tinted per planet
+  - full-PBR ground grass_ground + rock_face_03 with grime macro variation
+  - Gerstner registry water, fresnel sky reflection, shore foam, whitecaps; FFT NOT executed, no Vulkan ICD
+- save paths:
+  - project/planet_presets.json (seed 20266)
+  - project/planet_colors_registry.json
+  - project/main.gd apply_planet(5), keys 1-6, C toggles palette
+- Physics: 7.10 m/s2 (0.724g), wind 9.6 m/s, snow 3.1 mm/h, waves Hs 2.73 m Tp 9.69 s, whitecap 0.0065, fog visibility 992 m, palettes: default regular startup + noncanonical cartoony key C.
+
+## Episode 2 CUSTOMER (Desire reality)
+- Seed: None. Approval: house + waiter OFFICIAL rigs locked Dec 22, do not upgrade/redraw; Ep2 v2 fix verdict pending; Mars recordings M2-01..30 and waiter W2-01..04 owed by owner
+- inhabitants:
+  - Kevin
+  - Mars floating head, corner clean alpha circular fade, no square crop
+  - vulture waiter, OFFICIAL rig, duty plaque I SERVE WHO WAITS
+  - living restaurant house, OFFICIAL rig, mouth sign, window eyes
+  - farm Kevins x21 actual Kevin mesh instanced rows 5/7/9, chant bob
+- fauna:
+  - vulture waiter (inhabitant, official rig)
+- flora:
+  - desert set dressing as built Dec 22, grounded in scene
+- items props:
+  - desert sandwich mirage, full 3D layered sandwich, heat shimmer duplicate, DESERT SANDWICH flag
+  - service bell, full 3D metal dome, red button, expanding ring waves
+  - concept of food, glowing lips/cavity/teeth/tongue, molecule umbrella
+  - Kevin farm: barn, silo, fences, furrows, hay bales, scarecrow
+- save paths:
+  - ~/workspace/god-molecule-ep02-3d-dec22/props/ (blend + GLB + alpha loops)
+  - repo pack PR #114/#115 main
+
+## Gaussian splat nested world (1,113,883 splats, 5 levels)
+- L0 Mars head in canon starfield: 369430 splats, inhabitants Mars
+- L1 inside Mars head, dome sky, 9 floating islands, thought towers, neuron filaments, Kevin house: 569753 splats, inhabitants Kevin, Kevin house, lit window, porch light
+- L2 inside Kevin head, night sky, small planet, 7 thought bubbles: 105100 splats, inhabitants thought bubbles
+- L3 inside thought bubble, concept lattice, nested icosahedra: 19800 splats, inhabitants concept
+- L4 God Molecule N,N-DMT, rings, chain, hydrogens, electron haze: 49800 splats, inhabitants molecule
+- Saves: world/god_molecule_nested/data/god_molecule_world.ply (repo); world/god_molecule_nested/data/god_molecule_world.npz (repo)
+
+## DRAFT The Empty (seed 202701)
+- Seed: 202701. Approval: DRAFT not canon until owner approves
+- inhabitants:
+  - Kevin
+  - Mars floating head + double-head feature
+  - Rain Carrier (background)
+  - Lantern Keeper (background)
+  - Door Tender (background)
+  - Bell Cousin (background)
+- fauna:
+  - birds x18 orbiting flock, flap at registry bird_flap_hz, facing equals velocity
+  - grazers x12 grounded herd, wander and graze head-bob, stride registry fauna_stride_hz
+  - dragonflies x24 darting hover over shore and clearing, 4 clear wings
+  - butterflies x30 flower-height wander, wing flap
+  - beetles x20 glossy ground crawlers, grounded scuttle
+  - pollen/firefly motes x90 in clearing light
+- flora:
+  - island_tree_02 forest x544 clustered LOD 34/170/340 (approved base, kept)
+  - fern_02 scanned CC0 x90 base + x70 Lane E = x160
+  - grass_medium_01 scanned CC0 x120 base + x90 Lane E = x210
+  - rock_moss_set_01 scanned CC0 x45 base + x20 Lane E = x65
+  - dead_tree_trunk_02 scanned CC0 x8
+  - falling leaves x36 gust drift, land on terrain
+- items props:
+  - Kevin static_v6_approved rig (only approved Kevin rig)
+  - Mars floating head + double-head feature (dimensional thought projection, never removed)
+  - HDRI CC0 sky kloofendal_48d_partly_cloudy_puresky 2k tinted per planet
+  - full-PBR ground grass_ground + rock_face_03 with grime macro variation
+  - Gerstner registry water, fresnel sky reflection, shore foam, whitecaps; FFT NOT executed, no Vulkan ICD
+- save paths:
+  - project/universes.json seed 202701
+  - scripts_pack/NEW_WORLDS_EPISODES_SCRIPTS_DEC23.md
+
+## DRAFT The Liminal (seed 202702)
+- Seed: 202702. Approval: DRAFT not canon until owner approves
+- inhabitants:
+  - Kevin
+  - Mars floating head + double-head feature
+  - Rain Carrier (background)
+  - Lantern Keeper (background)
+  - Door Tender (background)
+  - Bell Cousin (background)
+- fauna:
+  - birds x18 orbiting flock, flap at registry bird_flap_hz, facing equals velocity
+  - grazers x12 grounded herd, wander and graze head-bob, stride registry fauna_stride_hz
+  - dragonflies x24 darting hover over shore and clearing, 4 clear wings
+  - butterflies x30 flower-height wander, wing flap
+  - beetles x20 glossy ground crawlers, grounded scuttle
+  - pollen/firefly motes x90 in clearing light
+- flora:
+  - island_tree_02 forest x544 clustered LOD 34/170/340 (approved base, kept)
+  - fern_02 scanned CC0 x90 base + x70 Lane E = x160
+  - grass_medium_01 scanned CC0 x120 base + x90 Lane E = x210
+  - rock_moss_set_01 scanned CC0 x45 base + x20 Lane E = x65
+  - dead_tree_trunk_02 scanned CC0 x8
+  - falling leaves x36 gust drift, land on terrain
+- items props:
+  - Kevin static_v6_approved rig (only approved Kevin rig)
+  - Mars floating head + double-head feature (dimensional thought projection, never removed)
+  - HDRI CC0 sky kloofendal_48d_partly_cloudy_puresky 2k tinted per planet
+  - full-PBR ground grass_ground + rock_face_03 with grime macro variation
+  - Gerstner registry water, fresnel sky reflection, shore foam, whitecaps; FFT NOT executed, no Vulkan ICD
+- save paths:
+  - project/universes.json seed 202702
+  - scripts_pack/NEW_WORLDS_EPISODES_SCRIPTS_DEC23.md
+
+## DRAFT The Nightmare (seed 202703)
+- Seed: 202703. Approval: DRAFT not canon until owner approves
+- inhabitants:
+  - Kevin
+  - Mars floating head + double-head feature
+  - Rain Carrier (background)
+  - Lantern Keeper (background)
+  - Door Tender (background)
+  - Bell Cousin (background)
+- fauna:
+  - birds x18 orbiting flock, flap at registry bird_flap_hz, facing equals velocity
+  - grazers x12 grounded herd, wander and graze head-bob, stride registry fauna_stride_hz
+  - dragonflies x24 darting hover over shore and clearing, 4 clear wings
+  - butterflies x30 flower-height wander, wing flap
+  - beetles x20 glossy ground crawlers, grounded scuttle
+  - pollen/firefly motes x90 in clearing light
+- flora:
+  - island_tree_02 forest x544 clustered LOD 34/170/340 (approved base, kept)
+  - fern_02 scanned CC0 x90 base + x70 Lane E = x160
+  - grass_medium_01 scanned CC0 x120 base + x90 Lane E = x210
+  - rock_moss_set_01 scanned CC0 x45 base + x20 Lane E = x65
+  - dead_tree_trunk_02 scanned CC0 x8
+  - falling leaves x36 gust drift, land on terrain
+- items props:
+  - Kevin static_v6_approved rig (only approved Kevin rig)
+  - Mars floating head + double-head feature (dimensional thought projection, never removed)
+  - HDRI CC0 sky kloofendal_48d_partly_cloudy_puresky 2k tinted per planet
+  - full-PBR ground grass_ground + rock_face_03 with grime macro variation
+  - Gerstner registry water, fresnel sky reflection, shore foam, whitecaps; FFT NOT executed, no Vulkan ICD
+- save paths:
+  - project/universes.json seed 202703
+  - scripts_pack/NEW_WORLDS_EPISODES_SCRIPTS_DEC23.md
+
+## DRAFT The Angelic (seed 202704)
+- Seed: 202704. Approval: DRAFT not canon until owner approves
+- inhabitants:
+  - Kevin
+  - Mars floating head + double-head feature
+  - Rain Carrier (background)
+  - Lantern Keeper (background)
+  - Door Tender (background)
+  - Bell Cousin (background)
+- fauna:
+  - birds x18 orbiting flock, flap at registry bird_flap_hz, facing equals velocity
+  - grazers x12 grounded herd, wander and graze head-bob, stride registry fauna_stride_hz
+  - dragonflies x24 darting hover over shore and clearing, 4 clear wings
+  - butterflies x30 flower-height wander, wing flap
+  - beetles x20 glossy ground crawlers, grounded scuttle
+  - pollen/firefly motes x90 in clearing light
+- flora:
+  - island_tree_02 forest x544 clustered LOD 34/170/340 (approved base, kept)
+  - fern_02 scanned CC0 x90 base + x70 Lane E = x160
+  - grass_medium_01 scanned CC0 x120 base + x90 Lane E = x210
+  - rock_moss_set_01 scanned CC0 x45 base + x20 Lane E = x65
+  - dead_tree_trunk_02 scanned CC0 x8
+  - falling leaves x36 gust drift, land on terrain
+- items props:
+  - Kevin static_v6_approved rig (only approved Kevin rig)
+  - Mars floating head + double-head feature (dimensional thought projection, never removed)
+  - HDRI CC0 sky kloofendal_48d_partly_cloudy_puresky 2k tinted per planet
+  - full-PBR ground grass_ground + rock_face_03 with grime macro variation
+  - Gerstner registry water, fresnel sky reflection, shore foam, whitecaps; FFT NOT executed, no Vulkan ICD
+- save paths:
+  - project/universes.json seed 202704
+  - scripts_pack/NEW_WORLDS_EPISODES_SCRIPTS_DEC23.md
+
+## DRAFT The Oasis (seed 202705)
+- Seed: 202705. Approval: DRAFT not canon until owner approves
+- inhabitants:
+  - Kevin
+  - Mars floating head + double-head feature
+  - Rain Carrier (background)
+  - Lantern Keeper (background)
+  - Door Tender (background)
+  - Bell Cousin (background)
+- fauna:
+  - birds x18 orbiting flock, flap at registry bird_flap_hz, facing equals velocity
+  - grazers x12 grounded herd, wander and graze head-bob, stride registry fauna_stride_hz
+  - dragonflies x24 darting hover over shore and clearing, 4 clear wings
+  - butterflies x30 flower-height wander, wing flap
+  - beetles x20 glossy ground crawlers, grounded scuttle
+  - pollen/firefly motes x90 in clearing light
+- flora:
+  - island_tree_02 forest x544 clustered LOD 34/170/340 (approved base, kept)
+  - fern_02 scanned CC0 x90 base + x70 Lane E = x160
+  - grass_medium_01 scanned CC0 x120 base + x90 Lane E = x210
+  - rock_moss_set_01 scanned CC0 x45 base + x20 Lane E = x65
+  - dead_tree_trunk_02 scanned CC0 x8
+  - falling leaves x36 gust drift, land on terrain
+- items props:
+  - Kevin static_v6_approved rig (only approved Kevin rig)
+  - Mars floating head + double-head feature (dimensional thought projection, never removed)
+  - HDRI CC0 sky kloofendal_48d_partly_cloudy_puresky 2k tinted per planet
+  - full-PBR ground grass_ground + rock_face_03 with grime macro variation
+  - Gerstner registry water, fresnel sky reflection, shore foam, whitecaps; FFT NOT executed, no Vulkan ICD
+- save paths:
+  - project/universes.json seed 202705
+  - scripts_pack/NEW_WORLDS_EPISODES_SCRIPTS_DEC23.md
+
+## DRAFT The Desires (seed 202706)
+- Seed: 202706. Approval: DRAFT not canon until owner approves
+- inhabitants:
+  - Kevin
+  - Mars floating head + double-head feature
+  - Rain Carrier (background)
+  - Lantern Keeper (background)
+  - Door Tender (background)
+  - Bell Cousin (background)
+- fauna:
+  - birds x18 orbiting flock, flap at registry bird_flap_hz, facing equals velocity
+  - grazers x12 grounded herd, wander and graze head-bob, stride registry fauna_stride_hz
+  - dragonflies x24 darting hover over shore and clearing, 4 clear wings
+  - butterflies x30 flower-height wander, wing flap
+  - beetles x20 glossy ground crawlers, grounded scuttle
+  - pollen/firefly motes x90 in clearing light
+- flora:
+  - island_tree_02 forest x544 clustered LOD 34/170/340 (approved base, kept)
+  - fern_02 scanned CC0 x90 base + x70 Lane E = x160
+  - grass_medium_01 scanned CC0 x120 base + x90 Lane E = x210
+  - rock_moss_set_01 scanned CC0 x45 base + x20 Lane E = x65
+  - dead_tree_trunk_02 scanned CC0 x8
+  - falling leaves x36 gust drift, land on terrain
+- items props:
+  - Kevin static_v6_approved rig (only approved Kevin rig)
+  - Mars floating head + double-head feature (dimensional thought projection, never removed)
+  - HDRI CC0 sky kloofendal_48d_partly_cloudy_puresky 2k tinted per planet
+  - full-PBR ground grass_ground + rock_face_03 with grime macro variation
+  - Gerstner registry water, fresnel sky reflection, shore foam, whitecaps; FFT NOT executed, no Vulkan ICD
+- save paths:
+  - project/universes.json seed 202706
+  - scripts_pack/NEW_WORLDS_EPISODES_SCRIPTS_DEC23.md
+
+## DRAFT The Mad (seed 202707)
+- Seed: 202707. Approval: DRAFT not canon until owner approves
+- inhabitants:
+  - Kevin
+  - Mars floating head + double-head feature
+  - Rain Carrier (background)
+  - Lantern Keeper (background)
+  - Door Tender (background)
+  - Bell Cousin (background)
+- fauna:
+  - birds x18 orbiting flock, flap at registry bird_flap_hz, facing equals velocity
+  - grazers x12 grounded herd, wander and graze head-bob, stride registry fauna_stride_hz
+  - dragonflies x24 darting hover over shore and clearing, 4 clear wings
+  - butterflies x30 flower-height wander, wing flap
+  - beetles x20 glossy ground crawlers, grounded scuttle
+  - pollen/firefly motes x90 in clearing light
+- flora:
+  - island_tree_02 forest x544 clustered LOD 34/170/340 (approved base, kept)
+  - fern_02 scanned CC0 x90 base + x70 Lane E = x160
+  - grass_medium_01 scanned CC0 x120 base + x90 Lane E = x210
+  - rock_moss_set_01 scanned CC0 x45 base + x20 Lane E = x65
+  - dead_tree_trunk_02 scanned CC0 x8
+  - falling leaves x36 gust drift, land on terrain
+- items props:
+  - Kevin static_v6_approved rig (only approved Kevin rig)
+  - Mars floating head + double-head feature (dimensional thought projection, never removed)
+  - HDRI CC0 sky kloofendal_48d_partly_cloudy_puresky 2k tinted per planet
+  - full-PBR ground grass_ground + rock_face_03 with grime macro variation
+  - Gerstner registry water, fresnel sky reflection, shore foam, whitecaps; FFT NOT executed, no Vulkan ICD
+- save paths:
+  - project/universes.json seed 202707
+  - scripts_pack/NEW_WORLDS_EPISODES_SCRIPTS_DEC23.md
+
