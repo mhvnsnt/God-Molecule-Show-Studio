@@ -1,0 +1,226 @@
+{
+ "title": "God Molecule seeded planet registry - exactly 18,500,000,001 planets",
+ "total_planets_exact": 18500000001,
+ "index_range": "0..18500000000",
+ "human_number_range": "1..18500000001",
+ "hierarchy": {
+  "planets_per_system": 10,
+  "systems": 1850000001,
+  "systems_per_region": 1000,
+  "regions": 1850001,
+  "regions_per_galaxy": 1000,
+  "galaxies": 1851,
+  "note": "last system holds only planet 18,500,000,001; last region/galaxy partial; total exact, no gaps"
+ },
+ "pinned": [
+  {
+   "index": 0,
+   "legacy_seed": 20261,
+   "name": "Luph-73"
+  },
+  {
+   "index": 1,
+   "legacy_seed": 20262,
+   "name": "Simidr-19"
+  },
+  {
+   "index": 2,
+   "legacy_seed": 20263,
+   "name": "Thokaor-23"
+  },
+  {
+   "index": 3,
+   "legacy_seed": 20264,
+   "name": "Ylaeio-2"
+  },
+  {
+   "index": 4,
+   "legacy_seed": 20265,
+   "name": "Lukaph-62"
+  },
+  {
+   "index": 5,
+   "legacy_seed": 20266,
+   "name": "Ekmi-9"
+  }
+ ],
+ "color_versions": [
+  "regular (default at startup)",
+  "noncanonical cartoony (key C)"
+ ],
+ "storage": "index only; records regenerated on demand; discovery_index.jsonl stores discovered/pinned only",
+ "find": {
+  "by_index": "O(1) regeneration",
+  "by_address_code": "division inverse",
+  "by_name": "discovery index search only; name cannot be inverted to index"
+ },
+ "proof": {
+  "total_planets_exact": 18500000001,
+  "index_range": "0..18500000000",
+  "human_number_range": "1..18500000001",
+  "batch": {
+   "count": 10000,
+   "stride": 1850000,
+   "first_index": 0,
+   "last_index": 18498150000,
+   "sha256_run1": "992f74b93f97af2bbe89029410d8779369888f81504b23a0b1e4c133c7c31826",
+   "sha256_run2": "992f74b93f97af2bbe89029410d8779369888f81504b23a0b1e4c133c7c31826",
+   "identical": true,
+   "file": "batch_10000.jsonl.gz"
+  },
+  "biome_distribution_in_batch": {
+   "barren": 672,
+   "canyon": 404,
+   "crystal": 362,
+   "desert": 705,
+   "ember": 320,
+   "frost": 596,
+   "fungal": 363,
+   "ice_ocean": 353,
+   "jungle": 635,
+   "lush": 904,
+   "meadow": 705,
+   "ocean": 803,
+   "radioactive": 165,
+   "savanna": 666,
+   "storm": 342,
+   "swamp": 453,
+   "toxic": 288,
+   "tundra": 509,
+   "violet_ocean": 389,
+   "volcanic": 366
+  },
+  "ringed_in_batch": 1299,
+  "inhabited_in_batch": 7393,
+  "gravity_ms2_min_max": [
+   2.5,
+   18.561
+  ],
+  "temperature_c_min_max": [
+   -40.0,
+   70.0
+  ],
+  "edges": {
+   "0": {
+    "name": "Luph-73",
+    "biome": "lush",
+    "human_number": 1,
+    "address_code": "G0000-R000-S000-P0"
+   },
+   "5": {
+    "name": "Ekmi-9",
+    "biome": "frost",
+    "human_number": 6,
+    "address_code": "G0000-R000-S000-P5"
+   },
+   "6": {
+    "name": "Jorath-98",
+    "biome": "desert",
+    "human_number": 7,
+    "address_code": "G0000-R000-S000-P6"
+   },
+   "18499999999": {
+    "name": "Thoumo Prime-19",
+    "biome": "crystal",
+    "human_number": 18500000000,
+    "address_code": "G1849-R999-S999-P9"
+   },
+   "18500000000": {
+    "name": "Ylaaeath-23",
+    "biome": "savanna",
+    "human_number": 18500000001,
+    "address_code": "G1850-R000-S000-P0"
+   }
+  },
+  "index_18500000001_rejected": true,
+  "render_picks": [
+   {
+    "index": 6,
+    "name": "Jorath-98",
+    "biome": "desert",
+    "ringed": false,
+    "address_code": "G0000-R000-S000-P6"
+   },
+   {
+    "index": 1955560,
+    "name": "Rinur-16",
+    "biome": "storm",
+    "ringed": false,
+    "address_code": "G0000-R195-S556-P0"
+   },
+   {
+    "index": 4888891,
+    "name": "Thois-17",
+    "biome": "jungle",
+    "ringed": false,
+    "address_code": "G0000-R488-S889-P1"
+   },
+   {
+    "index": 6844445,
+    "name": "Koroth Prime-82",
+    "biome": "crystal",
+    "ringed": false,
+    "address_code": "G0000-R684-S444-P5"
+   },
+   {
+    "index": 11733330,
+    "name": "Selara-81",
+    "biome": "ocean",
+    "ringed": true,
+    "address_code": "G0001-R173-S333-P0"
+   },
+   {
+    "index": 13688884,
+    "name": "Iloath-26",
+    "biome": "ember",
+    "ringed": false,
+    "address_code": "G0001-R368-S888-P4"
+   },
+   {
+    "index": 14666661,
+    "name": "Joraea-21",
+    "biome": "toxic",
+    "ringed": false,
+    "address_code": "G0001-R466-S666-P1"
+   },
+   {
+    "index": 18577769,
+    "name": "Galiaa-90",
+    "biome": "barren",
+    "ringed": false,
+    "address_code": "G0001-R857-S776-P9"
+   },
+   {
+    "index": 20533323,
+    "name": "Jorunaath-25",
+    "biome": "violet_ocean",
+    "ringed": false,
+    "address_code": "G0002-R053-S332-P3"
+   },
+   {
+    "index": 27377762,
+    "name": "Praessaia-49",
+    "biome": "lush",
+    "ringed": false,
+    "address_code": "G0002-R737-S776-P2"
+   },
+   {
+    "index": 35199978,
+    "name": "Koreioos-38",
+    "biome": "fungal",
+    "ringed": false,
+    "address_code": "G0003-R519-S997-P8"
+   },
+   {
+    "index": 36177755,
+    "name": "Lioessa-56",
+    "biome": "frost",
+    "ringed": false,
+    "address_code": "G0003-R617-S775-P5"
+   }
+  ],
+  "discovery_index_entries": 18
+ },
+ "sample_records_file": "sample_records.json",
+ "schema_file": "planet_record.schema.json"
+}
