@@ -109,3 +109,7 @@ Tools/accounts registry: docs/higgsfield-anime-pipeline/TOOLS_AND_ACCOUNTS.md in
 
 ## Flora/fauna Dec 23 2026
 See world/flora-fauna-dec23/REPORT.md + FLORA_FAUNA_REGISTRY_DEC23.json. NOT APPROVED. Next: owner verdict; rig/articulate static fauna or pull rigged CC0 fauna; lower proof camera for creature closeups; Mars grade desaturate.
+
+## Peanut topology Dec 23 (candidate, NOT APPROVED)
+- Pack: `episode1-dec20/peanut-topology-dec23/PEANUT_TOPOLOGY_DEC23.md` — weld/stitch/flips/orientation/seal-skirt cure, gate + before/after contact + talk video, binaries local-active with MANIFEST.sha256 hashes and rebuild route.
+- Remaining: black mouth-corner gap in talk + wrinkly corner outline extreme closeup; next cure = corner seam re-bridge if owner wants it gone. Teeth size perfect/unchanged, do not resize. Episode 1 untouched.

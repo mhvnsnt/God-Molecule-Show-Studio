@@ -1,0 +1,700 @@
+{
+ "before": {
+  "verts": 106164,
+  "tris": 192447,
+  "components": 211,
+  "comp_sizes_top": [
+   4442,
+   3871,
+   3753,
+   3285,
+   3213,
+   2574
+  ],
+  "boundary_edges": 19470,
+  "nonmanifold_edges": 10,
+  "boundary_mouth_roi": 2485,
+  "boundary_corner_roi": 1616,
+  "sliver_gt4_mouth": 0.0278,
+  "sliver_gt4_corner": 0.0407,
+  "aspect_p95_corner": 3.57
+ },
+ "weld": {
+  "verts_before": 106164,
+  "verts_after": 96946,
+  "dup_groups": 8801,
+  "verts_in_dup_groups": 18019,
+  "dup_delta_dev_mouth_AA_mm_max": 3.014,
+  "dup_delta_dev_mouth_OO_mm_max": 7.921,
+  "dup_delta_dev_jaw_open_mm_max": 3.202
+ },
+ "after_weld": {
+  "verts": 96946,
+  "tris": 192447,
+  "components": 4,
+  "comp_sizes_top": [
+   94488,
+   1238,
+   1204,
+   16
+  ],
+  "boundary_edges": 1522,
+  "nonmanifold_edges": 13,
+  "boundary_mouth_roi": 939,
+  "boundary_corner_roi": 712,
+  "sliver_gt4_mouth": 0.0278,
+  "sliver_gt4_corner": 0.0407,
+  "aspect_p95_corner": 3.57
+ },
+ "components_after_weld": [
+  {
+   "id": 0,
+   "verts": 94488,
+   "centroid": [
+    -0.004,
+    -0.154,
+    0.028
+   ]
+  },
+  {
+   "id": 1,
+   "verts": 1238,
+   "centroid": [
+    -0.111,
+    -0.323,
+    -0.236
+   ]
+  },
+  {
+   "id": 3,
+   "verts": 1204,
+   "centroid": [
+    0.264,
+    -0.026,
+    0.11
+   ]
+  },
+  {
+   "id": 2,
+   "verts": 16,
+   "centroid": [
+    -0.071,
+    -0.328,
+    -0.254
+   ]
+  }
+ ],
+ "stitch": {
+  "patch_boundary_verts": 254,
+  "merged_pairs": 181,
+  "merge_dist_mm_p50": 0.568,
+  "merge_dist_mm_max": 1.815,
+  "unmerged_patch_boundary_verts": 73,
+  "note": "unmerged = lip-slit/inner-lip rim (real mouth opening), not stitched"
+ },
+ "strip_deleted_tris": 15,
+ "degenerate_deleted": 13,
+ "duplicate_tris_deleted": 0,
+ "after_stitch": {
+  "verts": 96749,
+  "tris": 192419,
+  "components": 2,
+  "comp_sizes_top": [
+   95545,
+   1204
+  ],
+  "boundary_edges": 1221,
+  "nonmanifold_edges": 15,
+  "boundary_mouth_roi": 648,
+  "boundary_corner_roi": 475,
+  "sliver_gt4_mouth": 0.0276,
+  "sliver_gt4_corner": 0.0404,
+  "aspect_p95_corner": 3.55
+ },
+ "stage2_start": {
+  "verts": 96749,
+  "tris": 192419,
+  "components": 2,
+  "boundary_edges": 1221,
+  "nonmanifold_edges": 15,
+  "boundary_mouth": 648,
+  "boundary_corner": 475,
+  "sliver_mouth": 0.0276,
+  "sliver_corner": 0.0404,
+  "aspect_p95_corner": 3.55
+ },
+ "nonmanifold_mouth_tris_removed": 4,
+ "after_nonmanifold": {
+  "verts": 96749,
+  "tris": 192415,
+  "components": 3,
+  "boundary_edges": 1225,
+  "nonmanifold_edges": 12,
+  "boundary_mouth": 652,
+  "boundary_corner": 479,
+  "sliver_mouth": 0.0275,
+  "sliver_corner": 0.0403,
+  "aspect_p95_corner": 3.55
+ },
+ "edge_flips_mouth_roi": 3163,
+ "after_flips": {
+  "verts": 96749,
+  "tris": 192415,
+  "components": 3,
+  "boundary_edges": 1225,
+  "nonmanifold_edges": 47,
+  "boundary_mouth": 652,
+  "boundary_corner": 479,
+  "sliver_mouth": 0.0085,
+  "sliver_corner": 0.0146,
+  "aspect_p95_corner": 2.13
+ },
+ "relax_move_mm": {
+  "mean_roi": 0.359,
+  "max": 0.5
+ },
+ "after_relax": {
+  "verts": 96749,
+  "tris": 192415,
+  "components": 3,
+  "boundary_edges": 1225,
+  "nonmanifold_edges": 47,
+  "boundary_mouth": 652,
+  "boundary_corner": 479,
+  "sliver_mouth": 0.0093,
+  "sliver_corner": 0.0154,
+  "aspect_p95_corner": 1.95
+ },
+ "wgrad": {
+  "before": {
+   "p95": 0.0572,
+   "max": 0.3171
+  },
+  "after": {
+   "p95": 0.0486,
+   "max": 0.3157
+  }
+ },
+ "final_topology": {
+  "verts": 97286,
+  "tris": 193487,
+  "components": 2,
+  "comp_sizes": [
+   95531,
+   1204
+  ],
+  "boundary_edges": 1234,
+  "nonmanifold_edges": 22,
+  "nonmanifold_mouth": 3,
+  "boundary_mouth": 651,
+  "boundary_corner": 443,
+  "sliver_mouth": 0.0086,
+  "sliver_corner": 0.0145,
+  "aspect_p95_corner": 1.93
+ },
+ "repair_start": {
+  "verts": 96749,
+  "tris": 192415,
+  "components": 3,
+  "comp_sizes": [
+   95544,
+   1204,
+   1
+  ],
+  "boundary_edges": 1225,
+  "nonmanifold_edges": 47,
+  "nonmanifold_mouth": 28,
+  "boundary_mouth": 652,
+  "boundary_corner": 479,
+  "sliver_mouth": 0.0093,
+  "sliver_corner": 0.0154,
+  "aspect_p95_corner": 1.95
+ },
+ "repair_duplicate_tris_removed": 31,
+ "repair_nonmanifold_mouth_tris_removed": 29,
+ "repair_after_nonmanifold": {
+  "verts": 96749,
+  "tris": 192355,
+  "components": 16,
+  "comp_sizes": [
+   95531,
+   1204,
+   1,
+   1,
+   1,
+   1
+  ],
+  "boundary_edges": 1292,
+  "nonmanifold_edges": 19,
+  "nonmanifold_mouth": 0,
+  "boundary_mouth": 709,
+  "boundary_corner": 521,
+  "sliver_mouth": 0.0085,
+  "sliver_corner": 0.0142,
+  "aspect_p95_corner": 1.91
+ },
+ "repair_tiny_components_deleted": [
+  {
+   "id": 1,
+   "verts": 1,
+   "centroid": [
+    -0.072,
+    -0.339,
+    -0.193
+   ]
+  },
+  {
+   "id": 2,
+   "verts": 1,
+   "centroid": [
+    -0.071,
+    -0.329,
+    -0.258
+   ]
+  },
+  {
+   "id": 3,
+   "verts": 1,
+   "centroid": [
+    -0.047,
+    -0.35,
+    -0.267
+   ]
+  },
+  {
+   "id": 4,
+   "verts": 1,
+   "centroid": [
+    -0.045,
+    -0.352,
+    -0.188
+   ]
+  },
+  {
+   "id": 5,
+   "verts": 1,
+   "centroid": [
+    0.002,
+    -0.383,
+    -0.277
+   ]
+  },
+  {
+   "id": 6,
+   "verts": 1,
+   "centroid": [
+    0.013,
+    -0.348,
+    -0.168
+   ]
+  },
+  {
+   "id": 7,
+   "verts": 1,
+   "centroid": [
+    0.016,
+    -0.385,
+    -0.266
+   ]
+  },
+  {
+   "id": 8,
+   "verts": 1,
+   "centroid": [
+    0.026,
+    -0.376,
+    -0.308
+   ]
+  },
+  {
+   "id": 9,
+   "verts": 1,
+   "centroid": [
+    0.075,
+    -0.339,
+    -0.205
+   ]
+  },
+  {
+   "id": 10,
+   "verts": 1,
+   "centroid": [
+    0.084,
+    -0.337,
+    -0.211
+   ]
+  },
+  {
+   "id": 11,
+   "verts": 1,
+   "centroid": [
+    0.092,
+    -0.334,
+    -0.242
+   ]
+  },
+  {
+   "id": 12,
+   "verts": 1,
+   "centroid": [
+    0.105,
+    -0.298,
+    -0.169
+   ]
+  },
+  {
+   "id": 13,
+   "verts": 1,
+   "centroid": [
+    0.109,
+    -0.314,
+    -0.244
+   ]
+  },
+  {
+   "id": 14,
+   "verts": 1,
+   "centroid": [
+    0.118,
+    -0.315,
+    -0.238
+   ]
+  }
+ ],
+ "boundary_loops_final": [
+  {
+   "n": 278,
+   "centroid": [
+    0.132,
+    -0.246,
+    0.019
+   ],
+   "bbox_mm": [
+    109.0,
+    47.0,
+    47.0
+   ]
+  },
+  {
+   "n": 266,
+   "centroid": [
+    -0.15,
+    -0.241,
+    0.018
+   ],
+   "bbox_mm": [
+    117.0,
+    55.0,
+    46.0
+   ]
+  },
+  {
+   "n": 127,
+   "centroid": [
+    0.062,
+    -0.348,
+    -0.266
+   ],
+   "bbox_mm": [
+    115.0,
+    94.0,
+    10.0
+   ]
+  },
+  {
+   "n": 85,
+   "centroid": [
+    0.093,
+    -0.327,
+    -0.223
+   ],
+   "bbox_mm": [
+    68.0,
+    26.0,
+    59.0
+   ]
+  },
+  {
+   "n": 79,
+   "centroid": [
+    -0.07,
+    -0.337,
+    -0.271
+   ],
+   "bbox_mm": [
+    82.0,
+    71.0,
+    8.0
+   ]
+  },
+  {
+   "n": 65,
+   "centroid": [
+    0.083,
+    -0.33,
+    -0.239
+   ],
+   "bbox_mm": [
+    47.0,
+    23.0,
+    60.0
+   ]
+  },
+  {
+   "n": 27,
+   "centroid": [
+    -0.06,
+    -0.366,
+    -0.264
+   ],
+   "bbox_mm": [
+    37.0,
+    34.0,
+    3.0
+   ]
+  },
+  {
+   "n": 26,
+   "centroid": [
+    -0.106,
+    -0.323,
+    -0.247
+   ],
+   "bbox_mm": [
+    50.0,
+    9.0,
+    22.0
+   ]
+  },
+  {
+   "n": 25,
+   "centroid": [
+    0.112,
+    -0.316,
+    -0.219
+   ],
+   "bbox_mm": [
+    20.0,
+    11.0,
+    26.0
+   ]
+  },
+  {
+   "n": 23,
+   "centroid": [
+    -0.145,
+    -0.305,
+    -0.247
+   ],
+   "bbox_mm": [
+    5.0,
+    4.0,
+    4.0
+   ]
+  }
+ ],
+ "orientation_flipped_tris": 459,
+ "holefill": {
+  "loops_filled": 14,
+  "tris_added": 30,
+  "details": [
+   {
+    "n": 4,
+    "perim_mm": 5.4,
+    "centroid": [
+     -0.157,
+     -0.295,
+     -0.248
+    ]
+   },
+   {
+    "n": 3,
+    "perim_mm": 5.8,
+    "centroid": [
+     -0.149,
+     -0.302,
+     -0.238
+    ]
+   },
+   {
+    "n": 3,
+    "perim_mm": 5.3,
+    "centroid": [
+     -0.142,
+     -0.306,
+     -0.244
+    ]
+   },
+   {
+    "n": 3,
+    "perim_mm": 2.9,
+    "centroid": [
+     -0.137,
+     -0.311,
+     -0.241
+    ]
+   },
+   {
+    "n": 9,
+    "perim_mm": 15.2,
+    "centroid": [
+     -0.113,
+     -0.322,
+     -0.217
+    ]
+   },
+   {
+    "n": 5,
+    "perim_mm": 7.1,
+    "centroid": [
+     -0.078,
+     -0.342,
+     -0.208
+    ]
+   },
+   {
+    "n": 3,
+    "perim_mm": 11.9,
+    "centroid": [
+     -0.089,
+     -0.336,
+     -0.212
+    ]
+   },
+   {
+    "n": 3,
+    "perim_mm": 5.5,
+    "centroid": [
+     -0.086,
+     -0.339,
+     -0.211
+    ]
+   },
+   {
+    "n": 4,
+    "perim_mm": 4.2,
+    "centroid": [
+     0.101,
+     -0.324,
+     -0.238
+    ]
+   },
+   {
+    "n": 4,
+    "perim_mm": 10.8,
+    "centroid": [
+     -0.152,
+     -0.298,
+     -0.231
+    ]
+   },
+   {
+    "n": 3,
+    "perim_mm": 4.8,
+    "centroid": [
+     -0.133,
+     -0.312,
+     -0.239
+    ]
+   },
+   {
+    "n": 8,
+    "perim_mm": 9.4,
+    "centroid": [
+     -0.13,
+     -0.314,
+     -0.239
+    ]
+   },
+   {
+    "n": 3,
+    "perim_mm": 3.2,
+    "centroid": [
+     -0.069,
+     -0.343,
+     -0.196
+    ]
+   },
+   {
+    "n": 3,
+    "perim_mm": 6.4,
+    "centroid": [
+     -0.083,
+     -0.339,
+     -0.209
+    ]
+   }
+  ]
+ },
+ "extra_delta_smooth_iters": 60,
+ "psd_oo": [
+  {
+   "iter": 0,
+   "pen_gt_0p5": 58,
+   "max_mm": 14.9,
+   "push_max_mm": 16.1
+  }
+ ],
+ "seal_skirt": {
+  "loops": [
+   {
+    "loop": 0,
+    "n": 313,
+    "centroid": [
+     -0.01,
+     -0.349,
+     -0.267
+    ]
+   },
+   {
+    "loop": 3,
+    "n": 95,
+    "centroid": [
+     0.091,
+     -0.326,
+     -0.226
+    ]
+   },
+   {
+    "loop": 4,
+    "n": 95,
+    "centroid": [
+     0.091,
+     -0.326,
+     -0.226
+    ]
+   },
+   {
+    "loop": 6,
+    "n": 20,
+    "centroid": [
+     -0.09,
+     -0.348,
+     -0.236
+    ]
+   },
+   {
+    "loop": 8,
+    "n": 15,
+    "centroid": [
+     -0.068,
+     -0.328,
+     -0.255
+    ]
+   },
+   {
+    "loop": 9,
+    "n": 13,
+    "centroid": [
+     -0.124,
+     -0.319,
+     -0.234
+    ]
+   }
+  ],
+  "verts_added": 551,
+  "tris_added": 1102,
+  "depth_mm": "18 center lip -> 40 corner, toward mouth interior (0,-0.08,-0.27)",
+  "deltas_weights_uv": "copied from rim verts (moves exactly with skin)"
+ }
+}
