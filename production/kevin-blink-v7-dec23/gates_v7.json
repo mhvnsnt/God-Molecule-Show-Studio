@@ -1,0 +1,19 @@
+{
+ "gates": {
+  "L_strain_p95_lt_0.25": true,
+  "L_neighbor_diff_p95_lt_1mm": true,
+  "L_skin_travel_lt_5mm": true,
+  "L_lid_sheet_dense": true,
+  "L_margin_travel_8_12mm": true,
+  "R_strain_p95_lt_0.25": true,
+  "R_neighbor_diff_p95_lt_1mm": true,
+  "R_skin_travel_lt_5mm": true,
+  "R_lid_sheet_dense": true,
+  "R_margin_travel_8_12mm": true,
+  "keep_arrays_byte_identical": true,
+  "proof_contact_exists": true,
+  "proof_video_exists": true
+ },
+ "pass": true,
+ "signed": "Muse Fringe"
+}
