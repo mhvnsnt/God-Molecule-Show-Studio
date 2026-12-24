@@ -1,0 +1,272 @@
+{
+ "cartoon-hippo": {
+  "kind": "current_hq",
+  "src": "mint_cartoon-hippo.glb",
+  "tris_src": 19322,
+  "tris_hq": 15000,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 507584
+ },
+ "low-poly-elephant": {
+  "kind": "current_hq",
+  "src": "mint_low-poly-elephant.glb",
+  "tris_src": 19712,
+  "tris_hq": 15000,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 524476
+ },
+ "tapir": {
+  "kind": "current_hq",
+  "src": "mint_tapir.glb",
+  "tris_src": 19808,
+  "tris_hq": 15000,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 514208
+ },
+ "low-poly-deer-doe": {
+  "kind": "current_hq",
+  "src": "mint_low-poly-deer-doe.glb",
+  "tris_src": 2096,
+  "tris_hq": 2096,
+  "tex_src_max": 0,
+  "tex_cap": 1024,
+  "bytes": 175884
+ },
+ "low-poly-zebra": {
+  "kind": "current_hq",
+  "src": "mint_low-poly-zebra.glb",
+  "tris_src": 1354,
+  "tris_hq": 1354,
+  "tex_src_max": 0,
+  "tex_cap": 1024,
+  "bytes": 116100
+ },
+ "argali-sheep": {
+  "kind": "current_hq",
+  "src": "mint_argali-sheep.glb",
+  "tris_src": 18660,
+  "tris_hq": 14999,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 623328
+ },
+ "low-poly-giraffe": {
+  "kind": "current_hq",
+  "src": "mint_low-poly-giraffe.glb",
+  "tris_src": 19072,
+  "tris_hq": 15000,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 559988
+ },
+ "ostrich": {
+  "kind": "current_hq",
+  "src": "mint_ostrich.glb",
+  "tris_src": 18960,
+  "tris_hq": 14999,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 678180
+ },
+ "low-poly-bear": {
+  "kind": "current_hq",
+  "src": "mint_low-poly-bear.glb",
+  "tris_src": 19450,
+  "tris_hq": 15000,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 493756
+ },
+ "golden-jackal": {
+  "kind": "current_hq",
+  "src": "mint_golden-jackal.glb",
+  "tris_src": 18950,
+  "tris_hq": 15000,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 642616
+ },
+ "low-poly-gray-wolf": {
+  "kind": "current_hq",
+  "src": "mint_low-poly-gray-wolf.glb",
+  "tris_src": 1962,
+  "tris_hq": 1962,
+  "tex_src_max": 0,
+  "tex_cap": 1024,
+  "bytes": 112472
+ },
+ "cartoon-crocodile": {
+  "kind": "current_hq",
+  "src": "mint_cartoon-crocodile.glb",
+  "tris_src": 19834,
+  "tris_hq": 15000,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 514016
+ },
+ "orchid-mantis": {
+  "kind": "current_hq",
+  "src": "mint_orchid-mantis.glb",
+  "tris_src": 19612,
+  "tris_hq": 15000,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 638436
+ },
+ "flying-bald-eagle": {
+  "kind": "current_hq",
+  "src": "mint_flying-bald-eagle.glb",
+  "tris_src": 18796,
+  "tris_hq": 14999,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 651348
+ },
+ "blue-jay": {
+  "kind": "current_hq",
+  "src": "mint_blue-jay.glb",
+  "tris_src": 19052,
+  "tris_hq": 15000,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 614652
+ },
+ "great-hornbill": {
+  "kind": "current_hq",
+  "src": "mint_great-hornbill.glb",
+  "tris_src": 19998,
+  "tris_hq": 14998,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 612652
+ },
+ "dung-beetle": {
+  "kind": "current_hq",
+  "src": "mint_dung-beetle.glb",
+  "tris_src": 19960,
+  "tris_hq": 14999,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 615596
+ },
+ "garden-snail": {
+  "kind": "current_hq",
+  "src": "mint_garden-snail.glb",
+  "tris_src": 19436,
+  "tris_hq": 15000,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 541268
+ },
+ "low-poly-frog": {
+  "kind": "current_hq",
+  "src": "mint_low-poly-frog.glb",
+  "tris_src": 18494,
+  "tris_hq": 15000,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 576908
+ },
+ "low-poly-butterfly": {
+  "kind": "current_hq",
+  "src": "mint_low-poly-butterfly.glb",
+  "tris_src": 19770,
+  "tris_hq": 15000,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 581500
+ },
+ "fuzzy-bumblebee": {
+  "kind": "current_hq",
+  "src": "mint_fuzzy-bumblebee.glb",
+  "tris_src": 19840,
+  "tris_hq": 14999,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 502352
+ },
+ "cheetah": {
+  "kind": "added_hq",
+  "src": "mint_cheetah.glb",
+  "tris_src": 19282,
+  "tris_hq": 15000,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 660916
+ },
+ "mountain-lion": {
+  "kind": "added_hq",
+  "src": "mint_mountain-lion.glb",
+  "tris_src": 19974,
+  "tris_hq": 14999,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 601224
+ },
+ "wallaroo": {
+  "kind": "added_hq",
+  "src": "mint_wallaroo.glb",
+  "tris_src": 19830,
+  "tris_hq": 15000,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 630036
+ },
+ "low-poly-penguin": {
+  "kind": "added_hq",
+  "src": "mint_low-poly-penguin.glb",
+  "tris_src": 19188,
+  "tris_hq": 14999,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 527460
+ },
+ "low-poly-owl": {
+  "kind": "added_hq",
+  "src": "mint_low-poly-owl.glb",
+  "tris_src": 19534,
+  "tris_hq": 15000,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 528720
+ },
+ "burmese-python": {
+  "kind": "added_hq",
+  "src": "mint_burmese-python.glb",
+  "tris_src": 19542,
+  "tris_hq": 14999,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 604324
+ },
+ "brown-tarantula": {
+  "kind": "added_hq",
+  "src": "mint_brown-tarantula.glb",
+  "tris_src": 19784,
+  "tris_hq": 15000,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 625416
+ },
+ "desert-scorpion": {
+  "kind": "added_hq",
+  "src": "mint_desert-scorpion.glb",
+  "tris_src": 18748,
+  "tris_hq": 14999,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 634304
+ },
+ "blue_crab": {
+  "kind": "current_hq",
+  "src": "blue-crab-b0bf6d44.glb",
+  "tris_src": 150000,
+  "tris_hq": 20000,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 1037624
+ }
+}

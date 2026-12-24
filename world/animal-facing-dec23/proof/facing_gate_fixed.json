@@ -1,0 +1,190 @@
+{
+	"dt": 0.0166666666666667,
+	"frames": 900,
+	"gate": "facing . velocity per animal per moving frame; law = 1",
+	"mode": "fixed_forward",
+	"species": {
+		"argali-sheep": {
+			"mean_dot": 1.00000000943965,
+			"min_dot": 0.99999988079071,
+			"samples": 442
+		},
+		"blue-jay": {
+			"mean_dot": 1.00000000342175,
+			"min_dot": 0.99999988079071,
+			"samples": 2700
+		},
+		"blue_crab": {
+			"mean_dot": 1.00000001916179,
+			"min_dot": 0.99999988079071,
+			"samples": 2700
+		},
+		"brown-tarantula": {
+			"mean_dot": 1.00000000277231,
+			"min_dot": 0.99999988079071,
+			"samples": 645
+		},
+		"burmese-python": {
+			"mean_dot": 1.00000000754628,
+			"min_dot": 0.99999988079071,
+			"samples": 545
+		},
+		"cartoon-crocodile": {
+			"mean_dot": 1.00000000637153,
+			"min_dot": 0.99999988079071,
+			"samples": 290
+		},
+		"cartoon-hippo": {
+			"mean_dot": 1.00000000330196,
+			"min_dot": 0.99999988079071,
+			"samples": 704
+		},
+		"cheetah": {
+			"mean_dot": 1.00000000462684,
+			"min_dot": 0.99999988079071,
+			"samples": 876
+		},
+		"desert-scorpion": {
+			"mean_dot": 1.00000000312842,
+			"min_dot": 0.99999988079071,
+			"samples": 362
+		},
+		"dragonfly": {
+			"mean_dot": 0.999999997450246,
+			"min_dot": 0.999999821186066,
+			"samples": 12600
+		},
+		"dung-beetle": {
+			"mean_dot": 1.00000000543065,
+			"min_dot": 0.99999988079071,
+			"samples": 3600
+		},
+		"flamingo": {
+			"mean_dot": 1.00000000763822,
+			"min_dot": 0.99999988079071,
+			"samples": 2700
+		},
+		"flying-bald-eagle": {
+			"mean_dot": 1.00000000580593,
+			"min_dot": 0.99999988079071,
+			"samples": 2700
+		},
+		"fox_rig_walk": {
+			"mean_dot": 1.0000000067477,
+			"min_dot": 0.99999988079071,
+			"samples": 212
+		},
+		"fuzzy-bumblebee": {
+			"mean_dot": 0.999999996952694,
+			"min_dot": 0.999999821186066,
+			"samples": 3599
+		},
+		"garden-snail": {
+			"mean_dot": 1.00000000970231,
+			"min_dot": 0.99999988079071,
+			"samples": 3600
+		},
+		"golden-jackal": {
+			"mean_dot": 1.00000000223406,
+			"min_dot": 0.99999988079071,
+			"samples": 667
+		},
+		"great-hornbill": {
+			"mean_dot": 1.0000000062033,
+			"min_dot": 0.99999988079071,
+			"samples": 2700
+		},
+		"horse_morph_gallop": {
+			"mean_dot": 1.00000000757309,
+			"min_dot": 0.99999988079071,
+			"samples": 669
+		},
+		"low-poly-bear": {
+			"mean_dot": 1.00000000166279,
+			"min_dot": 0.99999988079071,
+			"samples": 466
+		},
+		"low-poly-butterfly": {
+			"mean_dot": 1.00000000306854,
+			"min_dot": 0.999999821186066,
+			"samples": 10800
+		},
+		"low-poly-deer-doe": {
+			"mean_dot": 1.00000000309269,
+			"min_dot": 0.99999988079071,
+			"samples": 212
+		},
+		"low-poly-elephant": {
+			"mean_dot": 1.00000000613076,
+			"min_dot": 0.99999988079071,
+			"samples": 875
+		},
+		"low-poly-frog": {
+			"mean_dot": 1.0000000076603,
+			"min_dot": 0.99999988079071,
+			"samples": 2700
+		},
+		"low-poly-giraffe": {
+			"mean_dot": 1.00000000568376,
+			"min_dot": 0.99999988079071,
+			"samples": 797
+		},
+		"low-poly-gray-wolf": {
+			"mean_dot": 1.00000001161624,
+			"min_dot": 0.99999988079071,
+			"samples": 313
+		},
+		"low-poly-owl": {
+			"mean_dot": 1.00000000726294,
+			"min_dot": 0.99999988079071,
+			"samples": 2700
+		},
+		"low-poly-penguin": {
+			"mean_dot": 1.00000000629514,
+			"min_dot": 0.99999988079071,
+			"samples": 748
+		},
+		"low-poly-zebra": {
+			"mean_dot": 1.00000001152731,
+			"min_dot": 0.99999988079071,
+			"samples": 212
+		},
+		"mountain-lion": {
+			"mean_dot": 1.00000000708766,
+			"min_dot": 0.99999988079071,
+			"samples": 698
+		},
+		"orchid-mantis": {
+			"mean_dot": 1.00000000180347,
+			"min_dot": 0.99999988079071,
+			"samples": 661
+		},
+		"ostrich": {
+			"mean_dot": 1.00000000168692,
+			"min_dot": 0.99999988079071,
+			"samples": 212
+		},
+		"parrot": {
+			"mean_dot": 1.00000000624745,
+			"min_dot": 0.99999988079071,
+			"samples": 2700
+		},
+		"stork": {
+			"mean_dot": 1.00000000476837,
+			"min_dot": 0.99999988079071,
+			"samples": 2700
+		},
+		"tapir": {
+			"mean_dot": 1.00000000475459,
+			"min_dot": 0.99999988079071,
+			"samples": 865
+		},
+		"wallaroo": {
+			"mean_dot": 1.00000000562308,
+			"min_dot": 0.99999988079071,
+			"samples": 212
+		}
+	},
+	"species_count": 36,
+	"worst_min_dot": 0.999999821186066
+}

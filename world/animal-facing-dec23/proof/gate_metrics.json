@@ -1,0 +1,32 @@
+{
+ "pass": 10,
+ "total": 10,
+ "checks": {
+  "legacy_worst_dot_is_-1": true,
+  "fixed_worst_min_dot>=0.999": true,
+  "species_gated>=36": true,
+  "every_species_fixed_min>=0.999": true,
+  "no_heading_plus_PI_outside_legacy": true,
+  "hq_current>=20": true,
+  "hq_added_8": true,
+  "hq_tris_up": true,
+  "current_models_kept_on_disk": true,
+  "proof_frames>=160": true
+ },
+ "legacy_worst_min_dot": -1.00000023841858,
+ "fixed_worst_min_dot": 0.999999821186066,
+ "species": 36,
+ "frames": 172,
+ "hq_current_species": 22,
+ "hq_added_species": [
+  "brown-tarantula",
+  "burmese-python",
+  "cheetah",
+  "desert-scorpion",
+  "low-poly-owl",
+  "low-poly-penguin",
+  "mountain-lion",
+  "wallaroo"
+ ],
+ "hq_current_tris_total": 295405
+}

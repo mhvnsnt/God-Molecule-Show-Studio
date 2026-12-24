@@ -1,0 +1,1662 @@
+{
+ "land_hq": {
+  "argali-sheep": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 11463,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 623328
+  },
+  "blue-jay": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 10115,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 614652
+  },
+  "blue_crab": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 19812,
+   "nodes": 1,
+   "node_names": [
+    "Mesh_0"
+   ],
+   "bytes": 1037624
+  },
+  "brown-tarantula": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 12216,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 625416
+  },
+  "burmese-python": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 9464,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 604324
+  },
+  "cartoon-crocodile": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 10162,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 514016
+  },
+  "cartoon-hippo": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 9886,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 507584
+  },
+  "cheetah": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 10061,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 660916
+  },
+  "desert-scorpion": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 11855,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 634304
+  },
+  "dung-beetle": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 12543,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 615596
+  },
+  "flying-bald-eagle": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 12653,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 651348
+  },
+  "fuzzy-bumblebee": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 9243,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 502352
+  },
+  "garden-snail": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 9888,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 541268
+  },
+  "golden-jackal": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 10028,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 642616
+  },
+  "great-hornbill": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 11432,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 612652
+  },
+  "low-poly-bear": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 10053,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 493756
+  },
+  "low-poly-butterfly": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 10452,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 581500
+  },
+  "low-poly-deer-doe": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 4342,
+   "nodes": 1,
+   "node_names": [
+    "Deer"
+   ],
+   "bytes": 175884
+  },
+  "low-poly-elephant": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 10649,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 524476
+  },
+  "low-poly-frog": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 11458,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 576908
+  },
+  "low-poly-giraffe": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 10760,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 559988
+  },
+  "low-poly-gray-wolf": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 4047,
+   "nodes": 1,
+   "node_names": [
+    "Wolf"
+   ],
+   "bytes": 112472
+  },
+  "low-poly-owl": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 10333,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 528720
+  },
+  "low-poly-penguin": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 10258,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 527460
+  },
+  "low-poly-zebra": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 2936,
+   "nodes": 1,
+   "node_names": [
+    "Zebra"
+   ],
+   "bytes": 116100
+  },
+  "mountain-lion": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 10065,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 601224
+  },
+  "orchid-mantis": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 12905,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 638436
+  },
+  "ostrich": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 12793,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 678180
+  },
+  "tapir": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 10100,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 514208
+  },
+  "wallaroo": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 10307,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 630036
+  }
+ },
+ "land_legacy": {
+  "anthurium_botany_01": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 3076,
+   "nodes": 6,
+   "node_names": [
+    "anthurium_botany_01_a",
+    "anthurium_botany_01_b",
+    "anthurium_botany_01_c",
+    "anthurium_botany_04_d",
+    "anthurium_botany_05_e",
+    "anthurium_botany_06_f"
+   ],
+   "bytes": 716748
+  },
+  "argali-sheep": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 6341,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 293792
+  },
+  "blue-jay": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 5416,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 267848
+  },
+  "blue_crab": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 9092,
+   "nodes": 1,
+   "node_names": [
+    "Mesh_0"
+   ],
+   "bytes": 398704
+  },
+  "calathea_orbifolia_01": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 1974,
+   "nodes": 5,
+   "node_names": [
+    "calathea_orbifolia_01_a",
+    "calathea_orbifolia_01_b",
+    "calathea_orbifolia_01_c",
+    "calathea_orbifolia_01_d",
+    "calathea_orbifolia_01_e"
+   ],
+   "bytes": 668844
+  },
+  "cartoon-crocodile": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 5467,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 252092
+  },
+  "cartoon-hippo": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 5200,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 244096
+  },
+  "crystalline_iceplant": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 2148,
+   "nodes": 8,
+   "node_names": [
+    "crystalline_iceplant_a_LOD0",
+    "crystalline_iceplant_b_LOD0",
+    "crystalline_iceplant_c_LOD0",
+    "crystalline_iceplant_d_LOD0",
+    "crystalline_iceplant_e_LOD0",
+    "crystalline_iceplant_f_LOD0",
+    "crystalline_iceplant_g_LOD0",
+    "crystalline_iceplant_h_LOD0"
+   ],
+   "bytes": 726932
+  },
+  "dandelion_01": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 3865,
+   "nodes": 5,
+   "node_names": [
+    "dandelion_01_a_LOD0",
+    "dandelion_01_b_LOD0",
+    "dandelion_01_c_LOD0",
+    "dandelion_01_d_LOD0",
+    "dandelion_01_e_LOD0"
+   ],
+   "bytes": 661488
+  },
+  "dung-beetle": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 6880,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 303720
+  },
+  "flamingo": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [
+    "flamingo_flyA_"
+   ],
+   "morph_targets": 14,
+   "skin_weights": false,
+   "verts": 1626,
+   "nodes": 1,
+   "node_names": [
+    "Mesh_0"
+   ],
+   "bytes": 611608
+  },
+  "flying-bald-eagle": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 7412,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 330088
+  },
+  "fox": {
+   "skins": 1,
+   "joints": 24,
+   "clips": [
+    "Run",
+    "Survey",
+    "Walk"
+   ],
+   "morph_targets": 0,
+   "skin_weights": true,
+   "verts": 1728,
+   "nodes": 26,
+   "node_names": [
+    "b_LeftFoot02_018",
+    "b_LeftFoot01_017",
+    "b_LeftLeg02_016",
+    "b_LeftLeg01_015",
+    "b_RightFoot02_022",
+    "b_RightFoot01_021",
+    "b_RightLeg02_020",
+    "b_RightLeg01_019",
+    "b_LeftHand_011",
+    "b_LeftForeArm_010",
+    "b_LeftUpperArm_09",
+    "b_Head_05"
+   ],
+   "bytes": 224328
+  },
+  "fuzzy-bumblebee": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 4689,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 229480
+  },
+  "garden-snail": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 5217,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 252160
+  },
+  "golden-jackal": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 5345,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 266116
+  },
+  "great-hornbill": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 6425,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 307216
+  },
+  "horse": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [
+    "horse_A_"
+   ],
+   "morph_targets": 15,
+   "skin_weights": false,
+   "verts": 2952,
+   "nodes": 1,
+   "node_names": [
+    "Mesh_0"
+   ],
+   "bytes": 1173712
+  },
+  "low-poly-bear": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 5393,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 241184
+  },
+  "low-poly-butterfly": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 5730,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 282660
+  },
+  "low-poly-deer-doe": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 4342,
+   "nodes": 1,
+   "node_names": [
+    "Deer"
+   ],
+   "bytes": 175884
+  },
+  "low-poly-elephant": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 5853,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 262104
+  },
+  "low-poly-frog": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 6531,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 297840
+  },
+  "low-poly-giraffe": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 5973,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 279428
+  },
+  "low-poly-gray-wolf": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 4047,
+   "nodes": 1,
+   "node_names": [
+    "Wolf"
+   ],
+   "bytes": 112472
+  },
+  "low-poly-zebra": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 2936,
+   "nodes": 1,
+   "node_names": [
+    "Zebra"
+   ],
+   "bytes": 116100
+  },
+  "orchid-mantis": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 6961,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 313676
+  },
+  "ostrich": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 7004,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 324236
+  },
+  "pachira_aquatica_01": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 3690,
+   "nodes": 8,
+   "node_names": [
+    "pachira_aquatica_01_bark_a",
+    "pachira_aquatica_01_bark_b",
+    "pachira_aquatica_01_bark_c",
+    "pachira_aquatica_01_bark_d",
+    "pachira_aquatica_01_leaves_a",
+    "pachira_aquatica_01_leaves_b",
+    "pachira_aquatica_01_leaves_c",
+    "pachira_aquatica_01_leaves_d"
+   ],
+   "bytes": 627392
+  },
+  "parrot": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [
+    "parrot_A_"
+   ],
+   "morph_targets": 12,
+   "skin_weights": false,
+   "verts": 1874,
+   "nodes": 1,
+   "node_names": [
+    "Mesh_0"
+   ],
+   "bytes": 611920
+  },
+  "quiver_tree_01": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 3164,
+   "nodes": 1,
+   "node_names": [
+    "quiver_tree_01"
+   ],
+   "bytes": 1123044
+  },
+  "shrub_01": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 4127,
+   "nodes": 1,
+   "node_names": [
+    "shrub_01_a"
+   ],
+   "bytes": 731776
+  },
+  "stork": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [
+    "storkFly_B_"
+   ],
+   "morph_targets": 13,
+   "skin_weights": false,
+   "verts": 1626,
+   "nodes": 1,
+   "node_names": [
+    "Mesh_0"
+   ],
+   "bytes": 571816
+  },
+  "tapir": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 5381,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 247864
+  }
+ },
+ "marine": {
+  "beluga-whale": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 9848,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 496464
+  },
+  "betta-fish": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 7216,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 336676
+  },
+  "blue_crab": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 16719,
+   "nodes": 1,
+   "node_names": [
+    "Mesh_0"
+   ],
+   "bytes": 845020
+  },
+  "bottlenose-dolphin": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 8188,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 429512
+  },
+  "box-jellyfish": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 12866,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 630820
+  },
+  "brain-coral": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 11150,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 667592
+  },
+  "cartoon-crocodile": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 8649,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 447596
+  },
+  "cartoon-hippo": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 8369,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 441040
+  },
+  "cartoon-mosasaurus": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 10465,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 551464
+  },
+  "cartoon-plesiosaur": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 8933,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 461572
+  },
+  "clownfish": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 6225,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 305080
+  },
+  "common-octopus": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 13924,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 728932
+  },
+  "cuttlefish": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 9182,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 532892
+  },
+  "discus-fish": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 4750,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 254508
+  },
+  "dunkleosteus-armored-fish": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 12102,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 791328
+  },
+  "fiddler-crab": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 9194,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 543752
+  },
+  "giant-manta-ray": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 10047,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 524164
+  },
+  "giant-squid": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 10435,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 563140
+  },
+  "goldfish": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 5741,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 264244
+  },
+  "great-white-shark": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 11250,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 591460
+  },
+  "green-sea-turtle": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 8368,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 505224
+  },
+  "halibut": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 8770,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 478024
+  },
+  "hammerhead-shark": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 8914,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 488852
+  },
+  "hermit-crab": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 8402,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 457780
+  },
+  "horseshoe-crab": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 8824,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 478256
+  },
+  "humpback-whale": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 10024,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 534180
+  },
+  "koi-fish": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 6170,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 297064
+  },
+  "lionfish": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 7618,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 355304
+  },
+  "low-poly-frog": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 8343,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 441228
+  },
+  "low-poly-penguin": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 8750,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 461208
+  },
+  "manatee": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 8446,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 446760
+  },
+  "mantis_shrimp": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 13500,
+   "nodes": 1,
+   "node_names": [
+    "Mesh_0"
+   ],
+   "bytes": 628460
+  },
+  "moon-jellyfish": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 11187,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 536096
+  },
+  "narwhal": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 8065,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 503376
+  },
+  "orca": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 10743,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 558368
+  },
+  "parrotfish": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 5885,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 282036
+  },
+  "pufferfish": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 7049,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 320848
+  },
+  "red-crab": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 9459,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 490628
+  },
+  "sailfish": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 10305,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 537500
+  },
+  "sand-dollar": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 5951,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 348944
+  },
+  "sea-anemone": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 9798,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 523796
+  },
+  "shrimp": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 10201,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 512408
+  },
+  "sperm-whale": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 10219,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 529820
+  },
+  "spinner-dolphin": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 8278,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 446488
+  },
+  "spotted-eagle-ray": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 8056,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 450856
+  },
+  "staghorn-coral": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 9946,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 538248
+  },
+  "swordfish": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 10617,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 576916
+  },
+  "tiger-shark": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 8447,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 483824
+  },
+  "whale-shark": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 10428,
+   "nodes": 1,
+   "node_names": [
+    "Mesh"
+   ],
+   "bytes": 552908
+  },
+  "yellow-tang": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 2200,
+   "nodes": 1,
+   "node_names": [
+    "YellowTang"
+   ],
+   "bytes": 63656
+  }
+ },
+ "npc": {
+  "bell_cousin": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 5655,
+   "nodes": 56,
+   "node_names": [
+    "Arm",
+    "Arm.001",
+    "BellBand",
+    "BellBand.001",
+    "BellBand.002",
+    "BellBand.003",
+    "BellBody",
+    "BellStud",
+    "BellStud.001",
+    "BellStud.002",
+    "BellStud.003",
+    "BellStud.004"
+   ],
+   "bytes": 275176
+  },
+  "door_tender": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 5773,
+   "nodes": 49,
+   "node_names": [
+    "Arm",
+    "Arm.001",
+    "DoorSlab",
+    "EyeWhite",
+    "Finger",
+    "Finger.001",
+    "Finger.002",
+    "Finger.003",
+    "Finger.004",
+    "Finger.005",
+    "FrameArch",
+    "FramePost"
+   ],
+   "bytes": 311840
+  },
+  "dragonfly": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 5728,
+   "nodes": 23,
+   "node_names": [
+    "Abdomen",
+    "AbdRing",
+    "AbdRing.001",
+    "AbdRing.002",
+    "AbdRing.003",
+    "AbdRing.004",
+    "AbdRing.005",
+    "Antenna",
+    "Antenna.001",
+    "CompoundEye",
+    "CompoundEye.001",
+    "Head"
+   ],
+   "bytes": 264600
+  },
+  "lantern_keeper": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 5664,
+   "nodes": 39,
+   "node_names": [
+    "Arm",
+    "Arm.001",
+    "BaseRing",
+    "CageRib",
+    "CageRib.001",
+    "CageRib.002",
+    "CageRib.003",
+    "CageRib.004",
+    "CageRib.005",
+    "Chimney",
+    "EyeWhite",
+    "EyeWhite.001"
+   ],
+   "bytes": 262776
+  },
+  "rain_carrier": {
+   "skins": 0,
+   "joints": 0,
+   "clips": [],
+   "morph_targets": 0,
+   "skin_weights": false,
+   "verts": 5754,
+   "nodes": 73,
+   "node_names": [
+    "Arm",
+    "Arm.001",
+    "Bucket",
+    "BucketRim",
+    "CheekL",
+    "CheekR",
+    "EyeWhite",
+    "EyeWhite.001",
+    "Finger",
+    "Finger.001",
+    "Finger.002",
+    "Finger.003"
+   ],
+   "bytes": 313664
+  }
+ }
+}
