@@ -1,0 +1,104 @@
+{
+ "pack": "production/ep02-jitter-fix-dec23",
+ "candidate": "v3 jitter fix NOT APPROVED pending owner verdict",
+ "files": {
+  "EP02_JITTER_FIX_DEC23.md": {
+   "bytes": 5623,
+   "sha256": "d6410577e9f53ff8b458f266b479e5a4801ed1c21991dcc2667199dbc4b621bc"
+  },
+  "fix_jitter.py": {
+   "bytes": 6182,
+   "sha256": "cd5e09e8f7341978954eee051fcf69d19373cfe62927d12468c5ff6f4beec363"
+  },
+  "measure_jitter.py": {
+   "bytes": 2930,
+   "sha256": "f1ded4a7ba92c07a2f65f00fb6261709d4879dfce97cebfe34f91e50e4c9f037"
+  },
+  "verify_fix.py": {
+   "bytes": 2967,
+   "sha256": "b81f1862576a475127daccdc0890eccdde55e0724a398639922745115ae26f69"
+  },
+  "rerender_3d_v2_patched.py": {
+   "bytes": 14931,
+   "sha256": "effbb841620f4056a52f2132dec04cb3ab42eb4e9a56ccda2c7d8f469d57e87a"
+  },
+  "land_jitter.py": {
+   "bytes": 6835,
+   "sha256": "11acba4d13273c226393e8dc2046b4b13bbfe2df5ca00cc52980cd4dfa468f4c"
+  },
+  "measure_before.json": {
+   "bytes": 18882,
+   "sha256": "696d57da3941b566c21b6a2218f6e222e5473650f5a1bb7b123c31b7d6db3517"
+  },
+  "verify_after.json": {
+   "bytes": 1176,
+   "sha256": "57363b3a0fc2b00cc17bec62475c55412d04c352690d997a90bb8aa020b582fa"
+  },
+  "proof-opening-before-after.mp4": {
+   "bytes": 2747118,
+   "sha256": "ae945bdfe5e4124918b95eb250512ed67bc1f23e6326857c00f0b9508a6baec4"
+  },
+  "proof/sidebyside-opening.jpg": {
+   "bytes": 82298,
+   "sha256": "37d8380a7e7a952fa1937e04417022b33378d3449137a9633f9f9d3fc91b1f22"
+  },
+  "proof/before-opening-tile.jpg": {
+   "bytes": 80422,
+   "sha256": "653ee03caeab0bc856046e33e6753d51e74cbb0f33c6ff569b1ea5df7921e72f"
+  },
+  "proof/after-opening-tile2.jpg": {
+   "bytes": 159577,
+   "sha256": "240d131ea01c81a99cae86a50ee33dd6e14a2248b4aaf79064d0faa209f8be25"
+  },
+  "proof/before-affected-segs.jpg": {
+   "bytes": 138351,
+   "sha256": "7b143f8aa951a70f7f744e5b7f1a053052c99cbc3d339b5a6f64bc41fe486485"
+  },
+  "proof/after-affected-segs.jpg": {
+   "bytes": 122093,
+   "sha256": "d0cb1dac54b6fd0632bf50b5e3c92eb74c3c93d4b274971994fddceef2d66a16"
+  },
+  "proof/w4-8to11-tile.jpg": {
+   "bytes": 228914,
+   "sha256": "6f73abfa5b0b82b0ba853764ee1b7535acf769cc3dadfef620cf227ceca05e3a"
+  }
+ },
+ "held_binaries_your_files": {
+  "god-molecule-ep02-full-3d-v3-jitterfix-dec23-clean.mp4": {
+   "bytes": 142475077,
+   "sha256": "c6e8fba8586c20f1ce524a2003eacd98ea04f63b0863f80de8c2ecaf95a60f34"
+  },
+  "god-molecule-ep02-chunk1-3d-v3-jitterfix-dec23.mp4": {
+   "bytes": 25870346,
+   "sha256": "2979e51736f79f2cf4250a697946cac43838daafcd308e3c4e8f09a2e7522ee6"
+  },
+  "god-molecule-ep02-chunk2-3d-v3-jitterfix-dec23.mp4": {
+   "bytes": 25614569,
+   "sha256": "a43f0b994fda2fa924cd0188dab5681c0218ab9efbef064b93e638f3d255334d"
+  },
+  "god-molecule-ep02-chunk3-3d-v3-jitterfix-dec23.mp4": {
+   "bytes": 30460113,
+   "sha256": "b6ec4244508839b18caeaa7f487700085a12b0d06f118f3fbef41ac94ea1c51a"
+  },
+  "god-molecule-ep02-chunk5-3d-v3-jitterfix-dec23.mp4": {
+   "bytes": 29379894,
+   "sha256": "9d02f52059da7d07ff548eb74ecfc0832fa951f314f0c400c7033ff7e0111e62"
+  },
+  "god-molecule-ep02-chunk6-3d-v3-jitterfix-dec23.mp4": {
+   "bytes": 8035793,
+   "sha256": "3ca69d803eaf61999bd9c459a4420cc0ae3ae892dbb46a64661605df1540d48d"
+  },
+  "god-molecule-ep02-jitter-fix-dec23-proof-opening.mp4": {
+   "bytes": 2747118,
+   "sha256": "ae945bdfe5e4124918b95eb250512ed67bc1f23e6326857c00f0b9508a6baec4"
+  },
+  "god-molecule-ep02-jitter-fix-dec23-sidebyside.jpg": {
+   "bytes": 82298,
+   "sha256": "37d8380a7e7a952fa1937e04417022b33378d3449137a9633f9f9d3fc91b1f22"
+  },
+  "god-molecule-ep02-jitter-fix-dec23-report.md": {
+   "bytes": 5623,
+   "sha256": "d6410577e9f53ff8b458f266b479e5a4801ed1c21991dcc2667199dbc4b621bc"
+  }
+ }
+}
