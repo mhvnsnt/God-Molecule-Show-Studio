@@ -1,0 +1,164 @@
+[
+ {
+  "name": "mars_ep1_line01",
+  "source": "/home/hatch/workspace/user/files/God_molecule_mats_lines_16_improv_lines_12_38r7.wav",
+  "start": 0.69,
+  "end": 2.69,
+  "duration": 2.0,
+  "dry": "/home/hatch/workspace/god-molecule-ep1/lines/mars_ep1_line01.wav",
+  "mastered": "/home/hatch/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line01_godvoice2.wav"
+ },
+ {
+  "name": "mars_ep1_line02",
+  "source": "/home/hatch/workspace/user/files/God_molecule_mats_lines_16_improv_lines_12_38r7.wav",
+  "start": 4.17,
+  "end": 14.53,
+  "duration": 10.36,
+  "dry": "/home/hatch/workspace/god-molecule-ep1/lines/mars_ep1_line02.wav",
+  "mastered": "/home/hatch/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line02_godvoice2.wav"
+ },
+ {
+  "name": "mars_ep1_line03",
+  "source": "/home/hatch/workspace/user/files/God_molecule_mats_lines_16_improv_lines_12_38r7.wav",
+  "start": 15.62,
+  "end": 31.33,
+  "duration": 15.71,
+  "dry": "/home/hatch/workspace/god-molecule-ep1/lines/mars_ep1_line03.wav",
+  "mastered": "/home/hatch/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line03_godvoice2.wav"
+ },
+ {
+  "name": "mars_ep1_line04",
+  "source": "/home/hatch/workspace/user/files/God_molecule_mats_lines_16_improv_lines_12_38r7.wav",
+  "start": 33.83,
+  "end": 35.89,
+  "duration": 2.06,
+  "dry": "/home/hatch/workspace/god-molecule-ep1/lines/mars_ep1_line04.wav",
+  "mastered": "/home/hatch/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line04_godvoice2.wav"
+ },
+ {
+  "name": "mars_ep1_line05",
+  "source": "/home/hatch/workspace/user/files/God_molecule_mats_lines_16_improv_lines_12_38r7.wav",
+  "start": 38.0,
+  "end": 48.07,
+  "duration": 10.07,
+  "dry": "/home/hatch/workspace/god-molecule-ep1/lines/mars_ep1_line05.wav",
+  "mastered": "/home/hatch/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line05_godvoice2.wav"
+ },
+ {
+  "name": "mars_ep1_line06",
+  "source": "/home/hatch/workspace/user/files/God_molecule_mats_lines_16_improv_lines_12_38r7.wav",
+  "start": 51.76,
+  "end": 57.52,
+  "duration": 5.76,
+  "dry": "/home/hatch/workspace/god-molecule-ep1/lines/mars_ep1_line06.wav",
+  "mastered": "/home/hatch/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line06_godvoice2.wav"
+ },
+ {
+  "name": "mars_ep1_line07",
+  "source": "/home/hatch/workspace/user/files/God_molecule_mats_lines_16_improv_lines_12_38r7.wav",
+  "start": 60.71,
+  "end": 76.51,
+  "duration": 15.8,
+  "dry": "/home/hatch/workspace/god-molecule-ep1/lines/mars_ep1_line07.wav",
+  "mastered": "/home/hatch/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line07_godvoice2.wav"
+ },
+ {
+  "name": "mars_ep1_line08",
+  "source": "/home/hatch/workspace/user/files/God_molecule_mats_lines_16_improv_lines_12_38r7.wav",
+  "start": 79.6,
+  "end": 88.88,
+  "duration": 9.28,
+  "dry": "/home/hatch/workspace/god-molecule-ep1/lines/mars_ep1_line08.wav",
+  "mastered": "/home/hatch/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line08_godvoice2.wav"
+ },
+ {
+  "name": "mars_ep1_line09",
+  "source": "/home/hatch/workspace/user/files/God_molecule_mats_lines_16_improv_lines_12_38r7.wav",
+  "start": 90.29,
+  "end": 94.46,
+  "duration": 4.17,
+  "dry": "/home/hatch/workspace/god-molecule-ep1/lines/mars_ep1_line09.wav",
+  "mastered": "/home/hatch/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line09_godvoice2.wav"
+ },
+ {
+  "name": "mars_ep1_line10",
+  "source": "/home/hatch/workspace/user/files/God_molecule_mats_lines_16_improv_lines_12_38r7.wav",
+  "start": 98.63,
+  "end": 103.24,
+  "duration": 4.61,
+  "dry": "/home/hatch/workspace/god-molecule-ep1/lines/mars_ep1_line10.wav",
+  "mastered": "/home/hatch/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line10_godvoice2.wav"
+ },
+ {
+  "name": "mars_ep1_line11",
+  "source": "/home/hatch/workspace/user/files/God_molecule_mats_lines_16_improv_lines_12_38r7.wav",
+  "start": 104.73,
+  "end": 108.75,
+  "duration": 4.02,
+  "dry": "/home/hatch/workspace/god-molecule-ep1/lines/mars_ep1_line11.wav",
+  "mastered": "/home/hatch/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line11_godvoice2.wav"
+ },
+ {
+  "name": "mars_ep1_line12",
+  "source": "/home/hatch/workspace/user/files/God_molecule_mats_lines_16_improv_lines_12_38r7.wav",
+  "start": 111.46,
+  "end": 115.25,
+  "duration": 3.79,
+  "dry": "/home/hatch/workspace/god-molecule-ep1/lines/mars_ep1_line12.wav",
+  "mastered": "/home/hatch/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line12_godvoice2.wav"
+ },
+ {
+  "name": "mars_ep1_line13",
+  "source": "/home/hatch/workspace/user/files/God_molecule_mats_lines_16_improv_lines_12_38r7.wav",
+  "start": 118.59,
+  "end": 123.38,
+  "duration": 4.79,
+  "dry": "/home/hatch/workspace/god-molecule-ep1/lines/mars_ep1_line13.wav",
+  "mastered": "/home/hatch/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line13_godvoice2.wav"
+ },
+ {
+  "name": "mars_ep1_line14",
+  "source": "/home/hatch/workspace/user/files/God_molecule_mats_lines_16_improv_lines_12_38r7.wav",
+  "start": 123.92,
+  "end": 126.51,
+  "duration": 2.59,
+  "dry": "/home/hatch/workspace/god-molecule-ep1/lines/mars_ep1_line14.wav",
+  "mastered": "/home/hatch/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line14_godvoice2.wav"
+ },
+ {
+  "name": "mars_ep1_line15",
+  "source": "/home/hatch/workspace/user/files/God_molecule_mats_lines_16_improv_lines_12_38r7.wav",
+  "start": 128.44,
+  "end": 132.53,
+  "duration": 4.09,
+  "dry": "/home/hatch/workspace/god-molecule-ep1/lines/mars_ep1_line15.wav",
+  "mastered": "/home/hatch/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line15_godvoice2.wav"
+ },
+ {
+  "name": "mars_ep1_line16",
+  "source": "/home/hatch/workspace/user/files/God_molecule_mats_lines_16_improv_lines_12_38r7.wav",
+  "start": 136.48,
+  "end": 140.28,
+  "duration": 3.8,
+  "dry": "/home/hatch/workspace/god-molecule-ep1/lines/mars_ep1_line16.wav",
+  "mastered": "/home/hatch/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line16_godvoice2.wav"
+ },
+ {
+  "name": "mars_ep1_line17",
+  "source": "/home/hatch/workspace/user/files/God_molecule_mats_lines_16_improv_lines_12_38r7.wav",
+  "start": 142.52,
+  "end": 146.67,
+  "duration": 4.15,
+  "dry": "/home/hatch/workspace/god-molecule-ep1/lines/mars_ep1_line17.wav",
+  "mastered": "/home/hatch/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line17_godvoice2.wav"
+ },
+ {
+  "name": "mars_back_scene",
+  "source": "/home/hatch/workspace/user/files/oh_God_my_back_mars_line_1_11_i5cx.wav",
+  "start": 0.8,
+  "end": 48.1,
+  "duration": 47.3,
+  "dry": "/home/hatch/workspace/god-molecule-ep1/lines/mars_back_scene.wav",
+  "mastered": "/home/hatch/workspace/god-molecule-ep1/lines/mastered/mars_back_scene_godvoice2.wav"
+ }
+]

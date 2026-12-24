@@ -1,0 +1,4 @@
+file '/home/hatch/workspace/god-molecule-ep1/upgradeC-dec20/sbs-part0.mp4'
+file '/home/hatch/workspace/god-molecule-ep1/upgradeC-dec20/sbs-part1.mp4'
+file '/home/hatch/workspace/god-molecule-ep1/upgradeC-dec20/sbs-part2.mp4'
+file '/home/hatch/workspace/god-molecule-ep1/upgradeC-dec20/sbs-part3.mp4'

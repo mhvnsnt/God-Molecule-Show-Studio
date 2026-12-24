@@ -1,0 +1,37 @@
+{
+ "sandwich-mirage": {
+  "objects": 211,
+  "meshes": 209,
+  "verts": 33159
+ },
+ "living-restaurant": {
+  "objects": 171,
+  "meshes": 165,
+  "verts": 10660
+ },
+ "vulture-waiter": {
+  "objects": 218,
+  "meshes": 211,
+  "verts": 40098
+ },
+ "kevin-farm": {
+  "objects": 335,
+  "meshes": 332,
+  "verts": 569080
+ },
+ "concept-of-food": {
+  "objects": 93,
+  "meshes": 90,
+  "verts": 9420
+ },
+ "service-bell": {
+  "objects": 15,
+  "meshes": 12,
+  "verts": 4432
+ },
+ "mars-head": {
+  "objects": 2,
+  "meshes": 1,
+  "verts": 22991
+ }
+}

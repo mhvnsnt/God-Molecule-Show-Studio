@@ -1,0 +1,19 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Sub,DejaVu Sans,30,&H00FFFFFF,&H00000000,&H00000000,-1,1,2,1,2,40,40,26
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:00.10,0:00:01.40,Sub,God Molecule
+Dialogue: 0,0:00:00.16,0:00:01.12,Sub,Oh
+Dialogue: 0,0:00:01.12,0:00:02.36,Sub,Oh shit
+Dialogue: 0,0:00:03.52,0:00:06.12,Sub,Not fucking bad. Oh
+Dialogue: 0,0:00:07.12,0:00:07.76,Sub,God
+Dialogue: 0,0:00:08.86,0:00:11.92,Sub,I'll hold up. We forgot I
+Dialogue: 0,0:00:13.18,0:00:13.78,Sub,Don't have a bag
+Dialogue: 0,0:00:13.78,0:00:16.40,Sub,and I am God

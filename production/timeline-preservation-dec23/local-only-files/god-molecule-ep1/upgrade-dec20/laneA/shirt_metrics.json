@@ -1,0 +1,14 @@
+{
+ "core_verts": 69017,
+ "sel_verts": 126566,
+ "shoulder_grad_before": [
+  0.0256393663585186,
+  0.05157918110489845
+ ],
+ "shoulder_grad_after": [
+  0.01852068118751049,
+  0.07283961400389671
+ ],
+ "core_arm_weight_before": 0.02465999498963356,
+ "core_arm_weight_after": 0.013331708498299122
+}

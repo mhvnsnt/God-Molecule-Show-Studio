@@ -1,0 +1,5 @@
+# God Molecule Exact Upgrades Handoff Dec 20
+Steer every lane every turn: CONTEXT_AUDIT_DEC20 (repo main PR #63), bible/storyboard/script/verbatim owner orders source truth. No creative liberties, speed never over instruction, efficient no shortcuts/quality loss. Mars floating head FEATURE canon, no body ever. Exact upgrades only, defects fixed not listed, side-by-side proof, chunks in order playable. Next episodes/clips only after defects fixed/upgrades done.
+Lanes: A Kevin shirt/double-head/phoneme24/traversal. B Cape newest default facing Pantera cloth collision/rigged crowd/ring. C Leonida textured crowd traffic ship birds rain terrain mountains weather water fauna flora lighting/full back.
+Recorded AGENTS.md + SOUL.md Dec20; MEMORY.md/topic update owed by main agent (memory read-only subagent).
+Correction Dec20: double Mars head background FEATURE dimensional/universal thought projection talking about himself, keep exactly upgrade around, never remove. Kevin shirt pinch frames for owner confirm before fix claim.
