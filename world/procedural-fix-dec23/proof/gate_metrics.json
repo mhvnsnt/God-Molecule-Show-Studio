@@ -1,0 +1,41 @@
+{
+ "pass": 14,
+ "total": 14,
+ "checks": {
+  "hud_off_in_proof": true,
+  "shafts_deleted": true,
+  "no_boxmesh_in_code": true,
+  "no_ball_herd_code": true,
+  "tree_species>=5": true,
+  "plant_kinds>=7": true,
+  "grazer_species>=14": true,
+  "birds_18": true,
+  "mist_puffs>=60": true,
+  "npcs_4": true,
+  "fft_honest_false": true,
+  "gta_nms_zero": true,
+  "palette_default_regular": true,
+  "proof_frames>=200": true
+ },
+ "frames": 235,
+ "trees": {
+  "dead_trunk": 24,
+  "island_far": 72,
+  "island_mid": 48,
+  "island_near": 22,
+  "pachira": 34,
+  "quiver": 38
+ },
+ "props": {
+  "anthurium": 22,
+  "calathea": 27,
+  "dandelion": 17,
+  "fern_02": 35,
+  "grass_medium_01": 47,
+  "iceplant": 15,
+  "rock_moss_set_01": 20,
+  "shrub_01": 20
+ },
+ "draw_calls": 1440,
+ "primitives": 2465708
+}
