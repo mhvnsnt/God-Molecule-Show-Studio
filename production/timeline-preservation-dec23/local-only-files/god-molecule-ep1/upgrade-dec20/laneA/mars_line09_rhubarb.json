@@ -1,0 +1,25 @@
+{
+  "metadata": {
+    "soundFile": "/home/hatch/workspace/god-molecule-ep1/lines/mars_ep1_line09.wav",
+    "duration": 4.17
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.30, "value": "X" },
+    { "start": 0.30, "end": 0.62, "value": "B" },
+    { "start": 0.62, "end": 0.73, "value": "A" },
+    { "start": 0.73, "end": 0.78, "value": "C" },
+    { "start": 0.78, "end": 0.83, "value": "B" },
+    { "start": 0.83, "end": 0.97, "value": "E" },
+    { "start": 0.97, "end": 1.04, "value": "G" },
+    { "start": 1.04, "end": 1.11, "value": "B" },
+    { "start": 1.11, "end": 1.39, "value": "C" },
+    { "start": 1.39, "end": 1.60, "value": "B" },
+    { "start": 1.60, "end": 1.74, "value": "C" },
+    { "start": 1.74, "end": 2.98, "value": "X" },
+    { "start": 2.98, "end": 3.18, "value": "B" },
+    { "start": 3.18, "end": 3.32, "value": "E" },
+    { "start": 3.32, "end": 3.46, "value": "F" },
+    { "start": 3.46, "end": 3.74, "value": "B" },
+    { "start": 3.74, "end": 4.17, "value": "X" }
+  ]
+}

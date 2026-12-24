@@ -1,0 +1,6 @@
+# God Molecule Ep1 defect fix lane B (Dec 20)
+Output: your_files/god-molecule-ep1-character-fix-wave-dec20.mp4 (45.5s, 1280x720, 24fps, H264+AAC, faststart, decode checked) + contact jpg.
+Order: title (name only) / Kevin scene 19.8s / Cape idlefix 6.2s / Western Heart arena 12s / Leonida held-layout 9s.
+FIXED in wave: double Mars profile head removed from Kevin scene (starfield plate fill from same frame, single front head remains, subtitles/audio exact); Cape segment uses NEW idlefix-collider default stance (upright, natural arms, campy bent-arms excluded), not old bent rig, not decimated gapC Cape; arena crowd sides depth-of-field/desat/darken/cool tint, fighters sharpened.
+MITIGATED only: Kevin shirt pinch (6% torso widen warp; rig skin-weight fix in kevin_rig still owed).
+REMAINING exact: faint profile remnant at Mars left cheek in some Kevin frames; crowd centre behind fighters still bright billboards (fighter exclusion zone), crowd is billboards not 2K26 rigged crowd, ring/physics unchanged from gapC; Leonida segment is held layout/footprints extruded flat-shaded (so-real-leonida-v4), NOT GTA VI meshes/textures (none held, lawful modding route still owed), source labels burned into Cape/Leonida proof footage; upscale from 640/440/960 sources, not native HD re-render.

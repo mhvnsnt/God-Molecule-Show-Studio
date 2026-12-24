@@ -1,0 +1,6 @@
+file '/home/hatch/workspace/god-molecule-ep1/upgradeC-dec20/back-seg0.mp4'
+file '/home/hatch/workspace/god-molecule-ep1/upgradeC-dec20/back-seg1.mp4'
+file '/home/hatch/workspace/god-molecule-ep1/upgradeC-dec20/back-seg2.mp4'
+file '/home/hatch/workspace/god-molecule-ep1/upgradeC-dec20/back-seg3.mp4'
+file '/home/hatch/workspace/god-molecule-ep1/upgradeC-dec20/back-seg4.mp4'
+file '/home/hatch/workspace/god-molecule-ep1/upgradeC-dec20/back-seg5.mp4'

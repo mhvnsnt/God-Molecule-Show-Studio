@@ -1,0 +1,385 @@
+{
+ "title": 3.0,
+ "gap": 0.35,
+ "dur": 154.5499999999999,
+ "chunks": [
+  {
+   "src": "lines",
+   "a": 0.0,
+   "b": 14.4,
+   "sub": "Ah, okay... before anyone panics, this is still my face.",
+   "grade": "space",
+   "dive": [
+    0,
+    0.9
+   ],
+   "kev": 0,
+   "start": 3.0,
+   "end": 17.4
+  },
+  {
+   "src": "lines",
+   "a": 16.4,
+   "b": 30.6,
+   "sub": "I used to think consciousness was a room. Turns out the room has different rooms, and the rooms have weather systems.",
+   "grade": "world",
+   "dive": [
+    2.2,
+    4.2
+   ],
+   "kev": 0,
+   "start": 17.75,
+   "end": 31.950000000000003
+  },
+  {
+   "src": "lines",
+   "a": 30.7,
+   "b": 35.8,
+   "sub": "Oh... there's a climate in here.",
+   "grade": "world",
+   "dive": [
+    4.6,
+    6.9
+   ],
+   "kev": 0,
+   "start": 32.300000000000004,
+   "end": 37.400000000000006
+  },
+  {
+   "src": "lines",
+   "a": 37.5,
+   "b": 43.4,
+   "sub": "When I open my mouth, I'm not expressing myself.",
+   "grade": "dark",
+   "dive": [
+    3.5,
+    4.2
+   ],
+   "kev": 0,
+   "start": 37.75,
+   "end": 43.65
+  },
+  {
+   "src": "lines",
+   "a": 44.7,
+   "b": 47.2,
+   "sub": "I'm doing construction.",
+   "grade": "dark",
+   "dive": [
+    5.4,
+    7.4
+   ],
+   "kev": 0,
+   "start": 44.0,
+   "end": 46.5
+  },
+  {
+   "src": "lines",
+   "a": 50.6,
+   "b": 55.2,
+   "sub": "Do you see this? It's called infrastructure.",
+   "grade": "world",
+   "dive": [
+    5.4,
+    7.4
+   ],
+   "kev": 0,
+   "start": 46.85,
+   "end": 51.45
+  },
+  {
+   "src": "lines",
+   "a": 59.7,
+   "b": 65.2,
+   "sub": "This right here... this is what we call systems.",
+   "grade": "mol",
+   "dive": [
+    8.0,
+    9.6
+   ],
+   "kev": 0,
+   "start": 51.800000000000004,
+   "end": 57.300000000000004
+  },
+  {
+   "src": "lines",
+   "a": 69.2,
+   "b": 74.2,
+   "sub": "I like to call this over here... architecture.",
+   "grade": "mol",
+   "dive": [
+    8.2,
+    9.8
+   ],
+   "kev": 0,
+   "start": 57.650000000000006,
+   "end": 62.650000000000006
+  },
+  {
+   "src": "lines",
+   "a": 75.4,
+   "b": 76.4,
+   "sub": "Yes.",
+   "grade": "space",
+   "dive": [
+    0.2,
+    1.2
+   ],
+   "kev": 0,
+   "start": 63.00000000000001,
+   "end": 64.0
+  },
+  {
+   "src": "lines",
+   "a": 79.7,
+   "b": 84.4,
+   "sub": "Also, I might have swallowed a guy named Kevin in 2019.",
+   "grade": "space",
+   "dive": [
+    0,
+    0.9
+   ],
+   "kev": 1,
+   "start": 64.35000000000001,
+   "end": 69.05000000000001
+  },
+  {
+   "src": "lines",
+   "a": 86.2,
+   "b": 88.4,
+   "sub": "We're still mapping that district.",
+   "grade": "space",
+   "dive": [
+    0.2,
+    1.2
+   ],
+   "kev": 1,
+   "start": 69.4,
+   "end": 71.60000000000001
+  },
+  {
+   "src": "lines",
+   "a": 89.7,
+   "b": 94.4,
+   "sub": "He's the mayor of that area. He owns it.",
+   "grade": "space",
+   "dive": [
+    0.2,
+    1.2
+   ],
+   "kev": 1,
+   "start": 71.95,
+   "end": 76.65
+  },
+  {
+   "src": "kevin",
+   "a": 0,
+   "b": 6.3,
+   "sub": "Hey. Hi. I'm Kevin. I live in here now. It's honestly not bad. The rent is zero and the view is mostly thoughts.",
+   "grade": "space",
+   "dive": [
+    0,
+    0.9
+   ],
+   "kev": 2,
+   "start": 77.0,
+   "end": 83.3
+  },
+  {
+   "src": "lines",
+   "a": 99.1,
+   "b": 108.6,
+   "sub": "Yeah, that happens sometimes. This used to be a thought.",
+   "grade": "mol",
+   "dive": [
+    7.0,
+    8.2
+   ],
+   "kev": 0,
+   "start": 83.65,
+   "end": 93.15
+  },
+  {
+   "src": "lines",
+   "a": 110.8,
+   "b": 114.8,
+   "sub": "We're over occupancy.",
+   "grade": "mol",
+   "dive": [
+    8.0,
+    9.6
+   ],
+   "kev": 0,
+   "start": 93.5,
+   "end": 97.5
+  },
+  {
+   "src": "lines",
+   "a": 118.4,
+   "b": 123.2,
+   "sub": "If I'm the dreamer, the rent is still due.",
+   "grade": "space",
+   "dive": [
+    9.5,
+    10.4
+   ],
+   "kev": 0,
+   "start": 97.85,
+   "end": 102.64999999999999
+  },
+  {
+   "src": "lines",
+   "a": 123.2,
+   "b": 126.2,
+   "sub": "It's time to pay the price.",
+   "grade": "fear",
+   "dive": [
+    7.0,
+    8.2
+   ],
+   "kev": 0,
+   "start": 102.99999999999999,
+   "end": 105.99999999999999
+  },
+  {
+   "src": "lines",
+   "a": 125.8,
+   "b": 132.2,
+   "sub": "Stop looking at me like that... you're furniture.",
+   "grade": "space",
+   "dive": [
+    0.2,
+    1.2
+   ],
+   "kev": 1,
+   "start": 106.34999999999998,
+   "end": 112.74999999999997
+  },
+  {
+   "src": "lines",
+   "a": 132.4,
+   "b": 140.2,
+   "sub": "Kevin... chill out.",
+   "grade": "space",
+   "dive": [
+    0,
+    0.9
+   ],
+   "kev": 1,
+   "start": 113.09999999999997,
+   "end": 120.89999999999995
+  },
+  {
+   "src": "lines",
+   "a": 140.0,
+   "b": 146.4,
+   "sub": "This is God Molecule.",
+   "grade": "mol",
+   "dive": [
+    8.2,
+    9.4
+   ],
+   "kev": 0,
+   "start": 121.24999999999994,
+   "end": 127.64999999999995
+  },
+  {
+   "src": "back",
+   "a": 14.2,
+   "b": 16.8,
+   "sub": "Oh shit, my fucking back.",
+   "grade": "dark",
+   "dive": [
+    3.5,
+    4.2
+   ],
+   "kev": 0,
+   "start": 127.99999999999994,
+   "end": 130.59999999999994
+  },
+  {
+   "src": "back",
+   "a": 19.5,
+   "b": 22.2,
+   "sub": "Oh God...",
+   "grade": "fear",
+   "dive": [
+    7.0,
+    8.2
+   ],
+   "kev": 0,
+   "start": 130.94999999999993,
+   "end": 133.64999999999992
+  },
+  {
+   "src": "back",
+   "a": 23.0,
+   "b": 26.4,
+   "sub": "Hold up... we forgot...",
+   "grade": "dark",
+   "dive": [
+    3.5,
+    4.2
+   ],
+   "kev": 0,
+   "start": 133.99999999999994,
+   "end": 137.39999999999995
+  },
+  {
+   "src": "back",
+   "a": 27.3,
+   "b": 28.4,
+   "sub": "I don't have a back?",
+   "grade": "dark",
+   "dive": [
+    5.4,
+    7.4
+   ],
+   "kev": 0,
+   "start": 137.74999999999994,
+   "end": 138.84999999999994
+  },
+  {
+   "src": "back",
+   "a": 28.0,
+   "b": 35.6,
+   "sub": "And I am God... fuck, why does it feel like I have a fucking back?",
+   "grade": "fear",
+   "dive": [
+    7.0,
+    8.2
+   ],
+   "kev": 0,
+   "start": 139.19999999999993,
+   "end": 146.79999999999993
+  },
+  {
+   "src": "back",
+   "a": 37.5,
+   "b": 40.6,
+   "sub": "Never feels like anyone else has my back.",
+   "grade": "space",
+   "dive": [
+    0,
+    0.9
+   ],
+   "kev": 0,
+   "start": 147.14999999999992,
+   "end": 150.24999999999991
+  },
+  {
+   "src": "back",
+   "a": 45.4,
+   "b": 48.0,
+   "sub": "God damn it... it sucks.",
+   "grade": "space",
+   "dive": [
+    0.2,
+    1.2
+   ],
+   "kev": 0,
+   "start": 150.5999999999999,
+   "end": 153.1999999999999
+  }
+ ]
+}

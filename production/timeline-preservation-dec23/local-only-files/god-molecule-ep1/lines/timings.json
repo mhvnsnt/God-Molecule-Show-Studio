@@ -1,0 +1,1412 @@
+{
+ "sources": {
+  "lines": "~/workspace/user/files/God_molecule_mats_lines_16_improv_lines_12_38r7.wav (148.16s)",
+  "back": "~/workspace/user/files/oh_God_my_back_mars_line_1_11_i5cx.wav (50.24s)"
+ },
+ "method": "faster-whisper base int8 CPU word timestamps, whole-file + chunked passes; large-v3-turbo int8 held weights attempted, OOM-killed twice under multi-lane load (partial turbo back-scene segments agreed). Cuts at silence-detected sentence stops, mid-line pauses kept, 0.3-0.45s head/tail room, full word tails. Mastered = HPF70 + afftdn nr=8 + God Voice 2 chain from voice/chains/chains.json + loudnorm I=-14 TP=-1.5.",
+ "lines": [
+  {
+   "name": "mars_ep1_line01",
+   "source": "/home/hatch/workspace/user/files/God_molecule_mats_lines_16_improv_lines_12_38r7.wav",
+   "start": 0.69,
+   "end": 2.69,
+   "duration": 2.0,
+   "dry": "/home/hatch/workspace/god-molecule-ep1/lines/mars_ep1_line01.wav",
+   "mastered": "/home/hatch/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line01_godvoice2.wav",
+   "text": "Ah, okay.",
+   "words_whisper_raw": [
+    {
+     "w": " okay.",
+     "start": 2.12,
+     "end": 4.92,
+     "p": 0.5354552268981934
+    }
+   ],
+   "dry_sha256": "5c8e10ec855e5a65a121f68e650131b6ea7adef955afad26aec00871b51e0d9c",
+   "mastered_sha256": "30b3eb77a673240e03c6740c726a5fb7ec66be639b79b432937d45bd9d4a60ec",
+   "rhubarb": "lines/rhubarb/mars_ep1_line01_rhubarb.json",
+   "dialog": "lines/dialog/mars_ep1_line01.txt"
+  },
+  {
+   "name": "mars_ep1_line02",
+   "source": "/home/hatch/workspace/user/files/God_molecule_mats_lines_16_improv_lines_12_38r7.wav",
+   "start": 4.17,
+   "end": 14.53,
+   "duration": 10.36,
+   "dry": "/home/hatch/workspace/god-molecule-ep1/lines/mars_ep1_line02.wav",
+   "mastered": "/home/hatch/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line02_godvoice2.wav",
+   "text": "Okay. Before anyone panics, this is still my face.",
+   "words_whisper_raw": [
+    {
+     "w": " Okay,",
+     "start": 9.24,
+     "end": 10.22,
+     "p": 0.902525007724762
+    },
+    {
+     "w": " before",
+     "start": 10.68,
+     "end": 11.04,
+     "p": 0.9696493148803711
+    },
+    {
+     "w": " anyone",
+     "start": 11.04,
+     "end": 11.42,
+     "p": 0.9824108481407166
+    },
+    {
+     "w": " panics,",
+     "start": 11.42,
+     "end": 12.02,
+     "p": 0.8935641348361969
+    },
+    {
+     "w": " this",
+     "start": 12.48,
+     "end": 12.7,
+     "p": 0.9943491816520691
+    },
+    {
+     "w": " is",
+     "start": 12.7,
+     "end": 12.84,
+     "p": 0.9969961643218994
+    },
+    {
+     "w": " still",
+     "start": 12.84,
+     "end": 13.18,
+     "p": 0.9871472120285034
+    },
+    {
+     "w": " my",
+     "start": 13.18,
+     "end": 13.42,
+     "p": 0.9956607222557068
+    },
+    {
+     "w": " face.",
+     "start": 13.42,
+     "end": 13.94,
+     "p": 0.9983591437339783
+    },
+    {
+     "w": " Oh",
+     "start": 14.0,
+     "end": 15.32,
+     "p": 0.16212593019008636
+    },
+    {
+     "w": " God.",
+     "start": 14.199999999999998,
+     "end": 15.28,
+     "p": 0.004403556231409311
+    }
+   ],
+   "dry_sha256": "97679181a51ce700b6f540c8a69f7cbe83e38c1f4f64d197963af363dabb2711",
+   "mastered_sha256": "83c50ee9543456eceaba9e6619e6c0360b06b08eb289c645face97ebd274ad9b",
+   "rhubarb": "lines/rhubarb/mars_ep1_line02_rhubarb.json",
+   "dialog": "lines/dialog/mars_ep1_line02.txt"
+  },
+  {
+   "name": "mars_ep1_line03",
+   "source": "/home/hatch/workspace/user/files/God_molecule_mats_lines_16_improv_lines_12_38r7.wav",
+   "start": 15.62,
+   "end": 31.33,
+   "duration": 15.71,
+   "dry": "/home/hatch/workspace/god-molecule-ep1/lines/mars_ep1_line03.wav",
+   "mastered": "/home/hatch/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line03_godvoice2.wav",
+   "text": "I used to think consciousness was a room. Turns out the room has different rooms, and the rooms have weather systems.",
+   "words_whisper_raw": [
+    {
+     "w": " God.",
+     "start": 15.82,
+     "end": 15.98,
+     "p": 0.6461701393127441
+    },
+    {
+     "w": " God.",
+     "start": 15.98,
+     "end": 15.98,
+     "p": 0.8206512331962585
+    },
+    {
+     "w": " God.",
+     "start": 15.98,
+     "end": 15.98,
+     "p": 0.857005774974823
+    },
+    {
+     "w": " God.",
+     "start": 15.98,
+     "end": 15.98,
+     "p": 0.9051101803779602
+    },
+    {
+     "w": " God.",
+     "start": 15.98,
+     "end": 15.98,
+     "p": 0.9139634370803833
+    },
+    {
+     "w": " I",
+     "start": 16.68,
+     "end": 17.4,
+     "p": 0.8182769417762756
+    },
+    {
+     "w": " I'm",
+     "start": 17.4,
+     "end": 18.64,
+     "p": 0.5604784712195396
+    },
+    {
+     "w": " used",
+     "start": 17.4,
+     "end": 17.64,
+     "p": 0.9257045984268188
+    },
+    {
+     "w": " to",
+     "start": 17.64,
+     "end": 17.759999999999998,
+     "p": 0.9945473670959473
+    },
+    {
+     "w": " think",
+     "start": 17.759999999999998,
+     "end": 17.98,
+     "p": 0.9960328936576843
+    },
+    {
+     "w": " consciousness",
+     "start": 17.98,
+     "end": 18.52,
+     "p": 0.608879029750824
+    },
+    {
+     "w": " was",
+     "start": 18.52,
+     "end": 18.92,
+     "p": 0.9556258320808411
+    },
+    {
+     "w": " not",
+     "start": 18.64,
+     "end": 18.7,
+     "p": 0.8655417561531067
+    },
+    {
+     "w": " fucking",
+     "start": 18.7,
+     "end": 19.04,
+     "p": 0.8900374174118042
+    },
+    {
+     "w": " a",
+     "start": 18.92,
+     "end": 19.06,
+     "p": 0.9568088054656982
+    },
+    {
+     "w": " bad.",
+     "start": 19.04,
+     "end": 19.42,
+     "p": 0.43904539942741394
+    },
+    {
+     "w": " room.",
+     "start": 19.06,
+     "end": 19.42,
+     "p": 0.9857483506202698
+    },
+    {
+     "w": " God.",
+     "start": 20.64,
+     "end": 21.88,
+     "p": 0.4798048138618469
+    },
+    {
+     "w": " Turns",
+     "start": 20.64,
+     "end": 21.04,
+     "p": 0.8649684190750122
+    },
+    {
+     "w": " out",
+     "start": 21.04,
+     "end": 21.34,
+     "p": 0.9943233728408813
+    },
+    {
+     "w": " the",
+     "start": 21.34,
+     "end": 21.5,
+     "p": 0.9386789798736572
+    },
+    {
+     "w": " room",
+     "start": 21.5,
+     "end": 21.68,
+     "p": 0.9948307871818542
+    },
+    {
+     "w": " has",
+     "start": 21.68,
+     "end": 22.04,
+     "p": 0.9909065961837769
+    },
+    {
+     "w": " different",
+     "start": 22.04,
+     "end": 24.36,
+     "p": 0.8652727603912354
+    },
+    {
+     "w": " I",
+     "start": 22.84,
+     "end": 23.939999999999998,
+     "p": 0.9377966523170471
+    },
+    {
+     "w": " hope",
+     "start": 23.939999999999998,
+     "end": 24.08,
+     "p": 0.19226959347724915
+    },
+    {
+     "w": " I",
+     "start": 24.08,
+     "end": 24.84,
+     "p": 0.37783509492874146
+    },
+    {
+     "w": " rooms,",
+     "start": 24.36,
+     "end": 24.92,
+     "p": 0.9974154233932495
+    },
+    {
+     "w": " forgot.",
+     "start": 24.84,
+     "end": 25.54,
+     "p": 0.3500841557979584
+    },
+    {
+     "w": " and",
+     "start": 25.740000000000002,
+     "end": 26.880000000000003,
+     "p": 0.7730759978294373
+    },
+    {
+     "w": " the",
+     "start": 26.880000000000003,
+     "end": 26.939999999999998,
+     "p": 0.9931743741035461
+    },
+    {
+     "w": " The",
+     "start": 26.939999999999998,
+     "end": 26.939999999999998,
+     "p": 0.48172882199287415
+    },
+    {
+     "w": " rooms",
+     "start": 26.939999999999998,
+     "end": 27.16,
+     "p": 0.9489680528640747
+    },
+    {
+     "w": " I",
+     "start": 27.0,
+     "end": 27.380000000000003,
+     "p": 0.9917146563529968
+    },
+    {
+     "w": " I",
+     "start": 27.0,
+     "end": 27.4,
+     "p": 0.7537626624107361
+    },
+    {
+     "w": " have",
+     "start": 27.16,
+     "end": 27.64,
+     "p": 0.990962564945221
+    },
+    {
+     "w": " don't",
+     "start": 27.380000000000003,
+     "end": 27.46,
+     "p": 0.9898742735385895
+    },
+    {
+     "w": " don't",
+     "start": 27.4,
+     "end": 27.46,
+     "p": 0.9831430315971375
+    },
+    {
+     "w": " have",
+     "start": 27.46,
+     "end": 27.6,
+     "p": 0.9977604150772095
+    },
+    {
+     "w": " have",
+     "start": 27.46,
+     "end": 27.6,
+     "p": 0.9977012276649475
+    },
+    {
+     "w": " a",
+     "start": 27.6,
+     "end": 27.72,
+     "p": 0.9888889193534851
+    },
+    {
+     "w": " a",
+     "start": 27.6,
+     "end": 27.76,
+     "p": 0.994419515132904
+    },
+    {
+     "w": " weather",
+     "start": 27.64,
+     "end": 29.58,
+     "p": 0.9374822378158569
+    },
+    {
+     "w": " bag.",
+     "start": 27.72,
+     "end": 27.939999999999998,
+     "p": 0.9435398578643799
+    },
+    {
+     "w": " bag.",
+     "start": 27.76,
+     "end": 27.92,
+     "p": 0.9296221137046814
+    },
+    {
+     "w": " And",
+     "start": 29.2,
+     "end": 29.64,
+     "p": 0.9064342975616455
+    },
+    {
+     "w": " systems.",
+     "start": 29.58,
+     "end": 30.08,
+     "p": 0.9751843810081482
+    },
+    {
+     "w": " I",
+     "start": 29.64,
+     "end": 29.759999999999998,
+     "p": 0.9484127163887024
+    },
+    {
+     "w": " am",
+     "start": 29.759999999999998,
+     "end": 29.92,
+     "p": 0.9665240049362183
+    },
+    {
+     "w": " God.",
+     "start": 29.92,
+     "end": 30.16,
+     "p": 0.46754327416419983
+    },
+    {
+     "w": " Fuck.",
+     "start": 31.46,
+     "end": 31.9,
+     "p": 0.9142842292785645
+    }
+   ],
+   "dry_sha256": "f018a2ac35046b561fa0c8c21025176ec095c94ab18b3455346871f2e1b658fd",
+   "mastered_sha256": "498c71bd3e735b24b1d2c89a359cfa5eedbab7bde1ce976636c1892d37fb7ad2",
+   "rhubarb": "lines/rhubarb/mars_ep1_line03_rhubarb.json",
+   "dialog": "lines/dialog/mars_ep1_line03.txt"
+  },
+  {
+   "name": "mars_ep1_line04",
+   "source": "/home/hatch/workspace/user/files/God_molecule_mats_lines_16_improv_lines_12_38r7.wav",
+   "start": 33.83,
+   "end": 35.89,
+   "duration": 2.06,
+   "dry": "/home/hatch/workspace/god-molecule-ep1/lines/mars_ep1_line04.wav",
+   "mastered": "/home/hatch/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line04_godvoice2.wav",
+   "text": "Oh, there's a climate in here.",
+   "words_whisper_raw": [
+    {
+     "w": " does",
+     "start": 33.66,
+     "end": 33.74,
+     "p": 0.9928931593894958
+    },
+    {
+     "w": " it",
+     "start": 33.74,
+     "end": 33.82,
+     "p": 0.9924593567848206
+    },
+    {
+     "w": " feel",
+     "start": 33.82,
+     "end": 34.0,
+     "p": 0.9918316006660461
+    },
+    {
+     "w": " like",
+     "start": 34.0,
+     "end": 34.14,
+     "p": 0.9860078692436218
+    },
+    {
+     "w": " I",
+     "start": 34.14,
+     "end": 34.2,
+     "p": 0.9862603545188904
+    },
+    {
+     "w": " have",
+     "start": 34.2,
+     "end": 34.3,
+     "p": 0.8340474963188171
+    },
+    {
+     "w": " a",
+     "start": 34.3,
+     "end": 34.34,
+     "p": 0.9902675747871399
+    },
+    {
+     "w": " there's",
+     "start": 34.32,
+     "end": 34.5,
+     "p": 0.9494696855545044
+    },
+    {
+     "w": " fucking",
+     "start": 34.34,
+     "end": 34.66,
+     "p": 0.9148631691932678
+    },
+    {
+     "w": " a",
+     "start": 34.5,
+     "end": 34.58,
+     "p": 0.9937995076179504
+    },
+    {
+     "w": " climate",
+     "start": 34.58,
+     "end": 34.92,
+     "p": 0.9878644347190857
+    },
+    {
+     "w": " bag?",
+     "start": 34.66,
+     "end": 35.019999999999996,
+     "p": 0.9727411866188049
+    },
+    {
+     "w": " in",
+     "start": 34.92,
+     "end": 35.12,
+     "p": 0.9984899759292603
+    },
+    {
+     "w": " here.",
+     "start": 35.12,
+     "end": 35.34,
+     "p": 0.9977567791938782
+    }
+   ],
+   "dry_sha256": "cf036dffedc33d0d1fc2fc8ffa802f331130c7a04272a817cb41b4ca3f05818e",
+   "mastered_sha256": "3738d9136a891d5b6f187dc6905f7c54bb045c9bf7fcbcb16cbedba2adba9135",
+   "rhubarb": "lines/rhubarb/mars_ep1_line04_rhubarb.json",
+   "dialog": "lines/dialog/mars_ep1_line04.txt"
+  },
+  {
+   "name": "mars_ep1_line05",
+   "source": "/home/hatch/workspace/user/files/God_molecule_mats_lines_16_improv_lines_12_38r7.wav",
+   "start": 38.0,
+   "end": 48.07,
+   "duration": 10.07,
+   "dry": "/home/hatch/workspace/god-molecule-ep1/lines/mars_ep1_line05.wav",
+   "mastered": "/home/hatch/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line05_godvoice2.wav",
+   "text": "When I open my mouth, I'm not expressing myself. I'm doing construction.",
+   "words_whisper_raw": [
+    {
+     "w": " It",
+     "start": 38.06,
+     "end": 38.5,
+     "p": 0.21866729855537415
+    },
+    {
+     "w": " never",
+     "start": 38.5,
+     "end": 38.64,
+     "p": 0.9947530031204224
+    },
+    {
+     "w": " I",
+     "start": 38.54,
+     "end": 38.7,
+     "p": 0.990346372127533
+    },
+    {
+     "w": " feels",
+     "start": 38.64,
+     "end": 38.84,
+     "p": 0.9950656294822693
+    },
+    {
+     "w": " open",
+     "start": 38.7,
+     "end": 39.16,
+     "p": 0.9694189429283142
+    },
+    {
+     "w": " like",
+     "start": 38.84,
+     "end": 39.04,
+     "p": 0.9991874098777771
+    },
+    {
+     "w": " anyone",
+     "start": 39.04,
+     "end": 39.4,
+     "p": 0.9920821189880371
+    },
+    {
+     "w": " my",
+     "start": 39.16,
+     "end": 39.44,
+     "p": 0.9989379048347473
+    },
+    {
+     "w": " else",
+     "start": 39.4,
+     "end": 39.68,
+     "p": 0.9977073669433594
+    },
+    {
+     "w": " mouth,",
+     "start": 39.44,
+     "end": 39.88,
+     "p": 0.9993707537651062
+    },
+    {
+     "w": " has",
+     "start": 39.68,
+     "end": 39.8,
+     "p": 0.9968206882476807
+    },
+    {
+     "w": " my",
+     "start": 39.8,
+     "end": 40.0,
+     "p": 0.9893652200698853
+    },
+    {
+     "w": " bag.",
+     "start": 40.0,
+     "end": 40.34,
+     "p": 0.9706029891967773
+    },
+    {
+     "w": " I'm",
+     "start": 40.519999999999996,
+     "end": 41.4,
+     "p": 0.9882160127162933
+    },
+    {
+     "w": " not",
+     "start": 41.4,
+     "end": 41.74,
+     "p": 0.991204559803009
+    },
+    {
+     "w": " expressing",
+     "start": 41.74,
+     "end": 42.72,
+     "p": 0.9974231719970703
+    },
+    {
+     "w": " myself.",
+     "start": 42.72,
+     "end": 43.38,
+     "p": 0.9971987009048462
+    },
+    {
+     "w": " I'm",
+     "start": 45.28,
+     "end": 46.16,
+     "p": 0.9941535592079163
+    },
+    {
+     "w": " God",
+     "start": 45.7,
+     "end": 46.14,
+     "p": 0.9656702876091003
+    },
+    {
+     "w": " damn",
+     "start": 46.14,
+     "end": 46.739999999999995,
+     "p": 0.603413999080658
+    },
+    {
+     "w": " doing",
+     "start": 46.16,
+     "end": 46.4,
+     "p": 0.9960076808929443
+    },
+    {
+     "w": " construction.",
+     "start": 46.4,
+     "end": 47.24,
+     "p": 0.42245063185691833
+    },
+    {
+     "w": " it,",
+     "start": 46.739999999999995,
+     "end": 46.94,
+     "p": 0.5812497735023499
+    },
+    {
+     "w": " it",
+     "start": 47.14,
+     "end": 47.14,
+     "p": 0.9458085894584656
+    },
+    {
+     "w": " sucks.",
+     "start": 47.14,
+     "end": 47.44,
+     "p": 0.9964919686317444
+    }
+   ],
+   "dry_sha256": "5c052292cc51d9808dfb7c63e8cc82e6f200cbc27f4d106d9d2076ab396a2a73",
+   "mastered_sha256": "015a5e4c6e4046005e41fb664871995797eec2db6517cb2c77ae381be8f5fa6f",
+   "rhubarb": "lines/rhubarb/mars_ep1_line05_rhubarb.json",
+   "dialog": "lines/dialog/mars_ep1_line05.txt"
+  },
+  {
+   "name": "mars_ep1_line06",
+   "source": "/home/hatch/workspace/user/files/God_molecule_mats_lines_16_improv_lines_12_38r7.wav",
+   "start": 51.76,
+   "end": 57.52,
+   "duration": 5.76,
+   "dry": "/home/hatch/workspace/god-molecule-ep1/lines/mars_ep1_line06.wav",
+   "mastered": "/home/hatch/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line06_godvoice2.wav",
+   "text": "Do you see this? It's called infrastructure.",
+   "words_whisper_raw": [
+    {
+     "w": " you",
+     "start": 52.14,
+     "end": 52.2,
+     "p": 0.9948040843009949
+    },
+    {
+     "w": " see",
+     "start": 52.2,
+     "end": 52.34,
+     "p": 0.9940104484558105
+    },
+    {
+     "w": " this?",
+     "start": 52.34,
+     "end": 52.76,
+     "p": 0.9828489422798157
+    },
+    {
+     "w": " It's",
+     "start": 53.38,
+     "end": 53.66,
+     "p": 0.9433712065219879
+    },
+    {
+     "w": " called",
+     "start": 53.66,
+     "end": 53.980000000000004,
+     "p": 0.9972635507583618
+    },
+    {
+     "w": " infrastructure.",
+     "start": 53.980000000000004,
+     "end": 56.88,
+     "p": 0.46644875407218933
+    }
+   ],
+   "dry_sha256": "2f1a26ae3290b9730bb7e4f800af44b5a66d49190c2ad09f12873103009e717a",
+   "mastered_sha256": "9fdad78df96c2ef851c0f1a0540dee101d90ab8918e29d42594d3a5feeec1195",
+   "rhubarb": "lines/rhubarb/mars_ep1_line06_rhubarb.json",
+   "dialog": "lines/dialog/mars_ep1_line06.txt"
+  },
+  {
+   "name": "mars_ep1_line07",
+   "source": "/home/hatch/workspace/user/files/God_molecule_mats_lines_16_improv_lines_12_38r7.wav",
+   "start": 60.71,
+   "end": 76.51,
+   "duration": 15.8,
+   "dry": "/home/hatch/workspace/god-molecule-ep1/lines/mars_ep1_line07.wav",
+   "mastered": "/home/hatch/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line07_godvoice2.wav",
+   "text": "This right here, this is what we call systems. I like to call this over here, architecture. Yes.",
+   "words_whisper_raw": [
+    {
+     "w": " right",
+     "start": 61.16,
+     "end": 61.38,
+     "p": 0.955249547958374
+    },
+    {
+     "w": " here?",
+     "start": 61.38,
+     "end": 61.74,
+     "p": 0.9973419308662415
+    },
+    {
+     "w": " This",
+     "start": 62.82,
+     "end": 63.62,
+     "p": 0.9710507392883301
+    },
+    {
+     "w": " is",
+     "start": 63.62,
+     "end": 63.76,
+     "p": 0.9561699628829956
+    },
+    {
+     "w": " what",
+     "start": 63.76,
+     "end": 63.88,
+     "p": 0.995558500289917
+    },
+    {
+     "w": " we",
+     "start": 63.88,
+     "end": 64.03999999999999,
+     "p": 0.999147891998291
+    },
+    {
+     "w": " call",
+     "start": 64.03999999999999,
+     "end": 64.42,
+     "p": 0.993607759475708
+    },
+    {
+     "w": " systems.",
+     "start": 64.42,
+     "end": 65.88,
+     "p": 0.816718339920044
+    },
+    {
+     "w": " I",
+     "start": 68.94,
+     "end": 70.06,
+     "p": 0.439308226108551
+    },
+    {
+     "w": " like",
+     "start": 70.06,
+     "end": 70.24,
+     "p": 0.8994381427764893
+    },
+    {
+     "w": " to",
+     "start": 70.24,
+     "end": 70.24,
+     "p": 0.7539842128753662
+    },
+    {
+     "w": " call",
+     "start": 70.24,
+     "end": 70.56,
+     "p": 0.9901576638221741
+    },
+    {
+     "w": " this",
+     "start": 70.56,
+     "end": 70.78,
+     "p": 0.989652693271637
+    },
+    {
+     "w": " over",
+     "start": 70.78,
+     "end": 70.96000000000001,
+     "p": 0.9489535689353943
+    },
+    {
+     "w": " here,",
+     "start": 70.96000000000001,
+     "end": 71.52,
+     "p": 0.9945422410964966
+    },
+    {
+     "w": " architecture,",
+     "start": 71.86,
+     "end": 73.5,
+     "p": 0.48392122983932495
+    },
+    {
+     "w": " yes.",
+     "start": 74.58,
+     "end": 75.64,
+     "p": 0.9616630673408508
+    }
+   ],
+   "dry_sha256": "5852c1fa3a283956d5b3612b83da87ab14ec34f09d15020ac2f9cb4e5c684c15",
+   "mastered_sha256": "1bb6e252b4eb5faa68a9108af978d8b0b2dd4a4d13e2393806918ddb1f775106",
+   "rhubarb": "lines/rhubarb/mars_ep1_line07_rhubarb.json",
+   "dialog": "lines/dialog/mars_ep1_line07.txt"
+  },
+  {
+   "name": "mars_ep1_line08",
+   "source": "/home/hatch/workspace/user/files/God_molecule_mats_lines_16_improv_lines_12_38r7.wav",
+   "start": 79.6,
+   "end": 88.88,
+   "duration": 9.28,
+   "dry": "/home/hatch/workspace/god-molecule-ep1/lines/mars_ep1_line08.wav",
+   "mastered": "/home/hatch/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line08_godvoice2.wav",
+   "text": "Also, I might have swallowed a god named Kevin in 2019. We're still mapping out that district.",
+   "words_whisper_raw": [
+    {
+     "w": " Also,",
+     "start": 79.78,
+     "end": 80.48,
+     "p": 0.8239805102348328
+    },
+    {
+     "w": " I",
+     "start": 80.86,
+     "end": 80.94,
+     "p": 0.6837432980537415
+    },
+    {
+     "w": " might",
+     "start": 80.94,
+     "end": 81.3,
+     "p": 0.9886394739151001
+    },
+    {
+     "w": " have",
+     "start": 81.3,
+     "end": 81.54,
+     "p": 0.7709641456604004
+    },
+    {
+     "w": " swallowed",
+     "start": 81.54,
+     "end": 81.84,
+     "p": 0.877138614654541
+    },
+    {
+     "w": " a",
+     "start": 81.84,
+     "end": 82.16,
+     "p": 0.9401153326034546
+    },
+    {
+     "w": " god",
+     "start": 82.16,
+     "end": 82.5,
+     "p": 0.7615699768066406
+    },
+    {
+     "w": " named",
+     "start": 82.5,
+     "end": 82.86,
+     "p": 0.7816838622093201
+    },
+    {
+     "w": " Kevin",
+     "start": 82.86,
+     "end": 83.54,
+     "p": 0.9154037237167358
+    },
+    {
+     "w": " in",
+     "start": 83.54,
+     "end": 83.76,
+     "p": 0.9607449173927307
+    },
+    {
+     "w": " 2019.",
+     "start": 83.76,
+     "end": 85.04,
+     "p": 0.9858356714248657
+    },
+    {
+     "w": " We're",
+     "start": 86.12,
+     "end": 86.82,
+     "p": 0.9470498859882355
+    },
+    {
+     "w": " still",
+     "start": 86.82,
+     "end": 87.03999999999999,
+     "p": 0.9970748424530029
+    },
+    {
+     "w": " mapping",
+     "start": 87.03999999999999,
+     "end": 87.3,
+     "p": 0.4729316830635071
+    },
+    {
+     "w": " out",
+     "start": 87.3,
+     "end": 87.56,
+     "p": 0.9957205653190613
+    },
+    {
+     "w": " that",
+     "start": 87.56,
+     "end": 87.74,
+     "p": 0.9288621544837952
+    },
+    {
+     "w": " district.",
+     "start": 87.74,
+     "end": 88.26,
+     "p": 0.9623705744743347
+    }
+   ],
+   "dry_sha256": "dc3efe9b25c679b2a0d270be83f09cc563efa3c6e347f94c303e48e72098583b",
+   "mastered_sha256": "9c964458722046fb6d27d5d25023b6f55f722064351361434fa3e8b54f32fa64",
+   "rhubarb": "lines/rhubarb/mars_ep1_line08_rhubarb.json",
+   "dialog": "lines/dialog/mars_ep1_line08.txt"
+  },
+  {
+   "name": "mars_ep1_line09",
+   "source": "/home/hatch/workspace/user/files/God_molecule_mats_lines_16_improv_lines_12_38r7.wav",
+   "start": 90.29,
+   "end": 94.46,
+   "duration": 4.17,
+   "dry": "/home/hatch/workspace/god-molecule-ep1/lines/mars_ep1_line09.wav",
+   "mastered": "/home/hatch/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line09_godvoice2.wav",
+   "text": "He's the mayor of that area. He owns it.",
+   "words_whisper_raw": [
+    {
+     "w": " the",
+     "start": 90.84,
+     "end": 90.94,
+     "p": 0.9785720109939575
+    },
+    {
+     "w": " mayor",
+     "start": 90.94,
+     "end": 91.18,
+     "p": 0.6784699559211731
+    },
+    {
+     "w": " of",
+     "start": 91.18,
+     "end": 91.36,
+     "p": 0.9920132756233215
+    },
+    {
+     "w": " that",
+     "start": 91.36,
+     "end": 91.52,
+     "p": 0.9677590727806091
+    },
+    {
+     "w": " area,",
+     "start": 91.52,
+     "end": 92.0,
+     "p": 0.9900744557380676
+    },
+    {
+     "w": " he",
+     "start": 92.42,
+     "end": 93.46000000000001,
+     "p": 0.9299145936965942
+    },
+    {
+     "w": " owns",
+     "start": 93.46000000000001,
+     "end": 93.84,
+     "p": 0.9979618787765503
+    },
+    {
+     "w": " it.",
+     "start": 93.84,
+     "end": 94.06,
+     "p": 0.9975827932357788
+    }
+   ],
+   "dry_sha256": "388b5d4507afd0deca7826278bccf67b38cffc1c19976b1c281f2d26b36576bd",
+   "mastered_sha256": "5fb6e791c07920df4c5c9213560afa9f8266d169ec5679185730fc9f4e6bd63e",
+   "rhubarb": "lines/rhubarb/mars_ep1_line09_rhubarb.json",
+   "dialog": "lines/dialog/mars_ep1_line09.txt"
+  },
+  {
+   "name": "mars_ep1_line10",
+   "source": "/home/hatch/workspace/user/files/God_molecule_mats_lines_16_improv_lines_12_38r7.wav",
+   "start": 98.63,
+   "end": 103.24,
+   "duration": 4.61,
+   "dry": "/home/hatch/workspace/god-molecule-ep1/lines/mars_ep1_line10.wav",
+   "mastered": "/home/hatch/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line10_godvoice2.wav",
+   "text": "Yeah, that happens sometimes.",
+   "words_whisper_raw": [
+    {
+     "w": " that",
+     "start": 100.38,
+     "end": 101.3,
+     "p": 0.1103929951786995
+    },
+    {
+     "w": " happens",
+     "start": 101.3,
+     "end": 101.78,
+     "p": 0.6612248420715332
+    },
+    {
+     "w": " sometimes.",
+     "start": 101.78,
+     "end": 102.72,
+     "p": 0.9853522181510925
+    }
+   ],
+   "dry_sha256": "3ec0eb3ef35c4a3fdaab2084b8a9defe80b7e37e000a6c9467fa25419f778b25",
+   "mastered_sha256": "e586cdb3c94a6df93a362051e224be0ea866d39153536795d7310620840fe157",
+   "rhubarb": "lines/rhubarb/mars_ep1_line10_rhubarb.json",
+   "dialog": "lines/dialog/mars_ep1_line10.txt"
+  },
+  {
+   "name": "mars_ep1_line11",
+   "source": "/home/hatch/workspace/user/files/God_molecule_mats_lines_16_improv_lines_12_38r7.wav",
+   "start": 104.73,
+   "end": 108.75,
+   "duration": 4.02,
+   "dry": "/home/hatch/workspace/god-molecule-ep1/lines/mars_ep1_line11.wav",
+   "mastered": "/home/hatch/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line11_godvoice2.wav",
+   "text": "This used to be a thought.",
+   "words_whisper_raw": [
+    {
+     "w": " This",
+     "start": 104.6,
+     "end": 106.0,
+     "p": 0.9704267978668213
+    },
+    {
+     "w": " used",
+     "start": 106.0,
+     "end": 107.32,
+     "p": 0.9121730327606201
+    },
+    {
+     "w": " to",
+     "start": 107.32,
+     "end": 107.53999999999999,
+     "p": 0.9987921118736267
+    },
+    {
+     "w": " be",
+     "start": 107.53999999999999,
+     "end": 107.7,
+     "p": 0.999235987663269
+    },
+    {
+     "w": " a",
+     "start": 107.7,
+     "end": 107.82,
+     "p": 0.9444562792778015
+    },
+    {
+     "w": " thought.",
+     "start": 107.82,
+     "end": 108.26,
+     "p": 0.8540340065956116
+    }
+   ],
+   "dry_sha256": "516d07c46bb096f3e937d348afefa567f427c7d3eea0bbac2871732c680fe130",
+   "mastered_sha256": "3a0f02e6da32fe4a8cad530df8d926a2e34be7d1190b2cebe3cbc8ba9e70dbac",
+   "rhubarb": "lines/rhubarb/mars_ep1_line11_rhubarb.json",
+   "dialog": "lines/dialog/mars_ep1_line11.txt"
+  },
+  {
+   "name": "mars_ep1_line12",
+   "source": "/home/hatch/workspace/user/files/God_molecule_mats_lines_16_improv_lines_12_38r7.wav",
+   "start": 111.46,
+   "end": 115.25,
+   "duration": 3.79,
+   "dry": "/home/hatch/workspace/god-molecule-ep1/lines/mars_ep1_line12.wav",
+   "mastered": "/home/hatch/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line12_godvoice2.wav",
+   "text": "We're over occupancy.",
+   "words_whisper_raw": [
+    {
+     "w": " over",
+     "start": 112.02,
+     "end": 113.06,
+     "p": 0.9831058382987976
+    },
+    {
+     "w": " occupancy.",
+     "start": 113.06,
+     "end": 114.58,
+     "p": 0.8711911737918854
+    }
+   ],
+   "dry_sha256": "7249bdd1570c11e0ab302c90a7a5e51491f5ef81af69547ba29251db7e10a83b",
+   "mastered_sha256": "6cee30abec4e9b010e923b7202104d1123883fff41800370601f1dc360eb8a57",
+   "rhubarb": "lines/rhubarb/mars_ep1_line12_rhubarb.json",
+   "dialog": "lines/dialog/mars_ep1_line12.txt"
+  },
+  {
+   "name": "mars_ep1_line13",
+   "source": "/home/hatch/workspace/user/files/God_molecule_mats_lines_16_improv_lines_12_38r7.wav",
+   "start": 118.59,
+   "end": 123.38,
+   "duration": 4.79,
+   "dry": "/home/hatch/workspace/god-molecule-ep1/lines/mars_ep1_line13.wav",
+   "mastered": "/home/hatch/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line13_godvoice2.wav",
+   "text": "If I'm the dreamer, the rent is still due.",
+   "words_whisper_raw": [
+    {
+     "w": " I'm",
+     "start": 119.12,
+     "end": 119.52,
+     "p": 0.9541234076023102
+    },
+    {
+     "w": " the",
+     "start": 119.52,
+     "end": 119.68,
+     "p": 0.9669086933135986
+    },
+    {
+     "w": " dreamer,",
+     "start": 119.68,
+     "end": 120.22,
+     "p": 0.7812248468399048
+    },
+    {
+     "w": " the",
+     "start": 121.24,
+     "end": 121.68,
+     "p": 0.9289021492004395
+    },
+    {
+     "w": " rain",
+     "start": 121.68,
+     "end": 121.96,
+     "p": 0.700435996055603
+    },
+    {
+     "w": " is",
+     "start": 121.96,
+     "end": 122.12,
+     "p": 0.9272953867912292
+    },
+    {
+     "w": " still",
+     "start": 122.12,
+     "end": 122.46,
+     "p": 0.997484564781189
+    },
+    {
+     "w": " due.",
+     "start": 122.46,
+     "end": 122.8,
+     "p": 0.7316614389419556
+    }
+   ],
+   "dry_sha256": "8454d6c3564518139d0839a7187fdbeb6cf076869efd93dda983676468dc33a6",
+   "mastered_sha256": "76cce249667d0a6afbcf6c391b3db5993fe00b13d2fe070f1412798eef3241f1",
+   "rhubarb": "lines/rhubarb/mars_ep1_line13_rhubarb.json",
+   "dialog": "lines/dialog/mars_ep1_line13.txt"
+  },
+  {
+   "name": "mars_ep1_line14",
+   "source": "/home/hatch/workspace/user/files/God_molecule_mats_lines_16_improv_lines_12_38r7.wav",
+   "start": 123.92,
+   "end": 126.51,
+   "duration": 2.59,
+   "dry": "/home/hatch/workspace/god-molecule-ep1/lines/mars_ep1_line14.wav",
+   "mastered": "/home/hatch/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line14_godvoice2.wav",
+   "text": "It's time to pay the price.",
+   "words_whisper_raw": [
+    {
+     "w": " time",
+     "start": 124.42,
+     "end": 124.68,
+     "p": 0.9974657297134399
+    },
+    {
+     "w": " to",
+     "start": 124.68,
+     "end": 124.9,
+     "p": 0.9976204037666321
+    },
+    {
+     "w": " pay",
+     "start": 124.9,
+     "end": 125.1,
+     "p": 0.9797531366348267
+    },
+    {
+     "w": " the",
+     "start": 125.1,
+     "end": 125.32,
+     "p": 0.972109854221344
+    },
+    {
+     "w": " price.",
+     "start": 125.32,
+     "end": 125.84,
+     "p": 0.9892963767051697
+    }
+   ],
+   "dry_sha256": "36065e283c94e0a5e95790ff52c878b2b029a6e50e539c396eecc7482fd80398",
+   "mastered_sha256": "2c6807e2b1b083b1ee72dc8a272644a6dea45e7285b6ddb2670ad3e485dbf3cc",
+   "rhubarb": "lines/rhubarb/mars_ep1_line14_rhubarb.json",
+   "dialog": "lines/dialog/mars_ep1_line14.txt"
+  },
+  {
+   "name": "mars_ep1_line15",
+   "source": "/home/hatch/workspace/user/files/God_molecule_mats_lines_16_improv_lines_12_38r7.wav",
+   "start": 128.44,
+   "end": 132.53,
+   "duration": 4.09,
+   "dry": "/home/hatch/workspace/god-molecule-ep1/lines/mars_ep1_line15.wav",
+   "mastered": "/home/hatch/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line15_godvoice2.wav",
+   "text": "Stop looking at me like that. You're furniture.",
+   "words_whisper_raw": [
+    {
+     "w": " looking",
+     "start": 128.94,
+     "end": 129.26,
+     "p": 0.9979754090309143
+    },
+    {
+     "w": " I'm",
+     "start": 129.26,
+     "end": 129.52,
+     "p": 0.4714490696787834
+    },
+    {
+     "w": " like",
+     "start": 129.52,
+     "end": 129.7,
+     "p": 0.8778946399688721
+    },
+    {
+     "w": " that,",
+     "start": 129.7,
+     "end": 130.0,
+     "p": 0.9884395599365234
+    },
+    {
+     "w": " you",
+     "start": 130.98,
+     "end": 131.08,
+     "p": 0.9432162642478943
+    },
+    {
+     "w": " furniture.",
+     "start": 131.08,
+     "end": 131.7,
+     "p": 0.9521490931510925
+    }
+   ],
+   "dry_sha256": "2df3d1561f1228dff03b194a5029bea0026af8b43e1d6dfb7b48708ed582cc13",
+   "mastered_sha256": "4bb89319232d536528347ce887c6018671ef8c6dd3c05a160fb42ab6ded5f446",
+   "rhubarb": "lines/rhubarb/mars_ep1_line15_rhubarb.json",
+   "dialog": "lines/dialog/mars_ep1_line15.txt"
+  },
+  {
+   "name": "mars_ep1_line16",
+   "source": "/home/hatch/workspace/user/files/God_molecule_mats_lines_16_improv_lines_12_38r7.wav",
+   "start": 136.48,
+   "end": 140.28,
+   "duration": 3.8,
+   "dry": "/home/hatch/workspace/god-molecule-ep1/lines/mars_ep1_line16.wav",
+   "mastered": "/home/hatch/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line16_godvoice2.wav",
+   "text": "Hey, Kevin. Chill out.",
+   "words_whisper_raw": [
+    {
+     "w": " Kevin.",
+     "start": 136.9,
+     "end": 137.3,
+     "p": 0.6233415007591248
+    },
+    {
+     "w": " Chill",
+     "start": 138.36,
+     "end": 139.12,
+     "p": 0.7348425388336182
+    },
+    {
+     "w": " out.",
+     "start": 139.12,
+     "end": 139.76,
+     "p": 0.9849973917007446
+    }
+   ],
+   "dry_sha256": "35cdd67591a7b08929c4ebbe9f3b2e54c074242423da33792fe5e03be7cccd7e",
+   "mastered_sha256": "77827de9f27d0c2a6c65747823cc82d7b6f00541703a42d79c8d5df309f901dd",
+   "rhubarb": "lines/rhubarb/mars_ep1_line16_rhubarb.json",
+   "dialog": "lines/dialog/mars_ep1_line16.txt"
+  },
+  {
+   "name": "mars_ep1_line17",
+   "source": "/home/hatch/workspace/user/files/God_molecule_mats_lines_16_improv_lines_12_38r7.wav",
+   "start": 142.52,
+   "end": 146.67,
+   "duration": 4.15,
+   "dry": "/home/hatch/workspace/god-molecule-ep1/lines/mars_ep1_line17.wav",
+   "mastered": "/home/hatch/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line17_godvoice2.wav",
+   "text": "This is God Molecule.",
+   "words_whisper_raw": [
+    {
+     "w": " is",
+     "start": 143.7,
+     "end": 145.04,
+     "p": 0.9700019359588623
+    },
+    {
+     "w": " God",
+     "start": 145.04,
+     "end": 145.38,
+     "p": 0.9689333438873291
+    },
+    {
+     "w": " Molecule.",
+     "start": 145.38,
+     "end": 146.1,
+     "p": 0.5987840217227737
+    }
+   ],
+   "dry_sha256": "f5279448295be91ad710a1b0c5fe3dadda5bb030b26cf9d9eebe0262a64b056c",
+   "mastered_sha256": "a1ededda3be562617a7f6b38f942479fcbd625811f221795359934c1163b2e39",
+   "rhubarb": "lines/rhubarb/mars_ep1_line17_rhubarb.json",
+   "dialog": "lines/dialog/mars_ep1_line17.txt"
+  },
+  {
+   "name": "mars_back_scene",
+   "source": "/home/hatch/workspace/user/files/oh_God_my_back_mars_line_1_11_i5cx.wav",
+   "start": 0.8,
+   "end": 48.1,
+   "duration": 47.3,
+   "dry": "/home/hatch/workspace/god-molecule-ep1/lines/mars_back_scene.wav",
+   "mastered": "/home/hatch/workspace/god-molecule-ep1/lines/mastered/mars_back_scene_godvoice2.wav",
+   "text": "Oh shit, my fucking back. Oh God, I forgot I don't have a back. And I am God. Fuck. Why does it feel like I have a fucking back? It never feels like anyone else has my back. God damn it, it sucks.",
+   "words_whisper_raw": [],
+   "dry_sha256": "a48db6632ba6630f23c2d5b36c7f16c2d337c7662c13c0c5116e0f8465b12751",
+   "mastered_sha256": "d06aba384265782a7bab4d483a83d082deaa80221bc242f5b6de3be9bf7cc293",
+   "rhubarb": "lines/rhubarb/mars_back_scene_rhubarb.json",
+   "dialog": "lines/dialog/mars_back_scene.txt"
+  }
+ ]
+}

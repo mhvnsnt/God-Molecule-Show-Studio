@@ -1,0 +1,20 @@
+{
+  "metadata": {
+    "soundFile": "/tmp/line04_mono.wav",
+    "duration": 2.06
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.33, "value": "X" },
+    { "start": 0.33, "end": 0.39, "value": "E" },
+    { "start": 0.39, "end": 0.44, "value": "F" },
+    { "start": 0.44, "end": 0.51, "value": "B" },
+    { "start": 0.51, "end": 0.58, "value": "C" },
+    { "start": 0.58, "end": 0.72, "value": "B" },
+    { "start": 0.72, "end": 0.86, "value": "H" },
+    { "start": 0.86, "end": 0.93, "value": "C" },
+    { "start": 0.93, "end": 1.00, "value": "B" },
+    { "start": 1.00, "end": 1.08, "value": "A" },
+    { "start": 1.08, "end": 1.60, "value": "B" },
+    { "start": 1.60, "end": 2.06, "value": "X" }
+  ]
+}

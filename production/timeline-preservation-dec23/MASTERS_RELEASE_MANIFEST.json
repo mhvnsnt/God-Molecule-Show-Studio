@@ -1,0 +1,979 @@
+{
+ "signed": "Muse Fringe",
+ "release_tag": "masters-2026-12-24",
+ "release_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/tag/masters-2026-12-24",
+ "route": "GitHub Release assets (git-lfs not installed on this machine; Ep2 fulls exceed 100MB git file limit)",
+ "count": 121,
+ "total_bytes": 1425387935,
+ "verify": "GitHub asset digest sha256 == local sha256 and size == local bytes for every asset, checked after upload",
+ "assets": [
+  {
+   "category": "files",
+   "local_path": "~/workspace/your_files/god-molecule-ep1-coherent-v2-dec20.mp4",
+   "release_asset": "god-molecule-ep1-coherent-v2-dec20.mp4",
+   "bytes": 20428788,
+   "sha256": "162148c71123d9a4be6581e4f16120f6f22c1eeacc5005d4bd1d9db79b16e5fc",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-coherent-v2-dec20.mp4"
+  },
+  {
+   "category": "files",
+   "local_path": "~/workspace/your_files/god-molecule-ep1-gap-complete-dec19.mp4",
+   "release_asset": "god-molecule-ep1-gap-complete-dec19.mp4",
+   "bytes": 20877035,
+   "sha256": "5129a9578f1f6a0c893e9da76b6c129c1181d5264ab7d0e61c4423a522c07375",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-gap-complete-dec19.mp4"
+  },
+  {
+   "category": "files",
+   "local_path": "~/workspace/your_files/god-molecule-ep1-quality-wave-dec20.mp4",
+   "release_asset": "god-molecule-ep1-quality-wave-dec20.mp4",
+   "bytes": 30304398,
+   "sha256": "8ae64920e72c08b3a834689c6b794183bb9cbd42808aa23b76cabae771993ecf",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-quality-wave-dec20.mp4"
+  },
+  {
+   "category": "files",
+   "local_path": "~/workspace/your_files/god-molecule-ep1-character-fix-wave-dec20.mp4",
+   "release_asset": "god-molecule-ep1-character-fix-wave-dec20.mp4",
+   "bytes": 27551364,
+   "sha256": "ea21667450a8627e3b1c69861b2ec123acb3079e5ffdbff1ca8513f8baa41dc4",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-character-fix-wave-dec20.mp4"
+  },
+  {
+   "category": "files",
+   "local_path": "~/workspace/your_files/god-molecule-ep02-full-3d-v2-dec22-clean.mp4",
+   "release_asset": "god-molecule-ep02-full-3d-v2-dec22-clean.mp4",
+   "bytes": 138632328,
+   "sha256": "259a7551efc41e6b6ed2b862c32306fa7537e93364e0e8fb96fecf8875de2e8b",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-full-3d-v2-dec22-clean.mp4"
+  },
+  {
+   "category": "files",
+   "local_path": "~/workspace/your_files/god-molecule-ep02-full-3d-dec22-clean.mp4",
+   "release_asset": "god-molecule-ep02-full-3d-dec22-clean.mp4",
+   "bytes": 134181731,
+   "sha256": "3b39b5c43c087552ddc34b2300f7abd9167fb77be70526580f37b5a53cc3be78",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-full-3d-dec22-clean.mp4"
+  },
+  {
+   "category": "files",
+   "local_path": "~/workspace/your_files/god-molecule-ep02-full-dec21-clean.mp4",
+   "release_asset": "god-molecule-ep02-full-dec21-clean.mp4",
+   "bytes": 113879355,
+   "sha256": "3bd3a4ef94a78636e226c84076d96df09f811f22d77224b952ed6d70e1fd6b01",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-full-dec21-clean.mp4"
+  },
+  {
+   "category": "files",
+   "local_path": "~/workspace/your_files/god-molecule-ep02-full-dec21-cards.mp4",
+   "release_asset": "god-molecule-ep02-full-dec21-cards.mp4",
+   "bytes": 105872061,
+   "sha256": "752af68c73d9fb657d9f3e22a9081f27384847fbfc143d925c79e75c768f6ff6",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-full-dec21-cards.mp4"
+  },
+  {
+   "category": "files",
+   "local_path": "~/workspace/your_files/god-molecule-ep02-cut-dec21-clean.mp4",
+   "release_asset": "god-molecule-ep02-cut-dec21-clean.mp4",
+   "bytes": 20479626,
+   "sha256": "68820a8a960b93458654eadeba18c675bd97c8acd09997f11179ec5a830f235c",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-cut-dec21-clean.mp4"
+  },
+  {
+   "category": "files",
+   "local_path": "~/workspace/your_files/god-molecule-ep02-chunk1-3d-v2-dec22.mp4",
+   "release_asset": "god-molecule-ep02-chunk1-3d-v2-dec22.mp4",
+   "bytes": 25361905,
+   "sha256": "26d92bb0c23a2f2dff4e87c40e46afa7d4ff642db3fb946860717ebf443ca0f9",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunk1-3d-v2-dec22.mp4"
+  },
+  {
+   "category": "files",
+   "local_path": "~/workspace/your_files/god-molecule-ep02-chunk2-3d-v2-dec22.mp4",
+   "release_asset": "god-molecule-ep02-chunk2-3d-v2-dec22.mp4",
+   "bytes": 23100242,
+   "sha256": "ebb47c6eef1f03629494436cebd1959c88b6e4ee0ce7d388403aeb194df2f249",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunk2-3d-v2-dec22.mp4"
+  },
+  {
+   "category": "files",
+   "local_path": "~/workspace/your_files/god-molecule-ep02-chunk3-3d-v2-dec22.mp4",
+   "release_asset": "god-molecule-ep02-chunk3-3d-v2-dec22.mp4",
+   "bytes": 28308933,
+   "sha256": "dc9ef7a8a15bfd051dd043a5484e41c26ccdebd25699bc167d469b379bd0a3a2",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunk3-3d-v2-dec22.mp4"
+  },
+  {
+   "category": "files",
+   "local_path": "~/workspace/your_files/god-molecule-ep02-chunk4-3d-v2-dec22.mp4",
+   "release_asset": "god-molecule-ep02-chunk4-3d-v2-dec22.mp4",
+   "bytes": 23117939,
+   "sha256": "edfbb1ba1505cb10904d83102394449b12ca2cc6f1ff6d2537afb64338f83f50",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunk4-3d-v2-dec22.mp4"
+  },
+  {
+   "category": "files",
+   "local_path": "~/workspace/your_files/god-molecule-ep02-chunk5-3d-v2-dec22.mp4",
+   "release_asset": "god-molecule-ep02-chunk5-3d-v2-dec22.mp4",
+   "bytes": 30062966,
+   "sha256": "b0f6b67b37dd428fa1a4cb08a8e9d67123767cd39e10fbb814274e0aa325a652",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunk5-3d-v2-dec22.mp4"
+  },
+  {
+   "category": "files",
+   "local_path": "~/workspace/your_files/god-molecule-ep02-chunk6-3d-v2-dec22.mp4",
+   "release_asset": "god-molecule-ep02-chunk6-3d-v2-dec22.mp4",
+   "bytes": 8684452,
+   "sha256": "5a8b4d17e694ac62f67728e4e1968a17d5645f7b5bd845f0dd08978a3eb9b24c",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunk6-3d-v2-dec22.mp4"
+  },
+  {
+   "category": "files",
+   "local_path": "~/workspace/your_files/god-molecule-ep02-chunk2-dec21.mp4",
+   "release_asset": "god-molecule-ep02-chunk2-dec21.mp4",
+   "bytes": 20460927,
+   "sha256": "1ec3ebe107644db62037dd087509ba09f666be52c1aaa3ef5b830f76fc05a47a",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunk2-dec21.mp4"
+  },
+  {
+   "category": "files",
+   "local_path": "~/workspace/your_files/god-molecule-ep02-chunk3-dec21.mp4",
+   "release_asset": "god-molecule-ep02-chunk3-dec21.mp4",
+   "bytes": 23651154,
+   "sha256": "6f8a2990a2d9ab41b1394df6395c4635e976e63b90815d76e8439c0c8bc49435",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunk3-dec21.mp4"
+  },
+  {
+   "category": "files",
+   "local_path": "~/workspace/your_files/god-molecule-ep02-chunk4-dec21.mp4",
+   "release_asset": "god-molecule-ep02-chunk4-dec21.mp4",
+   "bytes": 22320363,
+   "sha256": "6bd804e2e7e688f09ed43acfeb3be97cc6618a67f03419ebbed4f5fc8ce54428",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunk4-dec21.mp4"
+  },
+  {
+   "category": "files",
+   "local_path": "~/workspace/your_files/god-molecule-ep02-chunk5-dec21.mp4",
+   "release_asset": "god-molecule-ep02-chunk5-dec21.mp4",
+   "bytes": 29368387,
+   "sha256": "e474dd3ede9b2e7e98ba9b704567273ebccba80f09c2b5d671c5b13429653978",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunk5-dec21.mp4"
+  },
+  {
+   "category": "files",
+   "local_path": "~/workspace/your_files/god-molecule-ep02-chunk6-dec21.mp4",
+   "release_asset": "god-molecule-ep02-chunk6-dec21.mp4",
+   "bytes": 8130353,
+   "sha256": "2d7809011013c433750bab6832cb61f8d7620586f99f61af5e201538ddbfe007",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunk6-dec21.mp4"
+  },
+  {
+   "category": "blends_glbs",
+   "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/concept-of-food.blend",
+   "release_asset": "concept-of-food.blend",
+   "bytes": 5109252,
+   "sha256": "aa7fc7eabad924faf1f473906c87ad736d2da33251f6e00772e484edba1ff406",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/concept-of-food.blend"
+  },
+  {
+   "category": "blends_glbs",
+   "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/ep02-props-master.blend",
+   "release_asset": "ep02-props-master.blend",
+   "bytes": 39652120,
+   "sha256": "dbfbdc2ad9ab53937485d720d43ef4518f10825cc08037d1916960b6431ae181",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/ep02-props-master.blend"
+  },
+  {
+   "category": "blends_glbs",
+   "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/kevin-farm.blend",
+   "release_asset": "kevin-farm.blend",
+   "bytes": 17086544,
+   "sha256": "0de7b61010a58f6ba4b96c61cd18ed00e1e336a9a5162a296496ce425733cc19",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/kevin-farm.blend"
+  },
+  {
+   "category": "blends_glbs",
+   "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/living-restaurant.blend",
+   "release_asset": "living-restaurant.blend",
+   "bytes": 5651772,
+   "sha256": "5d8d61fc297203c7a2059010fdbc96b6f6639208dc7bf3914c35d85ebc477b4e",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/living-restaurant.blend"
+  },
+  {
+   "category": "blends_glbs",
+   "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/mars-head.blend",
+   "release_asset": "mars-head.blend",
+   "bytes": 11090312,
+   "sha256": "e575d9caf46f1eebe7b1f5f32374812ce6eb0c053ddf8529b0662f7e522a81ce",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/mars-head.blend"
+  },
+  {
+   "category": "blends_glbs",
+   "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/sandwich-mirage.blend",
+   "release_asset": "sandwich-mirage.blend",
+   "bytes": 8426208,
+   "sha256": "88a95b291b7934cc41b3619140af67c370d3f4cb005ae1a429f3f24f088d8f1c",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/sandwich-mirage.blend"
+  },
+  {
+   "category": "blends_glbs",
+   "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/service-bell.blend",
+   "release_asset": "service-bell.blend",
+   "bytes": 4144500,
+   "sha256": "1f2e60e5f6885b32f09519cbd3ace490fedf86efa7a47f59bcdbddb634c54ea1",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/service-bell.blend"
+  },
+  {
+   "category": "blends_glbs",
+   "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/vulture-waiter.blend",
+   "release_asset": "vulture-waiter.blend",
+   "bytes": 9346340,
+   "sha256": "ce725a19d21816b825eabd0a9ae8a9735acc0b64a8e13bc2b7b1ea614c4631ab",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/vulture-waiter.blend"
+  },
+  {
+   "category": "blends_glbs",
+   "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/concept-of-food.glb",
+   "release_asset": "concept-of-food.glb",
+   "bytes": 565072,
+   "sha256": "2e0513cdecc8b4abd0b7cfc1d625992acd947c756407a1178df76325a864163e",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/concept-of-food.glb"
+  },
+  {
+   "category": "blends_glbs",
+   "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/kevin-farm.glb",
+   "release_asset": "kevin-farm.glb",
+   "bytes": 6077028,
+   "sha256": "b65f68b1beda0c91dad8661c4fdde64501fd660fcf15bdf76f6bcffd5c50b694",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/kevin-farm.glb"
+  },
+  {
+   "category": "blends_glbs",
+   "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/living-restaurant.glb",
+   "release_asset": "living-restaurant.glb",
+   "bytes": 869976,
+   "sha256": "be8ee0dc16ac6402b6c7bb21cece13b33cf158da21b96b68286362851e9a6a4d",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/living-restaurant.glb"
+  },
+  {
+   "category": "blends_glbs",
+   "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/mars-head.glb",
+   "release_asset": "mars-head.glb",
+   "bytes": 3794324,
+   "sha256": "b4fb3fa839b3339ec80ec0c072e3c37628506c3b6eb81dbc744669204aef30c2",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/mars-head.glb"
+  },
+  {
+   "category": "blends_glbs",
+   "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/sandwich-mirage.glb",
+   "release_asset": "sandwich-mirage.glb",
+   "bytes": 1670956,
+   "sha256": "aa79d34cfe372538dab95481c962d2064d22c75d372f4c3bca55af679aef0d10",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/sandwich-mirage.glb"
+  },
+  {
+   "category": "blends_glbs",
+   "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/service-bell.glb",
+   "release_asset": "service-bell.glb",
+   "bytes": 200224,
+   "sha256": "6590b4d0efcb6da13f3779cad2e733582cb6698a588567917fab071b886c65fe",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/service-bell.glb"
+  },
+  {
+   "category": "blends_glbs",
+   "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/vulture-waiter.glb",
+   "release_asset": "vulture-waiter.glb",
+   "bytes": 1921388,
+   "sha256": "4ba9746249a648c780880d62ed17ca9e24f2ca69c43b3e45e8d026db781ffc74",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/vulture-waiter.glb"
+  },
+  {
+   "category": "blends_glbs",
+   "local_path": "~/workspace/god-molecule-ep1/cameo/cape-jones-spawn-walkmasc-capecloth-frontfix.glb",
+   "release_asset": "cape-jones-spawn-walkmasc-capecloth-frontfix.glb",
+   "bytes": 48276016,
+   "sha256": "1674299887f8eb84dd81cdcac9a885766fc2049ba8d326523d9b6e76e9cf4acd",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/cape-jones-spawn-walkmasc-capecloth-frontfix.glb"
+  },
+  {
+   "category": "blends_glbs",
+   "local_path": "~/workspace/god-molecule-ep1/cameo/pantera/classic_V6_warpfix.glb",
+   "release_asset": "classic_V6_warpfix.glb",
+   "bytes": 10065072,
+   "sha256": "4ed2503f24e1f33a6a114fe5ac0351fd383ff1c50aec73e3175271ac494fd13a",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/classic_V6_warpfix.glb"
+  },
+  {
+   "category": "blends_glbs",
+   "local_path": "~/workspace/god-molecule-ep1/fixed/curves_ep1.npz",
+   "release_asset": "curves_ep1.npz",
+   "bytes": 441032,
+   "sha256": "fb9fceaab47e667f187e55039136a885acbc42e3e11c5668c272a14959cea819",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/curves_ep1.npz"
+  },
+  {
+   "category": "blends_glbs",
+   "local_path": "~/workspace/god-molecule-ep1/fixed/curves_trim.npz",
+   "release_asset": "curves_trim.npz",
+   "bytes": 165034,
+   "sha256": "52ecf6f0ef2ad16555c229cdd08a38f37ddcb6b0f567706181dd8d23c72bc053",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/curves_trim.npz"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep1/lines/mars_back_scene.wav",
+   "release_asset": "god-molecule-ep1-lines-mars_back_scene.wav",
+   "bytes": 13622502,
+   "sha256": "a48db6632ba6630f23c2d5b36c7f16c2d337c7662c13c0c5116e0f8465b12751",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-lines-mars_back_scene.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep1/lines/mars_ep1_line01.wav",
+   "release_asset": "god-molecule-ep1-lines-mars_ep1_line01.wav",
+   "bytes": 576102,
+   "sha256": "5c8e10ec855e5a65a121f68e650131b6ea7adef955afad26aec00871b51e0d9c",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-lines-mars_ep1_line01.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep1/lines/mars_ep1_line02.wav",
+   "release_asset": "god-molecule-ep1-lines-mars_ep1_line02.wav",
+   "bytes": 2983782,
+   "sha256": "97679181a51ce700b6f540c8a69f7cbe83e38c1f4f64d197963af363dabb2711",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-lines-mars_ep1_line02.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep1/lines/mars_ep1_line03.wav",
+   "release_asset": "god-molecule-ep1-lines-mars_ep1_line03.wav",
+   "bytes": 4524582,
+   "sha256": "f018a2ac35046b561fa0c8c21025176ec095c94ab18b3455346871f2e1b658fd",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-lines-mars_ep1_line03.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep1/lines/mars_ep1_line04.wav",
+   "release_asset": "god-molecule-ep1-lines-mars_ep1_line04.wav",
+   "bytes": 593382,
+   "sha256": "cf036dffedc33d0d1fc2fc8ffa802f331130c7a04272a817cb41b4ca3f05818e",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-lines-mars_ep1_line04.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep1/lines/mars_ep1_line05.wav",
+   "release_asset": "god-molecule-ep1-lines-mars_ep1_line05.wav",
+   "bytes": 2900262,
+   "sha256": "5c052292cc51d9808dfb7c63e8cc82e6f200cbc27f4d106d9d2076ab396a2a73",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-lines-mars_ep1_line05.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep1/lines/mars_ep1_line06.wav",
+   "release_asset": "god-molecule-ep1-lines-mars_ep1_line06.wav",
+   "bytes": 1658982,
+   "sha256": "2f1a26ae3290b9730bb7e4f800af44b5a66d49190c2ad09f12873103009e717a",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-lines-mars_ep1_line06.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep1/lines/mars_ep1_line07.wav",
+   "release_asset": "god-molecule-ep1-lines-mars_ep1_line07.wav",
+   "bytes": 4550502,
+   "sha256": "5852c1fa3a283956d5b3612b83da87ab14ec34f09d15020ac2f9cb4e5c684c15",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-lines-mars_ep1_line07.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep1/lines/mars_ep1_line08.wav",
+   "release_asset": "god-molecule-ep1-lines-mars_ep1_line08.wav",
+   "bytes": 2672742,
+   "sha256": "dc3efe9b25c679b2a0d270be83f09cc563efa3c6e347f94c303e48e72098583b",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-lines-mars_ep1_line08.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep1/lines/mars_ep1_line09.wav",
+   "release_asset": "god-molecule-ep1-lines-mars_ep1_line09.wav",
+   "bytes": 1201062,
+   "sha256": "388b5d4507afd0deca7826278bccf67b38cffc1c19976b1c281f2d26b36576bd",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-lines-mars_ep1_line09.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep1/lines/mars_ep1_line10.wav",
+   "release_asset": "god-molecule-ep1-lines-mars_ep1_line10.wav",
+   "bytes": 1327782,
+   "sha256": "3ec0eb3ef35c4a3fdaab2084b8a9defe80b7e37e000a6c9467fa25419f778b25",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-lines-mars_ep1_line10.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep1/lines/mars_ep1_line11.wav",
+   "release_asset": "god-molecule-ep1-lines-mars_ep1_line11.wav",
+   "bytes": 1157862,
+   "sha256": "516d07c46bb096f3e937d348afefa567f427c7d3eea0bbac2871732c680fe130",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-lines-mars_ep1_line11.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep1/lines/mars_ep1_line12.wav",
+   "release_asset": "god-molecule-ep1-lines-mars_ep1_line12.wav",
+   "bytes": 1091622,
+   "sha256": "7249bdd1570c11e0ab302c90a7a5e51491f5ef81af69547ba29251db7e10a83b",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-lines-mars_ep1_line12.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep1/lines/mars_ep1_line13.wav",
+   "release_asset": "god-molecule-ep1-lines-mars_ep1_line13.wav",
+   "bytes": 1379622,
+   "sha256": "8454d6c3564518139d0839a7187fdbeb6cf076869efd93dda983676468dc33a6",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-lines-mars_ep1_line13.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep1/lines/mars_ep1_line14.wav",
+   "release_asset": "god-molecule-ep1-lines-mars_ep1_line14.wav",
+   "bytes": 746022,
+   "sha256": "36065e283c94e0a5e95790ff52c878b2b029a6e50e539c396eecc7482fd80398",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-lines-mars_ep1_line14.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep1/lines/mars_ep1_line15.wav",
+   "release_asset": "god-molecule-ep1-lines-mars_ep1_line15.wav",
+   "bytes": 1178022,
+   "sha256": "2df3d1561f1228dff03b194a5029bea0026af8b43e1d6dfb7b48708ed582cc13",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-lines-mars_ep1_line15.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep1/lines/mars_ep1_line16.wav",
+   "release_asset": "god-molecule-ep1-lines-mars_ep1_line16.wav",
+   "bytes": 1094502,
+   "sha256": "35cdd67591a7b08929c4ebbe9f3b2e54c074242423da33792fe5e03be7cccd7e",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-lines-mars_ep1_line16.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep1/lines/mars_ep1_line17.wav",
+   "release_asset": "god-molecule-ep1-lines-mars_ep1_line17.wav",
+   "bytes": 1195302,
+   "sha256": "f5279448295be91ad710a1b0c5fe3dadda5bb030b26cf9d9eebe0262a64b056c",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-lines-mars_ep1_line17.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep1/lines/mastered/mars_back_scene_godvoice2.wav",
+   "release_asset": "god-molecule-ep1-lines-mastered-mars_back_scene_godvoice2.wav",
+   "bytes": 14041542,
+   "sha256": "d06aba384265782a7bab4d483a83d082deaa80221bc242f5b6de3be9bf7cc293",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-lines-mastered-mars_back_scene_godvoice2.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line01_godvoice2.wav",
+   "release_asset": "god-molecule-ep1-lines-mastered-mars_ep1_line01_godvoice2.wav",
+   "bytes": 995142,
+   "sha256": "30b3eb77a673240e03c6740c726a5fb7ec66be639b79b432937d45bd9d4a60ec",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-lines-mastered-mars_ep1_line01_godvoice2.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line02_godvoice2.wav",
+   "release_asset": "god-molecule-ep1-lines-mastered-mars_ep1_line02_godvoice2.wav",
+   "bytes": 3402822,
+   "sha256": "83c50ee9543456eceaba9e6619e6c0360b06b08eb289c645face97ebd274ad9b",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-lines-mastered-mars_ep1_line02_godvoice2.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line03_godvoice2.wav",
+   "release_asset": "god-molecule-ep1-lines-mastered-mars_ep1_line03_godvoice2.wav",
+   "bytes": 4943622,
+   "sha256": "498c71bd3e735b24b1d2c89a359cfa5eedbab7bde1ce976636c1892d37fb7ad2",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-lines-mastered-mars_ep1_line03_godvoice2.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line04_godvoice2.wav",
+   "release_asset": "god-molecule-ep1-lines-mastered-mars_ep1_line04_godvoice2.wav",
+   "bytes": 1012422,
+   "sha256": "3738d9136a891d5b6f187dc6905f7c54bb045c9bf7fcbcb16cbedba2adba9135",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-lines-mastered-mars_ep1_line04_godvoice2.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line05_godvoice2.wav",
+   "release_asset": "god-molecule-ep1-lines-mastered-mars_ep1_line05_godvoice2.wav",
+   "bytes": 3319302,
+   "sha256": "015a5e4c6e4046005e41fb664871995797eec2db6517cb2c77ae381be8f5fa6f",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-lines-mastered-mars_ep1_line05_godvoice2.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line06_godvoice2.wav",
+   "release_asset": "god-molecule-ep1-lines-mastered-mars_ep1_line06_godvoice2.wav",
+   "bytes": 2078022,
+   "sha256": "9fdad78df96c2ef851c0f1a0540dee101d90ab8918e29d42594d3a5feeec1195",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-lines-mastered-mars_ep1_line06_godvoice2.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line07_godvoice2.wav",
+   "release_asset": "god-molecule-ep1-lines-mastered-mars_ep1_line07_godvoice2.wav",
+   "bytes": 4969542,
+   "sha256": "1bb6e252b4eb5faa68a9108af978d8b0b2dd4a4d13e2393806918ddb1f775106",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-lines-mastered-mars_ep1_line07_godvoice2.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line08_godvoice2.wav",
+   "release_asset": "god-molecule-ep1-lines-mastered-mars_ep1_line08_godvoice2.wav",
+   "bytes": 3091782,
+   "sha256": "9c964458722046fb6d27d5d25023b6f55f722064351361434fa3e8b54f32fa64",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-lines-mastered-mars_ep1_line08_godvoice2.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line09_godvoice2.wav",
+   "release_asset": "god-molecule-ep1-lines-mastered-mars_ep1_line09_godvoice2.wav",
+   "bytes": 1620102,
+   "sha256": "5fb6e791c07920df4c5c9213560afa9f8266d169ec5679185730fc9f4e6bd63e",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-lines-mastered-mars_ep1_line09_godvoice2.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line10_godvoice2.wav",
+   "release_asset": "god-molecule-ep1-lines-mastered-mars_ep1_line10_godvoice2.wav",
+   "bytes": 1746822,
+   "sha256": "e586cdb3c94a6df93a362051e224be0ea866d39153536795d7310620840fe157",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-lines-mastered-mars_ep1_line10_godvoice2.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line11_godvoice2.wav",
+   "release_asset": "god-molecule-ep1-lines-mastered-mars_ep1_line11_godvoice2.wav",
+   "bytes": 1576902,
+   "sha256": "3a0f02e6da32fe4a8cad530df8d926a2e34be7d1190b2cebe3cbc8ba9e70dbac",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-lines-mastered-mars_ep1_line11_godvoice2.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line12_godvoice2.wav",
+   "release_asset": "god-molecule-ep1-lines-mastered-mars_ep1_line12_godvoice2.wav",
+   "bytes": 1510662,
+   "sha256": "6cee30abec4e9b010e923b7202104d1123883fff41800370601f1dc360eb8a57",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-lines-mastered-mars_ep1_line12_godvoice2.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line13_godvoice2.wav",
+   "release_asset": "god-molecule-ep1-lines-mastered-mars_ep1_line13_godvoice2.wav",
+   "bytes": 1798662,
+   "sha256": "76cce249667d0a6afbcf6c391b3db5993fe00b13d2fe070f1412798eef3241f1",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-lines-mastered-mars_ep1_line13_godvoice2.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line14_godvoice2.wav",
+   "release_asset": "god-molecule-ep1-lines-mastered-mars_ep1_line14_godvoice2.wav",
+   "bytes": 1165062,
+   "sha256": "2c6807e2b1b083b1ee72dc8a272644a6dea45e7285b6ddb2670ad3e485dbf3cc",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-lines-mastered-mars_ep1_line14_godvoice2.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line15_godvoice2.wav",
+   "release_asset": "god-molecule-ep1-lines-mastered-mars_ep1_line15_godvoice2.wav",
+   "bytes": 1597062,
+   "sha256": "4bb89319232d536528347ce887c6018671ef8c6dd3c05a160fb42ab6ded5f446",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-lines-mastered-mars_ep1_line15_godvoice2.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line16_godvoice2.wav",
+   "release_asset": "god-molecule-ep1-lines-mastered-mars_ep1_line16_godvoice2.wav",
+   "bytes": 1513542,
+   "sha256": "77827de9f27d0c2a6c65747823cc82d7b6f00541703a42d79c8d5df309f901dd",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-lines-mastered-mars_ep1_line16_godvoice2.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line17_godvoice2.wav",
+   "release_asset": "god-molecule-ep1-lines-mastered-mars_ep1_line17_godvoice2.wav",
+   "bytes": 1614342,
+   "sha256": "a1ededda3be562617a7f6b38f942479fcbd625811f221795359934c1163b2e39",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-lines-mastered-mars_ep1_line17_godvoice2.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep1/fixed/mix.wav",
+   "release_asset": "god-molecule-ep1-fixed-mix.wav",
+   "bytes": 29673678,
+   "sha256": "04cbe61d6b06a0f52e4fec0569a59abb19c4320979ef28bd3fbb4d87a4aa7926",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep1-fixed-mix.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/voice/K2-06.wav",
+   "release_asset": "god-molecule-ep02-chunks-dec21-work-voice-K2-06.wav",
+   "bytes": 185388,
+   "sha256": "c9ac94c50f4a88a3d4061324da7dd8853feb907897ffca6d8476e6455f9a2211",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunks-dec21-work-voice-K2-06.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/voice/K2-07.wav",
+   "release_asset": "god-molecule-ep02-chunks-dec21-work-voice-K2-07.wav",
+   "bytes": 96300,
+   "sha256": "7e3f614d1357c7257adc9a1f8a5ae2045c6a82a001273eb4f479faf02e74b47f",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunks-dec21-work-voice-K2-07.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/voice/K2-08.wav",
+   "release_asset": "god-molecule-ep02-chunks-dec21-work-voice-K2-08.wav",
+   "bytes": 184364,
+   "sha256": "ff2d065c941d8782bb8f446c600448cfe2dffcf03902b8475964497a45311030",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunks-dec21-work-voice-K2-08.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/voice/K2-09.wav",
+   "release_asset": "god-molecule-ep02-chunks-dec21-work-voice-K2-09.wav",
+   "bytes": 146476,
+   "sha256": "cd257c9b47870a63315c5749cd6b6ee1200ed5345040e567174da4609df88922",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunks-dec21-work-voice-K2-09.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/voice/K2-10.wav",
+   "release_asset": "god-molecule-ep02-chunks-dec21-work-voice-K2-10.wav",
+   "bytes": 208940,
+   "sha256": "7444a4ae894dce28d5fa62dbedc47167d20522a96e4df06e03abad236f52f7d7",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunks-dec21-work-voice-K2-10.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/voice/K2-11.wav",
+   "release_asset": "god-molecule-ep02-chunks-dec21-work-voice-K2-11.wav",
+   "bytes": 74796,
+   "sha256": "f124ed82c50cb7d35dd9219a630676ffc4d06313d9c17a07f2e0194818c377e2",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunks-dec21-work-voice-K2-11.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/voice/K2-12.wav",
+   "release_asset": "god-molecule-ep02-chunks-dec21-work-voice-K2-12.wav",
+   "bytes": 191532,
+   "sha256": "44792470a2d203c115256fdbf33e70196a33e75c0e09872d20b6e41cdc3aaf85",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunks-dec21-work-voice-K2-12.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/voice/K2-13.wav",
+   "release_asset": "god-molecule-ep02-chunks-dec21-work-voice-K2-13.wav",
+   "bytes": 89132,
+   "sha256": "437b84fcb853b9509efa4b6c2c336ce7d9186584970e5335517a9b4e878ac547",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunks-dec21-work-voice-K2-13.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/voice/K2-14.wav",
+   "release_asset": "god-molecule-ep02-chunks-dec21-work-voice-K2-14.wav",
+   "bytes": 237612,
+   "sha256": "f0600bb8e9c5d73340ba7ae4eae8d28de356cda9a1443daa440b9a640f72aa94",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunks-dec21-work-voice-K2-14.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/voice/K2-15.wav",
+   "release_asset": "god-molecule-ep02-chunks-dec21-work-voice-K2-15.wav",
+   "bytes": 123948,
+   "sha256": "33d8bba520a004539c28bb9d3867a8dd2d74df8134348515e9d217871ff7eef9",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunks-dec21-work-voice-K2-15.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/voice/K2-16.wav",
+   "release_asset": "god-molecule-ep02-chunks-dec21-work-voice-K2-16.wav",
+   "bytes": 112684,
+   "sha256": "81df8796319af16695a803a548f83890863945b0901320a798be6faef54fbb93",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunks-dec21-work-voice-K2-16.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/voice/K2-17.wav",
+   "release_asset": "god-molecule-ep02-chunks-dec21-work-voice-K2-17.wav",
+   "bytes": 200748,
+   "sha256": "99ce35397687835eb5c3e6d29d64b7ef763802df3d8bd382eaf68f8bf22afd32",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunks-dec21-work-voice-K2-17.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/voice/K2-18.wav",
+   "release_asset": "god-molecule-ep02-chunks-dec21-work-voice-K2-18.wav",
+   "bytes": 159788,
+   "sha256": "864738055adba6660256a7ae053441654bbee2509fe2dd3455a29e256332a6d1",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunks-dec21-work-voice-K2-18.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/voice/K2-19.wav",
+   "release_asset": "god-molecule-ep02-chunks-dec21-work-voice-K2-19.wav",
+   "bytes": 195628,
+   "sha256": "ccd7d708fffe9dc51ea542f7f319d2813e8c8cf0fe19560de177774ea644487b",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunks-dec21-work-voice-K2-19.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/voice/K2-20.wav",
+   "release_asset": "god-molecule-ep02-chunks-dec21-work-voice-K2-20.wav",
+   "bytes": 107564,
+   "sha256": "9922055d0741dad0c5cafc467997f893abc005a4822e086a91ee1a25cec66bda",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunks-dec21-work-voice-K2-20.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/voice/K2-21.wav",
+   "release_asset": "god-molecule-ep02-chunks-dec21-work-voice-K2-21.wav",
+   "bytes": 73772,
+   "sha256": "ffd4186ab842a32a1c477022b6da4236eaf1a4b65656375090f27d2e71aee37a",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunks-dec21-work-voice-K2-21.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/voice/K2-CHANT.wav",
+   "release_asset": "god-molecule-ep02-chunks-dec21-work-voice-K2-CHANT.wav",
+   "bytes": 94252,
+   "sha256": "a71f4f0fa5892cfa0338e33e8723e11e2b2869bf94fd8c76974bf9f3e05b013e",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunks-dec21-work-voice-K2-CHANT.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/sfx/bell.wav",
+   "release_asset": "god-molecule-ep02-chunks-dec21-work-sfx-bell.wav",
+   "bytes": 192044,
+   "sha256": "58124fdd595f92845cfbac5731b3367dfeb37f43eb61d11890938919abc14850",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunks-dec21-work-sfx-bell.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/sfx/building.wav",
+   "release_asset": "god-molecule-ep02-chunks-dec21-work-sfx-building.wav",
+   "bytes": 326444,
+   "sha256": "8d896df61f6dc15dd46b6a2d2573b8cbe2d3497bf6a63c9378150d7609ab6e42",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunks-dec21-work-sfx-building.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/sfx/chime.wav",
+   "release_asset": "god-molecule-ep02-chunks-dec21-work-sfx-chime.wav",
+   "bytes": 192044,
+   "sha256": "e58a30c0725e1aa32fe6a155cc44d7806adf1b4a0f2643444f785af83f46aa0d",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunks-dec21-work-sfx-chime.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/sfx/crunch.wav",
+   "release_asset": "god-molecule-ep02-chunks-dec21-work-sfx-crunch.wav",
+   "bytes": 249644,
+   "sha256": "7c307b403267f8bc70c25e222eb9ef984cc862803f12e76232052ced805012c5",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunks-dec21-work-sfx-crunch.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/sfx/eating.wav",
+   "release_asset": "god-molecule-ep02-chunks-dec21-work-sfx-eating.wav",
+   "bytes": 403244,
+   "sha256": "fdc09c9ca8daf02c1fa0802445916b19ffae60ce0f162b14ecd421a5b9fecc92",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunks-dec21-work-sfx-eating.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/sfx/glass.wav",
+   "release_asset": "god-molecule-ep02-chunks-dec21-work-sfx-glass.wav",
+   "bytes": 153644,
+   "sha256": "efd7239447079e96ef231ea49ccb906a71cce8186f655de3c197e7cc5d9c24ff",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunks-dec21-work-sfx-glass.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/sfx/growl.wav",
+   "release_asset": "god-molecule-ep02-chunks-dec21-work-sfx-growl.wav",
+   "bytes": 153644,
+   "sha256": "51a636f1ce1730b5c234f3fda58d6077cc496d2c260e98f0002e4de8fdf87783",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunks-dec21-work-sfx-growl.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/sfx/growth.wav",
+   "release_asset": "god-molecule-ep02-chunks-dec21-work-sfx-growth.wav",
+   "bytes": 307244,
+   "sha256": "55fed82cb53e6c78c3fd8cf9044f52680e792c3bcf536b27509258110a574dc2",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunks-dec21-work-sfx-growth.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/sfx/paper.wav",
+   "release_asset": "god-molecule-ep02-chunks-dec21-work-sfx-paper.wav",
+   "bytes": 134444,
+   "sha256": "24dc1ef35aaf557f2428b9ea0a9834e4a2460208cd6364ada2ee17458f3c4bf5",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunks-dec21-work-sfx-paper.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/sfx/phone.wav",
+   "release_asset": "god-molecule-ep02-chunks-dec21-work-sfx-phone.wav",
+   "bytes": 288044,
+   "sha256": "af270ac940a2b0ef512f43392fb268365fd608f1ed05b1cf42f5eecccb8627bd",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunks-dec21-work-sfx-phone.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/sfx/portal.wav",
+   "release_asset": "god-molecule-ep02-chunks-dec21-work-sfx-portal.wav",
+   "bytes": 288044,
+   "sha256": "02a2ad2ff171ed6903e89ad2531c3b9090f991ed2d08a17ca4ab0f2b5119ba38",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunks-dec21-work-sfx-portal.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/sfx/vulture.wav",
+   "release_asset": "god-molecule-ep02-chunks-dec21-work-sfx-vulture.wav",
+   "bytes": 172844,
+   "sha256": "c1848d1646fc08ab68abd25a8f9ac9b06ecc1a0cc67bb5ebac080e9e783632e4",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunks-dec21-work-sfx-vulture.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/sfx/wind.wav",
+   "release_asset": "god-molecule-ep02-chunks-dec21-work-sfx-wind.wav",
+   "bytes": 768044,
+   "sha256": "d66ca7ef9c783c5816209c3fe53b902aa01af2ad7cdaa13128b12cb81e6d9138",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunks-dec21-work-sfx-wind.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep02-cut-dec21/work/voice/K2-01.wav",
+   "release_asset": "god-molecule-ep02-cut-dec21-work-voice-K2-01.wav",
+   "bytes": 224300,
+   "sha256": "671b9203d14459ac2f85d7ff29096068ecb1182edc197cc37cfa7212df089141",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-cut-dec21-work-voice-K2-01.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep02-cut-dec21/work/voice/K2-02.wav",
+   "release_asset": "god-molecule-ep02-cut-dec21-work-voice-K2-02.wav",
+   "bytes": 93228,
+   "sha256": "1177e66d25fff901766228fb2fd15dc1bc619723c979c6836ecb10006110ac0c",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-cut-dec21-work-voice-K2-02.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep02-cut-dec21/work/voice/K2-03.wav",
+   "release_asset": "god-molecule-ep02-cut-dec21-work-voice-K2-03.wav",
+   "bytes": 127020,
+   "sha256": "2df7858ff396e00941330b13009a421bbe0b4de988abd123e52acb9424241d61",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-cut-dec21-work-voice-K2-03.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep02-cut-dec21/work/voice/K2-04.wav",
+   "release_asset": "god-molecule-ep02-cut-dec21-work-voice-K2-04.wav",
+   "bytes": 64556,
+   "sha256": "54dd442fb6a6a24ca2570c273f37d9f60423bf1fd6151a87e331a482ba65c4b6",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-cut-dec21-work-voice-K2-04.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep02-cut-dec21/work/voice/K2-05.wav",
+   "release_asset": "god-molecule-ep02-cut-dec21-work-voice-K2-05.wav",
+   "bytes": 75820,
+   "sha256": "7ac90b064059d7c57c9b91df4c663f37aee78f47c1f591ebe7270b7299afad63",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-cut-dec21-work-voice-K2-05.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep02-cut-dec21/work/sfx/bell.wav",
+   "release_asset": "god-molecule-ep02-cut-dec21-work-sfx-bell.wav",
+   "bytes": 192044,
+   "sha256": "58124fdd595f92845cfbac5731b3367dfeb37f43eb61d11890938919abc14850",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-cut-dec21-work-sfx-bell.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep02-cut-dec21/work/sfx/growl.wav",
+   "release_asset": "god-molecule-ep02-cut-dec21-work-sfx-growl.wav",
+   "bytes": 153644,
+   "sha256": "51a636f1ce1730b5c234f3fda58d6077cc496d2c260e98f0002e4de8fdf87783",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-cut-dec21-work-sfx-growl.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep02-cut-dec21/work/sfx/portal.wav",
+   "release_asset": "god-molecule-ep02-cut-dec21-work-sfx-portal.wav",
+   "bytes": 288044,
+   "sha256": "02a2ad2ff171ed6903e89ad2531c3b9090f991ed2d08a17ca4ab0f2b5119ba38",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-cut-dec21-work-sfx-portal.wav"
+  },
+  {
+   "category": "audio_stems",
+   "local_path": "~/workspace/god-molecule-ep02-cut-dec21/work/sfx/wind.wav",
+   "release_asset": "god-molecule-ep02-cut-dec21-work-sfx-wind.wav",
+   "bytes": 768044,
+   "sha256": "d66ca7ef9c783c5816209c3fe53b902aa01af2ad7cdaa13128b12cb81e6d9138",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-cut-dec21-work-sfx-wind.wav"
+  },
+  {
+   "category": "ep02_v3_jitterfix_dec23",
+   "local_path": "~/workspace/your_files/god-molecule-ep02-full-3d-v3-jitterfix-dec23-clean.mp4",
+   "release_asset": "god-molecule-ep02-full-3d-v3-jitterfix-dec23-clean.mp4",
+   "bytes": 142475077,
+   "sha256": "c6e8fba8586c20f1ce524a2003eacd98ea04f63b0863f80de8c2ecaf95a60f34",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-full-3d-v3-jitterfix-dec23-clean.mp4"
+  },
+  {
+   "category": "ep02_v3_jitterfix_dec23",
+   "local_path": "~/workspace/your_files/god-molecule-ep02-chunk1-3d-v3-jitterfix-dec23.mp4",
+   "release_asset": "god-molecule-ep02-chunk1-3d-v3-jitterfix-dec23.mp4",
+   "bytes": 25870346,
+   "sha256": "2979e51736f79f2cf4250a697946cac43838daafcd308e3c4e8f09a2e7522ee6",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunk1-3d-v3-jitterfix-dec23.mp4"
+  },
+  {
+   "category": "ep02_v3_jitterfix_dec23",
+   "local_path": "~/workspace/your_files/god-molecule-ep02-chunk2-3d-v3-jitterfix-dec23.mp4",
+   "release_asset": "god-molecule-ep02-chunk2-3d-v3-jitterfix-dec23.mp4",
+   "bytes": 25614569,
+   "sha256": "a43f0b994fda2fa924cd0188dab5681c0218ab9efbef064b93e638f3d255334d",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunk2-3d-v3-jitterfix-dec23.mp4"
+  },
+  {
+   "category": "ep02_v3_jitterfix_dec23",
+   "local_path": "~/workspace/your_files/god-molecule-ep02-chunk3-3d-v3-jitterfix-dec23.mp4",
+   "release_asset": "god-molecule-ep02-chunk3-3d-v3-jitterfix-dec23.mp4",
+   "bytes": 30460113,
+   "sha256": "b6ec4244508839b18caeaa7f487700085a12b0d06f118f3fbef41ac94ea1c51a",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunk3-3d-v3-jitterfix-dec23.mp4"
+  },
+  {
+   "category": "ep02_v3_jitterfix_dec23",
+   "local_path": "~/workspace/your_files/god-molecule-ep02-chunk5-3d-v3-jitterfix-dec23.mp4",
+   "release_asset": "god-molecule-ep02-chunk5-3d-v3-jitterfix-dec23.mp4",
+   "bytes": 29379894,
+   "sha256": "9d02f52059da7d07ff548eb74ecfc0832fa951f314f0c400c7033ff7e0111e62",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunk5-3d-v3-jitterfix-dec23.mp4"
+  },
+  {
+   "category": "ep02_v3_jitterfix_dec23",
+   "local_path": "~/workspace/your_files/god-molecule-ep02-chunk6-3d-v3-jitterfix-dec23.mp4",
+   "release_asset": "god-molecule-ep02-chunk6-3d-v3-jitterfix-dec23.mp4",
+   "bytes": 8035793,
+   "sha256": "3ca69d803eaf61999bd9c459a4420cc0ae3ae892dbb46a64661605df1540d48d",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunk6-3d-v3-jitterfix-dec23.mp4"
+  }
+ ]
+}

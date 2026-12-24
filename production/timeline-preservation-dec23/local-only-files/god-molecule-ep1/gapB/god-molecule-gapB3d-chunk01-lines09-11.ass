@@ -1,0 +1,15 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Sub,DejaVu Sans,30,&H00FFFFFF,&H00000000,&H00000000,-1,1,2,1,2,40,40,26
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:00.10,0:00:01.40,Sub,God Molecule
+Dialogue: 0,0:00:00.70,0:00:05.17,Sub,He's the mayor of that area. He owns it.
+Dialogue: 0,0:00:05.27,0:00:10.18,Sub,Yeah, the app and sometimes this
+Dialogue: 0,0:00:10.28,0:00:14.60,Sub,this used to be a thought.

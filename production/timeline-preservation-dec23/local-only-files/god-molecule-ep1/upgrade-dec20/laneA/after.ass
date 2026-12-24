@@ -1,0 +1,16 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Sub,DejaVu Sans,30,&H00FFFFFF,&H00000000,&H00000000,-1,1,2,1,2,40,40,26
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:00.40,0:00:05.80,Sub,Also, I might have swallowed a guy named Kevin in 2019.
+Dialogue: 0,0:00:05.80,0:00:09.93,Sub,We're still mapping out that district.
+Dialogue: 0,0:00:10.13,0:00:14.55,Sub,He's the mayor of that area. He owns it.
+Dialogue: 0,0:00:14.75,0:00:18.55,Sub,Hey. Hi. I'm Kevin. I live in here now.
+Dialogue: 0,0:00:18.55,0:00:22.84,Sub,It's honestly not bad. The rent is zero and the view is mostly thoughts.

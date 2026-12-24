@@ -1,0 +1,6 @@
+file '/home/hatch/workspace/your_files/god-molecule-ep02-chunk1-3d-dec22.mp4'
+file '/home/hatch/workspace/your_files/god-molecule-ep02-chunk2-3d-dec22.mp4'
+file '/home/hatch/workspace/your_files/god-molecule-ep02-chunk3-3d-dec22.mp4'
+file '/home/hatch/workspace/your_files/god-molecule-ep02-chunk4-3d-dec22.mp4'
+file '/home/hatch/workspace/your_files/god-molecule-ep02-chunk5-3d-dec22.mp4'
+file '/home/hatch/workspace/your_files/god-molecule-ep02-chunk6-3d-dec22.mp4'

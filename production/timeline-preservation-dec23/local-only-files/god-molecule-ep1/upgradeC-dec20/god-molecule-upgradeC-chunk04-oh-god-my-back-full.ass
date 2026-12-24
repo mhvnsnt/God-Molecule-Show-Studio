@@ -1,0 +1,17 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Sub,DejaVu Sans,30,&H00FFFFFF,&H00000000,&H00000000,-1,1,2,1,2,40,40,26
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:13.60,0:00:19.70,Sub,Oh shit, my fucking back.
+Dialogue: 0,0:00:20.50,0:00:27.20,Sub,Oh God, I forgot I don't have a back.
+Dialogue: 0,0:00:27.20,0:00:29.40,Sub,And I am God.
+Dialogue: 0,0:00:29.40,0:00:34.50,Sub,Fuck. Why does it feel like I have a fucking back?
+Dialogue: 0,0:00:34.50,0:00:39.60,Sub,It never feels like anyone else has my back.
+Dialogue: 0,0:00:44.70,0:00:46.90,Sub,God damn it, it sucks.
