@@ -1,0 +1,66 @@
+{
+ "no_lid_cap_broken": {
+  "pass": true,
+  "detail": ""
+ },
+ "no_old_sock_gnm_sock": {
+  "pass": true,
+  "detail": ""
+ },
+ "blink_v7_lid_sheets_3977": {
+  "pass": true,
+  "detail": ""
+ },
+ "talk_keys": {
+  "pass": true,
+  "detail": ""
+ },
+ "expr_keys": {
+  "pass": true,
+  "detail": ""
+ },
+ "bones_53_jaw": {
+  "pass": true,
+  "detail": ""
+ },
+ "body_weights_v6_knee_exact": {
+  "pass": true,
+  "detail": ""
+ },
+ "weights_sum": {
+  "pass": true,
+  "detail": "2.384185791015625e-07"
+ },
+ "interior_9_parts": {
+  "pass": true,
+  "detail": ""
+ },
+ "eyes_stack": {
+  "pass": true,
+  "detail": ""
+ },
+ "teeth_gums_tongue_palate_uvula_pharynx": {
+  "pass": true,
+  "detail": ""
+ },
+ "lid_travel_L": {
+  "pass": true,
+  "detail": "10.0mm"
+ },
+ "lid_travel_R": {
+  "pass": true,
+  "detail": "10.2mm"
+ },
+ "blink_skin_travel_v7_small": {
+  "pass": true,
+  "detail": "4.0mm"
+ },
+ "talk_AA_travel": {
+  "pass": true,
+  "detail": "1.5mm"
+ },
+ "parts_count": {
+  "pass": true,
+  "detail": "34"
+ }
+}
