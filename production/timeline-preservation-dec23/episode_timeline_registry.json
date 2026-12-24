@@ -1,0 +1,1689 @@
+{
+ "pack": "production/timeline-preservation-dec23",
+ "signed": "Muse Fringe",
+ "date": "2026-12-23",
+ "repo": "mhvnsnt/God-Molecule-Show-Studio",
+ "repo_head_before_pack": "557a9c8e32f10971705d5535279574c4fa367b3d",
+ "canon_locks": [
+  "Mars floating head, no body ever",
+  "Double Mars head is a feature, occasional only (owner Dec23 21:51 CST), default one Mars",
+  "Square crops permanently banned, clean alpha only",
+  "Exact subtitles, no em dash, outline only no strip/box",
+  "Mars voice owner recordings only, never TTS",
+  "Kevin Kokoro am_michael locked (Ep2 speed 0.95)",
+  "Ep1 posted YouTube https://youtu.be/S7nCM2DOVkI untouched"
+ ],
+ "episodes": [
+  {
+   "id": "EP1",
+   "title": "God Molecule Episode 1",
+   "status": "posted YouTube untouched; coherent v2 is the editable assembly of record in repo (PR #62)",
+   "youtube": "https://youtu.be/S7nCM2DOVkI",
+   "final_local": "~/workspace/your_files/god-molecule-ep1-coherent-v2-dec20.mp4",
+   "duration_s": 254.0,
+   "render": {
+    "width": 854,
+    "height": 480,
+    "fps": 24,
+    "video": "H.264 crf27 maxrate 900k",
+    "audio": "AAC 96k",
+    "faststart": true
+   },
+   "repo_paths": [
+    "episode1-dec20/coherent-v2/TIMELINE_COHERENT_V2_DEC20.md",
+    "episode1-dec20/coherent-v2/build_coherent_v2.py",
+    "episode1-dec20/coherent-v2/b1.ass",
+    "episode1-dec20/coherent-v2/b2.ass",
+    "episode1-dec20/coherent-v2/b3.ass",
+    "episode1-dec20/coherent-v2/b4.ass",
+    "episode1-dec20/coherent-v2/b5.ass",
+    "episode1-dec20/coherent-v2/MANIFEST.txt",
+    "episode1-dec20/coherent-v2/SYSTEMS_PULL_REGISTRY.md",
+    "docs/SCIENCE_CHECK_PROMO_EP1.md",
+    "docs/GOD-MOLECULE-EPISODE-INDEX-AND-WRITTEN-LINES-2026-12-19.md"
+   ],
+   "timeline": [
+    {
+     "start": "0:00.0",
+     "dur_s": 2.5,
+     "segment": "Title card",
+     "content": "God Molecule only"
+    },
+    {
+     "start": "0:02.5",
+     "dur_s": 14.6,
+     "segment": "gapA3d chunk01",
+     "lines": "01-02 Ah, okay... Before anyone panics, this is still my face."
+    },
+    {
+     "start": "0:17.1",
+     "dur_s": 17.2,
+     "segment": "gapA3d chunk02",
+     "lines": "03 consciousness room, different rooms, weather systems"
+    },
+    {
+     "start": "0:34.3",
+     "dur_s": 14.3,
+     "segment": "gapA3d chunk03",
+     "lines": "04-05 climate in here, mouth, construction"
+    },
+    {
+     "start": "0:48.6",
+     "dur_s": 14.9,
+     "segment": "gapA3d chunk04",
+     "lines": "06-07 infrastructure, systems"
+    },
+    {
+     "start": "1:03.5",
+     "dur_s": 18.9,
+     "segment": "gapA3d chunk05",
+     "lines": "07-08 architecture, swallowed a god/guy named Kevin (wording uncertain, see transcript note)"
+    },
+    {
+     "start": "1:22.4",
+     "dur_s": 15.8,
+     "segment": "gapB3d chunk01 clean + b1.ass",
+     "lines": "09-11 mayor, that happens sometimes, used to be a thought"
+    },
+    {
+     "start": "1:38.2",
+     "dur_s": 15.2,
+     "segment": "gapB3d chunk04 Kevin clean + b4.ass",
+     "lines": "Kevin: Hey. Hi. I'm Kevin... rent is zero, view is mostly thoughts"
+    },
+    {
+     "start": "1:53.4",
+     "dur_s": 15.1,
+     "segment": "gapB3d chunk02 clean + b2.ass",
+     "lines": "12-14 over occupancy, rent is still due, pay the price"
+    },
+    {
+     "start": "2:08.5",
+     "dur_s": 15.0,
+     "segment": "gapB3d chunk03 clean + b3.ass",
+     "lines": "15-17 furniture, Hey Kevin chill out, This is God Molecule"
+    },
+    {
+     "start": "2:23.5",
+     "dur_s": 42.0,
+     "segment": "planets fly ps5gate clean",
+     "lines": "no dialogue"
+    },
+    {
+     "start": "3:05.5",
+     "dur_s": 16.4,
+     "segment": "gapB3d chunk05 back clean + b5.ass",
+     "lines": "Oh... oh shit, my fucking back... I don't have a back? And I am God..."
+    },
+    {
+     "start": "3:21.9",
+     "dur_s": 18.0,
+     "segment": "gapC chunk01",
+     "lines": "Leonida city, hero ship, music only"
+    },
+    {
+     "start": "3:39.9",
+     "dur_s": 18.0,
+     "segment": "gapC chunk02",
+     "lines": "Western Heart arena, Cape and Pantera, music only"
+    },
+    {
+     "start": "3:57.9",
+     "dur_s": 16.0,
+     "segment": "gapC chunk03",
+     "lines": "Cape dance, seeded surface world, music only, ends 4:13.9"
+    }
+   ],
+   "dialogue_mars_lines_01_17": [
+    "Ah, okay.",
+    "Okay. Before anyone panics, this is still my face.",
+    "I used to think consciousness was a room. Turns out the room has different rooms, and the rooms have weather systems.",
+    "Oh, there's a climate in here.",
+    "When I open my mouth, I'm not expressing myself. I'm doing construction.",
+    "Do you see this? It's called infrastructure.",
+    "This right here, this is what we call systems. I like to call this over here, architecture. Yes.",
+    "Also, I might have swallowed a god named Kevin in 2019. We're still mapping out that district.",
+    "He's the mayor of that area. He owns it.",
+    "Yeah, that happens sometimes.",
+    "This used to be a thought.",
+    "We're over occupancy.",
+    "If I'm the dreamer, the rent is still due.",
+    "It's time to pay the price.",
+    "Stop looking at me like that. You're furniture.",
+    "Hey, Kevin. Chill out.",
+    "This is God Molecule."
+   ],
+   "back_scene_full_local_text": "Oh shit, my fucking back. Oh God, I forgot I don't have a back. And I am God. Fuck. Why does it feel like I have a fucking back? It never feels like anyone else has my back. God damn it, it sucks.",
+   "subtitle_cues_b1_b5": {
+    "b1": [
+     {
+      "start": "0:00:00.70",
+      "end": "0:00:05.17",
+      "text": "Dialogue: 0,0:00:00.70,0:00:05.17,Sub,He's the mayor of that area. He owns it."
+     },
+     {
+      "start": "0:00:05.27",
+      "end": "0:00:10.18",
+      "text": "Dialogue: 0,0:00:05.27,0:00:10.18,Sub,Yeah, that happens sometimes."
+     },
+     {
+      "start": "0:00:10.28",
+      "end": "0:00:14.60",
+      "text": "Dialogue: 0,0:00:10.28,0:00:14.60,Sub,This used to be a thought."
+     }
+    ],
+    "b2": [
+     {
+      "start": "0:00:01.70",
+      "end": "0:00:05.79",
+      "text": "Dialogue: 0,0:00:01.70,0:00:05.79,Sub,We're over occupancy."
+     },
+     {
+      "start": "0:00:05.89",
+      "end": "0:00:10.98",
+      "text": "Dialogue: 0,0:00:05.89,0:00:10.98,Sub,If I'm the dreamer, the rent is still due."
+     },
+     {
+      "start": "0:00:11.08",
+      "end": "0:00:13.97",
+      "text": "Dialogue: 0,0:00:11.08,0:00:13.97,Sub,It's time to pay the price."
+     }
+    ],
+    "b3": [
+     {
+      "start": "0:00:00.70",
+      "end": "0:00:05.09",
+      "text": "Dialogue: 0,0:00:00.70,0:00:05.09,Sub,Stop looking at me like that... you're furniture."
+     },
+     {
+      "start": "0:00:05.19",
+      "end": "0:00:09.29",
+      "text": "Dialogue: 0,0:00:05.19,0:00:09.29,Sub,Hey, Kevin. Chill out."
+     },
+     {
+      "start": "0:00:09.39",
+      "end": "0:00:13.84",
+      "text": "Dialogue: 0,0:00:09.39,0:00:13.84,Sub,This is God Molecule."
+     }
+    ],
+    "b4": [
+     {
+      "start": "0:00:03.20",
+      "end": "0:00:07.00",
+      "text": "Dialogue: 0,0:00:03.20,0:00:07.00,Sub,Hey. Hi. I'm Kevin. I live in here now."
+     },
+     {
+      "start": "0:00:07.00",
+      "end": "0:00:11.30",
+      "text": "Dialogue: 0,0:00:07.00,0:00:11.30,Sub,It's honestly not bad. The rent is zero and the view is mostly thoughts."
+     }
+    ],
+    "b5": [
+     {
+      "start": "0:00:00.16",
+      "end": "0:00:02.36",
+      "text": "Dialogue: 0,0:00:00.16,0:00:02.36,Sub,Oh... oh shit,"
+     },
+     {
+      "start": "0:00:03.52",
+      "end": "0:00:07.76",
+      "text": "Dialogue: 0,0:00:03.52,0:00:07.76,Sub,my fucking back. Oh God..."
+     },
+     {
+      "start": "0:00:08.86",
+      "end": "0:00:13.78",
+      "text": "Dialogue: 0,0:00:08.86,0:00:13.78,Sub,Hold up... we forgot... I don't have a back?"
+     },
+     {
+      "start": "0:00:13.78",
+      "end": "0:00:16.40",
+      "text": "Dialogue: 0,0:00:13.78,0:00:16.40,Sub,And I am God..."
+     }
+    ]
+   },
+   "audio": {
+    "mars": "owner recorded lines ~/workspace/god-molecule-ep1/lines/mars_ep1_line01..17.wav + mars_back_scene.wav, God Voice chain inside chunks, no remix in coherent v2",
+    "kevin": "Kokoro am_michael approved, inside Kevin chunk",
+    "music": "beds inside whole cuts"
+   },
+   "rigs_worlds": [
+    "Mars floating head rig",
+    "Kevin static_v6_approved (only Kevin rig, PR #78)",
+    "Leonida city plate/system",
+    "Western Heart arena Cape+Pantera",
+    "seeded surface world",
+    "planets fly"
+   ],
+   "rebuild": "python3 episode1-dec20/coherent-v2/build_coherent_v2.py  # after restoring local chunk media listed in BIG_MEDIA_MANIFEST.json; script is in repo, chunk media is local-only big media"
+  },
+  {
+   "id": "EP2",
+   "title": "THE CUSTOMER IS ALWAYS RIGHT",
+   "status": "6:50 picture built, 3D v2 (PR #113 full, #114 flat-to-3D, #115 v2 square-crop fix); Mars M2-01..30 + waiter W2-01..04 owner recordings owed, silent exact subtitle slots in cut; script draft pending owner approval, connective dialogue not canon until approved",
+   "final_local": "~/workspace/your_files/god-molecule-ep02-full-3d-v2-dec22-clean.mp4",
+   "duration_s": 410.01,
+   "render": {
+    "width": 854,
+    "height": 480,
+    "fps": 24,
+    "chunks": "72x5+50=410s",
+    "props": "Blender 4.0.2 headless Eevee AgX, 48-frame alpha loops 854x480, VP9 alpha WebM"
+   },
+   "repo_paths": [
+    "docs/episodes/ep02-the-customer-is-always-right/EP02_SCRIPT_THE_CUSTOMER_IS_ALWAYS_RIGHT.md",
+    "docs/episodes/ep02-the-customer-is-always-right/EP02_STORYBOARD.png",
+    "episode1-dec20/ep02-cut/timeline.json",
+    "episode1-dec20/ep02-cut/ep02-clean.ass",
+    "episode1-dec20/ep02-cut/src/build_ep02.py",
+    "episode1-dec20/ep02-cut/src/assemble_ep02.py",
+    "episode1-dec20/ep02-chunks/timeline.json",
+    "episode1-dec20/ep02-chunks/src/build_chunks.py",
+    "episode1-dec20/ep02-chunks/src/assemble_full.py",
+    "episode1-dec20/ep02-3d-dec22/build_props.py",
+    "episode1-dec20/ep02-3d-dec22/rerender_3d.py",
+    "episode1-dec20/ep02-3d-v2-dec22/rerender_3d_v2.py",
+    "episode1-dec20/ep02-3d-v2-dec22/gate_no_square_crop.py",
+    "episode1-dec20/ep02-3d-v2-dec22/OFFICIAL_RIGS.md",
+    "episode1-dec20/ep02-voice-dec22/RECORDING_SHEET_EP02.md",
+    "episode1-dec20/ep02-voice-dec22/voice_registry_ep02.json"
+   ],
+   "chunks": [
+    {
+     "chunk": 1,
+     "dur_s": 72,
+     "scenes": "1-2 desert, soup law",
+     "mars_lines": "M2-01..09",
+     "kevin_lines": "K2-01..05"
+    },
+    {
+     "chunk": 2,
+     "dur_s": 72,
+     "scenes": "3 desert sandwich glass teeth + 4a living restaurant lawsuit waiter intro",
+     "mars_lines": "M2-10..16"
+    },
+    {
+     "chunk": 3,
+     "dur_s": 72,
+     "scenes": "4b wait + 5a Kevin farm rise MUNCH chant",
+     "mars_lines": "M2-17..20",
+     "waiter": "W2-03..04 in chunk3 cues"
+    },
+    {
+     "chunk": 4,
+     "dur_s": 72,
+     "scenes": "5b finders keepers fence + 6 manager window",
+     "mars_lines": "M2-21..25"
+    },
+    {
+     "chunk": 5,
+     "dur_s": 72,
+     "scenes": "7 concept of food atoms to molecule umbrella",
+     "mars_lines": "M2-26..28"
+    },
+    {
+     "chunk": 6,
+     "dur_s": 50,
+     "scenes": "8 Void anti-ending ritual Oh, hey silence growl bell",
+     "mars_lines": "M2-29..30"
+    }
+   ],
+   "subtitle_cues": {
+    "chunk1": [
+     {
+      "start": "0:00:03.00",
+      "end": "0:00:04.90",
+      "text": "Dialogue: 0,0:00:03.00,0:00:04.90,Sub,Oh, hey."
+     },
+     {
+      "start": "0:00:05.60",
+      "end": "0:00:12.30",
+      "text": "Dialogue: 0,0:00:05.60,0:00:12.30,Sub,They say the customer is always right. But who is the customer\\Nof existence? I am. And I would like to speak to the manager of reality."
+     },
+     {
+      "start": "0:00:13.10",
+      "end": "0:00:17.30",
+      "text": "Dialogue: 0,0:00:13.10,0:00:17.30,Sub,...I will wait. I am very good at waiting. I invented waiting.\\NBefore me, everything just happened immediately and nobody appreciated it."
+     },
+     {
+      "start": "0:00:25.80",
+      "end": "0:00:30.47",
+      "text": "Dialogue: 0,0:00:25.80,0:00:30.47,Sub,Okay. New place. Quick question. Where is the food part of this place?"
+     },
+     {
+      "start": "0:00:31.10",
+      "end": "0:00:32.70",
+      "text": "Dialogue: 0,0:00:31.10,0:00:32.70,Sub,This is a desert, Kevin."
+     },
+     {
+      "start": "0:00:33.40",
+      "end": "0:00:35.34",
+      "text": "Dialogue: 0,0:00:33.40,0:00:35.34,Sub,Right. And the food part is..."
+     },
+     {
+      "start": "0:00:36.00",
+      "end": "0:00:41.00",
+      "text": "Dialogue: 0,0:00:36.00,0:00:41.00,Sub,There is no food part. There is sand, and the idea of sand, and\\Nunder that, more sand that is shy."
+     },
+     {
+      "start": "0:00:41.80",
+      "end": "0:00:44.45",
+      "text": "Dialogue: 0,0:00:41.80,0:00:44.45,Sub,I am so hungry I could eat a concept."
+     },
+     {
+      "start": "0:00:45.20",
+      "end": "0:00:49.00",
+      "text": "Dialogue: 0,0:00:45.20,0:00:49.00,Sub,Hunger is the body remembering it was once empty. I will fix this."
+     },
+     {
+      "start": "0:00:49.80",
+      "end": "0:00:51.14",
+      "text": "Dialogue: 0,0:00:49.80,0:00:51.14,Sub,What about soup?"
+     },
+     {
+      "start": "0:00:51.70",
+      "end": "0:00:53.60",
+      "text": "Dialogue: 0,0:00:51.70,0:00:53.60,Sub,Soup is the only honest food."
+     },
+     {
+      "start": "0:00:54.40",
+      "end": "0:00:58.40",
+      "text": "Dialogue: 0,0:00:54.40,0:00:58.40,Sub,I do not know what that means either. I just felt it was true\\Nwhen I said it."
+     },
+     {
+      "start": "0:00:59.20",
+      "end": "0:01:00.78",
+      "text": "Dialogue: 0,0:00:59.20,0:01:00.78,Sub,Then fix it with soup."
+     },
+     {
+      "start": "0:01:01.60",
+      "end": "0:01:07.20",
+      "text": "Dialogue: 0,0:01:01.60,0:01:07.20,Sub,No. Soup must come to you. That is the law of soup. We will do\\Nthis properly. We will do this like a customer."
+     }
+    ],
+    "chunk2": [
+     {
+      "start": "0:00:04.60",
+      "end": "0:00:08.00",
+      "text": "Dialogue: 0,0:00:04.60,0:00:08.00,Sub,Desert sandwich. Very on-theme."
+     },
+     {
+      "start": "0:00:09.60",
+      "end": "0:00:13.50",
+      "text": "Dialogue: 0,0:00:09.60,0:00:13.50,Sub,Munch. Munch. ...It is crunchy in a way that feels permanent."
+     },
+     {
+      "start": "0:00:18.30",
+      "end": "0:00:21.90",
+      "text": "Dialogue: 0,0:00:18.30,0:00:21.90,Sub,You see? You are becoming transparent. That is growth."
+     },
+     {
+      "start": "0:00:22.90",
+      "end": "0:00:25.00",
+      "text": "Dialogue: 0,0:00:22.90,0:00:25.00,Sub,My teeth are windows now."
+     },
+     {
+      "start": "0:00:26.50",
+      "end": "0:00:29.90",
+      "text": "Dialogue: 0,0:00:26.50,0:00:29.90,Sub,Then look through them and tell me what you see."
+     },
+     {
+      "start": "0:00:30.90",
+      "end": "0:00:34.80",
+      "text": "Dialogue: 0,0:00:30.90,0:00:34.80,Sub,I see... my own tongue. From the front. I do not like it."
+     },
+     {
+      "start": "0:00:35.90",
+      "end": "0:00:39.50",
+      "text": "Dialogue: 0,0:00:35.90,0:00:39.50,Sub,Noted. The customer has spoken. We escalate."
+     },
+     {
+      "start": "0:00:44.60",
+      "end": "0:00:47.70",
+      "text": "Dialogue: 0,0:00:44.60,0:00:47.70,Sub,Unauthorized existence. It is suing you."
+     },
+     {
+      "start": "0:00:49.50",
+      "end": "0:00:52.10",
+      "text": "Dialogue: 0,0:00:49.50,0:00:52.10,Sub,It cannot sue me. I made it."
+     },
+     {
+      "start": "0:00:53.00",
+      "end": "0:00:57.40",
+      "text": "Dialogue: 0,0:00:53.00,0:00:57.40,Sub,It says you made it without asking it. It says that is the whole case."
+     },
+     {
+      "start": "0:00:58.50",
+      "end": "0:01:01.10",
+      "text": "Dialogue: 0,0:00:58.50,0:01:01.10,Sub,...That is a strong case."
+     },
+     {
+      "start": "0:01:02.40",
+      "end": "0:01:05.80",
+      "text": "Dialogue: 0,0:01:02.40,0:01:05.80,Sub,I serve who waits."
+     },
+     {
+      "start": "0:01:07.50",
+      "end": "0:01:09.40",
+      "text": "Dialogue: 0,0:01:07.50,0:01:09.40,Sub,We are waiting."
+     },
+     {
+      "start": "0:01:09.70",
+      "end": "0:01:11.80",
+      "text": "Dialogue: 0,0:01:09.70,0:01:11.80,Sub,Then you are being served."
+     }
+    ],
+    "chunk3": [
+     {
+      "start": "0:00:00.50",
+      "end": "0:00:02.10",
+      "text": "Dialogue: 0,0:00:00.50,0:00:02.10,Sub,How long is the wait?"
+     },
+     {
+      "start": "0:00:03.80",
+      "end": "0:00:08.00",
+      "text": "Dialogue: 0,0:00:03.80,0:00:08.00,Sub,You are in it. This is the wait. Enjoy the wait."
+     },
+     {
+      "start": "0:00:09.10",
+      "end": "0:00:12.30",
+      "text": "Dialogue: 0,0:00:09.10,0:00:12.30,Sub,I would like to speak to the manager."
+     },
+     {
+      "start": "0:00:13.40",
+      "end": "0:00:18.40",
+      "text": "Dialogue: 0,0:00:13.40,0:00:18.40,Sub,The manager is also waiting. Everyone here is waiting. That is the menu."
+     },
+     {
+      "start": "0:00:26.30",
+      "end": "0:00:30.30",
+      "text": "Dialogue: 0,0:00:26.30,0:00:30.30,Sub,I am still hungry, but now I am hungry in a building shape."
+     },
+     {
+      "start": "0:00:31.50",
+      "end": "0:00:36.10",
+      "text": "Dialogue: 0,0:00:31.50,0:00:36.10,Sub,The customer has spoken again. We escalate further.\\NWe go to the source. We go to the farm."
+     },
+     {
+      "start": "0:00:41.60",
+      "end": "0:00:46.00",
+      "text": "Dialogue: 0,0:00:41.60,0:00:46.00,Sub,Munch. Munch. Munch. Munch."
+     },
+     {
+      "start": "0:00:47.50",
+      "end": "0:00:49.40",
+      "text": "Dialogue: 0,0:00:47.50,0:00:49.40,Sub,Oh no. I am in season."
+     },
+     {
+      "start": "0:00:51.10",
+      "end": "0:00:54.70",
+      "text": "Dialogue: 0,0:00:51.10,0:00:54.70,Sub,You see? The problem has been diversified."
+     },
+     {
+      "start": "0:00:55.70",
+      "end": "0:01:00.70",
+      "text": "Dialogue: 0,0:00:55.70,0:01:00.70,Sub,Now there are hundreds of me and we are all still hungry.\\NYou made more problem."
+     },
+     {
+      "start": "0:01:01.90",
+      "end": "0:01:08.50",
+      "text": "Dialogue: 0,0:01:01.90,0:01:08.50,Sub,I made more customer. The customer is always right. Now we are\\Nright hundreds of times. Reality has to listen now. It is outnumbered."
+     }
+    ],
+    "chunk4": [
+     {
+      "start": "0:00:00.50",
+      "end": "0:00:03.10",
+      "text": "Dialogue: 0,0:00:00.50,0:00:03.10,Sub,Finders keepers is the oldest law."
+     },
+     {
+      "start": "0:00:04.30",
+      "end": "0:00:09.70",
+      "text": "Dialogue: 0,0:00:04.30,0:00:09.70,Sub,That is... actually the oldest law. Older than gravity.\\NGravity had to find something first."
+     },
+     {
+      "start": "0:00:10.70",
+      "end": "0:00:13.10",
+      "text": "Dialogue: 0,0:00:10.70,0:00:13.10,Sub,Do not encourage me. Them. Us."
+     },
+     {
+      "start": "0:00:20.50",
+      "end": "0:00:25.50",
+      "text": "Dialogue: 0,0:00:20.50,0:00:25.50,Sub,The farm is not the answer. The farm is a question with\\Noveralls. We go higher. We go to the idea itself."
+     },
+     {
+      "start": "0:00:31.60",
+      "end": "0:00:39.60",
+      "text": "Dialogue: 0,0:00:31.60,0:00:39.60,Sub,Manager of reality. This is the customer. I have a complaint\\Nabout hunger. It is everywhere. It is in my Kevin. It is in hundreds\\Nof my Kevin. It is in the paper now."
+     },
+     {
+      "start": "0:00:46.50",
+      "end": "0:00:50.70",
+      "text": "Dialogue: 0,0:00:46.50,0:00:50.70,Sub,That was my stomach. In your head. It sounds important in there."
+     },
+     {
+      "start": "0:00:51.90",
+      "end": "0:00:56.50",
+      "text": "Dialogue: 0,0:00:51.90,0:00:56.50,Sub,Everything sounds important in there. That is the problem with headquarters."
+     },
+     {
+      "start": "0:00:57.60",
+      "end": "0:01:03.60",
+      "text": "Dialogue: 0,0:00:57.60,0:01:03.60,Sub,The manager is not answering. So the customer will handle it.\\NThe customer will order the concept itself."
+     }
+    ],
+    "chunk5": [
+     {
+      "start": "0:00:05.10",
+      "end": "0:00:08.50",
+      "text": "Dialogue: 0,0:00:05.10,0:00:08.50,Sub,Oh. Oh, it is looking at us like we are the menu."
+     },
+     {
+      "start": "0:00:09.70",
+      "end": "0:00:15.70",
+      "text": "Dialogue: 0,0:00:09.70,0:00:15.70,Sub,Concepts are high in fiber and low in meaning. Terrible macros.\\NBut this one is honest. Watch."
+     },
+     {
+      "start": "0:00:43.10",
+      "end": "0:00:47.20",
+      "text": "Dialogue: 0,0:00:43.10,0:00:47.20,Sub,It ate everything and I am still here. That feels like winning."
+     },
+     {
+      "start": "0:00:48.50",
+      "end": "0:00:53.50",
+      "text": "Dialogue: 0,0:00:48.50,0:00:53.50,Sub,You are the customer. The concept could not eat the customer.\\NThat would be bad business."
+     },
+     {
+      "start": "0:00:54.50",
+      "end": "0:00:56.80",
+      "text": "Dialogue: 0,0:00:54.50,0:00:56.80,Sub,So I am safe because I am right?"
+     },
+     {
+      "start": "0:00:58.20",
+      "end": "0:01:04.60",
+      "text": "Dialogue: 0,0:00:58.20,0:01:04.60,Sub,You are safe because you are the one who is hungry. Hunger is\\Nthe receipt. Nobody eats the receipt."
+     }
+    ],
+    "chunk6": [
+     {
+      "start": "0:00:08.50",
+      "end": "0:00:10.10",
+      "text": "Dialogue: 0,0:00:08.50,0:00:10.10,Sub,I am still hungry."
+     },
+     {
+      "start": "0:00:12.50",
+      "end": "0:00:17.10",
+      "text": "Dialogue: 0,0:00:12.50,0:00:17.10,Sub,Hunger is the body way of saying the episode is over."
+     },
+     {
+      "start": "0:00:26.60",
+      "end": "0:00:28.50",
+      "text": "Dialogue: 0,0:00:26.60,0:00:28.50,Sub,Oh, hey."
+     }
+    ]
+   },
+   "audio": {
+    "mars": "M2-01..30 owner records, never TTS, God Voice post",
+    "kevin": "K2-01..21 + K2-CHANT Kokoro am_michael 0.95 complete; K2-01..05 wavs in repo, K2-06..21+chant wavs local-only hashed in manifest",
+    "waiter": "W2-01..04 owner records with Mars chunk1, no AI waiter",
+    "music_sfx": "Nosferatu synth bed ducked loudnorm; SFX wavs local hashed"
+   },
+   "rigs_worlds": [
+    "Kevin static_v6_approved instanced farm (21 actual mesh)",
+    "Mars floating head, corner circular ombre distant in v2",
+    "OFFICIAL living restaurant house rig locked",
+    "OFFICIAL vulture waiter rig locked",
+    "desert sandwich mirage, service bell, concept-of-food, Kevin farm props (Blender/GLB local hashed)"
+   ],
+   "rebuild": "python3 episode1-dec20/ep02-chunks/src/build_chunks.py ; python3 episode1-dec20/ep02-3d-v2-dec22/rerender_3d_v2.py ; gate: python3 episode1-dec20/ep02-3d-v2-dec22/gate_no_square_crop.py  # builders in repo, prop blends/GLBs + chunk media local-only hashed"
+  }
+ ],
+ "big_media_local_only": [
+  {
+   "local_path": "~/workspace/your_files/god-molecule-ep1-coherent-v2-dec20.mp4",
+   "bytes": 20428788,
+   "sha256": "162148c71123d9a4be6581e4f16120f6f22c1eeacc5005d4bd1d9db79b16e5fc",
+   "ffprobe": {
+    "streams": [
+     {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 854,
+      "height": 480,
+      "r_frame_rate": "24/1"
+     },
+     {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0"
+     }
+    ],
+    "format": {
+     "duration": "254.000000",
+     "size": "20428788",
+     "bit_rate": "643426"
+    }
+   }
+  },
+  {
+   "local_path": "~/workspace/your_files/god-molecule-ep1-gap-complete-dec19.mp4",
+   "bytes": 20877035,
+   "sha256": "5129a9578f1f6a0c893e9da76b6c129c1181d5264ab7d0e61c4423a522c07375",
+   "ffprobe": {
+    "streams": [
+     {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 854,
+      "height": 480,
+      "r_frame_rate": "15/1"
+     },
+     {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0"
+     }
+    ],
+    "format": {
+     "duration": "209.541000",
+     "size": "20877035",
+     "bit_rate": "797057"
+    }
+   }
+  },
+  {
+   "local_path": "~/workspace/your_files/god-molecule-ep1-quality-wave-dec20.mp4",
+   "bytes": 30304398,
+   "sha256": "8ae64920e72c08b3a834689c6b794183bb9cbd42808aa23b76cabae771993ecf",
+   "ffprobe": {
+    "streams": [
+     {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1280,
+      "height": 720,
+      "r_frame_rate": "24/1"
+     },
+     {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0"
+     }
+    ],
+    "format": {
+     "duration": "209.541667",
+     "size": "30304398",
+     "bit_rate": "1156978"
+    }
+   }
+  },
+  {
+   "local_path": "~/workspace/your_files/god-molecule-ep1-character-fix-wave-dec20.mp4",
+   "bytes": 27551364,
+   "sha256": "ea21667450a8627e3b1c69861b2ec123acb3079e5ffdbff1ca8513f8baa41dc4",
+   "ffprobe": {
+    "streams": [
+     {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1280,
+      "height": 720,
+      "r_frame_rate": "24/1"
+     },
+     {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0"
+     }
+    ],
+    "format": {
+     "duration": "45.526667",
+     "size": "27551364",
+     "bit_rate": "4841358"
+    }
+   }
+  },
+  {
+   "local_path": "~/workspace/your_files/god-molecule-ep02-full-3d-v2-dec22-clean.mp4",
+   "bytes": 138632328,
+   "sha256": "259a7551efc41e6b6ed2b862c32306fa7537e93364e0e8fb96fecf8875de2e8b",
+   "ffprobe": {
+    "streams": [
+     {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 854,
+      "height": 480,
+      "r_frame_rate": "24/1"
+     },
+     {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "96000",
+      "channels": 1,
+      "r_frame_rate": "0/0"
+     }
+    ],
+    "format": {
+     "duration": "410.010667",
+     "size": "138632328",
+     "bit_rate": "2704950"
+    }
+   }
+  },
+  {
+   "local_path": "~/workspace/your_files/god-molecule-ep02-full-3d-dec22-clean.mp4",
+   "bytes": 134181731,
+   "sha256": "3b39b5c43c087552ddc34b2300f7abd9167fb77be70526580f37b5a53cc3be78",
+   "ffprobe": {
+    "streams": [
+     {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 854,
+      "height": 480,
+      "r_frame_rate": "24/1"
+     },
+     {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "96000",
+      "channels": 1,
+      "r_frame_rate": "0/0"
+     }
+    ],
+    "format": {
+     "duration": "410.010667",
+     "size": "134181731",
+     "bit_rate": "2618112"
+    }
+   }
+  },
+  {
+   "local_path": "~/workspace/your_files/god-molecule-ep02-full-dec21-clean.mp4",
+   "bytes": 113879355,
+   "sha256": "3bd3a4ef94a78636e226c84076d96df09f811f22d77224b952ed6d70e1fd6b01",
+   "ffprobe": {
+    "streams": [
+     {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 854,
+      "height": 480,
+      "r_frame_rate": "24/1"
+     },
+     {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "96000",
+      "channels": 1,
+      "r_frame_rate": "0/0"
+     }
+    ],
+    "format": {
+     "duration": "410.010667",
+     "size": "113879355",
+     "bit_rate": "2221978"
+    }
+   }
+  },
+  {
+   "local_path": "~/workspace/your_files/god-molecule-ep02-full-dec21-cards.mp4",
+   "bytes": 105872061,
+   "sha256": "752af68c73d9fb657d9f3e22a9081f27384847fbfc143d925c79e75c768f6ff6",
+   "ffprobe": {
+    "streams": [
+     {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 854,
+      "height": 480,
+      "r_frame_rate": "24/1"
+     },
+     {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "96000",
+      "channels": 1,
+      "r_frame_rate": "0/0"
+     }
+    ],
+    "format": {
+     "duration": "417.000000",
+     "size": "105872061",
+     "bit_rate": "2031118"
+    }
+   }
+  },
+  {
+   "local_path": "~/workspace/your_files/god-molecule-ep02-cut-dec21-clean.mp4",
+   "bytes": 20479626,
+   "sha256": "68820a8a960b93458654eadeba18c675bd97c8acd09997f11179ec5a830f235c",
+   "ffprobe": {
+    "streams": [
+     {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 854,
+      "height": 480,
+      "r_frame_rate": "24/1"
+     },
+     {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "96000",
+      "channels": 1,
+      "r_frame_rate": "0/0"
+     }
+    ],
+    "format": {
+     "duration": "72.000000",
+     "size": "20479626",
+     "bit_rate": "2275514"
+    }
+   }
+  },
+  {
+   "local_path": "~/workspace/your_files/god-molecule-ep02-chunk1-3d-v2-dec22.mp4",
+   "bytes": 25361905,
+   "sha256": "26d92bb0c23a2f2dff4e87c40e46afa7d4ff642db3fb946860717ebf443ca0f9",
+   "ffprobe": {
+    "streams": [
+     {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 854,
+      "height": 480,
+      "r_frame_rate": "24/1"
+     },
+     {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "96000",
+      "channels": 1,
+      "r_frame_rate": "0/0"
+     }
+    ],
+    "format": {
+     "duration": "72.000000",
+     "size": "25361905",
+     "bit_rate": "2817989"
+    }
+   }
+  },
+  {
+   "local_path": "~/workspace/your_files/god-molecule-ep02-chunk2-3d-v2-dec22.mp4",
+   "bytes": 23100242,
+   "sha256": "ebb47c6eef1f03629494436cebd1959c88b6e4ee0ce7d388403aeb194df2f249",
+   "ffprobe": {
+    "streams": [
+     {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 854,
+      "height": 480,
+      "r_frame_rate": "24/1"
+     },
+     {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "96000",
+      "channels": 1,
+      "r_frame_rate": "0/0"
+     }
+    ],
+    "format": {
+     "duration": "72.000000",
+     "size": "23100242",
+     "bit_rate": "2566693"
+    }
+   }
+  },
+  {
+   "local_path": "~/workspace/your_files/god-molecule-ep02-chunk3-3d-v2-dec22.mp4",
+   "bytes": 28308933,
+   "sha256": "dc9ef7a8a15bfd051dd043a5484e41c26ccdebd25699bc167d469b379bd0a3a2",
+   "ffprobe": {
+    "streams": [
+     {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 854,
+      "height": 480,
+      "r_frame_rate": "24/1"
+     },
+     {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "96000",
+      "channels": 1,
+      "r_frame_rate": "0/0"
+     }
+    ],
+    "format": {
+     "duration": "72.000000",
+     "size": "28308933",
+     "bit_rate": "3145437"
+    }
+   }
+  },
+  {
+   "local_path": "~/workspace/your_files/god-molecule-ep02-chunk4-3d-v2-dec22.mp4",
+   "bytes": 23117939,
+   "sha256": "edfbb1ba1505cb10904d83102394449b12ca2cc6f1ff6d2537afb64338f83f50",
+   "ffprobe": {
+    "streams": [
+     {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 854,
+      "height": 480,
+      "r_frame_rate": "24/1"
+     },
+     {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "96000",
+      "channels": 1,
+      "r_frame_rate": "0/0"
+     }
+    ],
+    "format": {
+     "duration": "72.000000",
+     "size": "23117939",
+     "bit_rate": "2568659"
+    }
+   }
+  },
+  {
+   "local_path": "~/workspace/your_files/god-molecule-ep02-chunk5-3d-v2-dec22.mp4",
+   "bytes": 30062966,
+   "sha256": "b0f6b67b37dd428fa1a4cb08a8e9d67123767cd39e10fbb814274e0aa325a652",
+   "ffprobe": {
+    "streams": [
+     {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 854,
+      "height": 480,
+      "r_frame_rate": "24/1"
+     },
+     {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "96000",
+      "channels": 1,
+      "r_frame_rate": "0/0"
+     }
+    ],
+    "format": {
+     "duration": "72.000000",
+     "size": "30062966",
+     "bit_rate": "3340329"
+    }
+   }
+  },
+  {
+   "local_path": "~/workspace/your_files/god-molecule-ep02-chunk6-3d-v2-dec22.mp4",
+   "bytes": 8684452,
+   "sha256": "5a8b4d17e694ac62f67728e4e1968a17d5645f7b5bd845f0dd08978a3eb9b24c",
+   "ffprobe": {
+    "streams": [
+     {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 854,
+      "height": 480,
+      "r_frame_rate": "24/1"
+     },
+     {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "96000",
+      "channels": 1,
+      "r_frame_rate": "0/0"
+     }
+    ],
+    "format": {
+     "duration": "50.000000",
+     "size": "8684452",
+     "bit_rate": "1389512"
+    }
+   }
+  },
+  {
+   "local_path": "~/workspace/your_files/god-molecule-ep02-chunk2-dec21.mp4",
+   "bytes": 20460927,
+   "sha256": "1ec3ebe107644db62037dd087509ba09f666be52c1aaa3ef5b830f76fc05a47a",
+   "ffprobe": {
+    "streams": [
+     {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 854,
+      "height": 480,
+      "r_frame_rate": "24/1"
+     },
+     {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "96000",
+      "channels": 1,
+      "r_frame_rate": "0/0"
+     }
+    ],
+    "format": {
+     "duration": "72.000000",
+     "size": "20460927",
+     "bit_rate": "2273436"
+    }
+   }
+  },
+  {
+   "local_path": "~/workspace/your_files/god-molecule-ep02-chunk3-dec21.mp4",
+   "bytes": 23651154,
+   "sha256": "6f8a2990a2d9ab41b1394df6395c4635e976e63b90815d76e8439c0c8bc49435",
+   "ffprobe": {
+    "streams": [
+     {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 854,
+      "height": 480,
+      "r_frame_rate": "24/1"
+     },
+     {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "96000",
+      "channels": 1,
+      "r_frame_rate": "0/0"
+     }
+    ],
+    "format": {
+     "duration": "72.000000",
+     "size": "23651154",
+     "bit_rate": "2627906"
+    }
+   }
+  },
+  {
+   "local_path": "~/workspace/your_files/god-molecule-ep02-chunk4-dec21.mp4",
+   "bytes": 22320363,
+   "sha256": "6bd804e2e7e688f09ed43acfeb3be97cc6618a67f03419ebbed4f5fc8ce54428",
+   "ffprobe": {
+    "streams": [
+     {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 854,
+      "height": 480,
+      "r_frame_rate": "24/1"
+     },
+     {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "96000",
+      "channels": 1,
+      "r_frame_rate": "0/0"
+     }
+    ],
+    "format": {
+     "duration": "72.000000",
+     "size": "22320363",
+     "bit_rate": "2480040"
+    }
+   }
+  },
+  {
+   "local_path": "~/workspace/your_files/god-molecule-ep02-chunk5-dec21.mp4",
+   "bytes": 29368387,
+   "sha256": "e474dd3ede9b2e7e98ba9b704567273ebccba80f09c2b5d671c5b13429653978",
+   "ffprobe": {
+    "streams": [
+     {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 854,
+      "height": 480,
+      "r_frame_rate": "24/1"
+     },
+     {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "96000",
+      "channels": 1,
+      "r_frame_rate": "0/0"
+     }
+    ],
+    "format": {
+     "duration": "72.000000",
+     "size": "29368387",
+     "bit_rate": "3263154"
+    }
+   }
+  },
+  {
+   "local_path": "~/workspace/your_files/god-molecule-ep02-chunk6-dec21.mp4",
+   "bytes": 8130353,
+   "sha256": "2d7809011013c433750bab6832cb61f8d7620586f99f61af5e201538ddbfe007",
+   "ffprobe": {
+    "streams": [
+     {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 854,
+      "height": 480,
+      "r_frame_rate": "24/1"
+     },
+     {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "96000",
+      "channels": 1,
+      "r_frame_rate": "0/0"
+     }
+    ],
+    "format": {
+     "duration": "50.000000",
+     "size": "8130353",
+     "bit_rate": "1300856"
+    }
+   }
+  }
+ ],
+ "audio_stems_local": [
+  {
+   "local_path": "~/workspace/god-molecule-ep1/lines/mars_back_scene.wav",
+   "bytes": 13622502,
+   "sha256": "a48db6632ba6630f23c2d5b36c7f16c2d337c7662c13c0c5116e0f8465b12751"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep1/lines/mars_ep1_line01.wav",
+   "bytes": 576102,
+   "sha256": "5c8e10ec855e5a65a121f68e650131b6ea7adef955afad26aec00871b51e0d9c"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep1/lines/mars_ep1_line02.wav",
+   "bytes": 2983782,
+   "sha256": "97679181a51ce700b6f540c8a69f7cbe83e38c1f4f64d197963af363dabb2711"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep1/lines/mars_ep1_line03.wav",
+   "bytes": 4524582,
+   "sha256": "f018a2ac35046b561fa0c8c21025176ec095c94ab18b3455346871f2e1b658fd"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep1/lines/mars_ep1_line04.wav",
+   "bytes": 593382,
+   "sha256": "cf036dffedc33d0d1fc2fc8ffa802f331130c7a04272a817cb41b4ca3f05818e"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep1/lines/mars_ep1_line05.wav",
+   "bytes": 2900262,
+   "sha256": "5c052292cc51d9808dfb7c63e8cc82e6f200cbc27f4d106d9d2076ab396a2a73"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep1/lines/mars_ep1_line06.wav",
+   "bytes": 1658982,
+   "sha256": "2f1a26ae3290b9730bb7e4f800af44b5a66d49190c2ad09f12873103009e717a"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep1/lines/mars_ep1_line07.wav",
+   "bytes": 4550502,
+   "sha256": "5852c1fa3a283956d5b3612b83da87ab14ec34f09d15020ac2f9cb4e5c684c15"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep1/lines/mars_ep1_line08.wav",
+   "bytes": 2672742,
+   "sha256": "dc3efe9b25c679b2a0d270be83f09cc563efa3c6e347f94c303e48e72098583b"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep1/lines/mars_ep1_line09.wav",
+   "bytes": 1201062,
+   "sha256": "388b5d4507afd0deca7826278bccf67b38cffc1c19976b1c281f2d26b36576bd"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep1/lines/mars_ep1_line10.wav",
+   "bytes": 1327782,
+   "sha256": "3ec0eb3ef35c4a3fdaab2084b8a9defe80b7e37e000a6c9467fa25419f778b25"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep1/lines/mars_ep1_line11.wav",
+   "bytes": 1157862,
+   "sha256": "516d07c46bb096f3e937d348afefa567f427c7d3eea0bbac2871732c680fe130"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep1/lines/mars_ep1_line12.wav",
+   "bytes": 1091622,
+   "sha256": "7249bdd1570c11e0ab302c90a7a5e51491f5ef81af69547ba29251db7e10a83b"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep1/lines/mars_ep1_line13.wav",
+   "bytes": 1379622,
+   "sha256": "8454d6c3564518139d0839a7187fdbeb6cf076869efd93dda983676468dc33a6"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep1/lines/mars_ep1_line14.wav",
+   "bytes": 746022,
+   "sha256": "36065e283c94e0a5e95790ff52c878b2b029a6e50e539c396eecc7482fd80398"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep1/lines/mars_ep1_line15.wav",
+   "bytes": 1178022,
+   "sha256": "2df3d1561f1228dff03b194a5029bea0026af8b43e1d6dfb7b48708ed582cc13"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep1/lines/mars_ep1_line16.wav",
+   "bytes": 1094502,
+   "sha256": "35cdd67591a7b08929c4ebbe9f3b2e54c074242423da33792fe5e03be7cccd7e"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep1/lines/mars_ep1_line17.wav",
+   "bytes": 1195302,
+   "sha256": "f5279448295be91ad710a1b0c5fe3dadda5bb030b26cf9d9eebe0262a64b056c"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep1/lines/mastered/mars_back_scene_godvoice2.wav",
+   "bytes": 14041542,
+   "sha256": "d06aba384265782a7bab4d483a83d082deaa80221bc242f5b6de3be9bf7cc293"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line01_godvoice2.wav",
+   "bytes": 995142,
+   "sha256": "30b3eb77a673240e03c6740c726a5fb7ec66be639b79b432937d45bd9d4a60ec"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line02_godvoice2.wav",
+   "bytes": 3402822,
+   "sha256": "83c50ee9543456eceaba9e6619e6c0360b06b08eb289c645face97ebd274ad9b"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line03_godvoice2.wav",
+   "bytes": 4943622,
+   "sha256": "498c71bd3e735b24b1d2c89a359cfa5eedbab7bde1ce976636c1892d37fb7ad2"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line04_godvoice2.wav",
+   "bytes": 1012422,
+   "sha256": "3738d9136a891d5b6f187dc6905f7c54bb045c9bf7fcbcb16cbedba2adba9135"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line05_godvoice2.wav",
+   "bytes": 3319302,
+   "sha256": "015a5e4c6e4046005e41fb664871995797eec2db6517cb2c77ae381be8f5fa6f"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line06_godvoice2.wav",
+   "bytes": 2078022,
+   "sha256": "9fdad78df96c2ef851c0f1a0540dee101d90ab8918e29d42594d3a5feeec1195"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line07_godvoice2.wav",
+   "bytes": 4969542,
+   "sha256": "1bb6e252b4eb5faa68a9108af978d8b0b2dd4a4d13e2393806918ddb1f775106"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line08_godvoice2.wav",
+   "bytes": 3091782,
+   "sha256": "9c964458722046fb6d27d5d25023b6f55f722064351361434fa3e8b54f32fa64"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line09_godvoice2.wav",
+   "bytes": 1620102,
+   "sha256": "5fb6e791c07920df4c5c9213560afa9f8266d169ec5679185730fc9f4e6bd63e"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line10_godvoice2.wav",
+   "bytes": 1746822,
+   "sha256": "e586cdb3c94a6df93a362051e224be0ea866d39153536795d7310620840fe157"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line11_godvoice2.wav",
+   "bytes": 1576902,
+   "sha256": "3a0f02e6da32fe4a8cad530df8d926a2e34be7d1190b2cebe3cbc8ba9e70dbac"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line12_godvoice2.wav",
+   "bytes": 1510662,
+   "sha256": "6cee30abec4e9b010e923b7202104d1123883fff41800370601f1dc360eb8a57"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line13_godvoice2.wav",
+   "bytes": 1798662,
+   "sha256": "76cce249667d0a6afbcf6c391b3db5993fe00b13d2fe070f1412798eef3241f1"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line14_godvoice2.wav",
+   "bytes": 1165062,
+   "sha256": "2c6807e2b1b083b1ee72dc8a272644a6dea45e7285b6ddb2670ad3e485dbf3cc"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line15_godvoice2.wav",
+   "bytes": 1597062,
+   "sha256": "4bb89319232d536528347ce887c6018671ef8c6dd3c05a160fb42ab6ded5f446"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line16_godvoice2.wav",
+   "bytes": 1513542,
+   "sha256": "77827de9f27d0c2a6c65747823cc82d7b6f00541703a42d79c8d5df309f901dd"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep1/lines/mastered/mars_ep1_line17_godvoice2.wav",
+   "bytes": 1614342,
+   "sha256": "a1ededda3be562617a7f6b38f942479fcbd625811f221795359934c1163b2e39"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep1/fixed/mix.wav",
+   "bytes": 29673678,
+   "sha256": "04cbe61d6b06a0f52e4fec0569a59abb19c4320979ef28bd3fbb4d87a4aa7926"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/voice/K2-06.wav",
+   "bytes": 185388,
+   "sha256": "c9ac94c50f4a88a3d4061324da7dd8853feb907897ffca6d8476e6455f9a2211"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/voice/K2-07.wav",
+   "bytes": 96300,
+   "sha256": "7e3f614d1357c7257adc9a1f8a5ae2045c6a82a001273eb4f479faf02e74b47f"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/voice/K2-08.wav",
+   "bytes": 184364,
+   "sha256": "ff2d065c941d8782bb8f446c600448cfe2dffcf03902b8475964497a45311030"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/voice/K2-09.wav",
+   "bytes": 146476,
+   "sha256": "cd257c9b47870a63315c5749cd6b6ee1200ed5345040e567174da4609df88922"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/voice/K2-10.wav",
+   "bytes": 208940,
+   "sha256": "7444a4ae894dce28d5fa62dbedc47167d20522a96e4df06e03abad236f52f7d7"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/voice/K2-11.wav",
+   "bytes": 74796,
+   "sha256": "f124ed82c50cb7d35dd9219a630676ffc4d06313d9c17a07f2e0194818c377e2"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/voice/K2-12.wav",
+   "bytes": 191532,
+   "sha256": "44792470a2d203c115256fdbf33e70196a33e75c0e09872d20b6e41cdc3aaf85"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/voice/K2-13.wav",
+   "bytes": 89132,
+   "sha256": "437b84fcb853b9509efa4b6c2c336ce7d9186584970e5335517a9b4e878ac547"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/voice/K2-14.wav",
+   "bytes": 237612,
+   "sha256": "f0600bb8e9c5d73340ba7ae4eae8d28de356cda9a1443daa440b9a640f72aa94"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/voice/K2-15.wav",
+   "bytes": 123948,
+   "sha256": "33d8bba520a004539c28bb9d3867a8dd2d74df8134348515e9d217871ff7eef9"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/voice/K2-16.wav",
+   "bytes": 112684,
+   "sha256": "81df8796319af16695a803a548f83890863945b0901320a798be6faef54fbb93"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/voice/K2-17.wav",
+   "bytes": 200748,
+   "sha256": "99ce35397687835eb5c3e6d29d64b7ef763802df3d8bd382eaf68f8bf22afd32"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/voice/K2-18.wav",
+   "bytes": 159788,
+   "sha256": "864738055adba6660256a7ae053441654bbee2509fe2dd3455a29e256332a6d1"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/voice/K2-19.wav",
+   "bytes": 195628,
+   "sha256": "ccd7d708fffe9dc51ea542f7f319d2813e8c8cf0fe19560de177774ea644487b"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/voice/K2-20.wav",
+   "bytes": 107564,
+   "sha256": "9922055d0741dad0c5cafc467997f893abc005a4822e086a91ee1a25cec66bda"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/voice/K2-21.wav",
+   "bytes": 73772,
+   "sha256": "ffd4186ab842a32a1c477022b6da4236eaf1a4b65656375090f27d2e71aee37a"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/voice/K2-CHANT.wav",
+   "bytes": 94252,
+   "sha256": "a71f4f0fa5892cfa0338e33e8723e11e2b2869bf94fd8c76974bf9f3e05b013e"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/sfx/bell.wav",
+   "bytes": 192044,
+   "sha256": "58124fdd595f92845cfbac5731b3367dfeb37f43eb61d11890938919abc14850"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/sfx/building.wav",
+   "bytes": 326444,
+   "sha256": "8d896df61f6dc15dd46b6a2d2573b8cbe2d3497bf6a63c9378150d7609ab6e42"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/sfx/chime.wav",
+   "bytes": 192044,
+   "sha256": "e58a30c0725e1aa32fe6a155cc44d7806adf1b4a0f2643444f785af83f46aa0d"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/sfx/crunch.wav",
+   "bytes": 249644,
+   "sha256": "7c307b403267f8bc70c25e222eb9ef984cc862803f12e76232052ced805012c5"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/sfx/eating.wav",
+   "bytes": 403244,
+   "sha256": "fdc09c9ca8daf02c1fa0802445916b19ffae60ce0f162b14ecd421a5b9fecc92"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/sfx/glass.wav",
+   "bytes": 153644,
+   "sha256": "efd7239447079e96ef231ea49ccb906a71cce8186f655de3c197e7cc5d9c24ff"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/sfx/growl.wav",
+   "bytes": 153644,
+   "sha256": "51a636f1ce1730b5c234f3fda58d6077cc496d2c260e98f0002e4de8fdf87783"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/sfx/growth.wav",
+   "bytes": 307244,
+   "sha256": "55fed82cb53e6c78c3fd8cf9044f52680e792c3bcf536b27509258110a574dc2"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/sfx/paper.wav",
+   "bytes": 134444,
+   "sha256": "24dc1ef35aaf557f2428b9ea0a9834e4a2460208cd6364ada2ee17458f3c4bf5"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/sfx/phone.wav",
+   "bytes": 288044,
+   "sha256": "af270ac940a2b0ef512f43392fb268365fd608f1ed05b1cf42f5eecccb8627bd"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/sfx/portal.wav",
+   "bytes": 288044,
+   "sha256": "02a2ad2ff171ed6903e89ad2531c3b9090f991ed2d08a17ca4ab0f2b5119ba38"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/sfx/vulture.wav",
+   "bytes": 172844,
+   "sha256": "c1848d1646fc08ab68abd25a8f9ac9b06ecc1a0cc67bb5ebac080e9e783632e4"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/sfx/wind.wav",
+   "bytes": 768044,
+   "sha256": "d66ca7ef9c783c5816209c3fe53b902aa01af2ad7cdaa13128b12cb81e6d9138"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-cut-dec21/work/voice/K2-01.wav",
+   "bytes": 224300,
+   "sha256": "671b9203d14459ac2f85d7ff29096068ecb1182edc197cc37cfa7212df089141"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-cut-dec21/work/voice/K2-02.wav",
+   "bytes": 93228,
+   "sha256": "1177e66d25fff901766228fb2fd15dc1bc619723c979c6836ecb10006110ac0c"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-cut-dec21/work/voice/K2-03.wav",
+   "bytes": 127020,
+   "sha256": "2df7858ff396e00941330b13009a421bbe0b4de988abd123e52acb9424241d61"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-cut-dec21/work/voice/K2-04.wav",
+   "bytes": 64556,
+   "sha256": "54dd442fb6a6a24ca2570c273f37d9f60423bf1fd6151a87e331a482ba65c4b6"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-cut-dec21/work/voice/K2-05.wav",
+   "bytes": 75820,
+   "sha256": "7ac90b064059d7c57c9b91df4c663f37aee78f47c1f591ebe7270b7299afad63"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-cut-dec21/work/sfx/bell.wav",
+   "bytes": 192044,
+   "sha256": "58124fdd595f92845cfbac5731b3367dfeb37f43eb61d11890938919abc14850"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-cut-dec21/work/sfx/growl.wav",
+   "bytes": 153644,
+   "sha256": "51a636f1ce1730b5c234f3fda58d6077cc496d2c260e98f0002e4de8fdf87783"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-cut-dec21/work/sfx/portal.wav",
+   "bytes": 288044,
+   "sha256": "02a2ad2ff171ed6903e89ad2531c3b9090f991ed2d08a17ca4ab0f2b5119ba38"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-cut-dec21/work/sfx/wind.wav",
+   "bytes": 768044,
+   "sha256": "d66ca7ef9c783c5816209c3fe53b902aa01af2ad7cdaa13128b12cb81e6d9138"
+  }
+ ],
+ "blends_glbs_local": [
+  {
+   "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/concept-of-food.blend",
+   "bytes": 5109252,
+   "sha256": "aa7fc7eabad924faf1f473906c87ad736d2da33251f6e00772e484edba1ff406"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/ep02-props-master.blend",
+   "bytes": 39652120,
+   "sha256": "dbfbdc2ad9ab53937485d720d43ef4518f10825cc08037d1916960b6431ae181"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/kevin-farm.blend",
+   "bytes": 17086544,
+   "sha256": "0de7b61010a58f6ba4b96c61cd18ed00e1e336a9a5162a296496ce425733cc19"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/living-restaurant.blend",
+   "bytes": 5651772,
+   "sha256": "5d8d61fc297203c7a2059010fdbc96b6f6639208dc7bf3914c35d85ebc477b4e"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/mars-head.blend",
+   "bytes": 11090312,
+   "sha256": "e575d9caf46f1eebe7b1f5f32374812ce6eb0c053ddf8529b0662f7e522a81ce"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/sandwich-mirage.blend",
+   "bytes": 8426208,
+   "sha256": "88a95b291b7934cc41b3619140af67c370d3f4cb005ae1a429f3f24f088d8f1c"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/service-bell.blend",
+   "bytes": 4144500,
+   "sha256": "1f2e60e5f6885b32f09519cbd3ace490fedf86efa7a47f59bcdbddb634c54ea1"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/vulture-waiter.blend",
+   "bytes": 9346340,
+   "sha256": "ce725a19d21816b825eabd0a9ae8a9735acc0b64a8e13bc2b7b1ea614c4631ab"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/concept-of-food.glb",
+   "bytes": 565072,
+   "sha256": "2e0513cdecc8b4abd0b7cfc1d625992acd947c756407a1178df76325a864163e"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/kevin-farm.glb",
+   "bytes": 6077028,
+   "sha256": "b65f68b1beda0c91dad8661c4fdde64501fd660fcf15bdf76f6bcffd5c50b694"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/living-restaurant.glb",
+   "bytes": 869976,
+   "sha256": "be8ee0dc16ac6402b6c7bb21cece13b33cf158da21b96b68286362851e9a6a4d"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/mars-head.glb",
+   "bytes": 3794324,
+   "sha256": "b4fb3fa839b3339ec80ec0c072e3c37628506c3b6eb81dbc744669204aef30c2"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/sandwich-mirage.glb",
+   "bytes": 1670956,
+   "sha256": "aa79d34cfe372538dab95481c962d2064d22c75d372f4c3bca55af679aef0d10"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/service-bell.glb",
+   "bytes": 200224,
+   "sha256": "6590b4d0efcb6da13f3779cad2e733582cb6698a588567917fab071b886c65fe"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/vulture-waiter.glb",
+   "bytes": 1921388,
+   "sha256": "4ba9746249a648c780880d62ed17ca9e24f2ca69c43b3e45e8d026db781ffc74"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep1/cameo/cape-jones-spawn-walkmasc-capecloth-frontfix.glb",
+   "bytes": 48276016,
+   "sha256": "1674299887f8eb84dd81cdcac9a885766fc2049ba8d326523d9b6e76e9cf4acd"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep1/cameo/pantera/classic_V6_warpfix.glb",
+   "bytes": 10065072,
+   "sha256": "4ed2503f24e1f33a6a114fe5ac0351fd383ff1c50aec73e3175271ac494fd13a"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep1/fixed/curves_ep1.npz",
+   "bytes": 441032,
+   "sha256": "fb9fceaab47e667f187e55039136a885acbc42e3e11c5668c272a14959cea819"
+  },
+  {
+   "local_path": "~/workspace/god-molecule-ep1/fixed/curves_trim.npz",
+   "bytes": 165034,
+   "sha256": "52ecf6f0ef2ad16555c229cdd08a38f37ddcb6b0f567706181dd8d23c72bc053"
+  }
+ ],
+ "local_only_text_candidates_count": 107,
+ "honest_gaps_ranked": [
+  "1. 107 local-only timeline/edit/subtitle/script/builder text files (hashes in LOCAL_ONLY_MANIFEST.json) were NOT copied into repo in this pack: an execution-risk check on the inventory output prohibited copying/moving that content into a repository without owner plain yes. They remain local-only; content is at risk if disk is lost. Next: owner yes, then copy batched and verify origin/main.",
+  "2. Final/chunk videos, prop .blend/.glb, Kevin K2-06..21 wavs, SFX and Ep1 Mars wavs are local-only big media (hashes+paths in manifests), not in repo. Repo alone cannot re-render bit-identical episodes without restoring them or rebuilding from repo builders + re-pulled assets.",
+  "3. Ep2 Mars M2-01..30 and waiter W2-01..04 recordings do not exist yet (owner records); Ep2 is picture-complete with silent subtitle slots, not fully voiced.",
+  "4. Which local file is byte-identical to the posted YouTube Ep1 upload is not proven in repo records; coherent v2 hash matches its repo MANIFEST.txt, posted cut stays untouched either way.",
+  "5. Kevin Rhubarb phoneme lip plate and farm chant mouth/arms still owed (REMAINING_BATCHES.md); nextcut plate square inset pre-existing defect named in v2 report."
+ ]
+}
