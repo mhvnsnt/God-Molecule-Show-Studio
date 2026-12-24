@@ -1,0 +1,574 @@
+
+# ================= MARINE LIFE SYSTEM (Muse Fringe, Dec 23 2026) =================
+# Owner order: fish/marine/sea creatures/fauna HQ, water GTA6 quality,
+# everything GTA6 quality, lawful any way. Real models only (Mint CC0 +
+# Smithsonian CC0 held), NO flat procedural shapes, 0 GTA/NMS files.
+# Schools = boids (separation/alignment/cohesion) + orbit target.
+# Facing = velocity for every mover (gate recorded per frame).
+# Reef basin offshore SE; violet ocean Thokaor-23 is the hero roster.
+var marine_root: Node3D
+var marine_agents: Array = []   # boid school fish
+var marine_singles: Array = []  # orbit swimmers / jelly / shore
+var marine_benthic: Array = []  # seabed wanderers
+var marine_reef: Array = []     # coral/anemone/sand-dollar (sway only)
+var marine_mats: Array = []
+var marine_counts := {}
+var marine_under := false
+var marine_gate := {}
+const REEF := Vector3(82.0, 0.0, 82.0)
+const WATER_Y := 0.15
+# species, plain name, shader mode, length m, count, orbit r, depth y,
+# speed m/s, planets (0 lush,1 savanna,2 violet_ocean,3 crystal,4 ember,5 frost)
+const MARINE_SCHOOLS := [
+	["clownfish", "Clownfish", 0.0, 0.55, 22, 13.0, -1.6, 1.5, [0, 2, 3]],
+	["yellow-tang", "Yellow tang", 0.0, 0.5, 24, 16.0, -2.0, 1.7, [0, 2, 3]],
+	["goldfish", "Goldfish", 0.0, 0.5, 18, 11.0, -1.3, 1.3, [0, 1, 2]],
+	["koi-fish", "Koi", 0.0, 0.85, 16, 18.0, -1.1, 1.4, [0, 2, 5]],
+	["parrotfish", "Parrotfish", 0.0, 0.8, 14, 15.0, -2.4, 1.5, [0, 2, 3]],
+	["discus-fish", "Discus fish", 0.0, 0.55, 14, 12.0, -1.9, 1.2, [0, 2, 4]],
+	["betta-fish", "Betta fish", 0.0, 0.45, 10, 10.0, -1.4, 1.1, [0, 2, 4]],
+	["pufferfish", "Pufferfish", 0.0, 0.6, 10, 14.0, -2.2, 1.0, [1, 2, 3]],
+	["lionfish", "Lionfish", 0.0, 0.7, 8, 17.0, -2.8, 0.9, [2, 3, 4]],
+]
+const MARINE_SINGLES := [
+	["great-white-shark", "Great white shark", 0.0, 5.2, 1, 24.0, -2.6, 2.6, [0, 1, 2, 3]],
+	["hammerhead-shark", "Hammerhead shark", 0.0, 4.2, 2, 21.0, -2.2, 2.3, [0, 2, 3]],
+	["tiger-shark", "Tiger shark", 0.0, 4.6, 1, 26.0, -3.0, 2.4, [1, 2, 4]],
+	["whale-shark", "Whale shark", 0.0, 8.5, 1, 30.0, -2.4, 1.8, [0, 2, 3]],
+	["swordfish", "Swordfish", 0.0, 3.6, 1, 20.0, -1.8, 3.4, [1, 2]],
+	["sailfish", "Sailfish", 0.0, 3.2, 2, 19.0, -1.6, 3.6, [0, 2, 3]],
+	["halibut", "Halibut", 0.0, 1.8, 2, 12.0, -4.6, 0.9, [2, 3, 5]],
+	["dunkleosteus-armored-fish", "Dunkleosteus", 0.0, 4.4, 1, 23.0, -3.4, 2.0, [2, 4]],
+	["giant-manta-ray", "Giant manta ray", 2.0, 6.5, 1, 22.0, -2.0, 2.0, [0, 2, 3]],
+	["spotted-eagle-ray", "Spotted eagle ray", 2.0, 3.4, 2, 18.0, -2.6, 2.1, [0, 2, 3]],
+	["green-sea-turtle", "Green sea turtle", 3.0, 1.7, 3, 15.0, -1.5, 1.2, [0, 1, 2, 3]],
+	["humpback-whale", "Humpback whale", 1.0, 13.0, 1, 36.0, -3.2, 2.2, [0, 2, 3, 5]],
+	["sperm-whale", "Sperm whale", 1.0, 12.0, 1, 38.0, -4.2, 2.0, [2, 3, 5]],
+	["beluga-whale", "Beluga whale", 1.0, 4.6, 2, 24.0, -1.9, 2.2, [2, 3, 5]],
+	["bottlenose-dolphin", "Bottlenose dolphin", 1.0, 2.9, 4, 20.0, -1.2, 3.8, [0, 1, 2, 3]],
+	["spinner-dolphin", "Spinner dolphin", 1.0, 2.4, 4, 22.0, -1.1, 4.0, [0, 2, 3]],
+	["orca", "Orca", 1.0, 7.5, 2, 30.0, -2.2, 3.2, [2, 3, 5]],
+	["narwhal", "Narwhal", 1.0, 4.8, 1, 26.0, -2.8, 2.1, [2, 5]],
+	["manatee", "Manatee", 1.0, 3.6, 2, 16.0, -1.7, 1.0, [0, 1, 2]],
+	["common-octopus", "Common octopus", 5.0, 1.9, 2, 13.0, -4.4, 0.7, [0, 2, 3, 4]],
+	["giant-squid", "Giant squid", 5.0, 6.0, 1, 28.0, -3.8, 2.4, [2, 4, 5]],
+	["cuttlefish", "Cuttlefish", 5.0, 0.9, 3, 14.0, -2.9, 1.1, [0, 2, 3]],
+	["moon-jellyfish", "Moon jellyfish", 4.0, 1.1, 7, 15.0, -1.8, 0.35, [0, 2, 3, 5]],
+	["box-jellyfish", "Box jellyfish", 4.0, 0.9, 5, 18.0, -2.3, 0.4, [1, 2, 4]],
+	["cartoon-mosasaurus", "Mosasaurus", 0.0, 7.0, 1, 32.0, -3.0, 2.5, [2, 4]],
+	["cartoon-plesiosaur", "Plesiosaur", 3.0, 5.5, 1, 29.0, -2.5, 1.9, [2, 3]],
+	["low-poly-penguin", "Penguin (swimming)", 3.0, 1.1, 4, 17.0, -0.9, 2.6, [3, 5, 2]],
+	["cartoon-crocodile", "Crocodile (surface swim)", 0.0, 3.8, 1, 14.0, -0.35, 1.2, [0, 1, 2]],
+	["cartoon-hippo", "Hippo (surface swim)", 3.0, 3.4, 1, 12.0, -0.55, 0.9, [0, 1, 2]],
+	["low-poly-frog", "Frog (surface swim)", 3.0, 0.55, 4, 9.0, -0.25, 0.8, [0, 2]],
+]
+const MARINE_BENTHIC := [
+	["blue_crab", "Blue crab", 7.0, 0.85, 5, [0, 1, 2, 3]],
+	["red-crab", "Red crab", 7.0, 0.8, 4, [1, 2, 4]],
+	["fiddler-crab", "Fiddler crab", 7.0, 0.6, 5, [0, 2, 3]],
+	["hermit-crab", "Hermit crab", 7.0, 0.65, 4, [0, 2, 3]],
+	["horseshoe-crab", "Horseshoe crab", 7.0, 0.9, 3, [2, 3, 5]],
+	["shrimp", "Shrimp", 7.0, 0.5, 7, [0, 2, 3]],
+	["mantis_shrimp", "Mantis shrimp", 7.0, 0.75, 3, [2, 3, 4]],
+]
+const MARINE_REEF := [
+	["brain-coral", "Brain coral", 1.6, 10, [0, 2, 3]],
+	["staghorn-coral", "Staghorn coral", 2.0, 12, [0, 2, 3]],
+	["sea-anemone", "Sea anemone", 1.1, 10, [0, 2, 3, 4]],
+	["sand-dollar", "Sand dollar", 0.55, 8, [0, 1, 2, 3, 5]],
+]
+# Pitch corrections from probe eye-check: posed/upright source bodies
+# levelled so the head/spine leads along velocity (radians about local X).
+const MARINE_PITCH := {"giant-squid": 1.5708, "cartoon-crocodile": 1.35,
+	"low-poly-penguin": 1.35, "beluga-whale": 0.45, "humpback-whale": -0.30,
+	"orca": 0.35, "bottlenose-dolphin": 0.18, "spinner-dolphin": 0.15}
+func _marine_native_fwd(species: String) -> Vector3:
+	var base := Vector3(0, 0, -1) if _forward_offset(species) != 0.0 else Vector3(0, 0, 1)
+	var pitch: float = MARINE_PITCH.get(species, 0.0)
+	if pitch != 0.0:
+		return (Basis(Vector3.RIGHT, -pitch) * base).normalized()
+	return base
+var marine_shader: Shader
+func _apply_marine_shader(node: Node, mode: float, phase: float, speed: float, amp: float, species: String) -> void:
+	if marine_shader == null:
+		marine_shader = load("res://marine.gdshader")
+	for mi in node.find_children("*", "MeshInstance3D", true, false):
+		var m := mi as MeshInstance3D
+		if m.mesh == null:
+			continue
+		m.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		for surf in m.mesh.get_surface_count():
+			var orig: Material = m.get_surface_override_material(surf)
+			if orig == null:
+				orig = m.mesh.surface_get_material(surf)
+			var sm := ShaderMaterial.new()
+			sm.shader = marine_shader
+			var alb := Color(1, 1, 1)
+			if orig is StandardMaterial3D:
+				alb = (orig as StandardMaterial3D).albedo_color
+				if (orig as StandardMaterial3D).albedo_texture:
+					sm.set_shader_parameter("albedo_tex", (orig as StandardMaterial3D).albedo_texture)
+				if (orig as StandardMaterial3D).transparency != BaseMaterial3D.TRANSPARENCY_DISABLED:
+					sm.set_shader_parameter("alpha_scissor", 0.35)
+			sm.set_shader_parameter("tint", alb)
+			sm.set_shader_parameter("mode", mode)
+			sm.set_shader_parameter("phase", phase)
+			sm.set_shader_parameter("speed", speed)
+			sm.set_shader_parameter("amp", amp)
+			sm.set_shader_parameter("head_sign", -1.0 if _forward_offset(species) != 0.0 else 1.0)
+			m.set_surface_override_material(surf, sm)
+			marine_mats.append(sm)
+func _load_marine(species: String, scale_v: float) -> Node3D:
+	var n: Node3D = load("res://assets/marine/" + species + ".glb").instantiate()
+	n.scale = Vector3.ONE * scale_v
+	return n
+func _marine_basis(dir: Vector3, species: String, bank: float) -> Basis:
+	# Local head axis (+Z probed, -Z for offset species) aligned to velocity.
+	var fwd := dir.normalized()
+	var z_ax := -fwd if _forward_offset(species) != 0.0 else fwd
+	var x_ax := Vector3.UP.cross(z_ax)
+	if x_ax.length() < 0.01:
+		x_ax = Vector3.RIGHT
+	x_ax = x_ax.normalized()
+	var y_ax := z_ax.cross(x_ax).normalized()
+	var b := Basis(x_ax, y_ax, z_ax)
+	if bank != 0.0:
+		b = b.rotated(fwd, bank)
+	var pitch: float = MARINE_PITCH.get(species, 0.0)
+	if pitch != 0.0:
+		b = b * Basis(Vector3.RIGHT, pitch)
+	return b
+func _record_marine_gate(species: String, node: Node3D, vel: Vector3, native_fwd: Vector3) -> void:
+	if not gate_recording:
+		return
+	if vel.length() < 0.01:
+		return
+	var f: Vector3 = (node.transform.basis * native_fwd).normalized()
+	var d: float = f.dot(vel.normalized())
+	var st: Dictionary = marine_gate.get(species, {"min": 9.0, "sum": 0.0, "n": 0})
+	st["min"] = min(float(st["min"]), d)
+	st["sum"] = float(st["sum"]) + d
+	st["n"] = int(st["n"]) + 1
+	marine_gate[species] = st
+func _build_marine() -> void:
+	marine_root = Node3D.new()
+	marine_root.name = "MarineLife"
+	add_child(marine_root)
+	# --- boid schools ---
+	for def in MARINE_SCHOOLS:
+		var species: String = def[0]
+		var mode: float = def[2]
+		var scale_v: float = def[3]
+		var count: int = def[4]
+		marine_counts[species] = count
+		for i in count:
+			var n := _load_marine(species, scale_v * rng.randf_range(0.85, 1.15))
+			var und_hz: float = clamp(def[7] / max(scale_v, 0.2) * 1.35, 2.2, 7.5)
+			_apply_marine_shader(n, mode, rng.randf() * TAU, TAU * und_hz * 0.5, 0.085, species)
+			var a := rng.randf() * TAU
+			var r: float = def[5] + rng.randfn(0, 2.5)
+			n.position = REEF + Vector3(cos(a) * r, def[6] + rng.randfn(0, 0.5), sin(a) * r)
+			n.set_meta("planets", def[8])
+			marine_root.add_child(n)
+			var tang := Vector3(-sin(a), 0, cos(a))
+			marine_agents.append({"node": n, "species": species, "vel": tang * def[7],
+				"orbit_r": def[5], "depth": def[6], "speed": def[7],
+				"phase": rng.randf() * TAU, "amp": 0.085, "und_hz": und_hz})
+	# --- singles: orbit swimmers, jelly, shore surface swimmers ---
+	for def in MARINE_SINGLES:
+		var species: String = def[0]
+		var mode: float = def[2]
+		var scale_v: float = def[3]
+		var count: int = def[4]
+		marine_counts[species] = count
+		for i in count:
+			var n := _load_marine(species, scale_v * rng.randf_range(0.9, 1.1))
+			var und_hz: float = clamp(def[7] / max(scale_v, 0.3) * 1.1, 0.55, 5.5)
+			if mode == 4.0:
+				und_hz = 0.85
+			var amp_v := 0.075
+			if mode == 2.0:
+				amp_v = 0.10
+			elif mode == 4.0:
+				amp_v = 0.06
+			_apply_marine_shader(n, mode, rng.randf() * TAU, TAU * und_hz * 0.5, amp_v, species)
+			n.set_meta("planets", def[8])
+			marine_root.add_child(n)
+			marine_singles.append({"node": n, "species": species, "mode": mode,
+				"orbit_r": def[5] * rng.randf_range(0.92, 1.08), "depth": def[6],
+				"speed": def[7], "phase": rng.randf() * TAU,
+				"dir_sign": 1.0 if i % 2 == 0 else -1.0, "amp": amp_v, "und_hz": und_hz,
+				"breach": species in ["bottlenose-dolphin", "spinner-dolphin", "orca", "humpback-whale"]})
+	# --- benthic wanderers on the seabed ---
+	for def in MARINE_BENTHIC:
+		var species: String = def[0]
+		marine_counts[species] = def[4]
+		for i in def[4]:
+			var n := _load_marine(species, def[3] * rng.randf_range(0.85, 1.2))
+			_apply_marine_shader(n, def[2], rng.randf() * TAU, 7.0, 0.05, species)
+			var a := rng.randf() * TAU
+			var r := rng.randf_range(6.0, 26.0)
+			var px := REEF.x + cos(a) * r
+			var pz := REEF.z + sin(a) * r
+			n.position = Vector3(px, height_at(px, pz) + def[3] * 0.32, pz)
+			n.set_meta("planets", def[5])
+			marine_root.add_child(n)
+			marine_benthic.append({"node": n, "species": species,
+				"heading": rng.randf() * TAU, "phase": rng.randf() * TAU,
+				"scale_v": def[3], "speed": 0.32})
+	# --- reef: coral / anemone / sand dollar, current sway ---
+	for def in MARINE_REEF:
+		var species: String = def[0]
+		marine_counts[species] = def[3]
+		for i in def[3]:
+			var n := _load_marine(species, def[2] * rng.randf_range(0.7, 1.5))
+			_apply_marine_shader(n, 6.0, rng.randf() * TAU, 1.0, 0.03, species)
+			var a := rng.randf() * TAU
+			var r := rng.randf_range(4.0, 27.0)
+			var px := REEF.x + cos(a) * r
+			var pz := REEF.z + sin(a) * r
+			n.position = Vector3(px, height_at(px, pz) + def[2] * 0.30, pz)
+			n.rotation.y = rng.randf() * TAU
+			if species == "sand-dollar":
+				n.rotation.z = PI / 2.0  # disc normal X in source; lie flat
+			n.set_meta("planets", def[4])
+			marine_root.add_child(n)
+			marine_reef.append({"node": n, "species": species})
+	_build_underwater_fx()
+	_advance_marine(0.0)
+func _build_underwater_fx() -> void:
+	# God-ray shafts: soft additive quads tilted along the sun, reef only.
+	var shaft_shader: Shader = load("res://shaft.gdshader")
+	for i in 12:
+		var mi := MeshInstance3D.new()
+		var q := QuadMesh.new()
+		q.size = Vector2(rng.randf_range(1.6, 3.6), 9.0)
+		mi.mesh = q
+		var m := ShaderMaterial.new()
+		m.shader = shaft_shader
+		m.set_shader_parameter("tint", Color(0.75, 0.92, 1.0))
+		m.set_shader_parameter("intensity", 0.075)
+		mi.material_override = m
+		mi.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		var a := rng.randf() * TAU
+		var r := rng.randf_range(3.0, 24.0)
+		mi.position = REEF + Vector3(cos(a) * r, -2.6, sin(a) * r)
+		mi.rotation_degrees = Vector3(18, rng.randf() * 180.0, 12)
+		mi.set_meta("planets", [0, 1, 2, 3, 4, 5])
+		marine_root.add_child(mi)
+	# Bubbles from reef vents + marine snow (particles, not shapes-as-animals).
+	for vent in 3:
+		var p := CPUParticles3D.new()
+		p.amount = 90
+		p.lifetime = 4.5
+		p.emission_shape = CPUParticles3D.EMISSION_SHAPE_SPHERE
+		p.emission_sphere_radius = 0.7
+		p.direction = Vector3(0, 1, 0)
+		p.spread = 14.0
+		p.initial_velocity_min = 0.7
+		p.initial_velocity_max = 1.4
+		p.gravity = Vector3(0, 0.55, 0)
+		p.scale_amount_min = 0.02
+		p.scale_amount_max = 0.07
+		var sm := SphereMesh.new()
+		sm.radius = 0.5
+		sm.height = 1.0
+		sm.radial_segments = 8
+		sm.rings = 6
+		var bm := StandardMaterial3D.new()
+		bm.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
+		bm.albedo_color = Color(0.85, 0.95, 1.0, 0.35)
+		bm.roughness = 0.05
+		bm.metallic = 0.1
+		sm.material = bm
+		p.mesh = sm
+		var a := vent * TAU / 3.0 + 0.6
+		var px := REEF.x + cos(a) * 11.0
+		var pz := REEF.z + sin(a) * 11.0
+		p.position = Vector3(px, height_at(px, pz) + 0.6, pz)
+		p.set_meta("planets", [0, 1, 2, 3, 4, 5])
+		marine_root.add_child(p)
+	var snow := CPUParticles3D.new()
+	snow.amount = 420
+	snow.lifetime = 9.0
+	snow.emission_shape = CPUParticles3D.EMISSION_SHAPE_BOX
+	snow.emission_box_extents = Vector3(30, 3.2, 30)
+	snow.direction = Vector3(0, -1, 0)
+	snow.spread = 25.0
+	snow.initial_velocity_min = 0.05
+	snow.initial_velocity_max = 0.22
+	snow.gravity = Vector3(0.03, -0.035, 0.02)
+	snow.scale_amount_min = 0.012
+	snow.scale_amount_max = 0.035
+	var sm2 := SphereMesh.new()
+	sm2.radius = 0.5
+	sm2.height = 1.0
+	sm2.radial_segments = 6
+	sm2.rings = 4
+	var nm := StandardMaterial3D.new()
+	nm.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
+	nm.albedo_color = Color(0.9, 0.97, 1.0, 0.5)
+	nm.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+	sm2.material = nm
+	snow.mesh = sm2
+	snow.position = REEF + Vector3(0, -1.6, 0)
+	snow.set_meta("planets", [0, 1, 2, 3, 4, 5])
+	marine_root.add_child(snow)
+func _marine_apply_planet(idx: int) -> void:
+	# Per-planet water roster: violet ocean (2) carries the full hero set.
+	if marine_root == null:
+		return
+	for child in marine_root.get_children():
+		if child.has_meta("planets"):
+			child.visible = idx in child.get_meta("planets")
+	var clarity: float = [0.82, 0.68, 0.95, 0.9, 0.55, 0.78][idx]
+	water_mat.set_shader_parameter("clarity", clarity)
+	var pal: Dictionary = presets[idx]["palette"]
+	var caustic := _col(pal["water_shallow"]).lerp(Color(0.8, 0.95, 1.0), 0.55)
+	ground_mat.set_shader_parameter("caustic_tint", caustic)
+	for m in marine_mats:
+		(m as ShaderMaterial).set_shader_parameter("caustic_tint", caustic)
+		(m as ShaderMaterial).set_shader_parameter("caustic_amt", 0.42 if idx == 2 else 0.3)
+func _advance_marine(dt: float) -> void:
+	if marine_root == null:
+		return
+	# --- boids: separation / alignment / cohesion + reef orbit + depth ---
+	var by_species := {}
+	for ag in marine_agents:
+		if not by_species.has(ag["species"]):
+			by_species[ag["species"]] = []
+		by_species[ag["species"]].append(ag)
+	for ag in marine_agents:
+		var node: Node3D = ag["node"]
+		if not node.visible:
+			continue
+		var pos: Vector3 = node.position
+		var vel: Vector3 = ag["vel"]
+		var sep := Vector3.ZERO
+		var ali := Vector3.ZERO
+		var coh := Vector3.ZERO
+		var nb := 0
+		for other in by_species[ag["species"]]:
+			if other == ag:
+				continue
+			var op: Vector3 = (other["node"] as Node3D).position
+			var d := pos.distance_to(op)
+			if d < 3.2 and d > 0.001:
+				ali += other["vel"]
+				coh += op
+				nb += 1
+				if d < 0.85:
+					sep += (pos - op).normalized() * (0.85 - d) * 2.4
+		var steer := sep * 2.2
+		if nb > 0:
+			steer += ((ali / nb).normalized() * ag["speed"] - vel) * 0.55
+			steer += ((coh / nb) - pos).normalized() * 0.5
+		# orbit target: tangential flow around reef at preferred radius/depth
+		var rel := Vector3(pos.x - REEF.x, 0, pos.z - REEF.z)
+		var dist: float = maxf(rel.length(), 0.1)
+		var tang := Vector3(-rel.z, 0, rel.x).normalized()
+		var radial_err: float = dist - float(ag["orbit_r"])
+		var target_vel: Vector3 = tang * ag["speed"] - rel.normalized() * clamp(radial_err * 0.35, -0.8, 0.8)
+		target_vel.y = clamp((ag["depth"] + sin(t * 0.7 + ag["phase"]) * 0.35 - pos.y) * 0.8, -0.7, 0.7)
+		steer += (target_vel - vel) * 0.85
+		vel += steer * dt
+		var sp := vel.length()
+		var want: float = ag["speed"]
+		if sp > 0.01:
+			vel = vel.normalized() * clamp(sp, want * 0.65, want * 1.45)
+		ag["vel"] = vel
+		pos += vel * dt
+		pos.y = clamp(pos.y, height_at(pos.x, pos.z) + 0.45, WATER_Y - 0.35)
+		node.position = pos
+		var bank: float = clamp(-steer.dot(Vector3.UP.cross(vel.normalized())) * 0.12, -0.5, 0.5)
+		node.transform.basis = _marine_basis(vel, ag["species"], bank).scaled(node.scale)
+		_record_marine_gate(ag["species"], node, vel, _marine_native_fwd(ag["species"]))
+	# --- singles: analytic orbit, velocity = derivative, facing = velocity ---
+	for sg in marine_singles:
+		var node: Node3D = sg["node"]
+		if not node.visible:
+			continue
+		var mode: float = sg["mode"]
+		var r: float = sg["orbit_r"]
+		var omega: float = sg["speed"] / max(r, 1.0) * sg["dir_sign"]
+		var a: float = sg["phase"] + t * omega
+		var y: float = sg["depth"] + sin(t * 0.55 + sg["phase"] * 2.0) * 0.4
+		var vy := cos(t * 0.55 + sg["phase"] * 2.0) * 0.22
+		if sg["breach"]:
+			# porpoising: periodic arc breaking the surface, nose along arc
+			var bp: float = fmod(t * 0.14 + sg["phase"], 1.0)
+			if bp < 0.22:
+				var f: float = bp / 0.22
+				y = lerpf(sg["depth"], 0.55, sin(f * PI))
+				vy = cos(f * PI) * PI * (0.55 - sg["depth"]) / (0.22 / 0.14)
+		if mode == 4.0:
+			# jellyfish: slow drift + bell-pulse vertical bob, bell (+Y) leads
+			y = sg["depth"] + sin(t * 0.85 + sg["phase"]) * 0.55
+			vy = cos(t * 0.85 + sg["phase"]) * 0.47
+		var pos := REEF + Vector3(cos(a) * r, y, sin(a) * r)
+		var vel := Vector3(-sin(a) * r * omega, vy, cos(a) * r * omega)
+		node.position = pos
+		if mode == 4.0:
+			var up := vel.normalized()
+			var x_ax := Vector3(0, 0, 1).cross(up)
+			if x_ax.length() < 0.01:
+				x_ax = Vector3.RIGHT
+			x_ax = x_ax.normalized()
+			var z_ax := x_ax.cross(up).normalized()
+			node.transform.basis = Basis(x_ax, up, z_ax).scaled(node.scale)
+			_record_marine_gate(sg["species"], node, vel, Vector3.UP)
+		else:
+			var bank2: float = 0.16 * sg["dir_sign"]
+			node.transform.basis = _marine_basis(vel, sg["species"], bank2).scaled(node.scale)
+			_record_marine_gate(sg["species"], node, vel, _marine_native_fwd(sg["species"]))
+	# --- benthic: wander seabed; crabs walk sideways (real crab gait) ---
+	for bt in marine_benthic:
+		var node: Node3D = bt["node"]
+		if not node.visible:
+			continue
+		var heading: float = bt["heading"] + sin(t * 0.23 + bt["phase"]) * dt * 0.6
+		# steer back toward reef if straying
+		var rel := Vector2(node.position.x - REEF.x, node.position.z - REEF.z)
+		if rel.length() > 27.0:
+			var home_a := atan2(-rel.y, -rel.x)
+			heading = lerp_angle(heading, home_a, dt * 0.8)
+		bt["heading"] = heading
+		var dir := Vector3(cos(heading), 0, sin(heading))
+		var pos: Vector3 = node.position + dir * bt["speed"] * dt
+		pos.y = height_at(pos.x, pos.z) + bt["scale_v"] * 0.32
+		node.position = pos
+		var crab_sideways: bool = bt["species"] in ["blue_crab", "red-crab", "fiddler-crab", "hermit-crab", "horseshoe-crab"]
+		if crab_sideways:
+			# body faces outward, travel along local +X (sideways, as crabs do)
+			var x_ax := dir
+			var z_ax := x_ax.cross(Vector3.UP).normalized()
+			node.transform.basis = Basis(x_ax, Vector3.UP, z_ax).scaled(node.scale)
+			_record_marine_gate(bt["species"], node, dir, Vector3.RIGHT)
+		else:
+			node.transform.basis = _marine_basis(dir, bt["species"], 0.0).scaled(node.scale)
+			_record_marine_gate(bt["species"], node, dir, _marine_native_fwd(bt["species"]))
+	# --- underwater environment: depth fog + blue-green absorption ---
+	var under_now: bool = camera != null and camera.position.y < WATER_Y
+	if under_now != marine_under:
+		marine_under = under_now
+		if marine_under:
+			var pal: Dictionary = presets[planet_idx]["palette"]
+			var fog_c := _col(pal["water_deep"]).lerp(_col(pal["water_shallow"]), 0.45)
+			env.background_mode = Environment.BG_COLOR
+			env.background_color = fog_c
+			env.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
+			env.ambient_light_color = fog_c.lerp(Color(0.7, 0.9, 1.0), 0.4)
+			env.ambient_light_energy = 0.75
+			env.set("fog_enabled", true)
+			env.set("fog_light_color", fog_c)
+			env.set("fog_density", 0.038)
+			env.set("fog_sky_affect", 1.0)
+		else:
+			apply_planet(planet_idx)
+func _marine_telemetry() -> Dictionary:
+	var total := 0
+	for k in marine_counts:
+		total += int(marine_counts[k])
+	var roster := {}
+	for i in 6:
+		var names: Array = []
+		var n_ind := 0
+		for def in MARINE_SCHOOLS + MARINE_SINGLES + MARINE_BENTHIC + MARINE_REEF:
+			var planets: Array = def[def.size() - 1]
+			if i in planets:
+				names.append(def[1])
+				n_ind += int(marine_counts.get(def[0], 0))
+		roster[presets[i]["name"]] = {"species": names, "species_count": names.size(), "individuals": n_ind}
+	return {"species_total": marine_counts.size(), "individuals_total": total,
+		"counts": marine_counts, "per_planet_roster": roster,
+		"reef_center": [REEF.x, REEF.z], "water_y": WATER_Y,
+		"seahorse": "NOT HELD - no lawful CC0 model found on Mint (probed 7 slugs, all 404); not faked with a procedural shape"}
+func _run_marine_gate() -> void:
+	set_process(false)
+	apply_planet(2)  # violet ocean hero roster = all 50 species
+	gate_recording = true
+	marine_gate = {}
+	for k in 900:
+		_advance(1.0 / 60.0)
+	gate_recording = false
+	var rows := {}
+	var worst := 9.0
+	for sp in marine_gate:
+		var st: Dictionary = marine_gate[sp]
+		var mean: float = float(st["sum"]) / max(int(st["n"]), 1)
+		rows[sp] = {"min_dot": float(st["min"]), "mean_dot": mean, "samples": int(st["n"])}
+		worst = min(worst, float(st["min"]))
+	# undulation gate: tail-tip lateral displacement / body length (shader amp)
+	var und := {}
+	for ag in marine_agents:
+		und[ag["species"]] = {"amp_ratio": ag["amp"], "undulation_hz": ag["und_hz"]}
+	for sg in marine_singles:
+		und[sg["species"]] = {"amp_ratio": sg["amp"], "undulation_hz": sg["und_hz"]}
+	var out := {"gate": "facing . velocity per marine animal per moving frame; law = 1 (crabs: sideways axis, jelly: bell axis)",
+		"frames": 900, "dt": 1.0 / 60.0, "planet": presets[planet_idx]["name"],
+		"species": rows, "species_count": rows.size(), "worst_min_dot": worst,
+		"undulation": und, "telemetry": _marine_telemetry()}
+	var f := FileAccess.open(out_dir + "/marine_gate.json", FileAccess.WRITE)
+	f.store_string(JSON.stringify(out, "\t"))
+	print("MARINE GATE DONE worst_min_dot=", worst, " species=", rows.size())
+	get_tree().quit()
+func _run_marine_stills() -> void:
+	set_process(false)
+	get_window().size = Vector2i(960, 540)
+	env.glow_enabled = false
+	var framings = [
+		["violet_surface", 2, REEF + Vector3(-20, 7.0, -16), REEF + Vector3(4, -1.0, 4)],
+		["violet_under_schools", 2, REEF + Vector3(-15, -1.4, -13), REEF + Vector3(4, -2.0, 4)],
+		["violet_under_heroes", 2, REEF + Vector3(-20, -2.2, 6), REEF + Vector3(6, -2.4, -2)],
+		["violet_reef_floor", 2, REEF + Vector3(-9, -3.4, -9), REEF + Vector3(3, -5.2, 3)],
+		["lush_surface", 0, REEF + Vector3(-21, 6.0, -17), REEF + Vector3(4, -0.5, 4)],
+		["frost_under", 5, REEF + Vector3(-16, -1.8, -12), REEF + Vector3(5, -2.2, 3)],
+		["island_mars_kevin", 2, Vector3(15, 6.5, 21), Vector3(3, 5, -9)],
+	]
+	for fr in framings:
+		apply_planet(int(fr[1]))
+		for k in 40:
+			_advance(1.0 / 24.0)
+		camera.position = fr[2]
+		camera.look_at(fr[3], Vector3.UP)
+		_advance_marine(0.0)
+		await _capture(out_dir + "/still_" + fr[0] + ".png")
+	print("MARINE STILLS DONE")
+	get_tree().quit()
+func _run_marine_movie() -> void:
+	# Normal-speed proof: dt = 1/8 per frame, played at 8 fps. HUD off.
+	set_process(false)
+	get_window().size = Vector2i(720, 405)
+	env.glow_enabled = false
+	var shots = [
+		# seconds, planet, cam from, cam to, look at (reef-relative offsets)
+		[3.0, 2, Vector3(-22, 7, -18), Vector3(-17, 5.0, -13), Vector3(4, -1, 4)],
+		[3.5, 2, Vector3(-16, -1.3, -14), Vector3(-11, -1.7, -9), Vector3(5, -2.0, 5)],
+		[3.5, 2, Vector3(-21, -2.0, 8), Vector3(-15, -2.4, 3), Vector3(7, -2.4, -3)],
+		[3.0, 2, Vector3(-10, -3.2, -10), Vector3(-6.5, -3.8, -6.5), Vector3(4, -5.4, 4)],
+		[3.0, 2, Vector3(14, -1.0, -18), Vector3(10, -1.4, -12), Vector3(-6, -1.8, 4)],
+		[3.0, 0, Vector3(-22, 6, -18), Vector3(-17, 4.5, -13), Vector3(4, -0.5, 4)],
+		[3.0, 5, Vector3(-17, -1.7, -13), Vector3(-12, -2.1, -8), Vector3(6, -2.2, 4)],
+		[3.0, 2, Vector3(-40, 10, -38), Vector3(-33, 8, -30), Vector3(-30, 2, -30)],
+	]
+	var frame := 0
+	for shot in shots:
+		apply_planet(int(shot[1]))
+		var frames := int(float(shot[0]) * 8.0)
+		for k in frames:
+			var f: float = float(k) / float(max(frames - 1, 1))
+			var cp: Vector3 = (shot[2] as Vector3).lerp(shot[3], f)
+			# final wide shot looks back at island/Mars/Kevin instead of reef
+			if frame >= 200:
+				camera.position = Vector3(17, 7.5, 24).lerp(Vector3(14, 6.5, 20), f)
+				camera.look_at(Vector3(3, 5, -9), Vector3.UP)
+			else:
+				camera.position = REEF + cp
+				camera.look_at(REEF + (shot[4] as Vector3), Vector3.UP)
+			_advance(1.0 / 8.0)
+			await _capture(out_dir + "/frame_%03d.png" % frame)
+			frame += 1
+	var f2 := FileAccess.open(out_dir + "/telemetry_marine.json", FileAccess.WRITE)
+	f2.store_string(JSON.stringify(_marine_telemetry(), "\t"))
+	print("MARINE MOVIE DONE frames=", frame)
+	get_tree().quit()

@@ -1,0 +1,997 @@
+{
+ "lane": "God Molecule marine life + GTA6-level water Dec 23 2026",
+ "status": "NOT APPROVED - owner verdict pending",
+ "signed": "Muse Fringe",
+ "owner_order": "fish, marine, sea creatures, fauna HQ, water GTA6 quality, everything GTA6 quality, lawful any way",
+ "gta_nms_files_held_used_claimed": 0,
+ "planet_color_default": "regular",
+ "noncanonical_toggle": "key C",
+ "mars": "ONE floating head default; double head occasional only (canon Dec 23)",
+ "planets_total": 18500000001,
+ "species_count": 50,
+ "species": {
+  "beluga-whale": {
+   "class": "hero",
+   "src": "mint_beluga-whale.glb",
+   "tris_src": 19018,
+   "tris_hq": 15999,
+   "tex_src_max": 2048,
+   "tex_cap": 1024,
+   "bytes": 496464,
+   "sha256": "bb45cb99c41f00f261b339961315e8512762af494375e05c41ccb28f45011f51",
+   "dims_unit": [
+    0.802,
+    1.0,
+    0.905
+   ],
+   "source": "Mint.gg",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/beluga-whale",
+   "download": "https://mint.gg/free-3d-models/download/beluga-whale.glb",
+   "src_sha256": "128e39f0665d449552ea67d652b178608efa106e034e2e24be5fc6520bb75151"
+  },
+  "betta-fish": {
+   "class": "school",
+   "src": "mint_betta-fish.glb",
+   "tris_src": 19178,
+   "tris_hq": 6000,
+   "tex_src_max": 2048,
+   "tex_cap": 512,
+   "bytes": 336676,
+   "sha256": "a703f166023afa958af68c80c9b03d528fac9a4f86facd8429aa7a83073ce710",
+   "dims_unit": [
+    0.339,
+    1.0,
+    0.88
+   ],
+   "source": "Mint.gg",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/betta-fish",
+   "download": "https://mint.gg/free-3d-models/download/betta-fish.glb",
+   "src_sha256": "5b7b9cbe11fbaadda8b980db93b4524c3d66c0ce4a586566e21f23804591692a"
+  },
+  "blue_crab": {
+   "class": "benthic",
+   "src": "blue-crab-b0bf6d44_lod1.glb",
+   "tris_src": 75000,
+   "tris_hq": 16000,
+   "tex_src_max": 1024,
+   "tex_cap": 1024,
+   "bytes": 845020,
+   "sha256": "f20dd2c79072120568de489775aa63b7826a663b6730565db5e022bbfef9bbba",
+   "dims_unit": [
+    1.0,
+    0.691,
+    0.212
+   ],
+   "source": "Smithsonian Open Access (held)",
+   "license": "CC0"
+  },
+  "bottlenose-dolphin": {
+   "class": "swim",
+   "src": "mint_bottlenose-dolphin.glb",
+   "tris_src": 19230,
+   "tris_hq": 11999,
+   "tex_src_max": 2048,
+   "tex_cap": 1024,
+   "bytes": 429512,
+   "sha256": "d74322e966d94a0d2353c15ffec08eb2cea8225d160874a5148a75df2a4c3769",
+   "dims_unit": [
+    0.336,
+    1.0,
+    0.563
+   ],
+   "source": "Mint.gg",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/bottlenose-dolphin",
+   "download": "https://mint.gg/free-3d-models/download/bottlenose-dolphin.glb",
+   "src_sha256": "db67c806caea1d4a31218e8d8c7ffdebf8e37b8196e18b04f3683b743452f190"
+  },
+  "box-jellyfish": {
+   "class": "jelly",
+   "src": "mint_box-jellyfish.glb",
+   "tris_src": 19336,
+   "tris_hq": 10000,
+   "tex_src_max": 2048,
+   "tex_cap": 1024,
+   "bytes": 630820,
+   "sha256": "cf55734beda701209cd9d592fe21511ab23933b0581cf13f2ac7b7512935d604",
+   "dims_unit": [
+    0.59,
+    0.463,
+    1.0
+   ],
+   "source": "Mint.gg",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/box-jellyfish",
+   "download": "https://mint.gg/free-3d-models/download/box-jellyfish.glb",
+   "src_sha256": "ded50692bc61d4b2a1c18505f9704eb88443254b93d6e158a1375e13e42bad39"
+  },
+  "brain-coral": {
+   "class": "reef",
+   "src": "mint_brain-coral.glb",
+   "tris_src": 19994,
+   "tris_hq": 12000,
+   "tex_src_max": 2048,
+   "tex_cap": 1024,
+   "bytes": 667592,
+   "sha256": "17e5f8ed3f429e8688a50cf3bd8726c90f73cd9162cfb1476a823f8be79f77ce",
+   "dims_unit": [
+    1.0,
+    0.997,
+    1.0
+   ],
+   "source": "Mint.gg",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/brain-coral",
+   "download": "https://mint.gg/free-3d-models/download/brain-coral.glb",
+   "src_sha256": "aa2c6ae393bb86790e3b5e6aa837326b47255e0d0bfdb25c2c22da9856014d91"
+  },
+  "cartoon-crocodile": {
+   "class": "shore",
+   "src": "mint_cartoon-crocodile.glb",
+   "tris_src": 19834,
+   "tris_hq": 11999,
+   "tex_src_max": 2048,
+   "tex_cap": 1024,
+   "bytes": 447596,
+   "sha256": "b074d3fe2b07f1c394a659e048032a3f2818ddddd76551cc7037240e0f78c6a5",
+   "dims_unit": [
+    0.781,
+    0.932,
+    1.0
+   ],
+   "source": "Mint.gg (held from flora-fauna lane Dec 23)",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/cartoon-crocodile"
+  },
+  "cartoon-hippo": {
+   "class": "shore",
+   "src": "mint_cartoon-hippo.glb",
+   "tris_src": 19322,
+   "tris_hq": 11999,
+   "tex_src_max": 2048,
+   "tex_cap": 1024,
+   "bytes": 441040,
+   "sha256": "d23027776138b012f67242ecfab4036e81b99df2a114d4e61ab9a95828d938a5",
+   "dims_unit": [
+    0.717,
+    0.647,
+    1.0
+   ],
+   "source": "Mint.gg (held from flora-fauna lane Dec 23)",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/cartoon-hippo"
+  },
+  "cartoon-mosasaurus": {
+   "class": "hero",
+   "src": "mint_cartoon-mosasaurus.glb",
+   "tris_src": 19508,
+   "tris_hq": 14000,
+   "tex_src_max": 2048,
+   "tex_cap": 1024,
+   "bytes": 551464,
+   "sha256": "933f2bd8c4056750547a68a019be28f71257031c67bd5e7cdeb55b6ef3ab12df",
+   "dims_unit": [
+    0.821,
+    1.0,
+    0.57
+   ],
+   "source": "Mint.gg (held from flora-fauna lane Dec 23)",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/cartoon-mosasaurus"
+  },
+  "cartoon-plesiosaur": {
+   "class": "hero",
+   "src": "mint_cartoon-plesiosaur.glb",
+   "tris_src": 19690,
+   "tris_hq": 13999,
+   "tex_src_max": 2048,
+   "tex_cap": 1024,
+   "bytes": 461572,
+   "sha256": "78bcadd0c22d3abeb88879a3dab68d4cef4ebe8fd33788a219a14dadd90cf28a",
+   "dims_unit": [
+    1.0,
+    0.923,
+    0.94
+   ],
+   "source": "Mint.gg (held from flora-fauna lane Dec 23)",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/cartoon-plesiosaur"
+  },
+  "clownfish": {
+   "class": "school",
+   "src": "mint_clownfish.glb",
+   "tris_src": 19882,
+   "tris_hq": 5998,
+   "tex_src_max": 2048,
+   "tex_cap": 512,
+   "bytes": 305080,
+   "sha256": "17f612de5463d1fe22c78157cbe691e5ee434a22504f0862d6beb81dd5aa275a",
+   "dims_unit": [
+    0.586,
+    1.0,
+    0.718
+   ],
+   "source": "Mint.gg (held from flora-fauna lane Dec 23)",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/clownfish"
+  },
+  "common-octopus": {
+   "class": "hero",
+   "src": "mint_common-octopus.glb",
+   "tris_src": 19502,
+   "tris_hq": 15999,
+   "tex_src_max": 2048,
+   "tex_cap": 1024,
+   "bytes": 728932,
+   "sha256": "a91dbffa60522690f0cf0297194093202d72fb58d557654ee72364b5cb847fda",
+   "dims_unit": [
+    1.0,
+    0.968,
+    0.94
+   ],
+   "source": "Mint.gg",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/common-octopus",
+   "download": "https://mint.gg/free-3d-models/download/common-octopus.glb",
+   "src_sha256": "44a8e975a718cd13ab7f1cd6f4601df87a14c9006c585d6518ce79023d432777"
+  },
+  "cuttlefish": {
+   "class": "swim",
+   "src": "mint_cuttlefish.glb",
+   "tris_src": 19726,
+   "tris_hq": 12000,
+   "tex_src_max": 2048,
+   "tex_cap": 1024,
+   "bytes": 532892,
+   "sha256": "e79ed21a98f5a8fd0a34143731c9b2463e1d8a0f1ed66dfbb7917260b4532863",
+   "dims_unit": [
+    0.865,
+    1.0,
+    0.931
+   ],
+   "source": "Mint.gg",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/cuttlefish",
+   "download": "https://mint.gg/free-3d-models/download/cuttlefish.glb",
+   "src_sha256": "480c283b62b7299ade9a61ec76d11ed9460f24d6d92d507788f1010472eec693"
+  },
+  "discus-fish": {
+   "class": "school",
+   "src": "mint_discus-fish.glb",
+   "tris_src": 19452,
+   "tris_hq": 6000,
+   "tex_src_max": 2048,
+   "tex_cap": 512,
+   "bytes": 254508,
+   "sha256": "a094748d94e21d2322e895ae26f5d54f1020dfa843650c85850814063d582346",
+   "dims_unit": [
+    0.637,
+    1.0,
+    0.766
+   ],
+   "source": "Mint.gg",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/discus-fish",
+   "download": "https://mint.gg/free-3d-models/download/discus-fish.glb",
+   "src_sha256": "e7fa110fea59208e55a2ffb7eaba6c284abe5e94f03e7b7c44cc06d92422ef19"
+  },
+  "dunkleosteus-armored-fish": {
+   "class": "hero",
+   "src": "mint_dunkleosteus-armored-fish.glb",
+   "tris_src": 19420,
+   "tris_hq": 13999,
+   "tex_src_max": 2048,
+   "tex_cap": 1024,
+   "bytes": 791328,
+   "sha256": "ad0c148071677dfd284c130d567993c6b559788acf9c679a94728aaefe3b5657",
+   "dims_unit": [
+    0.464,
+    1.0,
+    0.418
+   ],
+   "source": "Mint.gg (held from flora-fauna lane Dec 23)",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/dunkleosteus-armored-fish"
+  },
+  "fiddler-crab": {
+   "class": "benthic",
+   "src": "mint_fiddler-crab.glb",
+   "tris_src": 19456,
+   "tris_hq": 8999,
+   "tex_src_max": 2048,
+   "tex_cap": 1024,
+   "bytes": 543752,
+   "sha256": "328dccb76434e272bc944f5c879866e11e9d7320ab6023d8ef7bed7eed2b7057",
+   "dims_unit": [
+    1.0,
+    0.705,
+    0.672
+   ],
+   "source": "Mint.gg",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/fiddler-crab",
+   "download": "https://mint.gg/free-3d-models/download/fiddler-crab.glb",
+   "src_sha256": "0b0ecb592c19b3f2e2da753eba00b831f77c7500d25c7a227fc1318138f8f3c5"
+  },
+  "giant-manta-ray": {
+   "class": "hero",
+   "src": "mint_giant-manta-ray.glb",
+   "tris_src": 19924,
+   "tris_hq": 15999,
+   "tex_src_max": 2048,
+   "tex_cap": 1024,
+   "bytes": 524164,
+   "sha256": "0e1f0b6efb6ee9a4cb653c9253ec1dd5179abb829b9b179aed6409609c1f472f",
+   "dims_unit": [
+    1.0,
+    0.82,
+    0.228
+   ],
+   "source": "Mint.gg",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/giant-manta-ray",
+   "download": "https://mint.gg/free-3d-models/download/giant-manta-ray.glb",
+   "src_sha256": "a8dbeaa533ebf3f11de3085dae97bc5002443c488ba3f69a21f3572d0e2e0c69"
+  },
+  "giant-squid": {
+   "class": "swim",
+   "src": "mint_giant-squid.glb",
+   "tris_src": 19948,
+   "tris_hq": 11999,
+   "tex_src_max": 2048,
+   "tex_cap": 1024,
+   "bytes": 563140,
+   "sha256": "4e8c3619e4826178e8730a3aaa1cf0c01fef2f11139b06cac86f7eeb076c1c56",
+   "dims_unit": [
+    0.992,
+    0.551,
+    1.0
+   ],
+   "source": "Mint.gg",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/giant-squid",
+   "download": "https://mint.gg/free-3d-models/download/giant-squid.glb",
+   "src_sha256": "534c20cb9641244fb8b0b21f37727934464776bcfd821c86bd18ec4abb77b15b"
+  },
+  "goldfish": {
+   "class": "school",
+   "src": "mint_goldfish.glb",
+   "tris_src": 19968,
+   "tris_hq": 6000,
+   "tex_src_max": 2048,
+   "tex_cap": 512,
+   "bytes": 264244,
+   "sha256": "fb8dbbbe44a505d04fe6bb6b1455fdb732b217a556124ed0c617fed3c1dde642",
+   "dims_unit": [
+    0.548,
+    1.0,
+    0.775
+   ],
+   "source": "Mint.gg (held from flora-fauna lane Dec 23)",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/goldfish"
+  },
+  "great-white-shark": {
+   "class": "hero",
+   "src": "mint_great-white-shark.glb",
+   "tris_src": 19236,
+   "tris_hq": 16000,
+   "tex_src_max": 2048,
+   "tex_cap": 1024,
+   "bytes": 591460,
+   "sha256": "a3b00324338a5ca3a378424a618e3d554c7aa39de42eb93fe48ac1fe336750af",
+   "dims_unit": [
+    0.51,
+    1.0,
+    0.47
+   ],
+   "source": "Mint.gg",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/great-white-shark",
+   "download": "https://mint.gg/free-3d-models/download/great-white-shark.glb",
+   "src_sha256": "6eed4ad7e2fe01fa8723a404d43d9efde45d67d506d44a0546f7a0c9c77daf15"
+  },
+  "green-sea-turtle": {
+   "class": "swim",
+   "src": "mint_green-sea-turtle.glb",
+   "tris_src": 18818,
+   "tris_hq": 11999,
+   "tex_src_max": 2048,
+   "tex_cap": 1024,
+   "bytes": 505224,
+   "sha256": "b1a9c11799824a7726bb39fa3779a85d068eea42d5fc68622c2081d867d40a1e",
+   "dims_unit": [
+    1.0,
+    0.962,
+    0.286
+   ],
+   "source": "Mint.gg",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/green-sea-turtle",
+   "download": "https://mint.gg/free-3d-models/download/green-sea-turtle.glb",
+   "src_sha256": "ef33219e3e3d5732026de7f2a237551cdef7a13b37ff970fce64e7f056bec348"
+  },
+  "halibut": {
+   "class": "swim",
+   "src": "mint_halibut.glb",
+   "tris_src": 19952,
+   "tris_hq": 11999,
+   "tex_src_max": 2048,
+   "tex_cap": 1024,
+   "bytes": 478024,
+   "sha256": "37ac13331f75a25e0d3755b616a1879e95c2312c6384b4e40d79f81c4999fb00",
+   "dims_unit": [
+    0.574,
+    1.0,
+    0.258
+   ],
+   "source": "Mint.gg",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/halibut",
+   "download": "https://mint.gg/free-3d-models/download/halibut.glb",
+   "src_sha256": "c3c9bb1e606630c97a4e300183a4992784c5bd7620f9fee5a77ec88a44de4e67"
+  },
+  "hammerhead-shark": {
+   "class": "swim",
+   "src": "mint_hammerhead-shark.glb",
+   "tris_src": 19456,
+   "tris_hq": 11999,
+   "tex_src_max": 2048,
+   "tex_cap": 1024,
+   "bytes": 488852,
+   "sha256": "695e75be400a4db5278edb1155767a2790324a56a7e2281e7020de307e526d4f",
+   "dims_unit": [
+    0.519,
+    1.0,
+    0.43
+   ],
+   "source": "Mint.gg",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/hammerhead-shark",
+   "download": "https://mint.gg/free-3d-models/download/hammerhead-shark.glb",
+   "src_sha256": "f0a8698ea6f326001709b30addb586783d5bcadd075cbd0f80079b57f1af8522"
+  },
+  "hermit-crab": {
+   "class": "benthic",
+   "src": "mint_hermit-crab.glb",
+   "tris_src": 18574,
+   "tris_hq": 8999,
+   "tex_src_max": 2048,
+   "tex_cap": 1024,
+   "bytes": 457780,
+   "sha256": "8f51c60af0fb753a19bb1220c6ed3d53bc6f7d0aaae9d38c6d0caf975aab58cd",
+   "dims_unit": [
+    1.0,
+    0.895,
+    0.687
+   ],
+   "source": "Mint.gg",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/hermit-crab",
+   "download": "https://mint.gg/free-3d-models/download/hermit-crab.glb",
+   "src_sha256": "a203c9dcaa306c26990b69ebd32e5f587dddee749455ad1bd61c95c9f4d0a4cf"
+  },
+  "horseshoe-crab": {
+   "class": "benthic",
+   "src": "mint_horseshoe-crab.glb",
+   "tris_src": 19340,
+   "tris_hq": 9000,
+   "tex_src_max": 2048,
+   "tex_cap": 1024,
+   "bytes": 478256,
+   "sha256": "eed45d328cc9d833f7c44cb54a8d4c7328bb0e98bb381614df94ae1c98add367",
+   "dims_unit": [
+    0.554,
+    1.0,
+    0.323
+   ],
+   "source": "Mint.gg",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/horseshoe-crab",
+   "download": "https://mint.gg/free-3d-models/download/horseshoe-crab.glb",
+   "src_sha256": "e90b0d87e8e98e7f4840e7284300b2a0cee516332d4308ca5c5113b2df6604c0"
+  },
+  "humpback-whale": {
+   "class": "hero",
+   "src": "mint_humpback-whale.glb",
+   "tris_src": 19634,
+   "tris_hq": 15999,
+   "tex_src_max": 2048,
+   "tex_cap": 1024,
+   "bytes": 534180,
+   "sha256": "1181e243b4c29715c1707a39d3aa9cdd6753723ab836c3f251b1402140b0aa1a",
+   "dims_unit": [
+    0.749,
+    1.0,
+    0.578
+   ],
+   "source": "Mint.gg",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/humpback-whale",
+   "download": "https://mint.gg/free-3d-models/download/humpback-whale.glb",
+   "src_sha256": "15371e6bf962790eb06713664655f40f49f628273e8f7a3aa93671193fa3b193"
+  },
+  "koi-fish": {
+   "class": "school",
+   "src": "mint_koi-fish.glb",
+   "tris_src": 18828,
+   "tris_hq": 6000,
+   "tex_src_max": 2048,
+   "tex_cap": 512,
+   "bytes": 297064,
+   "sha256": "c16f9d2a92057dd0fb4ae870bbe811421dd08b68ec8cdc1825108dcfe4a4c4b6",
+   "dims_unit": [
+    0.615,
+    1.0,
+    0.608
+   ],
+   "source": "Mint.gg",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/koi-fish",
+   "download": "https://mint.gg/free-3d-models/download/koi-fish.glb",
+   "src_sha256": "d09eb96d4fd0385b874ba7f5c8e200a01a764b1721276f132224cc0747beb5c6"
+  },
+  "lionfish": {
+   "class": "school",
+   "src": "mint_lionfish.glb",
+   "tris_src": 19972,
+   "tris_hq": 6000,
+   "tex_src_max": 2048,
+   "tex_cap": 512,
+   "bytes": 355304,
+   "sha256": "0d8b84d8ef6c366b34f7bb95da24467fd1d14c93319a56d4ba8a2f0beef4086e",
+   "dims_unit": [
+    0.901,
+    1.0,
+    0.82
+   ],
+   "source": "Mint.gg",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/lionfish",
+   "download": "https://mint.gg/free-3d-models/download/lionfish.glb",
+   "src_sha256": "745593431a9ba89a0b518620a1d443ba852cf59519d147272e8b59dd93826216"
+  },
+  "low-poly-frog": {
+   "class": "shore",
+   "src": "mint_low-poly-frog.glb",
+   "tris_src": 18494,
+   "tris_hq": 9000,
+   "tex_src_max": 2048,
+   "tex_cap": 1024,
+   "bytes": 441228,
+   "sha256": "e584318db22a94f76749d496ba00d3c4abc7ecbeb414aad9effe7f120ee825d3",
+   "dims_unit": [
+    1.0,
+    0.943,
+    0.805
+   ],
+   "source": "Mint.gg (held from flora-fauna lane Dec 23)",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/low-poly-frog"
+  },
+  "low-poly-penguin": {
+   "class": "shore",
+   "src": "mint_low-poly-penguin.glb",
+   "tris_src": 19188,
+   "tris_hq": 12000,
+   "tex_src_max": 2048,
+   "tex_cap": 1024,
+   "bytes": 461208,
+   "sha256": "181a8705294a6d1510fd73c9d0f2ea119012bd77ad791ac7dcbebe63d6bf2720",
+   "dims_unit": [
+    0.63,
+    0.705,
+    1.0
+   ],
+   "source": "Mint.gg (held from flora-fauna lane Dec 23)",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/low-poly-penguin"
+  },
+  "manatee": {
+   "class": "swim",
+   "src": "mint_manatee.glb",
+   "tris_src": 18692,
+   "tris_hq": 12000,
+   "tex_src_max": 2048,
+   "tex_cap": 1024,
+   "bytes": 446760,
+   "sha256": "315216c4b3b7fae0e37fb7c79d3ad9234dc079713d127c4ac3eb07b9c3a0e150",
+   "dims_unit": [
+    0.415,
+    1.0,
+    0.488
+   ],
+   "source": "Mint.gg",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/manatee",
+   "download": "https://mint.gg/free-3d-models/download/manatee.glb",
+   "src_sha256": "791abfbb85a6e6f3cac4d8197f166d718c552444ee1559a05fa65cc79ebfbf60"
+  },
+  "mantis_shrimp": {
+   "class": "benthic",
+   "src": "mantis-shrimp-62040f38_lod1.glb",
+   "tris_src": 50000,
+   "tris_hq": 16000,
+   "tex_src_max": 1024,
+   "tex_cap": 1024,
+   "bytes": 628460,
+   "sha256": "2565f0e6eef6f81e1337016cf0f012c89d63ec3e7a70903ad7ef45bc229d843e",
+   "dims_unit": [
+    0.42,
+    1.0,
+    0.41
+   ],
+   "source": "Smithsonian Open Access (held)",
+   "license": "CC0"
+  },
+  "moon-jellyfish": {
+   "class": "jelly",
+   "src": "mint_moon-jellyfish.glb",
+   "tris_src": 18574,
+   "tris_hq": 10000,
+   "tex_src_max": 2048,
+   "tex_cap": 1024,
+   "bytes": 536096,
+   "sha256": "d801012282131c9ac381963611285671d967186efe0df859344b93c61aeb03be",
+   "dims_unit": [
+    1.0,
+    0.661,
+    0.941
+   ],
+   "source": "Mint.gg",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/moon-jellyfish",
+   "download": "https://mint.gg/free-3d-models/download/moon-jellyfish.glb",
+   "src_sha256": "79a1e7615b920bbf6f31667e6946084879e953c993e063ee48cf64424c2a07af"
+  },
+  "narwhal": {
+   "class": "swim",
+   "src": "mint_narwhal.glb",
+   "tris_src": 19106,
+   "tris_hq": 12000,
+   "tex_src_max": 2048,
+   "tex_cap": 1024,
+   "bytes": 503376,
+   "sha256": "8d5cd526b561384a937dca319025c20eb9090a786061f2a231fe3022f91c458b",
+   "dims_unit": [
+    0.253,
+    1.0,
+    0.22
+   ],
+   "source": "Mint.gg",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/narwhal",
+   "download": "https://mint.gg/free-3d-models/download/narwhal.glb",
+   "src_sha256": "63a5395adae42c78d7c6f507c6fb0ce02f71ca25b4d2d418081744ebfe62a077"
+  },
+  "orca": {
+   "class": "hero",
+   "src": "mint_orca.glb",
+   "tris_src": 19732,
+   "tris_hq": 15999,
+   "tex_src_max": 2048,
+   "tex_cap": 1024,
+   "bytes": 558368,
+   "sha256": "73d7a057094631fbe5b285b931291415264b94d85050187975d334ef981a2461",
+   "dims_unit": [
+    0.555,
+    1.0,
+    0.658
+   ],
+   "source": "Mint.gg",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/orca",
+   "download": "https://mint.gg/free-3d-models/download/orca.glb",
+   "src_sha256": "0fc1f009852083b550c4edf1e4c58f52ad49370d4ca48cf6df389f1ab15e796b"
+  },
+  "parrotfish": {
+   "class": "school",
+   "src": "mint_parrotfish.glb",
+   "tris_src": 19824,
+   "tris_hq": 5999,
+   "tex_src_max": 2048,
+   "tex_cap": 512,
+   "bytes": 282036,
+   "sha256": "0b29fc5cfdfa2311692976b94c8603ef6d0a52a2041c6ec515ee6f33d28b9c8c",
+   "dims_unit": [
+    0.363,
+    1.0,
+    0.636
+   ],
+   "source": "Mint.gg",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/parrotfish",
+   "download": "https://mint.gg/free-3d-models/download/parrotfish.glb",
+   "src_sha256": "8c026e2c4f29cca5370eac90aa3a2ef8d9612c80e3443d782fa30cfa63dca8f8"
+  },
+  "pufferfish": {
+   "class": "school",
+   "src": "mint_pufferfish.glb",
+   "tris_src": 19994,
+   "tris_hq": 6000,
+   "tex_src_max": 2048,
+   "tex_cap": 512,
+   "bytes": 320848,
+   "sha256": "4d8e878a7a75fdf0393858c9d32f648489522eee12b7bc2fbe6b82d2c63f1cc4",
+   "dims_unit": [
+    1.0,
+    0.894,
+    0.915
+   ],
+   "source": "Mint.gg",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/pufferfish",
+   "download": "https://mint.gg/free-3d-models/download/pufferfish.glb",
+   "src_sha256": "0070184a62611ea1a25530f286f8adda199f88e052ef790c019fd74c71673a49"
+  },
+  "red-crab": {
+   "class": "benthic",
+   "src": "mint_red-crab.glb",
+   "tris_src": 18912,
+   "tris_hq": 9000,
+   "tex_src_max": 2048,
+   "tex_cap": 1024,
+   "bytes": 490628,
+   "sha256": "b62e8334090a219d4f55cfeaf41a306e98b09ba8406ed1875ed4831e6802bb0d",
+   "dims_unit": [
+    1.0,
+    0.715,
+    0.753
+   ],
+   "source": "Mint.gg",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/red-crab",
+   "download": "https://mint.gg/free-3d-models/download/red-crab.glb",
+   "src_sha256": "16a7f43b7a7b5070cca2d528a726faf4c2968e911a87e300f89a40870bdd8569"
+  },
+  "sailfish": {
+   "class": "swim",
+   "src": "mint_sailfish.glb",
+   "tris_src": 18752,
+   "tris_hq": 12000,
+   "tex_src_max": 2048,
+   "tex_cap": 1024,
+   "bytes": 537500,
+   "sha256": "34a906c44ef6404b905e8314506f352b9ad005348eb5082a9bb73a65ccbc7917",
+   "dims_unit": [
+    0.182,
+    1.0,
+    0.538
+   ],
+   "source": "Mint.gg",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/sailfish",
+   "download": "https://mint.gg/free-3d-models/download/sailfish.glb",
+   "src_sha256": "2dea473b8a687bd3a45c8933a0f5699dab03362949fd1d5ccd678d2754adc0bf"
+  },
+  "sand-dollar": {
+   "class": "benthic",
+   "src": "mint_sand-dollar.glb",
+   "tris_src": 19416,
+   "tris_hq": 9000,
+   "tex_src_max": 2048,
+   "tex_cap": 1024,
+   "bytes": 348944,
+   "sha256": "eb95b843b3dcac34cb585e1c93dfe86c724a9d1675045c922a8080fd0f822546",
+   "dims_unit": [
+    1.0,
+    0.123,
+    0.985
+   ],
+   "source": "Mint.gg",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/sand-dollar",
+   "download": "https://mint.gg/free-3d-models/download/sand-dollar.glb",
+   "src_sha256": "4f56961757802938a2c6edfa2beda4a770d5b04ea5c42823c65b19153691496f"
+  },
+  "sea-anemone": {
+   "class": "reef",
+   "src": "mint_sea-anemone.glb",
+   "tris_src": 18602,
+   "tris_hq": 11999,
+   "tex_src_max": 2048,
+   "tex_cap": 1024,
+   "bytes": 523796,
+   "sha256": "f5847c05fad9bf4668ba0e8312050d84ca9bea6e14a253feb095ffdd64e27772",
+   "dims_unit": [
+    0.937,
+    0.933,
+    1.0
+   ],
+   "source": "Mint.gg",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/sea-anemone",
+   "download": "https://mint.gg/free-3d-models/download/sea-anemone.glb",
+   "src_sha256": "278e0defe4a447cd9333fad7dc15e282cf891ff62f7298194f2cea3aa8c741ce"
+  },
+  "shrimp": {
+   "class": "benthic",
+   "src": "mint_shrimp.glb",
+   "tris_src": 18796,
+   "tris_hq": 9000,
+   "tex_src_max": 2048,
+   "tex_cap": 1024,
+   "bytes": 512408,
+   "sha256": "2d82a971e9dab7996758c7f8e82c99f0f685362f9c50d0494066b783e866c121",
+   "dims_unit": [
+    0.301,
+    0.97,
+    1.0
+   ],
+   "source": "Mint.gg",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/shrimp",
+   "download": "https://mint.gg/free-3d-models/download/shrimp.glb",
+   "src_sha256": "5af88946ed74f5015f99d56b82af7037059ef1950936fcafd65ebf26d19f07ca"
+  },
+  "sperm-whale": {
+   "class": "hero",
+   "src": "mint_sperm-whale.glb",
+   "tris_src": 18748,
+   "tris_hq": 16000,
+   "tex_src_max": 2048,
+   "tex_cap": 1024,
+   "bytes": 529820,
+   "sha256": "9628c8f140918b0937142c2a2714ebdf790d5e4e2c69aebc66d5d2e3927ff80a",
+   "dims_unit": [
+    0.74,
+    1.0,
+    0.433
+   ],
+   "source": "Mint.gg",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/sperm-whale",
+   "download": "https://mint.gg/free-3d-models/download/sperm-whale.glb",
+   "src_sha256": "16f3744c4d118fc6dfc143e5dd7660e87d8364f079c590cc845caa3d037cf7f3"
+  },
+  "spinner-dolphin": {
+   "class": "swim",
+   "src": "mint_spinner-dolphin.glb",
+   "tris_src": 19614,
+   "tris_hq": 12000,
+   "tex_src_max": 2048,
+   "tex_cap": 1024,
+   "bytes": 446488,
+   "sha256": "e96b6fb9ded16d378d1e4e5f25ab65677c4c6152244548337b14fd3d9a67c13a",
+   "dims_unit": [
+    0.237,
+    1.0,
+    0.273
+   ],
+   "source": "Mint.gg",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/spinner-dolphin",
+   "download": "https://mint.gg/free-3d-models/download/spinner-dolphin.glb",
+   "src_sha256": "926bd8a2ffd517da400c515b78552d8949b6905a1b39b5a56deee99e55a22a44"
+  },
+  "spotted-eagle-ray": {
+   "class": "swim",
+   "src": "mint_spotted-eagle-ray.glb",
+   "tris_src": 19684,
+   "tris_hq": 12000,
+   "tex_src_max": 2048,
+   "tex_cap": 1024,
+   "bytes": 450856,
+   "sha256": "a4e7b5ef48ad5d2e90a4fe96634c585e4f9618d5a74fad52c2d8fb9d32fdf51c",
+   "dims_unit": [
+    0.949,
+    1.0,
+    0.196
+   ],
+   "source": "Mint.gg",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/spotted-eagle-ray",
+   "download": "https://mint.gg/free-3d-models/download/spotted-eagle-ray.glb",
+   "src_sha256": "c33c89588d59526f94ae10e6f988bc9a6bc75f14c2df4cfca0ca035494a6be92"
+  },
+  "staghorn-coral": {
+   "class": "reef",
+   "src": "mint_staghorn-coral.glb",
+   "tris_src": 18834,
+   "tris_hq": 11999,
+   "tex_src_max": 2048,
+   "tex_cap": 1024,
+   "bytes": 538248,
+   "sha256": "dd771ba97247de7c1c6f60121e87be4d18bb8766983e1fed476a23b612b7786d",
+   "dims_unit": [
+    1.0,
+    0.968,
+    0.663
+   ],
+   "source": "Mint.gg",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/staghorn-coral",
+   "download": "https://mint.gg/free-3d-models/download/staghorn-coral.glb",
+   "src_sha256": "e9c7cc20221dea24adc8a8f1475e24f23dbdc2b4616ad1915bd12adb68d13861"
+  },
+  "swordfish": {
+   "class": "swim",
+   "src": "mint_swordfish.glb",
+   "tris_src": 19272,
+   "tris_hq": 12000,
+   "tex_src_max": 2048,
+   "tex_cap": 1024,
+   "bytes": 576916,
+   "sha256": "5dac42cc646fc3d093dba5b518f09559e66299c635f795b0acf13dabf5ae4e27",
+   "dims_unit": [
+    0.186,
+    1.0,
+    0.514
+   ],
+   "source": "Mint.gg",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/swordfish",
+   "download": "https://mint.gg/free-3d-models/download/swordfish.glb",
+   "src_sha256": "5738ec0d7b4cc3391c62e4b7bc4a6a61623c8693731e5a3f33b13ce331d3a7c4"
+  },
+  "tiger-shark": {
+   "class": "swim",
+   "src": "mint_tiger-shark.glb",
+   "tris_src": 19340,
+   "tris_hq": 11999,
+   "tex_src_max": 2048,
+   "tex_cap": 1024,
+   "bytes": 483824,
+   "sha256": "dc3ad1fde4064cb9282d8e5a207ef79d2b1743177625737308dec497a22a3919",
+   "dims_unit": [
+    0.552,
+    1.0,
+    0.376
+   ],
+   "source": "Mint.gg",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/tiger-shark",
+   "download": "https://mint.gg/free-3d-models/download/tiger-shark.glb",
+   "src_sha256": "cfc3ec965a9a9eccd055bf52f5032488d2f36ee50b8cba3e7eb1812394a36313"
+  },
+  "whale-shark": {
+   "class": "hero",
+   "src": "mint_whale-shark.glb",
+   "tris_src": 19622,
+   "tris_hq": 15999,
+   "tex_src_max": 2048,
+   "tex_cap": 1024,
+   "bytes": 552908,
+   "sha256": "ed23377b55d818fcee5361a7f83c583775c0c8a2a6bafc828e52f9863ac85cbf",
+   "dims_unit": [
+    0.876,
+    1.0,
+    0.425
+   ],
+   "source": "Mint.gg",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/whale-shark",
+   "download": "https://mint.gg/free-3d-models/download/whale-shark.glb",
+   "src_sha256": "bc9f464338f7fdf2e14666812b09872740e0608132603a17147bc2f988ce48d0"
+  },
+  "yellow-tang": {
+   "class": "school",
+   "src": "mint_yellow-tang.glb",
+   "tris_src": 1342,
+   "tris_hq": 1342,
+   "tex_src_max": 0,
+   "tex_cap": 512,
+   "bytes": 63656,
+   "sha256": "5457a489b21efabcec5dcd4ab803815fb52a3e418f95be1131ef23896d76577c",
+   "dims_unit": [
+    0.722,
+    1.0,
+    0.649
+   ],
+   "source": "Mint.gg",
+   "license": "CC0 1.0",
+   "page": "https://mint.gg/free-3d-models/yellow-tang",
+   "download": "https://mint.gg/free-3d-models/download/yellow-tang.glb",
+   "src_sha256": "a8743489d35e975fd2e3fa5f5400f3e03fe7778d7b943339dac28aa9cd1ef917"
+  }
+ },
+ "seahorse": "NOT HELD: probed Mint slugs seahorse/sea-horse/lined-seahorse/hippocampus/pygmy-seahorse/pot-bellied-seahorse/leafy-sea-dragon/sea-dragon/weedy-seadragon - all 404. Not faked with procedural shape (banned). Ranked next: Smithsonian/Poly Haven seahorse scan pull.",
+ "water": {
+  "method": "own shader: 6-wave Gerstner, analytic normals, Jacobian foam, Schlick fresnel, refraction approximation (normal-perturbed shallow + caustics), shore foam, whitecaps, sun glitter, SSS crest glow, Snell underside, per-planet clarity",
+  "fft_ocean": "NOT EXECUTED - no Vulkan ICD on this VM (honest label)",
+  "underwater": "depth fog + absorption tint, caustics on seabed+bodies, god-ray shafts, bubbles, marine snow, wet specular"
+ },
+ "binaries": "HQ GLBs local-active in project/assets/marine (24MB); repo pack carries code/shaders/registry/manifest hashes + proof, models re-pullable from recorded CC0 URLs + prep_marine.py"
+}
