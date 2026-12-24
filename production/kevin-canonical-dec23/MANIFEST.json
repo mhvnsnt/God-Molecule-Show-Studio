@@ -1,0 +1,90 @@
+{
+ "pack": "production/kevin-canonical-dec23",
+ "model": "KEVIN_CANONICAL APPROVED blink v7 baked Dec23",
+ "files": {
+  "KEVIN_CANONICAL_DEC23.md": {
+   "bytes": 3338,
+   "sha256": "d4e5dbe73816932d40fb7311d2bc73287eac177b849fb4039c0cff68d9d77dc9"
+  },
+  "KEVIN_CANONICAL.npz": {
+   "bytes": 15000973,
+   "sha256": "0498be474b396be1e3b55f1df252cbf81cfb6a8552bbee759d7f6c8bb4919493"
+  },
+  "KEVIN_CANONICAL_MANIFEST.json": {
+   "bytes": 10104,
+   "sha256": "3ecd72758d26f7c8d3342752287ecf3fa02482bdac69443f19eae191427e6c3a"
+  },
+  "build_canonical.py": {
+   "bytes": 11688,
+   "sha256": "6349630bca0c3bb1c1e22d12005e7fdddd1b9983ced6071bc4478a4807a73f74"
+  },
+  "blender_bake.py": {
+   "bytes": 5154,
+   "sha256": "c4df4de51e47669037632c9195ff8e54be768712bbdc07d58e0f0801a96e1b0a"
+  },
+  "blender_proof.py": {
+   "bytes": 2324,
+   "sha256": "f4fdaf6881e8790b0ff3684b7ab38971939d594b0790b9fe25c11ad2fcc63b9f"
+  },
+  "gates_only.py": {
+   "bytes": 2648,
+   "sha256": "97d85b0497f6539d3181f108039520cb63a13126cfd76adfff2538b12ca08389"
+  },
+  "gates_canonical.json": {
+   "bytes": 986,
+   "sha256": "de2ca071e7b3f281b9eb3dda31323736856bc52443e745075cb9b5d15b56d931"
+  },
+  "controllers/rig.py": {
+   "bytes": 2638,
+   "sha256": "b20cdfe2e99a892e7f9d41bb28456c787e3b6b9c874118cf99224fa91bef72e7"
+  },
+  "controllers/leg_anatomy.py": {
+   "bytes": 6027,
+   "sha256": "26d61cb43882096081bef2184be93bd4c74af37ed61788252d4594fbfe2baf77"
+  },
+  "controllers/clean_turn.py": {
+   "bytes": 5102,
+   "sha256": "6da1cb556993f08cc9bca58178d3dc0fe2e3d26aed7bce1538313d76f7559094"
+  },
+  "controllers/arm_anatomy.py": {
+   "bytes": 7189,
+   "sha256": "e6b5c6aa3ec2ee9bcccd4f04c2d32527af9c932ac1c59f3a4664a59c8d62b668"
+  },
+  "controllers/render_fullanim.py": {
+   "bytes": 5446,
+   "sha256": "a2a0448d76e0bd2f494d9c3c0624a1a76539f231d6df6ac01d8b29fcf606c372"
+  },
+  "proof/contact_canonical.jpg": {
+   "bytes": 133793,
+   "sha256": "5ffa1bbb54fcf33ae96443a0594f390b3643f7d2ce6430a41927a5534b6d42bc"
+  },
+  "proof/canonical_rest.png": {
+   "bytes": 485526,
+   "sha256": "a67724cfbb817b9e68e3e485ea1f747218cc48cc282262d2703f8cdcad0308b7"
+  },
+  "proof/canonical_blink.png": {
+   "bytes": 484671,
+   "sha256": "08d7a8cbb8f6cb9af036fcc59988b0abf3591005158ffaff6b5536df4e171210"
+  },
+  "proof/canonical_talk.png": {
+   "bytes": 496452,
+   "sha256": "232020a27421504b34070055fa73e6c8440b9b99ee504c83fb8570664d6416b2"
+  },
+  "proof/canonical_full.png": {
+   "bytes": 343747,
+   "sha256": "349c46ed4ef0b405bf43114e5b66397a67f07a926d4f63e8fef9d88da2a3e7a4"
+  },
+  "KEVIN_CANONICAL.blend": {
+   "bytes": 41718260,
+   "sha256": "6278c8791b79791fedbcc093e2294536b145199008cd3b4ffa35d6821a65b942",
+   "local_active": true,
+   "rebuild": "blender -b --python blender_bake.py"
+  },
+  "KEVIN_CANONICAL.glb": {
+   "bytes": 189373044,
+   "sha256": "56338f934aac4c55221bbad96ca8f646fe54f189af791aafa68c0bee7f2f9d18",
+   "local_active": true,
+   "rebuild": "blender -b --python blender_bake.py"
+  }
+ }
+}
