@@ -1,0 +1,762 @@
+[
+ {
+  "seed": 20261,
+  "name": "Luph-73",
+  "biome": "lush",
+  "gravity_ms2": 9.5,
+  "g_rel": 0.9683995922528033,
+  "pressure_kpa": 101.0,
+  "temperature_c": 24.0,
+  "wind_ms": 6.5,
+  "wind_dir_deg": 70.0,
+  "gust_factor": 1.45,
+  "gust_wind_ms": 9.424999999999999,
+  "beaufort": 4,
+  "precip_type": "rain",
+  "precip_rate_mm_h": 4.2,
+  "precip_fall_ms": 6.5429880943920145,
+  "humidity": 0.82,
+  "wave_hs_m": 0.9339473684210526,
+  "wave_period_s": 4.901962971453798,
+  "wave_wavelength_m": 36.33153855695518,
+  "wave_phase_speed_ms": 7.411630558722921,
+  "whitecap_fraction": 0.002142144257253161,
+  "fog_extinction_per_m": 0.005986143597335302,
+  "fog_visibility_m": 653.5092144701314,
+  "flora_sway_hz": 0.200265578316458,
+  "bird_flap_hz": 2.382210006461913,
+  "cloud_drift_ms": 13.982420412299506,
+  "fauna_stride_hz": 1.7230060940112777,
+  "air_density_kg_m3": 1.1835049347599735,
+  "rayleigh_rel": 0.9752151982197518,
+  "scale_height_km": 8.983130222033768,
+  "atmosphere": {
+   "CO2": 0.01,
+   "H2O": 0.01,
+   "N2": 0.76,
+   "O2": 0.22
+  },
+  "palette": {
+   "sky_top": [
+    0.16,
+    0.38,
+    0.66
+   ],
+   "sky_horizon": [
+    0.72,
+    0.88,
+    0.82
+   ],
+   "fog": [
+    0.58,
+    0.76,
+    0.69
+   ],
+   "grass": [
+    0.16,
+    0.3,
+    0.11
+   ],
+   "grass_dark": [
+    0.07,
+    0.17,
+    0.06
+   ],
+   "canopy": [
+    0.08,
+    0.28,
+    0.1
+   ],
+   "trunk": [
+    0.28,
+    0.18,
+    0.1
+   ],
+   "water_deep": [
+    0.01,
+    0.1,
+    0.16
+   ],
+   "water_shallow": [
+    0.036,
+    0.2592,
+    0.3024
+   ],
+   "sun": [
+    1.0,
+    0.96,
+    0.88
+   ],
+   "sun_energy": 1.15,
+   "particle": [
+    0.75,
+    0.85,
+    0.95
+   ]
+  },
+  "gerstner": [
+   {
+    "amplitude_m": 0.2568355263157895,
+    "wavelength_m": 36.33153855695518,
+    "phase_speed_ms": 7.411630558722921,
+    "direction_rad": 0.7330382858376183,
+    "steepness_q": 0.8
+   },
+   {
+    "amplitude_m": 0.14009210526315788,
+    "wavelength_m": 22.52555390531221,
+    "phase_speed_ms": 5.835923737865083,
+    "direction_rad": 1.0471975511965976,
+    "steepness_q": 0.6
+   },
+   {
+    "amplitude_m": 0.08405526315789473,
+    "wavelength_m": 13.442669266073416,
+    "phase_speed_ms": 4.5083188651013035,
+    "direction_rad": 1.4311699866353502,
+    "steepness_q": 0.42
+   },
+   {
+    "amplitude_m": 0.04669736842105263,
+    "wavelength_m": 7.629623096960588,
+    "phase_speed_ms": 3.3964358058395625,
+    "direction_rad": 1.7453292519943293,
+    "steepness_q": 0.28
+   }
+  ]
+ },
+ {
+  "seed": 20262,
+  "name": "Simidr-19",
+  "biome": "savanna",
+  "gravity_ms2": 8.2,
+  "g_rel": 0.8358817533129459,
+  "pressure_kpa": 94.0,
+  "temperature_c": 28.0,
+  "wind_ms": 8.8,
+  "wind_dir_deg": 115.0,
+  "gust_factor": 1.7,
+  "gust_wind_ms": 14.96,
+  "beaufort": 5,
+  "precip_type": "dust",
+  "precip_rate_mm_h": 0.6,
+  "precip_fall_ms": 0.09879546172791823,
+  "humidity": 0.34,
+  "wave_hs_m": 1.9832195121951226,
+  "wave_period_s": 7.688632352974437,
+  "wave_wavelength_m": 77.14933261821555,
+  "wave_phase_speed_ms": 10.034207525655644,
+  "whitecap_fraction": 0.005571453127958207,
+  "fog_extinction_per_m": 0.0009,
+  "fog_visibility_m": 4346.666666666667,
+  "flora_sway_hz": 0.18605932139454537,
+  "bird_flap_hz": 2.2384212744624836,
+  "cloud_drift_ms": 17.20156839595631,
+  "fauna_stride_hz": 1.6007810593582121,
+  "air_density_kg_m3": 1.1311063652159035,
+  "rayleigh_rel": 0.9423265482405391,
+  "scale_height_km": 10.134692003044496,
+  "atmosphere": {
+   "Ar": 0.02,
+   "CO2": 0.07,
+   "N2": 0.72,
+   "O2": 0.19
+  },
+  "palette": {
+   "sky_top": [
+    0.2,
+    0.44,
+    0.78
+   ],
+   "sky_horizon": [
+    0.95,
+    0.85,
+    0.62
+   ],
+   "fog": [
+    0.86,
+    0.75,
+    0.55
+   ],
+   "grass": [
+    0.45,
+    0.42,
+    0.18
+   ],
+   "grass_dark": [
+    0.28,
+    0.26,
+    0.1
+   ],
+   "canopy": [
+    0.3,
+    0.36,
+    0.13
+   ],
+   "trunk": [
+    0.36,
+    0.25,
+    0.14
+   ],
+   "water_deep": [
+    0.02,
+    0.14,
+    0.28
+   ],
+   "water_shallow": [
+    0.072,
+    0.3024,
+    0.396
+   ],
+   "sun": [
+    1.0,
+    0.92,
+    0.78
+   ],
+   "sun_energy": 1.3,
+   "particle": [
+    0.85,
+    0.72,
+    0.45
+   ]
+  },
+  "gerstner": [
+   {
+    "amplitude_m": 0.5453853658536587,
+    "wavelength_m": 77.14933261821555,
+    "phase_speed_ms": 10.034207525655646,
+    "direction_rad": 1.5184364492350666,
+    "steepness_q": 0.8
+   },
+   {
+    "amplitude_m": 0.29748292682926836,
+    "wavelength_m": 47.832586223293646,
+    "phase_speed_ms": 7.900942906648112,
+    "direction_rad": 1.832595714594046,
+    "steepness_q": 0.6
+   },
+   {
+    "amplitude_m": 0.17848975609756101,
+    "wavelength_m": 28.545253068739754,
+    "phase_speed_ms": 6.103570155829457,
+    "direction_rad": 2.2165681500327983,
+    "steepness_q": 0.42
+   },
+   {
+    "amplitude_m": 0.09916097560975613,
+    "wavelength_m": 16.201359849825266,
+    "phase_speed_ms": 4.598251552521253,
+    "direction_rad": 2.5307274153917776,
+    "steepness_q": 0.28
+   }
+  ]
+ },
+ {
+  "seed": 20263,
+  "name": "Thokaor-23",
+  "biome": "violet_ocean",
+  "gravity_ms2": 11.2,
+  "g_rel": 1.1416921508664626,
+  "pressure_kpa": 124.0,
+  "temperature_c": 19.0,
+  "wind_ms": 11.5,
+  "wind_dir_deg": 200.0,
+  "gust_factor": 1.55,
+  "gust_wind_ms": 17.825,
+  "beaufort": 6,
+  "precip_type": "rain",
+  "precip_rate_mm_h": 7.5,
+  "precip_fall_ms": 6.278039269562106,
+  "humidity": 0.9,
+  "wave_hs_m": 2.4796875,
+  "wave_period_s": 7.35631118999076,
+  "wave_wavelength_m": 96.46246144229616,
+  "wave_phase_speed_ms": 13.112884834663625,
+  "whitecap_fraction": 0.022851170636746042,
+  "fog_extinction_per_m": 0.014516000104242921,
+  "fog_visibility_m": 269.4957269156089,
+  "flora_sway_hz": 0.21744704880290042,
+  "bird_flap_hz": 2.431518609893729,
+  "cloud_drift_ms": 18.56162374231373,
+  "fauna_stride_hz": 1.8708286933869707,
+  "air_density_kg_m3": 1.515544506861061,
+  "rayleigh_rel": 1.2899677296972691,
+  "scale_height_km": 7.305248061872693,
+  "atmosphere": {
+   "Ar": 0.04,
+   "CO2": 0.08,
+   "H2O": 0.08,
+   "N2": 0.62,
+   "O2": 0.18
+  },
+  "palette": {
+   "sky_top": [
+    0.27,
+    0.2,
+    0.55
+   ],
+   "sky_horizon": [
+    0.76,
+    0.6,
+    0.85
+   ],
+   "fog": [
+    0.53,
+    0.47,
+    0.72
+   ],
+   "grass": [
+    0.16,
+    0.28,
+    0.3
+   ],
+   "grass_dark": [
+    0.08,
+    0.15,
+    0.2
+   ],
+   "canopy": [
+    0.2,
+    0.24,
+    0.42
+   ],
+   "trunk": [
+    0.22,
+    0.16,
+    0.24
+   ],
+   "water_deep": [
+    0.1,
+    0.05,
+    0.3
+   ],
+   "water_shallow": [
+    0.2736,
+    0.15839999999999999,
+    0.44639999999999996
+   ],
+   "sun": [
+    0.92,
+    0.85,
+    1.0
+   ],
+   "sun_energy": 1.0,
+   "particle": [
+    0.8,
+    0.82,
+    1.0
+   ]
+  },
+  "gerstner": [
+   {
+    "amplitude_m": 0.6819140625,
+    "wavelength_m": 96.46246144229616,
+    "phase_speed_ms": 13.112884834663626,
+    "direction_rad": 3.0019663134302466,
+    "steepness_q": 0.8
+   },
+   {
+    "amplitude_m": 0.37195312499999994,
+    "wavelength_m": 59.80672609422362,
+    "phase_speed_ms": 10.325095843915145,
+    "direction_rad": 3.3161255787892263,
+    "steepness_q": 0.6
+   },
+   {
+    "amplitude_m": 0.22317187499999996,
+    "wavelength_m": 35.69111073364958,
+    "phase_speed_ms": 7.976256453640767,
+    "direction_rad": 3.7000980142279785,
+    "steepness_q": 0.42
+   },
+   {
+    "amplitude_m": 0.123984375,
+    "wavelength_m": 20.257116902882192,
+    "phase_speed_ms": 6.009078733408455,
+    "direction_rad": 4.014257279586958,
+    "steepness_q": 0.28
+   }
+  ]
+ },
+ {
+  "seed": 20264,
+  "name": "Ylaeio-2",
+  "biome": "crystal",
+  "gravity_ms2": 6.4,
+  "g_rel": 0.6523955147808359,
+  "pressure_kpa": 62.0,
+  "temperature_c": 8.0,
+  "wind_ms": 5.2,
+  "wind_dir_deg": 320.0,
+  "gust_factor": 1.35,
+  "gust_wind_ms": 7.0200000000000005,
+  "beaufort": 3,
+  "precip_type": "crystal_dust",
+  "precip_rate_mm_h": 0.9,
+  "precip_fall_ms": 0.33743208665990326,
+  "humidity": 0.48,
+  "wave_hs_m": 0.8872500000000001,
+  "wave_period_s": 5.821081028601384,
+  "wave_wavelength_m": 34.51496162910741,
+  "wave_phase_speed_ms": 5.929304446978335,
+  "whitecap_fraction": 0.000572767624312278,
+  "fog_extinction_per_m": 0.00135,
+  "fog_visibility_m": 2897.7777777777774,
+  "flora_sway_hz": 0.16437451841639994,
+  "bird_flap_hz": 2.1220313375349313,
+  "cloud_drift_ms": 9.689400461875382,
+  "fauna_stride_hz": 1.4142135623730951,
+  "air_density_kg_m3": 0.8530918956133358,
+  "rayleigh_rel": 0.7239282785925882,
+  "scale_height_km": 11.355752000240384,
+  "atmosphere": {
+   "Ar": 0.1,
+   "CO2": 0.2,
+   "He": 0.03,
+   "N2": 0.55,
+   "O2": 0.12
+  },
+  "palette": {
+   "sky_top": [
+    0.45,
+    0.66,
+    0.9
+   ],
+   "sky_horizon": [
+    0.9,
+    0.95,
+    1.0
+   ],
+   "fog": [
+    0.8,
+    0.87,
+    0.95
+   ],
+   "grass": [
+    0.4,
+    0.54,
+    0.6
+   ],
+   "grass_dark": [
+    0.32,
+    0.48,
+    0.55
+   ],
+   "canopy": [
+    0.55,
+    0.85,
+    0.88
+   ],
+   "trunk": [
+    0.45,
+    0.55,
+    0.62
+   ],
+   "water_deep": [
+    0.05,
+    0.25,
+    0.38
+   ],
+   "water_shallow": [
+    0.324,
+    0.5616,
+    0.612
+   ],
+   "sun": [
+    0.95,
+    0.98,
+    1.0
+   ],
+   "sun_energy": 1.2,
+   "particle": [
+    0.85,
+    0.95,
+    1.0
+   ]
+  },
+  "gerstner": [
+   {
+    "amplitude_m": 0.24399375000000004,
+    "wavelength_m": 34.51496162910741,
+    "phase_speed_ms": 5.929304446978335,
+    "direction_rad": 5.096361415823442,
+    "steepness_q": 0.8
+   },
+   {
+    "amplitude_m": 0.1330875,
+    "wavelength_m": 21.399276210046594,
+    "phase_speed_ms": 4.668738990292066,
+    "direction_rad": 5.410520681182422,
+    "steepness_q": 0.6
+   },
+   {
+    "amplitude_m": 0.0798525,
+    "wavelength_m": 12.770535802769741,
+    "phase_speed_ms": 3.6066550920810427,
+    "direction_rad": 5.794493116621174,
+    "steepness_q": 0.42
+   },
+   {
+    "amplitude_m": 0.044362500000000006,
+    "wavelength_m": 7.248141942112556,
+    "phase_speed_ms": 2.7171486446716497,
+    "direction_rad": 6.1086523819801535,
+    "steepness_q": 0.28
+   }
+  ]
+ },
+ {
+  "seed": 20265,
+  "name": "Lukaph-62",
+  "biome": "ember",
+  "gravity_ms2": 12.6,
+  "g_rel": 1.2844036697247705,
+  "pressure_kpa": 148.0,
+  "temperature_c": 46.0,
+  "wind_ms": 13.8,
+  "wind_dir_deg": 250.0,
+  "gust_factor": 1.9,
+  "gust_wind_ms": 26.22,
+  "beaufort": 6,
+  "precip_type": "ash",
+  "precip_rate_mm_h": 2.8,
+  "precip_fall_ms": 1.7484899879454703,
+  "humidity": 0.14,
+  "wave_hs_m": 3.1740000000000004,
+  "wave_period_s": 7.846731935990144,
+  "wave_wavelength_m": 123.47195064613909,
+  "wave_phase_speed_ms": 15.735461801596351,
+  "whitecap_fraction": 0.08021030123974149,
+  "fog_extinction_per_m": 0.0042,
+  "fog_visibility_m": 931.4285714285714,
+  "flora_sway_hz": 0.23063742413629956,
+  "bird_flap_hz": 2.3500943014341336,
+  "cloud_drift_ms": 24.51211784757734,
+  "fauna_stride_hz": 1.9843134832984428,
+  "air_density_kg_m3": 2.1980773615275826,
+  "rayleigh_rel": 2.021242682755829,
+  "scale_height_km": 5.343775406461895,
+  "atmosphere": {
+   "Ar": 0.05,
+   "CO2": 0.55,
+   "N2": 0.3,
+   "O2": 0.05,
+   "SO2": 0.05
+  },
+  "palette": {
+   "sky_top": [
+    0.38,
+    0.2,
+    0.15
+   ],
+   "sky_horizon": [
+    0.88,
+    0.52,
+    0.28
+   ],
+   "fog": [
+    0.66,
+    0.4,
+    0.26
+   ],
+   "grass": [
+    0.3,
+    0.2,
+    0.14
+   ],
+   "grass_dark": [
+    0.12,
+    0.08,
+    0.06
+   ],
+   "canopy": [
+    0.2,
+    0.1,
+    0.07
+   ],
+   "trunk": [
+    0.16,
+    0.1,
+    0.07
+   ],
+   "water_deep": [
+    0.08,
+    0.04,
+    0.05
+   ],
+   "water_shallow": [
+    0.396,
+    0.15839999999999999,
+    0.0576
+   ],
+   "sun": [
+    1.0,
+    0.72,
+    0.5
+   ],
+   "sun_energy": 1.05,
+   "particle": [
+    0.55,
+    0.5,
+    0.48
+   ]
+  },
+  "gerstner": [
+   {
+    "amplitude_m": 0.8728500000000001,
+    "wavelength_m": 123.47195064613909,
+    "phase_speed_ms": 15.735461801596351,
+    "direction_rad": 3.874630939427412,
+    "steepness_q": 0.8
+   },
+   {
+    "amplitude_m": 0.4761,
+    "wavelength_m": 76.55260940060624,
+    "phase_speed_ms": 12.390115012698175,
+    "direction_rad": 4.188790204786391,
+    "steepness_q": 0.6
+   },
+   {
+    "amplitude_m": 0.28566,
+    "wavelength_m": 45.68462173907147,
+    "phase_speed_ms": 9.57150774436892,
+    "direction_rad": 4.572762640225144,
+    "steepness_q": 0.42
+   },
+   {
+    "amplitude_m": 0.15870000000000004,
+    "wavelength_m": 25.92910963568921,
+    "phase_speed_ms": 7.210894480090147,
+    "direction_rad": 4.886921905584123,
+    "steepness_q": 0.28
+   }
+  ]
+ },
+ {
+  "seed": 20266,
+  "name": "Ekmi-9",
+  "biome": "frost",
+  "gravity_ms2": 7.1,
+  "g_rel": 0.7237512742099897,
+  "pressure_kpa": 78.0,
+  "temperature_c": -18.0,
+  "wind_ms": 9.6,
+  "wind_dir_deg": 15.0,
+  "gust_factor": 1.6,
+  "gust_wind_ms": 15.36,
+  "beaufort": 5,
+  "precip_type": "snow",
+  "precip_rate_mm_h": 3.1,
+  "precip_fall_ms": 1.65232348754433,
+  "humidity": 0.66,
+  "wave_hs_m": 2.7258591549295774,
+  "wave_period_s": 9.687086088766767,
+  "wave_wavelength_m": 106.03879869117556,
+  "wave_phase_speed_ms": 10.946408209806156,
+  "whitecap_fraction": 0.006498418210665469,
+  "fog_extinction_per_m": 0.003944878792217115,
+  "fog_visibility_m": 991.6654493207798,
+  "flora_sway_hz": 0.1731305388837902,
+  "bird_flap_hz": 2.126952972855724,
+  "cloud_drift_ms": 16.254782776522703,
+  "fauna_stride_hz": 1.489546910976623,
+  "air_density_kg_m3": 1.0402271563855954,
+  "rayleigh_rel": 0.9661977402452412,
+  "scale_height_km": 10.561073536216588,
+  "atmosphere": {
+   "Ar": 0.05,
+   "CH4": 0.1,
+   "CO2": 0.03,
+   "N2": 0.72,
+   "O2": 0.1
+  },
+  "palette": {
+   "sky_top": [
+    0.34,
+    0.5,
+    0.72
+   ],
+   "sky_horizon": [
+    0.92,
+    0.96,
+    1.0
+   ],
+   "fog": [
+    0.83,
+    0.9,
+    0.96
+   ],
+   "grass": [
+    0.6,
+    0.68,
+    0.78
+   ],
+   "grass_dark": [
+    0.55,
+    0.65,
+    0.78
+   ],
+   "canopy": [
+    0.16,
+    0.32,
+    0.34
+   ],
+   "trunk": [
+    0.24,
+    0.2,
+    0.18
+   ],
+   "water_deep": [
+    0.03,
+    0.16,
+    0.3
+   ],
+   "water_shallow": [
+    0.252,
+    0.432,
+    0.5616
+   ],
+   "sun": [
+    0.92,
+    0.96,
+    1.0
+   ],
+   "sun_energy": 1.1,
+   "particle": [
+    0.97,
+    0.98,
+    1.0
+   ]
+  },
+  "gerstner": [
+   {
+    "amplitude_m": 0.7496112676056339,
+    "wavelength_m": 106.03879869117556,
+    "phase_speed_ms": 10.946408209806156,
+    "direction_rad": -0.22689280275926288,
+    "steepness_q": 0.8
+   },
+   {
+    "amplitude_m": 0.4088788732394366,
+    "wavelength_m": 65.74405518852885,
+    "phase_speed_ms": 8.61921044361612,
+    "direction_rad": 0.08726646259971646,
+    "steepness_q": 0.6
+   },
+   {
+    "amplitude_m": 0.24532732394366197,
+    "wavelength_m": 39.234355515734954,
+    "phase_speed_ms": 6.65844016999577,
+    "direction_rad": 0.47123889803846897,
+    "steepness_q": 0.42
+   },
+   {
+    "amplitude_m": 0.13629295774647887,
+    "wavelength_m": 22.268147725146868,
+    "phase_speed_ms": 5.016274420932276,
+    "direction_rad": 0.7853981633974483,
+    "steepness_q": 0.28
+   }
+  ]
+ }
+]

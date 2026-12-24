@@ -1,0 +1,422 @@
+{
+ "cartoon-hippo": {
+  "src": "pulls/mint_cartoon-hippo.glb",
+  "tris_src": 19322,
+  "tris": 5999,
+  "dims_norm": [
+   0.717,
+   0.647,
+   1.0
+  ],
+  "bytes": 244096,
+  "anims": []
+ },
+ "low-poly-elephant": {
+  "src": "pulls/mint_low-poly-elephant.glb",
+  "tris_src": 19712,
+  "tris": 5999,
+  "dims_norm": [
+   0.609,
+   1.0,
+   0.801
+  ],
+  "bytes": 262104,
+  "anims": []
+ },
+ "tapir": {
+  "src": "pulls/mint_tapir.glb",
+  "tris_src": 19808,
+  "tris": 5999,
+  "dims_norm": [
+   0.857,
+   1.0,
+   0.938
+  ],
+  "bytes": 247864,
+  "anims": []
+ },
+ "low-poly-deer-doe": {
+  "src": "pulls/mint_low-poly-deer-doe.glb",
+  "tris_src": 2096,
+  "tris": 2096,
+  "dims_norm": [
+   0.324,
+   1.0,
+   0.945
+  ],
+  "bytes": 175884,
+  "anims": []
+ },
+ "low-poly-zebra": {
+  "src": "pulls/mint_low-poly-zebra.glb",
+  "tris_src": 1354,
+  "tris": 1354,
+  "dims_norm": [
+   0.277,
+   1.0,
+   0.774
+  ],
+  "bytes": 116100,
+  "anims": []
+ },
+ "argali-sheep": {
+  "src": "pulls/mint_argali-sheep.glb",
+  "tris_src": 18660,
+  "tris": 6000,
+  "dims_norm": [
+   0.486,
+   0.962,
+   1.0
+  ],
+  "bytes": 293792,
+  "anims": []
+ },
+ "low-poly-giraffe": {
+  "src": "pulls/mint_low-poly-giraffe.glb",
+  "tris_src": 19072,
+  "tris": 6000,
+  "dims_norm": [
+   0.204,
+   0.604,
+   1.0
+  ],
+  "bytes": 279428,
+  "anims": []
+ },
+ "ostrich": {
+  "src": "pulls/mint_ostrich.glb",
+  "tris_src": 18960,
+  "tris": 6000,
+  "dims_norm": [
+   0.394,
+   0.818,
+   1.0
+  ],
+  "bytes": 324236,
+  "anims": []
+ },
+ "flying-bald-eagle": {
+  "src": "pulls/mint_flying-bald-eagle.glb",
+  "tris_src": 18796,
+  "tris": 6000,
+  "dims_norm": [
+   1.0,
+   0.618,
+   0.462
+  ],
+  "bytes": 330088,
+  "anims": []
+ },
+ "blue-jay": {
+  "src": "pulls/mint_blue-jay.glb",
+  "tris_src": 19052,
+  "tris": 6000,
+  "dims_norm": [
+   0.33,
+   0.956,
+   1.0
+  ],
+  "bytes": 267848,
+  "anims": []
+ },
+ "great-hornbill": {
+  "src": "pulls/mint_great-hornbill.glb",
+  "tris_src": 19998,
+  "tris": 5999,
+  "dims_norm": [
+   0.294,
+   1.0,
+   1.0
+  ],
+  "bytes": 307216,
+  "anims": []
+ },
+ "dung-beetle": {
+  "src": "pulls/mint_dung-beetle.glb",
+  "tris_src": 19960,
+  "tris": 6000,
+  "dims_norm": [
+   0.903,
+   1.0,
+   0.439
+  ],
+  "bytes": 303720,
+  "anims": []
+ },
+ "low-poly-butterfly": {
+  "src": "pulls/mint_low-poly-butterfly.glb",
+  "tris_src": 19770,
+  "tris": 6000,
+  "dims_norm": [
+   1.0,
+   0.605,
+   0.823
+  ],
+  "bytes": 282660,
+  "anims": []
+ },
+ "fuzzy-bumblebee": {
+  "src": "pulls/mint_fuzzy-bumblebee.glb",
+  "tris_src": 19840,
+  "tris": 5999,
+  "dims_norm": [
+   1.0,
+   0.902,
+   0.916
+  ],
+  "bytes": 229480,
+  "anims": []
+ },
+ "orchid-mantis": {
+  "src": "pulls/mint_orchid-mantis.glb",
+  "tris_src": 19612,
+  "tris": 6000,
+  "dims_norm": [
+   0.832,
+   0.812,
+   1.0
+  ],
+  "bytes": 313676,
+  "anims": []
+ },
+ "garden-snail": {
+  "src": "pulls/mint_garden-snail.glb",
+  "tris_src": 19436,
+  "tris": 6000,
+  "dims_norm": [
+   0.507,
+   1.0,
+   0.664
+  ],
+  "bytes": 252160,
+  "anims": []
+ },
+ "low-poly-bear": {
+  "src": "pulls/mint_low-poly-bear.glb",
+  "tris_src": 19450,
+  "tris": 5999,
+  "dims_norm": [
+   0.633,
+   1.0,
+   0.83
+  ],
+  "bytes": 241184,
+  "anims": []
+ },
+ "golden-jackal": {
+  "src": "pulls/mint_golden-jackal.glb",
+  "tris_src": 18950,
+  "tris": 5999,
+  "dims_norm": [
+   0.24,
+   1.0,
+   0.809
+  ],
+  "bytes": 266116,
+  "anims": []
+ },
+ "low-poly-gray-wolf": {
+  "src": "pulls/mint_low-poly-gray-wolf.glb",
+  "tris_src": 1962,
+  "tris": 1962,
+  "dims_norm": [
+   0.201,
+   1.0,
+   0.5
+  ],
+  "bytes": 112472,
+  "anims": []
+ },
+ "cartoon-crocodile": {
+  "src": "pulls/mint_cartoon-crocodile.glb",
+  "tris_src": 19834,
+  "tris": 6000,
+  "dims_norm": [
+   0.782,
+   0.933,
+   1.0
+  ],
+  "bytes": 252092,
+  "anims": []
+ },
+ "low-poly-frog": {
+  "src": "pulls/mint_low-poly-frog.glb",
+  "tris_src": 18494,
+  "tris": 6000,
+  "dims_norm": [
+   1.0,
+   0.942,
+   0.804
+  ],
+  "bytes": 297840,
+  "anims": []
+ },
+ "fox": {
+  "src": "pulls/khronos_Fox.glb",
+  "tris_src": 656,
+  "tris": 656,
+  "dims_norm": [
+   0.29,
+   1.0,
+   0.534
+  ],
+  "bytes": 224328,
+  "anims": [
+   "Run",
+   "Survey",
+   "Walk"
+  ]
+ },
+ "horse": {
+  "src": "pulls/three_Horse.glb",
+  "tris_src": 984,
+  "tris": 984,
+  "dims_norm": [
+   0.192,
+   1.0,
+   0.569
+  ],
+  "bytes": 1173712,
+  "anims": [
+   "horse_A_"
+  ]
+ },
+ "flamingo": {
+  "src": "pulls/three_Flamingo.glb",
+  "tris_src": 542,
+  "tris": 542,
+  "dims_norm": [
+   0.297,
+   1.0,
+   0.503
+  ],
+  "bytes": 611608,
+  "anims": [
+   "flamingo_flyA_"
+  ]
+ },
+ "stork": {
+  "src": "pulls/three_Stork.glb",
+  "tris_src": 542,
+  "tris": 542,
+  "dims_norm": [
+   1.0,
+   0.903,
+   0.173
+  ],
+  "bytes": 571816,
+  "anims": [
+   "storkFly_B_"
+  ]
+ },
+ "parrot": {
+  "src": "pulls/three_Parrot.glb",
+  "tris_src": 626,
+  "tris": 626,
+  "dims_norm": [
+   0.859,
+   1.0,
+   0.312
+  ],
+  "bytes": 611920,
+  "anims": [
+   "parrot_A_"
+  ]
+ },
+ "blue_crab": {
+  "src": "pulls/blue-crab-b0bf6d44_lod1.glb",
+  "tris_src": 75000,
+  "tris": 8000,
+  "dims_norm": [
+   1.0,
+   0.69,
+   0.21
+  ],
+  "bytes": 398704,
+  "anims": []
+ },
+ "anthurium_botany_01": {
+  "src": "pulls/ph_anthurium_botany_01/anthurium_botany_01_1k.gltf",
+  "tris_src": 67152,
+  "tris": 6993,
+  "dims_norm": [
+   1.0,
+   0.643,
+   0.178
+  ],
+  "bytes": 870852,
+  "anims": []
+ },
+ "calathea_orbifolia_01": {
+  "src": "pulls/ph_calathea_orbifolia_01/calathea_orbifolia_01_1k.gltf",
+  "tris_src": 16688,
+  "tris": 6993,
+  "dims_norm": [
+   1.0,
+   0.479,
+   0.17
+  ],
+  "bytes": 775848,
+  "anims": []
+ },
+ "crystalline_iceplant": {
+  "src": "pulls/ph_crystalline_iceplant/crystalline_iceplant_1k.gltf",
+  "tris_src": 13094,
+  "tris": 6993,
+  "dims_norm": [
+   1.0,
+   0.436,
+   0.049
+  ],
+  "bytes": 836392,
+  "anims": []
+ },
+ "dandelion_01": {
+  "src": "pulls/ph_dandelion_01/dandelion_01_1k.gltf",
+  "tris_src": 54764,
+  "tris": 6997,
+  "dims_norm": [
+   1.0,
+   0.061,
+   0.04
+  ],
+  "bytes": 868216,
+  "anims": []
+ },
+ "pachira_aquatica_01": {
+  "src": "pulls/ph_pachira_aquatica_01/pachira_aquatica_01_1k.gltf",
+  "tris_src": 76914,
+  "tris": 6997,
+  "dims_norm": [
+   1.0,
+   0.145,
+   0.277
+  ],
+  "bytes": 782128,
+  "anims": []
+ },
+ "quiver_tree_01": {
+  "src": "pulls/ph_quiver_tree_01/quiver_tree_01_1k.gltf",
+  "tris_src": 150124,
+  "tris": 7000,
+  "dims_norm": [
+   0.436,
+   0.358,
+   1.0
+  ],
+  "bytes": 1267016,
+  "anims": []
+ },
+ "shrub_01": {
+  "src": "pulls/ph_shrub_01/shrub_01_1k.gltf",
+  "tris_src": 156012,
+  "tris": 7000,
+  "dims_norm": [
+   1.0,
+   0.085,
+   0.153
+  ],
+  "bytes": 932068,
+  "anims": []
+ }
+}
