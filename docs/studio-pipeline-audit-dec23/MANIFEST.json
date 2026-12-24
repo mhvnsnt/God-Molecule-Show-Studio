@@ -1,0 +1,26 @@
+{
+ "pack": "docs/studio-pipeline-audit-dec23",
+ "signed": "Muse Fringe",
+ "files": {
+  "docs/studio-pipeline-audit-dec23/STUDIO_PIPELINE_MAP.md": {
+   "bytes": 10004,
+   "sha256": "88ec1c66b17f61dbed24721b95b73e09aa0ab64c16a09ec3c76696d980883ca3"
+  },
+  "docs/studio-pipeline-audit-dec23/studio_registry.json": {
+   "bytes": 2121,
+   "sha256": "fec6ad4a0ce5c427c3b476c389c6a7a261bcfdb5a2cdc9792b2ab24188ae012e"
+  },
+  "docs/studio-pipeline-audit-dec23/audit.py": {
+   "bytes": 1857,
+   "sha256": "d6f5addb02ebe40d930e9c27def67b0c9ca6eff072364e7c956cdbc9cc011885"
+  },
+  "docs/studio-pipeline-audit-dec23/repo_summary.json": {
+   "bytes": 5079,
+   "sha256": "b4c6754a6d07a96ddfc6fe0f50f49b0756b8adc27c5eabdab7c7ba2656e8f725"
+  },
+  "README.md": {
+   "bytes": 807,
+   "sha256": "93340ffb50dd759686d313dcb590c7e82a8b77e8d3c3c8aa493a55f921aeada8"
+  }
+ }
+}
