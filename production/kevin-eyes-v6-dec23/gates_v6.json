@@ -1,0 +1,58 @@
+{
+ "solver_radii_mm": {
+  "rx_depth": 14.0,
+  "ry_width": 15.25,
+  "rz_height": 12.75
+ },
+ "globe_width_mm": 30.5,
+ "coverage_v6": {
+  "L": 0.960060286360211,
+  "R": 0.972871137905049
+ },
+ "coverage_v5": {
+  "L": 0.7445365486058779,
+  "R": 0.7618688771665411
+ },
+ "poke_v6": {
+  "L": 0.0,
+  "R": 0.0034334763948497852
+ },
+ "objective_v6": 0.7537128996727445,
+ "objective_v5": 3.1105897563725033,
+ "L_globe_bbox_mm": [
+  27.55,
+  30.5,
+  25.5
+ ],
+ "L_center_mm": [
+  100.62,
+  29.34,
+  773.77
+ ],
+ "L_corneal_apex_x_mm": 115.813709795475,
+ "L_rim_loop_extent_mm": [
+  13.12,
+  33.59,
+  11.54
+ ],
+ "R_globe_bbox_mm": [
+  27.55,
+  30.5,
+  25.5
+ ],
+ "R_center_mm": [
+  98.58,
+  -36.29,
+  773.77
+ ],
+ "R_corneal_apex_x_mm": 113.7811690568924,
+ "R_rim_loop_extent_mm": [
+  13.04,
+  32.6,
+  11.87
+ ],
+ "mouth_keep_byte_identical": true,
+ "mouth_keep_arrays_checked": 20,
+ "coverage_gate_pass": true,
+ "signed": "Muse Fringe"
+}

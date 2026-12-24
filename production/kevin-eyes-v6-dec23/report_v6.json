@@ -1,0 +1,114 @@
+{
+ "owner_verdict_v5": "eyes aren't wide enough; auto computing should fill eye cavity right size without eyeballing/guessing math",
+ "root_cause": "v5 scaled sphere +10% to R11 (22mm) never solved against cavity; aperture measures 34.4x12.7 L / 33.4x13.1 R mm; coverage 74-76%",
+ "solver": {
+  "method": "joint grid search ellipsoid radii+recess, same radii both eyes, center=painted fissure exact",
+  "objective_terms": "aperture coverage, rim q~1, skin poke-through, fissure/globe 1.25, near-sphere",
+  "objective_v6": 0.7537128996727445,
+  "objective_v5_sphere_R11": 3.1105897563725033,
+  "radii_mm": {
+   "rx_depth": 14.0,
+   "ry_width": 15.25,
+   "rz_height": 12.75
+  },
+  "globe_width_mm": 30.5,
+  "apex_recess_mm": 0.8,
+  "per_eye": {
+   "L": {
+    "cover": 0.960060286360211,
+    "poke": 0.0,
+    "rim_q_median": 1.4419238120973417
+   },
+   "R": {
+    "cover": 0.972871137905049,
+    "poke": 0.0034334763948497852,
+    "rim_q_median": 1.3526213514502963
+   }
+  },
+  "per_eye_v5": {
+   "L": {
+    "cover": 0.7445365486058779,
+    "poke": 0.0,
+    "rim_q_median": 1.7536957667465327
+   },
+   "R": {
+    "cover": 0.7618688771665411,
+    "poke": 0.0,
+    "rim_q_median": 1.7780062416379585
+   }
+  },
+  "aperture_measured_mm": {
+   "L": {
+    "width": 34.38825346529484,
+    "height": 12.744545936584473,
+    "rim_verts": 57
+   },
+   "R": {
+    "width": 33.39945524930954,
+    "height": 13.074100017547607,
+    "rim_verts": 49
+   }
+  }
+ },
+ "iris_dia_mm": 15.25,
+ "pupil_dia_mm": 5.795,
+ "cornea_Rc_mm": 10.141250000000001,
+ "cornea_protrusion_mm": 1.1964737857728371,
+ "signed": "Muse Fringe",
+ "eye_L": {
+  "center_mm": [
+   100.62,
+   29.34,
+   773.77
+  ],
+  "iris_base_measured_linear": [
+   0.0308,
+   0.0145,
+   0.0106
+  ]
+ },
+ "eye_R": {
+  "center_mm": [
+   98.58,
+   -36.29,
+   773.77
+  ],
+  "iris_base_measured_linear": [
+   0.0343,
+   0.0152,
+   0.0075
+  ]
+ },
+ "lid_drape_L": {
+  "verts": 57,
+  "max_move_mm": 1.9321625348686504
+ },
+ "lid_drape_R": {
+  "verts": 71,
+  "max_move_mm": 3.182083992194282
+ },
+ "blink_L_max_travel_mm": 18.28739047050476,
+ "blink_R_max_travel_mm": 16.06280915439129,
+ "mouth_keep_arrays": {
+  "head_aperture_cut_tris": "372295aab428403f",
+  "mouth_loop_idx": "f42a164e4c4cb7b0",
+  "mouth_loop_smooth_delta": "5cae193d90a75132",
+  "expr_mouth_seal_idx": "2e6d187fa19fdabd",
+  "expr_mouth_seal_delta": "9daf8809dd571905",
+  "part2_cols_smooth": "88211e03976c7795",
+  "part3_cols_smooth": "88211e03976c7795",
+  "part4_cols_smooth": "8b0734a57520bffd",
+  "part5_cols_smooth": "8b0734a57520bffd",
+  "gnm_sock_verts": "a88a7c7f81c38e6f",
+  "gnm_sock_faces": "176bc73620ef5eea",
+  "gnm_sock_cols": "320b796be8b14238",
+  "uvula_sway_fwd_delta": "37ac109547bc537f",
+  "uvula_sway_side_delta": "83c1ec30e9de9c39",
+  "tongue_up_delta": "eaab282a31bfa9b9",
+  "tongue_out_delta": "681ddbad0b3ed252",
+  "tongue_groove_delta": "88159b6310f913ef",
+  "tongue_retract_delta": "2eaac9c560af426d",
+  "head_col_override_idx": "7ac801a0efdbaced",
+  "head_col_override_cols": "d440bb43db9d4339"
+ }
+}
