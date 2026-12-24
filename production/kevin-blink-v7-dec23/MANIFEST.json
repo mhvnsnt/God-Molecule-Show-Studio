@@ -1,0 +1,78 @@
+{
+ "pack": "production/kevin-blink-v7-dec23",
+ "candidate": "v7 NOT APPROVED",
+ "files": {
+  "KEVIN_BLINK_V7_DEC23.md": {
+   "bytes": 3383,
+   "sha256": "0dfcb1bf9395c361333a9d4de85e06b4d69f302ef9f927dad2a7d868e23ac393"
+  },
+  "build_v7.py": {
+   "bytes": 11524,
+   "sha256": "a6c64bad89a4c335b0114b6822e5572638d0b35d386a774b22da5f12464e2eb7"
+  },
+  "render_v7.py": {
+   "bytes": 3824,
+   "sha256": "d3238378043af5d07c6f1358166e9a5893277921b0bcfaf7d178fc1031c92967"
+  },
+  "proof_v7.py": {
+   "bytes": 3058,
+   "sha256": "716ea78879e88f57aaa10aa1e1671f35bf95b77c6e83b354ab4f2d1e1ac210c1"
+  },
+  "gates_v7.py": {
+   "bytes": 1331,
+   "sha256": "59550a6162686bed75830973a94a6bba1efadce51f5efacd8adf9208f5f3da20"
+  },
+  "video_v7.py": {
+   "bytes": 1391,
+   "sha256": "8ccb8c8ced584f900eb2b41270e3de369e7d616523b899d46bcc817ff5822bce"
+  },
+  "land_v7.py": {
+   "bytes": 5351,
+   "sha256": "68105286e8ffd08323a9e3460af4287462b54f46ae83ba3adecdcd40ff77181f"
+  },
+  "report_v7.json": {
+   "bytes": 3366,
+   "sha256": "226e8c837ef2d8d5bc877e796b4c0a919779e5fc6a4f58ce05bb59b74ce23033"
+  },
+  "gates_v7.json": {
+   "bytes": 488,
+   "sha256": "e7c68c8893b8fd82aa09666489dfd9b4518d6f5749ed8202ea644888af257f87"
+  },
+  "kevin_v7_additions.npz": {
+   "bytes": 1348815,
+   "sha256": "c69ea3b40b1f989297deba88fbadfc41b24da56000c7aae0fe07720679c0d4cc"
+  },
+  "proof/v7_00_before_v6_blink.png": {
+   "bytes": 89994,
+   "sha256": "1c6f8cf930f147468c405b38b69c21e14c22cc611f40ea1b0a83b103567ad2dd"
+  },
+  "proof/v7_blink_000.png": {
+   "bytes": 87037,
+   "sha256": "dba27faaa63b0f03e149ffb1f34392c2215578e3a2d2da68bf4dd1890375b38b"
+  },
+  "proof/v7_blink_035.png": {
+   "bytes": 86819,
+   "sha256": "e515149dbf169cef623c3bd8e25b4ffb89e21d355523fd7cb01998650758c32b"
+  },
+  "proof/v7_blink_070.png": {
+   "bytes": 86752,
+   "sha256": "277868f140dd0dc159682ff9132857372e77c8bf763179a985405714a8a03d13"
+  },
+  "proof/v7_blink_100.png": {
+   "bytes": 86384,
+   "sha256": "a41bc40d6d773cf5329b61742c0164f6d8128c42591f0a7642efffbd27284ad9"
+  },
+  "proof/v7_face_blink.png": {
+   "bytes": 47494,
+   "sha256": "39ea0c24628a4846f6c41855475329fadaec912d87dbf917632d13576f990c6e"
+  },
+  "proof/v7_side_blink.png": {
+   "bytes": 48432,
+   "sha256": "ee488576c7c4c917dc25210cc5d28031a86fdda3d8a83dbf89c0e4d4117ced97"
+  },
+  "proof/contact_v7.jpg": {
+   "bytes": 133068,
+   "sha256": "6f73627a259f88b25b1b4c4291061b18f6e195783b4c4e9ecd79256e4cc0afe5"
+  }
+ }
+}

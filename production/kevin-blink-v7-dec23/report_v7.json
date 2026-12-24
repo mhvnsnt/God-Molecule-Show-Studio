@@ -1,0 +1,85 @@
+{
+ "owner_verdict_v6": "blink glitchy deformed mesh topology low quality fix smooth top industry",
+ "signed": "Muse Fringe",
+ "eyes": {
+  "L": {
+   "v6_delta_metrics": {
+    "edge_strain_p95": 2.508102846908842,
+    "edge_strain_max": 14.714367904180174,
+    "neighbor_delta_diff_p95_mm": 7.008910305747934,
+    "neighbor_delta_diff_max_mm": 16.600999323526302,
+    "max_travel_mm": 18.287390855061133
+   },
+   "v7_delta_metrics": {
+    "edge_strain_p95": 0.176794717546971,
+    "edge_strain_max": 0.773502756564913,
+    "neighbor_delta_diff_p95_mm": 0.5760920144671108,
+    "neighbor_delta_diff_max_mm": 2.165848525461854,
+    "max_travel_mm": 4.02072601437589
+   },
+   "v6_lid_cap_verts": 225,
+   "v7_lid_sheet_verts_per_lid": 3977,
+   "margin_travel_mm": 9.98993659019487,
+   "closed_margin_below_iris_bottom_mm": -3.2249999999999224,
+   "blink_skin_verts": 488
+  },
+  "R": {
+   "v6_delta_metrics": {
+    "edge_strain_p95": 2.0226438880192648,
+    "edge_strain_max": 15.20864575221335,
+    "neighbor_delta_diff_p95_mm": 8.990351860524916,
+    "neighbor_delta_diff_max_mm": 14.449386404081547,
+    "max_travel_mm": 16.0628092013662
+   },
+   "v7_delta_metrics": {
+    "edge_strain_p95": 0.2036763566556115,
+    "edge_strain_max": 0.7844438278793251,
+    "neighbor_delta_diff_p95_mm": 0.8009936600756346,
+    "neighbor_delta_diff_max_mm": 2.157245043760019,
+    "max_travel_mm": 4.4962380109320295
+   },
+   "v6_lid_cap_verts": 225,
+   "v7_lid_sheet_verts_per_lid": 3977,
+   "margin_travel_mm": 10.144827008247482,
+   "closed_margin_below_iris_bottom_mm": -3.2249999999999224,
+   "blink_skin_verts": 389
+  }
+ },
+ "keep_arrays_sha16": {
+  "eye_L_verts": "97ace8ecf41a7173",
+  "eye_L_faces": "19d42cb5f51aff0b",
+  "eye_L_cols": "96415c35046ff7fa",
+  "eye_L_center": "2f62932a4258bc5c",
+  "eye_R_verts": "50f55ffb092e59e4",
+  "eye_R_faces": "4fa36e819bd57cc4",
+  "eye_R_cols": "ca18b9939e2d4bca",
+  "eye_R_center": "825d957f773da2c3",
+  "head_aperture_cut_tris": "372295aab428403f",
+  "mouth_loop_idx": "f42a164e4c4cb7b0",
+  "mouth_loop_smooth_delta": "5cae193d90a75132",
+  "expr_mouth_seal_idx": "2e6d187fa19fdabd",
+  "expr_mouth_seal_delta": "9daf8809dd571905",
+  "part2_cols_smooth": "88211e03976c7795",
+  "part3_cols_smooth": "88211e03976c7795",
+  "part4_cols_smooth": "8b0734a57520bffd",
+  "part5_cols_smooth": "8b0734a57520bffd",
+  "gnm_sock_verts": "a88a7c7f81c38e6f",
+  "gnm_sock_faces": "176bc73620ef5eea",
+  "gnm_sock_cols": "320b796be8b14238",
+  "uvula_sway_fwd_delta": "37ac109547bc537f",
+  "uvula_sway_side_delta": "83c1ec30e9de9c39",
+  "tongue_up_delta": "eaab282a31bfa9b9",
+  "tongue_out_delta": "681ddbad0b3ed252",
+  "tongue_groove_delta": "88159b6310f913ef",
+  "tongue_retract_delta": "2eaac9c560af426d",
+  "head_col_override_idx": "7ac801a0efdbaced",
+  "head_col_override_cols": "d440bb43db9d4339",
+  "cornea_L_verts": "60f74ee5c368e683",
+  "cornea_L_faces": "ff9535c5857e56fc",
+  "cornea_L_cols": "fa2ff0bf835bc84f",
+  "cornea_R_verts": "b678e3cbefaa6e6d",
+  "cornea_R_faces": "ff9535c5857e56fc",
+  "cornea_R_cols": "fa2ff0bf835bc84f"
+ },
+ "method": "parametric lid sheet always present 97x41 smooth normals skin-sampled color; C2 anchored weights + globe-center rotation + ellipsoid projection + Laplacian graph smoothing of delta over head topology; smooth rim angle weight; tearline continuous alpha; eased blink timing; smooth-shaded head proof"
+}
