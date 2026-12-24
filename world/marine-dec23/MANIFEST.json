@@ -1,0 +1,328 @@
+{
+ "pack": "world/marine-dec23",
+ "candidate": "marine NOT APPROVED",
+ "files": {
+  "REPORT.md": {
+   "bytes": 5988,
+   "sha256": "6db9986507dc0dac7a16e3d9bc56b298d1cdf116aa84e019bf039746f2f5ca78"
+  },
+  "MARINE_REGISTRY_DEC23.json": {
+   "bytes": 29345,
+   "sha256": "d318193467f66ceb7950990e5a638411dd589a829f1c7e1d7b3fa040309c75d6"
+  },
+  "prep_marine.py": {
+   "bytes": 4573,
+   "sha256": "f694db87fee0984996dbe58be396d79fd90d7ff4608b1915eb5926fa34f76906"
+  },
+  "prep_marine_report.json": {
+   "bytes": 15324,
+   "sha256": "2a1eca3aed37299a4d28285fb49ba4605239f1a440b369cdd033222a43705e6f"
+  },
+  "patch_main.py": {
+   "bytes": 3100,
+   "sha256": "680da5e2713e5257d5439efe4d2026ee7ea18eaa5a3bde89bd9e42299c1251b7"
+  },
+  "marine_code.gd.txt": {
+   "bytes": 25878,
+   "sha256": "9f57c4abb9f59772af21c94f9e076c93a0a75676ceb53b104f969e1d5ab8e04a"
+  },
+  "build_registry.py": {
+   "bytes": 2763,
+   "sha256": "b969a8bcc34b9204fcfea7f76814c5a1453eb477463353a74485000a8de24cc9"
+  },
+  "make_proof.py": {
+   "bytes": 4195,
+   "sha256": "cb0c63d2335cc9d61d12c18411ab5426a3ee99989a28e184568ae7836df65300"
+  },
+  "land_marine.py": {
+   "bytes": 6694,
+   "sha256": "36c55828f9ad1d4deab4e3507b4ae55f22c3f64298be44fc1a906a19e07c6477"
+  },
+  "probe_offsets.json": {
+   "bytes": 83,
+   "sha256": "db45c96e40729add785114b699c087df247944247b0c1f32b624eee11456f9f1"
+  },
+  "pulls/mint_marine_meta.json": {
+   "bytes": 11547,
+   "sha256": "fd0c7428fbd1e5f4a8beb316a1ba7c998b63c3ea74130d603a8396676a345fce"
+  },
+  "project/marine.gdshader": {
+   "bytes": 5125,
+   "sha256": "1a6288c57207a60a6594df5d3646594f01e8e03a6c0eb9c6da2bf1cb9d41e021"
+  },
+  "project/water.gdshader": {
+   "bytes": 5241,
+   "sha256": "51743be5519ed600c7e198591f994666bce1bcde2393f09c89e0d3729627864e"
+  },
+  "project/ground.gdshader": {
+   "bytes": 3393,
+   "sha256": "2526a9ec46b15bfdce6bbb1e33778a8ae1406e7462b2e52df4a6e275bae48e69"
+  },
+  "project/shaft.gdshader": {
+   "bytes": 656,
+   "sha256": "b03cddba0922b2137e1ad71070996849644150012f4eeccafe3d35f6589d74b2"
+  },
+  "project/probe_marine.gd": {
+   "bytes": 3016,
+   "sha256": "98ad4f9ec6c35e98441403b04e37f49e5732d42e59ca5aede9f6573b3cf372ee"
+  },
+  "project/probe_marine.tscn": {
+   "bytes": 164,
+   "sha256": "c1a050cee00577f39160c65eb4641af797b037e6063164733a6535d67a5f1b0f"
+  },
+  "proof/marine_gate.json": {
+   "bytes": 13552,
+   "sha256": "916a40676d67554efbd33e6ee7ec6818979bd47e096755135fb630bb559a0536"
+  },
+  "proof/probe_contact1.jpg": {
+   "bytes": 197302,
+   "sha256": "7b5b8c8bc0a6488cc7027af86f55a75f059d3bbd8cff8520e51395da5a122ee9"
+  },
+  "proof/probe_contact2.jpg": {
+   "bytes": 182223,
+   "sha256": "9998690e7407bb63a45b8a5dc29a225457abd98d21d198e3fd1d173a47c2ad8d"
+  },
+  "proof/probe_top_check.jpg": {
+   "bytes": 108012,
+   "sha256": "47402f346043e45708f7ddd944ff70c0519b640b55ab7ed9742d520598559667"
+  },
+  "proof/still_frost_under.jpg": {
+   "bytes": 77585,
+   "sha256": "b3d2736039e67e18c1487060ec4323a3e47d66bcb1e960681891c71ba1b42c7d"
+  },
+  "proof/still_island_mars_kevin.jpg": {
+   "bytes": 151105,
+   "sha256": "08f6190a56285c56538a604646db3cc3b69e6e3b76b634e7af1dd16e1917114b"
+  },
+  "proof/still_lush_surface.jpg": {
+   "bytes": 118215,
+   "sha256": "44fcc5965cdf97971dad458c34b9bb0adbaec3d7afb88b82d28e1700be328a28"
+  },
+  "proof/still_violet_reef_floor.jpg": {
+   "bytes": 111836,
+   "sha256": "56e636f087635c92d41c677ee518d71e5bea813b8c79a1446be22805debb6360"
+  },
+  "proof/still_violet_surface.jpg": {
+   "bytes": 123101,
+   "sha256": "c18ac396ddb765fe36d982cb975d5be1db981bd287c6b4068c090ec1f80a3b1e"
+  },
+  "proof/still_violet_under_heroes.jpg": {
+   "bytes": 106539,
+   "sha256": "3baa265e1ad56668fe0563c59b6cde72c3fd708f971c283218bfdbc7b182d588"
+  },
+  "proof/still_violet_under_schools.jpg": {
+   "bytes": 98695,
+   "sha256": "555321e356138a52480c3682f83ce51b67883a83caa7f0845f25c1c3111ed17e"
+  },
+  "proof/contact.jpg": {
+   "bytes": 395962,
+   "sha256": "f7639c0b0f1e50cbfce39bcef137f77626b3c3ad89190f4e76fa42e1b2fd6643"
+  },
+  "project/main.gd": {
+   "bytes": 86576,
+   "sha256": "0fee5ee295e59afa92bf4e0ac9e64d99d34f2eeeca3edf5f83aa4b42a26140b0"
+  }
+ },
+ "marine_glbs_local_active": {
+  "beluga-whale.glb": {
+   "bytes": 496464,
+   "sha256": "bb45cb99c41f00f261b339961315e8512762af494375e05c41ccb28f45011f51"
+  },
+  "betta-fish.glb": {
+   "bytes": 336676,
+   "sha256": "a703f166023afa958af68c80c9b03d528fac9a4f86facd8429aa7a83073ce710"
+  },
+  "blue_crab.glb": {
+   "bytes": 845020,
+   "sha256": "f20dd2c79072120568de489775aa63b7826a663b6730565db5e022bbfef9bbba"
+  },
+  "bottlenose-dolphin.glb": {
+   "bytes": 429512,
+   "sha256": "d74322e966d94a0d2353c15ffec08eb2cea8225d160874a5148a75df2a4c3769"
+  },
+  "box-jellyfish.glb": {
+   "bytes": 630820,
+   "sha256": "cf55734beda701209cd9d592fe21511ab23933b0581cf13f2ac7b7512935d604"
+  },
+  "brain-coral.glb": {
+   "bytes": 667592,
+   "sha256": "17e5f8ed3f429e8688a50cf3bd8726c90f73cd9162cfb1476a823f8be79f77ce"
+  },
+  "cartoon-crocodile.glb": {
+   "bytes": 447596,
+   "sha256": "b074d3fe2b07f1c394a659e048032a3f2818ddddd76551cc7037240e0f78c6a5"
+  },
+  "cartoon-hippo.glb": {
+   "bytes": 441040,
+   "sha256": "d23027776138b012f67242ecfab4036e81b99df2a114d4e61ab9a95828d938a5"
+  },
+  "cartoon-mosasaurus.glb": {
+   "bytes": 551464,
+   "sha256": "933f2bd8c4056750547a68a019be28f71257031c67bd5e7cdeb55b6ef3ab12df"
+  },
+  "cartoon-plesiosaur.glb": {
+   "bytes": 461572,
+   "sha256": "78bcadd0c22d3abeb88879a3dab68d4cef4ebe8fd33788a219a14dadd90cf28a"
+  },
+  "clownfish.glb": {
+   "bytes": 305080,
+   "sha256": "17f612de5463d1fe22c78157cbe691e5ee434a22504f0862d6beb81dd5aa275a"
+  },
+  "common-octopus.glb": {
+   "bytes": 728932,
+   "sha256": "a91dbffa60522690f0cf0297194093202d72fb58d557654ee72364b5cb847fda"
+  },
+  "cuttlefish.glb": {
+   "bytes": 532892,
+   "sha256": "e79ed21a98f5a8fd0a34143731c9b2463e1d8a0f1ed66dfbb7917260b4532863"
+  },
+  "discus-fish.glb": {
+   "bytes": 254508,
+   "sha256": "a094748d94e21d2322e895ae26f5d54f1020dfa843650c85850814063d582346"
+  },
+  "dunkleosteus-armored-fish.glb": {
+   "bytes": 791328,
+   "sha256": "ad0c148071677dfd284c130d567993c6b559788acf9c679a94728aaefe3b5657"
+  },
+  "fiddler-crab.glb": {
+   "bytes": 543752,
+   "sha256": "328dccb76434e272bc944f5c879866e11e9d7320ab6023d8ef7bed7eed2b7057"
+  },
+  "giant-manta-ray.glb": {
+   "bytes": 524164,
+   "sha256": "0e1f0b6efb6ee9a4cb653c9253ec1dd5179abb829b9b179aed6409609c1f472f"
+  },
+  "giant-squid.glb": {
+   "bytes": 563140,
+   "sha256": "4e8c3619e4826178e8730a3aaa1cf0c01fef2f11139b06cac86f7eeb076c1c56"
+  },
+  "goldfish.glb": {
+   "bytes": 264244,
+   "sha256": "fb8dbbbe44a505d04fe6bb6b1455fdb732b217a556124ed0c617fed3c1dde642"
+  },
+  "great-white-shark.glb": {
+   "bytes": 591460,
+   "sha256": "a3b00324338a5ca3a378424a618e3d554c7aa39de42eb93fe48ac1fe336750af"
+  },
+  "green-sea-turtle.glb": {
+   "bytes": 505224,
+   "sha256": "b1a9c11799824a7726bb39fa3779a85d068eea42d5fc68622c2081d867d40a1e"
+  },
+  "halibut.glb": {
+   "bytes": 478024,
+   "sha256": "37ac13331f75a25e0d3755b616a1879e95c2312c6384b4e40d79f81c4999fb00"
+  },
+  "hammerhead-shark.glb": {
+   "bytes": 488852,
+   "sha256": "695e75be400a4db5278edb1155767a2790324a56a7e2281e7020de307e526d4f"
+  },
+  "hermit-crab.glb": {
+   "bytes": 457780,
+   "sha256": "8f51c60af0fb753a19bb1220c6ed3d53bc6f7d0aaae9d38c6d0caf975aab58cd"
+  },
+  "horseshoe-crab.glb": {
+   "bytes": 478256,
+   "sha256": "eed45d328cc9d833f7c44cb54a8d4c7328bb0e98bb381614df94ae1c98add367"
+  },
+  "humpback-whale.glb": {
+   "bytes": 534180,
+   "sha256": "1181e243b4c29715c1707a39d3aa9cdd6753723ab836c3f251b1402140b0aa1a"
+  },
+  "koi-fish.glb": {
+   "bytes": 297064,
+   "sha256": "c16f9d2a92057dd0fb4ae870bbe811421dd08b68ec8cdc1825108dcfe4a4c4b6"
+  },
+  "lionfish.glb": {
+   "bytes": 355304,
+   "sha256": "0d8b84d8ef6c366b34f7bb95da24467fd1d14c93319a56d4ba8a2f0beef4086e"
+  },
+  "low-poly-frog.glb": {
+   "bytes": 441228,
+   "sha256": "e584318db22a94f76749d496ba00d3c4abc7ecbeb414aad9effe7f120ee825d3"
+  },
+  "low-poly-penguin.glb": {
+   "bytes": 461208,
+   "sha256": "181a8705294a6d1510fd73c9d0f2ea119012bd77ad791ac7dcbebe63d6bf2720"
+  },
+  "manatee.glb": {
+   "bytes": 446760,
+   "sha256": "315216c4b3b7fae0e37fb7c79d3ad9234dc079713d127c4ac3eb07b9c3a0e150"
+  },
+  "mantis_shrimp.glb": {
+   "bytes": 628460,
+   "sha256": "2565f0e6eef6f81e1337016cf0f012c89d63ec3e7a70903ad7ef45bc229d843e"
+  },
+  "moon-jellyfish.glb": {
+   "bytes": 536096,
+   "sha256": "d801012282131c9ac381963611285671d967186efe0df859344b93c61aeb03be"
+  },
+  "narwhal.glb": {
+   "bytes": 503376,
+   "sha256": "8d5cd526b561384a937dca319025c20eb9090a786061f2a231fe3022f91c458b"
+  },
+  "orca.glb": {
+   "bytes": 558368,
+   "sha256": "73d7a057094631fbe5b285b931291415264b94d85050187975d334ef981a2461"
+  },
+  "parrotfish.glb": {
+   "bytes": 282036,
+   "sha256": "0b29fc5cfdfa2311692976b94c8603ef6d0a52a2041c6ec515ee6f33d28b9c8c"
+  },
+  "pufferfish.glb": {
+   "bytes": 320848,
+   "sha256": "4d8e878a7a75fdf0393858c9d32f648489522eee12b7bc2fbe6b82d2c63f1cc4"
+  },
+  "red-crab.glb": {
+   "bytes": 490628,
+   "sha256": "b62e8334090a219d4f55cfeaf41a306e98b09ba8406ed1875ed4831e6802bb0d"
+  },
+  "sailfish.glb": {
+   "bytes": 537500,
+   "sha256": "34a906c44ef6404b905e8314506f352b9ad005348eb5082a9bb73a65ccbc7917"
+  },
+  "sand-dollar.glb": {
+   "bytes": 348944,
+   "sha256": "eb95b843b3dcac34cb585e1c93dfe86c724a9d1675045c922a8080fd0f822546"
+  },
+  "sea-anemone.glb": {
+   "bytes": 523796,
+   "sha256": "f5847c05fad9bf4668ba0e8312050d84ca9bea6e14a253feb095ffdd64e27772"
+  },
+  "shrimp.glb": {
+   "bytes": 512408,
+   "sha256": "2d82a971e9dab7996758c7f8e82c99f0f685362f9c50d0494066b783e866c121"
+  },
+  "sperm-whale.glb": {
+   "bytes": 529820,
+   "sha256": "9628c8f140918b0937142c2a2714ebdf790d5e4e2c69aebc66d5d2e3927ff80a"
+  },
+  "spinner-dolphin.glb": {
+   "bytes": 446488,
+   "sha256": "e96b6fb9ded16d378d1e4e5f25ab65677c4c6152244548337b14fd3d9a67c13a"
+  },
+  "spotted-eagle-ray.glb": {
+   "bytes": 450856,
+   "sha256": "a4e7b5ef48ad5d2e90a4fe96634c585e4f9618d5a74fad52c2d8fb9d32fdf51c"
+  },
+  "staghorn-coral.glb": {
+   "bytes": 538248,
+   "sha256": "dd771ba97247de7c1c6f60121e87be4d18bb8766983e1fed476a23b612b7786d"
+  },
+  "swordfish.glb": {
+   "bytes": 576916,
+   "sha256": "5dac42cc646fc3d093dba5b518f09559e66299c635f795b0acf13dabf5ae4e27"
+  },
+  "tiger-shark.glb": {
+   "bytes": 483824,
+   "sha256": "dc3ad1fde4064cb9282d8e5a207ef79d2b1743177625737308dec497a22a3919"
+  },
+  "whale-shark.glb": {
+   "bytes": 552908,
+   "sha256": "ed23377b55d818fcee5361a7f83c583775c0c8a2a6bafc828e52f9863ac85cbf"
+  },
+  "yellow-tang.glb": {
+   "bytes": 63656,
+   "sha256": "5457a489b21efabcec5dcd4ab803815fb52a3e418f95be1131ef23896d76577c"
+  }
+ }
+}

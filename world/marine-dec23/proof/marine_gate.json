@@ -1,0 +1,652 @@
+{
+	"dt": 0.0166666666666667,
+	"frames": 900,
+	"gate": "facing . velocity per marine animal per moving frame; law = 1 (crabs: sideways axis, jelly: bell axis)",
+	"planet": "Thokaor-23",
+	"species": {
+		"beluga-whale": {
+			"mean_dot": 1.00000000490083,
+			"min_dot": 0.999999761581421,
+			"samples": 1800
+		},
+		"betta-fish": {
+			"mean_dot": 0.999999997423755,
+			"min_dot": 0.999999761581421,
+			"samples": 9000
+		},
+		"blue_crab": {
+			"mean_dot": 1.00000000882149,
+			"min_dot": 0.99999988079071,
+			"samples": 4500
+		},
+		"bottlenose-dolphin": {
+			"mean_dot": 0.999999994254774,
+			"min_dot": 0.999999821186066,
+			"samples": 3600
+		},
+		"box-jellyfish": {
+			"mean_dot": 0.999999997496605,
+			"min_dot": 0.999999821186066,
+			"samples": 4500
+		},
+		"cartoon-crocodile": {
+			"mean_dot": 0.99999999874168,
+			"min_dot": 0.999999821186066,
+			"samples": 900
+		},
+		"cartoon-hippo": {
+			"mean_dot": 0.999999993642171,
+			"min_dot": 0.999999821186066,
+			"samples": 900
+		},
+		"cartoon-mosasaurus": {
+			"mean_dot": 0.999999993443489,
+			"min_dot": 0.999999821186066,
+			"samples": 900
+		},
+		"cartoon-plesiosaur": {
+			"mean_dot": 0.999999989072482,
+			"min_dot": 0.999999821186066,
+			"samples": 900
+		},
+		"clownfish": {
+			"mean_dot": 0.999999998043282,
+			"min_dot": 0.999999761581421,
+			"samples": 19800
+		},
+		"common-octopus": {
+			"mean_dot": 0.999999991556009,
+			"min_dot": 0.999999821186066,
+			"samples": 1800
+		},
+		"cuttlefish": {
+			"mean_dot": 0.999999991986487,
+			"min_dot": 0.999999821186066,
+			"samples": 2700
+		},
+		"discus-fish": {
+			"mean_dot": 0.999999997540126,
+			"min_dot": 0.999999761581421,
+			"samples": 12600
+		},
+		"dunkleosteus-armored-fish": {
+			"mean_dot": 0.999999995827675,
+			"min_dot": 0.999999761581421,
+			"samples": 900
+		},
+		"fiddler-crab": {
+			"mean_dot": 1.00000000898043,
+			"min_dot": 0.99999988079071,
+			"samples": 4500
+		},
+		"giant-manta-ray": {
+			"mean_dot": 0.999999999337726,
+			"min_dot": 0.999999821186066,
+			"samples": 900
+		},
+		"giant-squid": {
+			"mean_dot": 0.999999992052714,
+			"min_dot": 0.999999821186066,
+			"samples": 900
+		},
+		"goldfish": {
+			"mean_dot": 0.999999997597418,
+			"min_dot": 0.999999761581421,
+			"samples": 16200
+		},
+		"great-white-shark": {
+			"mean_dot": 0.999999991787805,
+			"min_dot": 0.999999821186066,
+			"samples": 900
+		},
+		"green-sea-turtle": {
+			"mean_dot": 0.999999991765729,
+			"min_dot": 0.999999821186066,
+			"samples": 2700
+		},
+		"halibut": {
+			"mean_dot": 0.999999994271331,
+			"min_dot": 0.99999988079071,
+			"samples": 1800
+		},
+		"hammerhead-shark": {
+			"mean_dot": 0.999999993311034,
+			"min_dot": 0.999999761581421,
+			"samples": 1800
+		},
+		"hermit-crab": {
+			"mean_dot": 1.00000000973543,
+			"min_dot": 0.99999988079071,
+			"samples": 3600
+		},
+		"horseshoe-crab": {
+			"mean_dot": 1.00000000708633,
+			"min_dot": 0.99999988079071,
+			"samples": 2700
+		},
+		"humpback-whale": {
+			"mean_dot": 0.999999994105763,
+			"min_dot": 0.999999821186066,
+			"samples": 900
+		},
+		"koi-fish": {
+			"mean_dot": 0.999999995964269,
+			"min_dot": 0.999999821186066,
+			"samples": 14400
+		},
+		"lionfish": {
+			"mean_dot": 0.999999995405475,
+			"min_dot": 0.999999761581421,
+			"samples": 7200
+		},
+		"low-poly-frog": {
+			"mean_dot": 0.999999989618858,
+			"min_dot": 0.999999821186066,
+			"samples": 3600
+		},
+		"low-poly-penguin": {
+			"mean_dot": 0.999999999321169,
+			"min_dot": 0.999999821186066,
+			"samples": 3600
+		},
+		"manatee": {
+			"mean_dot": 0.999999995761447,
+			"min_dot": 0.999999821186066,
+			"samples": 1800
+		},
+		"mantis_shrimp": {
+			"mean_dot": 1.00000001141319,
+			"min_dot": 0.99999988079071,
+			"samples": 2700
+		},
+		"moon-jellyfish": {
+			"mean_dot": 1.00000000056766,
+			"min_dot": 0.999999761581421,
+			"samples": 6300
+		},
+		"narwhal": {
+			"mean_dot": 0.99999999317858,
+			"min_dot": 0.999999761581421,
+			"samples": 900
+		},
+		"orca": {
+			"mean_dot": 0.99999999632438,
+			"min_dot": 0.999999821186066,
+			"samples": 1800
+		},
+		"parrotfish": {
+			"mean_dot": 0.999999995014024,
+			"min_dot": 0.999999761581421,
+			"samples": 12600
+		},
+		"pufferfish": {
+			"mean_dot": 0.999999996973409,
+			"min_dot": 0.999999761581421,
+			"samples": 9000
+		},
+		"red-crab": {
+			"mean_dot": 1.00000000748369,
+			"min_dot": 0.99999988079071,
+			"samples": 3600
+		},
+		"sailfish": {
+			"mean_dot": 0.999999992847443,
+			"min_dot": 0.999999821186066,
+			"samples": 1800
+		},
+		"shrimp": {
+			"mean_dot": 1.00000001665146,
+			"min_dot": 0.99999988079071,
+			"samples": 6300
+		},
+		"sperm-whale": {
+			"mean_dot": 0.999999995761447,
+			"min_dot": 0.999999821186066,
+			"samples": 900
+		},
+		"spinner-dolphin": {
+			"mean_dot": 0.999999999188715,
+			"min_dot": 0.999999761581421,
+			"samples": 3600
+		},
+		"spotted-eagle-ray": {
+			"mean_dot": 0.999999992483192,
+			"min_dot": 0.999999821186066,
+			"samples": 1800
+		},
+		"swordfish": {
+			"mean_dot": 0.999999991324213,
+			"min_dot": 0.999999821186066,
+			"samples": 900
+		},
+		"tiger-shark": {
+			"mean_dot": 0.99999998609225,
+			"min_dot": 0.999999821186066,
+			"samples": 900
+		},
+		"whale-shark": {
+			"mean_dot": 0.999999992714988,
+			"min_dot": 0.999999821186066,
+			"samples": 900
+		},
+		"yellow-tang": {
+			"mean_dot": 0.999999996804529,
+			"min_dot": 0.999999761581421,
+			"samples": 21600
+		}
+	},
+	"species_count": 46,
+	"telemetry": {
+		"counts": {
+			"beluga-whale": 2,
+			"betta-fish": 10,
+			"blue_crab": 5,
+			"bottlenose-dolphin": 4,
+			"box-jellyfish": 5,
+			"brain-coral": 10,
+			"cartoon-crocodile": 1,
+			"cartoon-hippo": 1,
+			"cartoon-mosasaurus": 1,
+			"cartoon-plesiosaur": 1,
+			"clownfish": 22,
+			"common-octopus": 2,
+			"cuttlefish": 3,
+			"discus-fish": 14,
+			"dunkleosteus-armored-fish": 1,
+			"fiddler-crab": 5,
+			"giant-manta-ray": 1,
+			"giant-squid": 1,
+			"goldfish": 18,
+			"great-white-shark": 1,
+			"green-sea-turtle": 3,
+			"halibut": 2,
+			"hammerhead-shark": 2,
+			"hermit-crab": 4,
+			"horseshoe-crab": 3,
+			"humpback-whale": 1,
+			"koi-fish": 16,
+			"lionfish": 8,
+			"low-poly-frog": 4,
+			"low-poly-penguin": 4,
+			"manatee": 2,
+			"mantis_shrimp": 3,
+			"moon-jellyfish": 7,
+			"narwhal": 1,
+			"orca": 2,
+			"parrotfish": 14,
+			"pufferfish": 10,
+			"red-crab": 4,
+			"sailfish": 2,
+			"sand-dollar": 8,
+			"sea-anemone": 10,
+			"shrimp": 7,
+			"sperm-whale": 1,
+			"spinner-dolphin": 4,
+			"spotted-eagle-ray": 2,
+			"staghorn-coral": 12,
+			"swordfish": 1,
+			"tiger-shark": 1,
+			"whale-shark": 1,
+			"yellow-tang": 24
+		},
+		"individuals_total": 271,
+		"per_planet_roster": {
+			"Ekmi-9": {
+				"individuals": 48,
+				"species": [
+					"Koi",
+					"Halibut",
+					"Humpback whale",
+					"Sperm whale",
+					"Beluga whale",
+					"Orca",
+					"Narwhal",
+					"Giant squid",
+					"Moon jellyfish",
+					"Penguin (swimming)",
+					"Horseshoe crab",
+					"Sand dollar"
+				],
+				"species_count": 12
+			},
+			"Lukaph-62": {
+				"individuals": 60,
+				"species": [
+					"Discus fish",
+					"Betta fish",
+					"Lionfish",
+					"Tiger shark",
+					"Dunkleosteus",
+					"Common octopus",
+					"Giant squid",
+					"Box jellyfish",
+					"Mosasaurus",
+					"Red crab",
+					"Mantis shrimp",
+					"Sea anemone"
+				],
+				"species_count": 12
+			},
+			"Luph-73": {
+				"individuals": 220,
+				"species": [
+					"Clownfish",
+					"Yellow tang",
+					"Goldfish",
+					"Koi",
+					"Parrotfish",
+					"Discus fish",
+					"Betta fish",
+					"Great white shark",
+					"Hammerhead shark",
+					"Whale shark",
+					"Sailfish",
+					"Giant manta ray",
+					"Spotted eagle ray",
+					"Green sea turtle",
+					"Humpback whale",
+					"Bottlenose dolphin",
+					"Spinner dolphin",
+					"Manatee",
+					"Common octopus",
+					"Cuttlefish",
+					"Moon jellyfish",
+					"Crocodile (surface swim)",
+					"Hippo (surface swim)",
+					"Frog (surface swim)",
+					"Blue crab",
+					"Fiddler crab",
+					"Hermit crab",
+					"Shrimp",
+					"Brain coral",
+					"Staghorn coral",
+					"Sea anemone",
+					"Sand dollar"
+				],
+				"species_count": 32
+			},
+			"Simidr-19": {
+				"individuals": 64,
+				"species": [
+					"Goldfish",
+					"Pufferfish",
+					"Great white shark",
+					"Tiger shark",
+					"Swordfish",
+					"Green sea turtle",
+					"Bottlenose dolphin",
+					"Manatee",
+					"Box jellyfish",
+					"Crocodile (surface swim)",
+					"Hippo (surface swim)",
+					"Blue crab",
+					"Red crab",
+					"Sand dollar"
+				],
+				"species_count": 14
+			},
+			"Thokaor-23": {
+				"individuals": 271,
+				"species": [
+					"Clownfish",
+					"Yellow tang",
+					"Goldfish",
+					"Koi",
+					"Parrotfish",
+					"Discus fish",
+					"Betta fish",
+					"Pufferfish",
+					"Lionfish",
+					"Great white shark",
+					"Hammerhead shark",
+					"Tiger shark",
+					"Whale shark",
+					"Swordfish",
+					"Sailfish",
+					"Halibut",
+					"Dunkleosteus",
+					"Giant manta ray",
+					"Spotted eagle ray",
+					"Green sea turtle",
+					"Humpback whale",
+					"Sperm whale",
+					"Beluga whale",
+					"Bottlenose dolphin",
+					"Spinner dolphin",
+					"Orca",
+					"Narwhal",
+					"Manatee",
+					"Common octopus",
+					"Giant squid",
+					"Cuttlefish",
+					"Moon jellyfish",
+					"Box jellyfish",
+					"Mosasaurus",
+					"Plesiosaur",
+					"Penguin (swimming)",
+					"Crocodile (surface swim)",
+					"Hippo (surface swim)",
+					"Frog (surface swim)",
+					"Blue crab",
+					"Red crab",
+					"Fiddler crab",
+					"Hermit crab",
+					"Horseshoe crab",
+					"Shrimp",
+					"Mantis shrimp",
+					"Brain coral",
+					"Staghorn coral",
+					"Sea anemone",
+					"Sand dollar"
+				],
+				"species_count": 50
+			},
+			"Ylaeio-2": {
+				"individuals": 190,
+				"species": [
+					"Clownfish",
+					"Yellow tang",
+					"Parrotfish",
+					"Pufferfish",
+					"Lionfish",
+					"Great white shark",
+					"Hammerhead shark",
+					"Whale shark",
+					"Sailfish",
+					"Halibut",
+					"Giant manta ray",
+					"Spotted eagle ray",
+					"Green sea turtle",
+					"Humpback whale",
+					"Sperm whale",
+					"Beluga whale",
+					"Bottlenose dolphin",
+					"Spinner dolphin",
+					"Orca",
+					"Common octopus",
+					"Cuttlefish",
+					"Moon jellyfish",
+					"Plesiosaur",
+					"Penguin (swimming)",
+					"Blue crab",
+					"Fiddler crab",
+					"Hermit crab",
+					"Horseshoe crab",
+					"Shrimp",
+					"Mantis shrimp",
+					"Brain coral",
+					"Staghorn coral",
+					"Sea anemone",
+					"Sand dollar"
+				],
+				"species_count": 34
+			}
+		},
+		"reef_center": [
+			82.0,
+			82.0
+		],
+		"seahorse": "NOT HELD - no lawful CC0 model found on Mint (probed 7 slugs, all 404); not faked with a procedural shape",
+		"species_total": 50,
+		"water_y": 0.15
+	},
+	"undulation": {
+		"beluga-whale": {
+			"amp_ratio": 0.075,
+			"undulation_hz": 0.55
+		},
+		"betta-fish": {
+			"amp_ratio": 0.085,
+			"undulation_hz": 3.3
+		},
+		"bottlenose-dolphin": {
+			"amp_ratio": 0.075,
+			"undulation_hz": 1.44137931034483
+		},
+		"box-jellyfish": {
+			"amp_ratio": 0.06,
+			"undulation_hz": 0.85
+		},
+		"cartoon-crocodile": {
+			"amp_ratio": 0.075,
+			"undulation_hz": 0.55
+		},
+		"cartoon-hippo": {
+			"amp_ratio": 0.075,
+			"undulation_hz": 0.55
+		},
+		"cartoon-mosasaurus": {
+			"amp_ratio": 0.075,
+			"undulation_hz": 0.55
+		},
+		"cartoon-plesiosaur": {
+			"amp_ratio": 0.075,
+			"undulation_hz": 0.55
+		},
+		"clownfish": {
+			"amp_ratio": 0.085,
+			"undulation_hz": 3.68181818181818
+		},
+		"common-octopus": {
+			"amp_ratio": 0.075,
+			"undulation_hz": 0.55
+		},
+		"cuttlefish": {
+			"amp_ratio": 0.075,
+			"undulation_hz": 1.34444444444444
+		},
+		"discus-fish": {
+			"amp_ratio": 0.085,
+			"undulation_hz": 2.94545454545455
+		},
+		"dunkleosteus-armored-fish": {
+			"amp_ratio": 0.075,
+			"undulation_hz": 0.55
+		},
+		"giant-manta-ray": {
+			"amp_ratio": 0.1,
+			"undulation_hz": 0.55
+		},
+		"giant-squid": {
+			"amp_ratio": 0.075,
+			"undulation_hz": 0.55
+		},
+		"goldfish": {
+			"amp_ratio": 0.085,
+			"undulation_hz": 3.51
+		},
+		"great-white-shark": {
+			"amp_ratio": 0.075,
+			"undulation_hz": 0.55
+		},
+		"green-sea-turtle": {
+			"amp_ratio": 0.075,
+			"undulation_hz": 0.776470588235294
+		},
+		"halibut": {
+			"amp_ratio": 0.075,
+			"undulation_hz": 0.55
+		},
+		"hammerhead-shark": {
+			"amp_ratio": 0.075,
+			"undulation_hz": 0.602380952380952
+		},
+		"humpback-whale": {
+			"amp_ratio": 0.075,
+			"undulation_hz": 0.55
+		},
+		"koi-fish": {
+			"amp_ratio": 0.085,
+			"undulation_hz": 2.22352941176471
+		},
+		"lionfish": {
+			"amp_ratio": 0.085,
+			"undulation_hz": 2.2
+		},
+		"low-poly-frog": {
+			"amp_ratio": 0.075,
+			"undulation_hz": 1.6
+		},
+		"low-poly-penguin": {
+			"amp_ratio": 0.075,
+			"undulation_hz": 2.6
+		},
+		"manatee": {
+			"amp_ratio": 0.075,
+			"undulation_hz": 0.55
+		},
+		"moon-jellyfish": {
+			"amp_ratio": 0.06,
+			"undulation_hz": 0.85
+		},
+		"narwhal": {
+			"amp_ratio": 0.075,
+			"undulation_hz": 0.55
+		},
+		"orca": {
+			"amp_ratio": 0.075,
+			"undulation_hz": 0.55
+		},
+		"parrotfish": {
+			"amp_ratio": 0.085,
+			"undulation_hz": 2.53125
+		},
+		"pufferfish": {
+			"amp_ratio": 0.085,
+			"undulation_hz": 2.25
+		},
+		"sailfish": {
+			"amp_ratio": 0.075,
+			"undulation_hz": 1.2375
+		},
+		"sperm-whale": {
+			"amp_ratio": 0.075,
+			"undulation_hz": 0.55
+		},
+		"spinner-dolphin": {
+			"amp_ratio": 0.075,
+			"undulation_hz": 1.83333333333333
+		},
+		"spotted-eagle-ray": {
+			"amp_ratio": 0.1,
+			"undulation_hz": 0.679411764705882
+		},
+		"swordfish": {
+			"amp_ratio": 0.075,
+			"undulation_hz": 1.03888888888889
+		},
+		"tiger-shark": {
+			"amp_ratio": 0.075,
+			"undulation_hz": 0.573913043478261
+		},
+		"whale-shark": {
+			"amp_ratio": 0.075,
+			"undulation_hz": 0.55
+		},
+		"yellow-tang": {
+			"amp_ratio": 0.085,
+			"undulation_hz": 4.59
+		}
+	},
+	"worst_min_dot": 0.999999761581421
+}

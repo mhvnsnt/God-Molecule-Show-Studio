@@ -1,0 +1,752 @@
+{
+ "koi-fish": {
+  "class": "school",
+  "src": "mint_koi-fish.glb",
+  "tris_src": 18828,
+  "tris_hq": 6000,
+  "tex_src_max": 2048,
+  "tex_cap": 512,
+  "bytes": 297064,
+  "sha256": "c16f9d2a92057dd0fb4ae870bbe811421dd08b68ec8cdc1825108dcfe4a4c4b6",
+  "dims_unit": [
+   0.615,
+   1.0,
+   0.608
+  ]
+ },
+ "pufferfish": {
+  "class": "school",
+  "src": "mint_pufferfish.glb",
+  "tris_src": 19994,
+  "tris_hq": 6000,
+  "tex_src_max": 2048,
+  "tex_cap": 512,
+  "bytes": 320848,
+  "sha256": "4d8e878a7a75fdf0393858c9d32f648489522eee12b7bc2fbe6b82d2c63f1cc4",
+  "dims_unit": [
+   1.0,
+   0.894,
+   0.915
+  ]
+ },
+ "betta-fish": {
+  "class": "school",
+  "src": "mint_betta-fish.glb",
+  "tris_src": 19178,
+  "tris_hq": 6000,
+  "tex_src_max": 2048,
+  "tex_cap": 512,
+  "bytes": 336676,
+  "sha256": "a703f166023afa958af68c80c9b03d528fac9a4f86facd8429aa7a83073ce710",
+  "dims_unit": [
+   0.339,
+   1.0,
+   0.88
+  ]
+ },
+ "lionfish": {
+  "class": "school",
+  "src": "mint_lionfish.glb",
+  "tris_src": 19972,
+  "tris_hq": 6000,
+  "tex_src_max": 2048,
+  "tex_cap": 512,
+  "bytes": 355304,
+  "sha256": "0d8b84d8ef6c366b34f7bb95da24467fd1d14c93319a56d4ba8a2f0beef4086e",
+  "dims_unit": [
+   0.901,
+   1.0,
+   0.82
+  ]
+ },
+ "yellow-tang": {
+  "class": "school",
+  "src": "mint_yellow-tang.glb",
+  "tris_src": 1342,
+  "tris_hq": 1342,
+  "tex_src_max": 0,
+  "tex_cap": 512,
+  "bytes": 63656,
+  "sha256": "5457a489b21efabcec5dcd4ab803815fb52a3e418f95be1131ef23896d76577c",
+  "dims_unit": [
+   0.722,
+   1.0,
+   0.649
+  ]
+ },
+ "parrotfish": {
+  "class": "school",
+  "src": "mint_parrotfish.glb",
+  "tris_src": 19824,
+  "tris_hq": 5999,
+  "tex_src_max": 2048,
+  "tex_cap": 512,
+  "bytes": 282036,
+  "sha256": "0b29fc5cfdfa2311692976b94c8603ef6d0a52a2041c6ec515ee6f33d28b9c8c",
+  "dims_unit": [
+   0.363,
+   1.0,
+   0.636
+  ]
+ },
+ "discus-fish": {
+  "class": "school",
+  "src": "mint_discus-fish.glb",
+  "tris_src": 19452,
+  "tris_hq": 6000,
+  "tex_src_max": 2048,
+  "tex_cap": 512,
+  "bytes": 254508,
+  "sha256": "a094748d94e21d2322e895ae26f5d54f1020dfa843650c85850814063d582346",
+  "dims_unit": [
+   0.637,
+   1.0,
+   0.766
+  ]
+ },
+ "clownfish": {
+  "class": "school",
+  "src": "mint_clownfish.glb",
+  "tris_src": 19882,
+  "tris_hq": 5998,
+  "tex_src_max": 2048,
+  "tex_cap": 512,
+  "bytes": 305080,
+  "sha256": "17f612de5463d1fe22c78157cbe691e5ee434a22504f0862d6beb81dd5aa275a",
+  "dims_unit": [
+   0.586,
+   1.0,
+   0.718
+  ]
+ },
+ "goldfish": {
+  "class": "school",
+  "src": "mint_goldfish.glb",
+  "tris_src": 19968,
+  "tris_hq": 6000,
+  "tex_src_max": 2048,
+  "tex_cap": 512,
+  "bytes": 264244,
+  "sha256": "fb8dbbbe44a505d04fe6bb6b1455fdb732b217a556124ed0c617fed3c1dde642",
+  "dims_unit": [
+   0.548,
+   1.0,
+   0.775
+  ]
+ },
+ "swordfish": {
+  "class": "swim",
+  "src": "mint_swordfish.glb",
+  "tris_src": 19272,
+  "tris_hq": 12000,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 576916,
+  "sha256": "5dac42cc646fc3d093dba5b518f09559e66299c635f795b0acf13dabf5ae4e27",
+  "dims_unit": [
+   0.186,
+   1.0,
+   0.514
+  ]
+ },
+ "sailfish": {
+  "class": "swim",
+  "src": "mint_sailfish.glb",
+  "tris_src": 18752,
+  "tris_hq": 12000,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 537500,
+  "sha256": "34a906c44ef6404b905e8314506f352b9ad005348eb5082a9bb73a65ccbc7917",
+  "dims_unit": [
+   0.182,
+   1.0,
+   0.538
+  ]
+ },
+ "halibut": {
+  "class": "swim",
+  "src": "mint_halibut.glb",
+  "tris_src": 19952,
+  "tris_hq": 11999,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 478024,
+  "sha256": "37ac13331f75a25e0d3755b616a1879e95c2312c6384b4e40d79f81c4999fb00",
+  "dims_unit": [
+   0.574,
+   1.0,
+   0.258
+  ]
+ },
+ "hammerhead-shark": {
+  "class": "swim",
+  "src": "mint_hammerhead-shark.glb",
+  "tris_src": 19456,
+  "tris_hq": 11999,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 488852,
+  "sha256": "695e75be400a4db5278edb1155767a2790324a56a7e2281e7020de307e526d4f",
+  "dims_unit": [
+   0.519,
+   1.0,
+   0.43
+  ]
+ },
+ "tiger-shark": {
+  "class": "swim",
+  "src": "mint_tiger-shark.glb",
+  "tris_src": 19340,
+  "tris_hq": 11999,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 483824,
+  "sha256": "dc3ad1fde4064cb9282d8e5a207ef79d2b1743177625737308dec497a22a3919",
+  "dims_unit": [
+   0.552,
+   1.0,
+   0.376
+  ]
+ },
+ "spotted-eagle-ray": {
+  "class": "swim",
+  "src": "mint_spotted-eagle-ray.glb",
+  "tris_src": 19684,
+  "tris_hq": 12000,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 450856,
+  "sha256": "a4e7b5ef48ad5d2e90a4fe96634c585e4f9618d5a74fad52c2d8fb9d32fdf51c",
+  "dims_unit": [
+   0.949,
+   1.0,
+   0.196
+  ]
+ },
+ "green-sea-turtle": {
+  "class": "swim",
+  "src": "mint_green-sea-turtle.glb",
+  "tris_src": 18818,
+  "tris_hq": 11999,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 505224,
+  "sha256": "b1a9c11799824a7726bb39fa3779a85d068eea42d5fc68622c2081d867d40a1e",
+  "dims_unit": [
+   1.0,
+   0.962,
+   0.286
+  ]
+ },
+ "bottlenose-dolphin": {
+  "class": "swim",
+  "src": "mint_bottlenose-dolphin.glb",
+  "tris_src": 19230,
+  "tris_hq": 11999,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 429512,
+  "sha256": "d74322e966d94a0d2353c15ffec08eb2cea8225d160874a5148a75df2a4c3769",
+  "dims_unit": [
+   0.336,
+   1.0,
+   0.563
+  ]
+ },
+ "spinner-dolphin": {
+  "class": "swim",
+  "src": "mint_spinner-dolphin.glb",
+  "tris_src": 19614,
+  "tris_hq": 12000,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 446488,
+  "sha256": "e96b6fb9ded16d378d1e4e5f25ab65677c4c6152244548337b14fd3d9a67c13a",
+  "dims_unit": [
+   0.237,
+   1.0,
+   0.273
+  ]
+ },
+ "narwhal": {
+  "class": "swim",
+  "src": "mint_narwhal.glb",
+  "tris_src": 19106,
+  "tris_hq": 12000,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 503376,
+  "sha256": "8d5cd526b561384a937dca319025c20eb9090a786061f2a231fe3022f91c458b",
+  "dims_unit": [
+   0.253,
+   1.0,
+   0.22
+  ]
+ },
+ "manatee": {
+  "class": "swim",
+  "src": "mint_manatee.glb",
+  "tris_src": 18692,
+  "tris_hq": 12000,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 446760,
+  "sha256": "315216c4b3b7fae0e37fb7c79d3ad9234dc079713d127c4ac3eb07b9c3a0e150",
+  "dims_unit": [
+   0.415,
+   1.0,
+   0.488
+  ]
+ },
+ "cuttlefish": {
+  "class": "swim",
+  "src": "mint_cuttlefish.glb",
+  "tris_src": 19726,
+  "tris_hq": 12000,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 532892,
+  "sha256": "e79ed21a98f5a8fd0a34143731c9b2463e1d8a0f1ed66dfbb7917260b4532863",
+  "dims_unit": [
+   0.865,
+   1.0,
+   0.931
+  ]
+ },
+ "giant-squid": {
+  "class": "swim",
+  "src": "mint_giant-squid.glb",
+  "tris_src": 19948,
+  "tris_hq": 11999,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 563140,
+  "sha256": "4e8c3619e4826178e8730a3aaa1cf0c01fef2f11139b06cac86f7eeb076c1c56",
+  "dims_unit": [
+   0.992,
+   0.551,
+   1.0
+  ]
+ },
+ "great-white-shark": {
+  "class": "hero",
+  "src": "mint_great-white-shark.glb",
+  "tris_src": 19236,
+  "tris_hq": 16000,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 591460,
+  "sha256": "a3b00324338a5ca3a378424a618e3d554c7aa39de42eb93fe48ac1fe336750af",
+  "dims_unit": [
+   0.51,
+   1.0,
+   0.47
+  ]
+ },
+ "whale-shark": {
+  "class": "hero",
+  "src": "mint_whale-shark.glb",
+  "tris_src": 19622,
+  "tris_hq": 15999,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 552908,
+  "sha256": "ed23377b55d818fcee5361a7f83c583775c0c8a2a6bafc828e52f9863ac85cbf",
+  "dims_unit": [
+   0.876,
+   1.0,
+   0.425
+  ]
+ },
+ "giant-manta-ray": {
+  "class": "hero",
+  "src": "mint_giant-manta-ray.glb",
+  "tris_src": 19924,
+  "tris_hq": 15999,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 524164,
+  "sha256": "0e1f0b6efb6ee9a4cb653c9253ec1dd5179abb829b9b179aed6409609c1f472f",
+  "dims_unit": [
+   1.0,
+   0.82,
+   0.228
+  ]
+ },
+ "humpback-whale": {
+  "class": "hero",
+  "src": "mint_humpback-whale.glb",
+  "tris_src": 19634,
+  "tris_hq": 15999,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 534180,
+  "sha256": "1181e243b4c29715c1707a39d3aa9cdd6753723ab836c3f251b1402140b0aa1a",
+  "dims_unit": [
+   0.749,
+   1.0,
+   0.578
+  ]
+ },
+ "sperm-whale": {
+  "class": "hero",
+  "src": "mint_sperm-whale.glb",
+  "tris_src": 18748,
+  "tris_hq": 16000,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 529820,
+  "sha256": "9628c8f140918b0937142c2a2714ebdf790d5e4e2c69aebc66d5d2e3927ff80a",
+  "dims_unit": [
+   0.74,
+   1.0,
+   0.433
+  ]
+ },
+ "beluga-whale": {
+  "class": "hero",
+  "src": "mint_beluga-whale.glb",
+  "tris_src": 19018,
+  "tris_hq": 15999,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 496464,
+  "sha256": "bb45cb99c41f00f261b339961315e8512762af494375e05c41ccb28f45011f51",
+  "dims_unit": [
+   0.802,
+   1.0,
+   0.905
+  ]
+ },
+ "orca": {
+  "class": "hero",
+  "src": "mint_orca.glb",
+  "tris_src": 19732,
+  "tris_hq": 15999,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 558368,
+  "sha256": "73d7a057094631fbe5b285b931291415264b94d85050187975d334ef981a2461",
+  "dims_unit": [
+   0.555,
+   1.0,
+   0.658
+  ]
+ },
+ "common-octopus": {
+  "class": "hero",
+  "src": "mint_common-octopus.glb",
+  "tris_src": 19502,
+  "tris_hq": 15999,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 728932,
+  "sha256": "a91dbffa60522690f0cf0297194093202d72fb58d557654ee72364b5cb847fda",
+  "dims_unit": [
+   1.0,
+   0.968,
+   0.94
+  ]
+ },
+ "moon-jellyfish": {
+  "class": "jelly",
+  "src": "mint_moon-jellyfish.glb",
+  "tris_src": 18574,
+  "tris_hq": 10000,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 536096,
+  "sha256": "d801012282131c9ac381963611285671d967186efe0df859344b93c61aeb03be",
+  "dims_unit": [
+   1.0,
+   0.661,
+   0.941
+  ]
+ },
+ "box-jellyfish": {
+  "class": "jelly",
+  "src": "mint_box-jellyfish.glb",
+  "tris_src": 19336,
+  "tris_hq": 10000,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 630820,
+  "sha256": "cf55734beda701209cd9d592fe21511ab23933b0581cf13f2ac7b7512935d604",
+  "dims_unit": [
+   0.59,
+   0.463,
+   1.0
+  ]
+ },
+ "hermit-crab": {
+  "class": "benthic",
+  "src": "mint_hermit-crab.glb",
+  "tris_src": 18574,
+  "tris_hq": 8999,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 457780,
+  "sha256": "8f51c60af0fb753a19bb1220c6ed3d53bc6f7d0aaae9d38c6d0caf975aab58cd",
+  "dims_unit": [
+   1.0,
+   0.895,
+   0.687
+  ]
+ },
+ "shrimp": {
+  "class": "benthic",
+  "src": "mint_shrimp.glb",
+  "tris_src": 18796,
+  "tris_hq": 9000,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 512408,
+  "sha256": "2d82a971e9dab7996758c7f8e82c99f0f685362f9c50d0494066b783e866c121",
+  "dims_unit": [
+   0.301,
+   0.97,
+   1.0
+  ]
+ },
+ "red-crab": {
+  "class": "benthic",
+  "src": "mint_red-crab.glb",
+  "tris_src": 18912,
+  "tris_hq": 9000,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 490628,
+  "sha256": "b62e8334090a219d4f55cfeaf41a306e98b09ba8406ed1875ed4831e6802bb0d",
+  "dims_unit": [
+   1.0,
+   0.715,
+   0.753
+  ]
+ },
+ "fiddler-crab": {
+  "class": "benthic",
+  "src": "mint_fiddler-crab.glb",
+  "tris_src": 19456,
+  "tris_hq": 8999,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 543752,
+  "sha256": "328dccb76434e272bc944f5c879866e11e9d7320ab6023d8ef7bed7eed2b7057",
+  "dims_unit": [
+   1.0,
+   0.705,
+   0.672
+  ]
+ },
+ "horseshoe-crab": {
+  "class": "benthic",
+  "src": "mint_horseshoe-crab.glb",
+  "tris_src": 19340,
+  "tris_hq": 9000,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 478256,
+  "sha256": "eed45d328cc9d833f7c44cb54a8d4c7328bb0e98bb381614df94ae1c98add367",
+  "dims_unit": [
+   0.554,
+   1.0,
+   0.323
+  ]
+ },
+ "sand-dollar": {
+  "class": "benthic",
+  "src": "mint_sand-dollar.glb",
+  "tris_src": 19416,
+  "tris_hq": 9000,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 348944,
+  "sha256": "eb95b843b3dcac34cb585e1c93dfe86c724a9d1675045c922a8080fd0f822546",
+  "dims_unit": [
+   1.0,
+   0.123,
+   0.985
+  ]
+ },
+ "brain-coral": {
+  "class": "reef",
+  "src": "mint_brain-coral.glb",
+  "tris_src": 19994,
+  "tris_hq": 12000,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 667592,
+  "sha256": "17e5f8ed3f429e8688a50cf3bd8726c90f73cd9162cfb1476a823f8be79f77ce",
+  "dims_unit": [
+   1.0,
+   0.997,
+   1.0
+  ]
+ },
+ "staghorn-coral": {
+  "class": "reef",
+  "src": "mint_staghorn-coral.glb",
+  "tris_src": 18834,
+  "tris_hq": 11999,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 538248,
+  "sha256": "dd771ba97247de7c1c6f60121e87be4d18bb8766983e1fed476a23b612b7786d",
+  "dims_unit": [
+   1.0,
+   0.968,
+   0.663
+  ]
+ },
+ "sea-anemone": {
+  "class": "reef",
+  "src": "mint_sea-anemone.glb",
+  "tris_src": 18602,
+  "tris_hq": 11999,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 523796,
+  "sha256": "f5847c05fad9bf4668ba0e8312050d84ca9bea6e14a253feb095ffdd64e27772",
+  "dims_unit": [
+   0.937,
+   0.933,
+   1.0
+  ]
+ },
+ "dunkleosteus-armored-fish": {
+  "class": "hero",
+  "src": "mint_dunkleosteus-armored-fish.glb",
+  "tris_src": 19420,
+  "tris_hq": 13999,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 791328,
+  "sha256": "ad0c148071677dfd284c130d567993c6b559788acf9c679a94728aaefe3b5657",
+  "dims_unit": [
+   0.464,
+   1.0,
+   0.418
+  ]
+ },
+ "cartoon-mosasaurus": {
+  "class": "hero",
+  "src": "mint_cartoon-mosasaurus.glb",
+  "tris_src": 19508,
+  "tris_hq": 14000,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 551464,
+  "sha256": "933f2bd8c4056750547a68a019be28f71257031c67bd5e7cdeb55b6ef3ab12df",
+  "dims_unit": [
+   0.821,
+   1.0,
+   0.57
+  ]
+ },
+ "cartoon-plesiosaur": {
+  "class": "hero",
+  "src": "mint_cartoon-plesiosaur.glb",
+  "tris_src": 19690,
+  "tris_hq": 13999,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 461572,
+  "sha256": "78bcadd0c22d3abeb88879a3dab68d4cef4ebe8fd33788a219a14dadd90cf28a",
+  "dims_unit": [
+   1.0,
+   0.923,
+   0.94
+  ]
+ },
+ "mantis_shrimp": {
+  "class": "benthic",
+  "src": "mantis-shrimp-62040f38_lod1.glb",
+  "tris_src": 50000,
+  "tris_hq": 16000,
+  "tex_src_max": 1024,
+  "tex_cap": 1024,
+  "bytes": 628460,
+  "sha256": "2565f0e6eef6f81e1337016cf0f012c89d63ec3e7a70903ad7ef45bc229d843e",
+  "dims_unit": [
+   0.42,
+   1.0,
+   0.41
+  ]
+ },
+ "blue_crab": {
+  "class": "benthic",
+  "src": "blue-crab-b0bf6d44_lod1.glb",
+  "tris_src": 75000,
+  "tris_hq": 16000,
+  "tex_src_max": 1024,
+  "tex_cap": 1024,
+  "bytes": 845020,
+  "sha256": "f20dd2c79072120568de489775aa63b7826a663b6730565db5e022bbfef9bbba",
+  "dims_unit": [
+   1.0,
+   0.691,
+   0.212
+  ]
+ },
+ "cartoon-crocodile": {
+  "class": "shore",
+  "src": "mint_cartoon-crocodile.glb",
+  "tris_src": 19834,
+  "tris_hq": 11999,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 447596,
+  "sha256": "b074d3fe2b07f1c394a659e048032a3f2818ddddd76551cc7037240e0f78c6a5",
+  "dims_unit": [
+   0.781,
+   0.932,
+   1.0
+  ]
+ },
+ "cartoon-hippo": {
+  "class": "shore",
+  "src": "mint_cartoon-hippo.glb",
+  "tris_src": 19322,
+  "tris_hq": 11999,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 441040,
+  "sha256": "d23027776138b012f67242ecfab4036e81b99df2a114d4e61ab9a95828d938a5",
+  "dims_unit": [
+   0.717,
+   0.647,
+   1.0
+  ]
+ },
+ "low-poly-penguin": {
+  "class": "shore",
+  "src": "mint_low-poly-penguin.glb",
+  "tris_src": 19188,
+  "tris_hq": 12000,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 461208,
+  "sha256": "181a8705294a6d1510fd73c9d0f2ea119012bd77ad791ac7dcbebe63d6bf2720",
+  "dims_unit": [
+   0.63,
+   0.705,
+   1.0
+  ]
+ },
+ "low-poly-frog": {
+  "class": "shore",
+  "src": "mint_low-poly-frog.glb",
+  "tris_src": 18494,
+  "tris_hq": 9000,
+  "tex_src_max": 2048,
+  "tex_cap": 1024,
+  "bytes": 441228,
+  "sha256": "e584318db22a94f76749d496ba00d3c4abc7ecbeb414aad9effe7f120ee825d3",
+  "dims_unit": [
+   1.0,
+   0.943,
+   0.805
+  ]
+ }
+}
