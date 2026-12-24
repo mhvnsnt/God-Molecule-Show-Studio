@@ -1,0 +1,10 @@
+{"show":"God Molecule","repo":"mhvnsnt/God-Molecule-Show-Studio","audited":"2026-12-23","signed":"Muse Fringe",
+"tools":{"ffmpeg":"9.1 system","blender":"5.0.1 ~/workspace/tools-blender/blender-5.0.1-linux-x64/blender (5.3.1 also in ~/workspace/tools/)","godot":"4.7.2.stable ~/workspace/tools/godot/Godot_v4.7.2-stable_linux.x86_64","output_standard":"854x480 24fps H.264+AAC faststart"},
+"episodes":{
+ "ep1":{"youtube":"https://youtu.be/S7nCM2DOVkI untouched","coherent_v2":{"pr":62,"master":"your_files/god-molecule-ep1-coherent-v2-dec20.mp4 LOCAL ONLY","duration_s":254.0,"bytes":20428788,"sha256":"162148c71123d9a4be6581e4f16120f6f22c1eeacc5005d4bd1d9db79b16e5fc","repo":"episode1-dec20/coherent-v2/ build_coherent_v2.py TIMELINE_COHERENT_V2_DEC20.md b1-b5.ass","inputs":"22 clips 91.6MB all local, 0 in repo"}},
+ "ep2":{"title":"THE CUSTOMER IS ALWAYS RIGHT","script_repo":"docs/episodes/ep02-the-customer-is-always-right/ PR96 draft pending owner approval",
+  "full_clean":{"master":"your_files/god-molecule-ep02-full-dec21-clean.mp4 LOCAL ONLY","duration_s":410.01,"bytes":113879355,"sha256":"3bd3a4ef94a78636e226c84076d96df09f811f22d77224b952ed6d70e1fd6b01","repo":"episode1-dec20/ep02-cut/ + episode1-dec20/ep02-chunks/ scripts timeline.json ass","prs":[113,114,115,116]},
+  "full_3d_v2":{"master":"your_files/god-molecule-ep02-full-3d-v2-dec22-clean.mp4 LOCAL ONLY","duration_s":410.01,"bytes":138632328,"sha256":"259a7551efc41e6b6ed2b862c32306fa7537e93364e0e8fb96fecf8875de2e8b","repo":"episode1-dec20/ep02-3d-dec22/ + ep02-3d-v2-dec22/ rerender scripts"},
+  "voice":{"mars":"owner M2-01..30 pending, never TTS","waiter":"owner W2-01..04 pending PR116","kevin":"Kokoro am_michael 0.95, K2-01..05 in repo, K2-06..21+chant local only"}}},
+"verdict":"Recipes in repo, masters+source clips local only; neither episode rebuildable from repo alone until masters/plates land (gap 1).",
+"gaps_ranked":["land masters+source clips via LFS","repo README front door","vendor/pin Godot addons","GM_ROOT path portability","LFS hygiene + verified pull","Mars/waiter recordings","quiet-window native24 re-render + Rhubarb"]}

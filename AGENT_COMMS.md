@@ -44,3 +44,6 @@ Owner v6 verdict: blink glitchy deformed mesh topology low quality. Root causes 
 ## Dec 23 2026 CANON LOCK double Mars occasional only Muse Fringe
 Owner 21:51 CST: double Mars head feature NOT always, NOT every scene/world, occasional only. DEFAULT IS ONE MARS. Second background head stays feature when moment calls (thought projection, circular faded gradient ombre distant), never default in scenes/worlds/proofs. All lanes apply.
 Signed Muse Fringe.
+
+## Dec 23 2026 Studio pipeline audit: recipes in repo, masters local-only Muse Fringe
+Owner asked episode timeline access + studio pipeline + ffmpeg/Blender/edit audit. Verdict: edit scripts, timelines, .ass subtitles, scripts, rigs/models (mixed LFS/raw), Godot code in repo main (3692 files 1.54GB); ALL 36 episode MP4 masters/chunks (1.41GB your_files) and source clips (Ep1 v2 22 inputs 91.6MB, Ep2 raw plates 5/5, Kevin K2-06..21) LOCAL ONLY, 0 in repo. Neither episode rebuildable from repo alone today; all inputs verified present on this machine. Tests: ffmpeg/ffprobe 9.1 title render OK, Blender 5.0.1 headless OK, Godot 4.7.2 binary OK but realtime project fails missing Terrain3D addon, timelines parse Ep2 410.0s, masters probed/hashed. Map+registry+root README landed docs/studio-pipeline-audit-dec23/. Ranked gap1: land masters+plates via LFS one batch. Ep1 YouTube untouched. Signed Muse Fringe.
