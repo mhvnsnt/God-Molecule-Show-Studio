@@ -58,3 +58,15 @@ aperture cut. Painted pair + globe pair = four eyes.
 Applies to: Kevin, Mars, Peanut, and every future model with painted or
 seated eyes. Peanut/Mars donor-eye seating follows the same measure-first
 rule against their measured eye landmarks.
+
+## Addendum Dec 23 v6 — solver fills the cavity (owner: eyes not wide enough)
+Never size a globe by a guessed scale percent. Measure the actual aperture
+boundary verts from the head mesh (edges shared by cut/uncut tris), then
+solve ellipsoid radii + apex recess jointly for both eyes (same radii,
+paired symmetry) against: aperture almond coverage (gate >95%), rim points
+just outside the surface, zero skin poke-through outside the aperture, and
+anatomy priors (fissure/globe width ~1.25, near-sphere). Kevin v5 R11
+sphere covered 74-76% of a 34.4mm aperture; v6 solver radii
+14.0/15.25/12.75mm cover 96-97%. Iris = 0.50 x solved globe width, kept
+circular in front projection. Rim loop/tearline/socket/cap/drape/blink
+recomputed on the solved surface, never clamped. Signed: Muse Fringe.
