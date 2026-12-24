@@ -1,0 +1,74 @@
+{
+ "pack": "production/kevin-eyes-v5-dec23",
+ "candidate": "v5 NOT APPROVED",
+ "files": {
+  "KEVIN_EYES_V5_DEC23.md": {
+   "bytes": 2735,
+   "sha256": "84bca53ffcd51a1524496309c05f24dbf8cb08252832b37defa403fec79483aa"
+  },
+  "EYE_SEATING_STANDARD.md": {
+   "bytes": 3616,
+   "sha256": "c7545e5547bdefd2da1edeb1ef0f7bee9a15a1e4a28653b0c015252a5d447c68"
+  },
+  "build_v5.py": {
+   "bytes": 15604,
+   "sha256": "a0cb053320f6177bf9db1ae57385933cb1295ddebdbe2a554a860e13257f409b"
+  },
+  "render_v5.py": {
+   "bytes": 8849,
+   "sha256": "43b0e744394ea9545bd00edd9330c585c1b5d7912440590b92eb560b2edf5e5f"
+  },
+  "proof_v5.py": {
+   "bytes": 2272,
+   "sha256": "ff0ae5e1718f2333f95565631c8f6b2bd0d0ec5b869b1126b2822c349f5b562e"
+  },
+  "video_v5.py": {
+   "bytes": 827,
+   "sha256": "649e805eae2edac08ebcd14f7fdf6460e3171daea5ca1f23422204d08f0fb37e"
+  },
+  "gates_v5.py": {
+   "bytes": 1342,
+   "sha256": "4c7d0fa803feb5e153b1ee82306bf0a0a08212ef7ce5404acdb50ec7c9a3095b"
+  },
+  "report_v5.json": {
+   "bytes": 3257,
+   "sha256": "3dc547dec2375356db2ed4fb7f28044d268de57c6f2ef5bef2e0402227975014"
+  },
+  "gates_v5.json": {
+   "bytes": 655,
+   "sha256": "d2ca562cb087dabd800f56633ae9ddf1e04db044a931fecf022479e1dc36ac3a"
+  },
+  "kevin_v5_additions.npz": {
+   "bytes": 947841,
+   "sha256": "4fe128ee89852b294dd9ba750298b42a7f71dd1dbd6e884a2b36321394a851e5"
+  },
+  "proof/v5_01_rest_zoom.png": {
+   "bytes": 210030,
+   "sha256": "ce97fc5fe3d87b36c831a7a42b9db99fcd1bd6d2dfe40ecc3bcd31da672c7462"
+  },
+  "proof/v5_02_blink_zoom.png": {
+   "bytes": 204520,
+   "sha256": "05e5a433429054f1305c8ead4020bec5f5779c8a26d02fedc6a300d4f5653a49"
+  },
+  "proof/v5_03_talk.png": {
+   "bytes": 208430,
+   "sha256": "11793e45a7eb9f481b0d2fe1c2e080882d800101f4a7c33fd088c1a7d80684ba"
+  },
+  "proof/v5_04_eye_close.png": {
+   "bytes": 195437,
+   "sha256": "d889bcde166dcefd30af3348e851398779333f0347196a077c66ce7fce461577"
+  },
+  "proof/v5_05_face.png": {
+   "bytes": 158424,
+   "sha256": "64ae3e97650b2d604b252df7ca866a16d8aa35337dbf4c163127a2398dffdaa5"
+  },
+  "proof/v5_06_side.png": {
+   "bytes": 163602,
+   "sha256": "71b68a409f514dff7d5c79c2d506b5c7ff9ec1fb388f748848f550a8bfa87465"
+  },
+  "proof/contact_v5.jpg": {
+   "bytes": 373391,
+   "sha256": "b8542eb9c00fd6383e092c4a6686402b9f0670de26b6a7850c4525b5acc3028d"
+  }
+ }
+}

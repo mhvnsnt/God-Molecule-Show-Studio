@@ -1,0 +1,130 @@
+{
+ "owner_verdict_v4": "placed correctly, scale up about 10% to fit opening, GNM/high quality wetness reflection not hand-tooled, mouth perfect keep",
+ "scale_factor": 1.1,
+ "R_v4_mm": 10.0,
+ "R_v5_mm": 11.0,
+ "iris_dia_v4_mm": 11.0,
+ "iris_dia_v5_mm": 12.1,
+ "pupil_dia_v4_mm": 4.2,
+ "pupil_dia_v5_mm": 4.62,
+ "cornea": {
+  "Rc_mm": 8.58,
+  "limbus_r_mm": 6.05,
+  "apex_protrusion_ahead_scleral_apex_mm": 0.6829062026986092
+ },
+ "eye_L": {
+  "center_mm": [
+   104.07,
+   29.34,
+   773.77
+  ],
+  "R_mm": 11.0,
+  "axis_vs_painted_mm": [
+   0.0,
+   0.0
+  ],
+  "scleral_apex_recessed_behind_lid_plane_mm": 0.35,
+  "corneal_apex_vs_lid_plane_mm": 0.33290620269860927,
+  "iris_dia_mm": 12.1,
+  "pupil_dia_mm": 4.62,
+  "iris_base_measured_dark_core_median_linear": [
+   0.0308,
+   0.0145,
+   0.0106
+  ],
+  "v4_iris_linear": [
+   0.07080878241778596,
+   0.02755125195585411,
+   0.015793318581129076
+  ],
+  "aperture_fill_edge_x_behind_lid_plane_mm": {
+   "v4_R10": 2.2889777347253997,
+   "v5_R11": 1.683692535409398
+  }
+ },
+ "eye_R": {
+  "center_mm": [
+   102.03,
+   -36.29,
+   773.77
+  ],
+  "R_mm": 11.0,
+  "axis_vs_painted_mm": [
+   0.0,
+   0.0
+  ],
+  "scleral_apex_recessed_behind_lid_plane_mm": 0.35,
+  "corneal_apex_vs_lid_plane_mm": 0.33290620269860927,
+  "iris_dia_mm": 12.1,
+  "pupil_dia_mm": 4.62,
+  "iris_base_measured_dark_core_median_linear": [
+   0.0343,
+   0.0152,
+   0.0075
+  ],
+  "v4_iris_linear": [
+   0.066502053518619,
+   0.026702687880506032,
+   0.014666174310821525
+  ],
+  "aperture_fill_edge_x_behind_lid_plane_mm": {
+   "v4_R10": 2.2889777347253997,
+   "v5_R11": 1.683692535409398
+  }
+ },
+ "lid_drape_L": {
+  "verts": 42,
+  "max_move_mm": 1.742695411692945
+ },
+ "lid_drape_R": {
+  "verts": 34,
+  "max_move_mm": 1.6356714034449824
+ },
+ "blink_L_max_travel_mm": 14.973437413573265,
+ "blink_R_max_travel_mm": 13.025606982409954,
+ "eye_material": {
+  "model": "layered: sclera/iris base + concave iris + transparent cornea + tearline meniscus",
+  "sclera": {
+   "roughness": 0.18,
+   "specular": 0.65,
+   "shininess": 90,
+   "fresnel_f0": 0.028
+  },
+  "cornea": {
+   "roughness": 0.03,
+   "specular": 1.0,
+   "shininess": 420,
+   "fresnel_f0": 0.025,
+   "alpha_base": 0.06,
+   "env_reflection": "sky gradient + key light"
+  },
+  "tearline": {
+   "roughness": 0.05,
+   "specular": 1.0,
+   "shininess": 300,
+   "alpha_base": 0.35
+  }
+ },
+ "mouth_keep_arrays": {
+  "head_aperture_cut_tris": "372295aab428403f",
+  "mouth_loop_idx": "f42a164e4c4cb7b0",
+  "mouth_loop_smooth_delta": "5cae193d90a75132",
+  "expr_mouth_seal_idx": "2e6d187fa19fdabd",
+  "expr_mouth_seal_delta": "9daf8809dd571905",
+  "part2_cols_smooth": "88211e03976c7795",
+  "part3_cols_smooth": "88211e03976c7795",
+  "part4_cols_smooth": "8b0734a57520bffd",
+  "part5_cols_smooth": "8b0734a57520bffd",
+  "gnm_sock_verts": "a88a7c7f81c38e6f",
+  "gnm_sock_faces": "176bc73620ef5eea",
+  "gnm_sock_cols": "320b796be8b14238",
+  "uvula_sway_fwd_delta": "37ac109547bc537f",
+  "uvula_sway_side_delta": "83c1ec30e9de9c39",
+  "tongue_up_delta": "eaab282a31bfa9b9",
+  "tongue_out_delta": "681ddbad0b3ed252",
+  "tongue_groove_delta": "88159b6310f913ef",
+  "tongue_retract_delta": "2eaac9c560af426d",
+  "head_col_override_idx": "7ac801a0efdbaced",
+  "head_col_override_cols": "d440bb43db9d4339"
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "L_globe_bbox_mm": [
+  21.55,
+  22.0,
+  22.0
+ ],
+ "L_radius_max_mm": 11.000055771973424,
+ "L_center_mm": [
+  104.07,
+  29.34,
+  773.77
+ ],
+ "L_corneal_apex_x_mm": 115.75014144182205,
+ "L_scleral_apex_x_mm": 114.61704969406128,
+ "R_globe_bbox_mm": [
+  21.55,
+  22.0,
+  22.0
+ ],
+ "R_radius_max_mm": 11.000056181755761,
+ "R_center_mm": [
+  102.03,
+  -36.29,
+  773.77
+ ],
+ "R_corneal_apex_x_mm": 113.71760070323944,
+ "R_scleral_apex_x_mm": 112.58447170257568,
+ "scale_vs_v4": 1.1,
+ "mouth_keep_byte_identical": true,
+ "mouth_keep_arrays_checked": 20,
+ "aperture_fill_edge_behind_lid_mm": {
+  "v4_R10": 2.2889777347253997,
+  "v5_R11": 1.683692535409398
+ }
+}
