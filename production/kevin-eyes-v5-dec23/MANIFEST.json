@@ -69,6 +69,10 @@
   "proof/contact_v5.jpg": {
    "bytes": 373391,
    "sha256": "b8542eb9c00fd6383e092c4a6686402b9f0670de26b6a7850c4525b5acc3028d"
+  },
+  "proof/kevin_eyes_v5_proof.mp4": {
+   "bytes": 42633,
+   "sha256": "037a1a3bda4cc6ea04829a8fc9a0dda1c1fcb590f335cf74ddf5d08a17a76caa"
   }
  }
 }
