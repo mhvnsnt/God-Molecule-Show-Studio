@@ -1,0 +1,1466 @@
+{
+ "signed": "Muse Fringe",
+ "date": "2026-12-24",
+ "owner_verbatim": "yeah and get all those other files those other 275 into their appropriate repos so they're not held hostage",
+ "owner_time": "Dec 24 22:58 CST",
+ "repo": "mhvnsnt/God-Molecule-Show-Studio",
+ "scope": "~/workspace/your_files top-level god-molecule* mtime >= 2026-12-23 (machine time)",
+ "scope_count": 131,
+ "scope_bytes": 944964863,
+ "audit_origin_main": "812c59397fa5e5fcd25a47820e329a54d504d335",
+ "audit_method": "sha256 of every scope file vs origin/main tracked blob hashes + LFS pointer oids (105 pointers) + sha256 strings in 86 repo manifest files + release asset digests (masters-2026-12-24, 121 assets)",
+ "counts": {
+  "copied-to-repo-dec24": 33,
+  "release-uploaded-dec24": 29,
+  "already-in-repo": 63,
+  "already-in-release": 6
+ },
+ "bytes_by_status": {
+  "copied-to-repo-dec24": 12717702,
+  "release-uploaded-dec24": 646486055,
+  "already-in-repo": 23925314,
+  "already-in-release": 261835792
+ },
+ "route": "Non-mp4 missing files copied into repo recovered-outside-repo-dec24/ original filenames. Missing mp4 binaries landed as GitHub Release assets recovered-outside-repo-2026-12-24 following masters-2026-12-24 precedent (mp4 is LFS-tracked in .gitattributes, git-lfs not installed on this machine, 3 Ep2 voiced fulls exceed 100MB git limit); every asset digest sha256 verified equal to local sha256 + size. Outside copies not deleted. Landed is not owner-approved.",
+ "release_tag": "recovered-outside-repo-2026-12-24",
+ "release_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/tag/recovered-outside-repo-2026-12-24",
+ "files": [
+  {
+   "name": "god-molecule-18500000001-planets-dec23-contact.jpg",
+   "bytes": 703931,
+   "sha256": "86d2a71035451d40f317ab8a811b0eed03dda458e39375c70128c7552c64ae27",
+   "source": "~/workspace/your_files/god-molecule-18500000001-planets-dec23-contact.jpg",
+   "status": "copied-to-repo-dec24",
+   "repo_path": "recovered-outside-repo-dec24/god-molecule-18500000001-planets-dec23-contact.jpg"
+  },
+  {
+   "name": "god-molecule-18500000001-planets-dec23-reel.mp4",
+   "bytes": 2594495,
+   "sha256": "b0beb1f5c9d0eccc8d7c64528093c89521697c6c478f6d1f87304e2e5592888c",
+   "source": "~/workspace/your_files/god-molecule-18500000001-planets-dec23-reel.mp4",
+   "status": "release-uploaded-dec24",
+   "release_tag": "recovered-outside-repo-2026-12-24",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/recovered-outside-repo-2026-12-24/god-molecule-18500000001-planets-dec23-reel.mp4"
+  },
+  {
+   "name": "god-molecule-18500000001-planets-dec23-registry.json",
+   "bytes": 4944,
+   "sha256": "82b4c98a56843c33d9b76f3d5afbe048d6a1059debc7c2163833f797596b666e",
+   "source": "~/workspace/your_files/god-molecule-18500000001-planets-dec23-registry.json",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "world/planets-seed-dec23/registry.json"
+   ],
+   "mentioned_in_manifests": [
+    "world/planets-seed-dec23/MANIFEST.sha256"
+   ]
+  },
+  {
+   "name": "god-molecule-18500000001-planets-dec23.md",
+   "bytes": 5604,
+   "sha256": "b1e294e0280a224d52771397c9b9fe6aec12748d146b4acd05bfced5912a9bab",
+   "source": "~/workspace/your_files/god-molecule-18500000001-planets-dec23.md",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "world/planets-seed-dec23/REPORT.md"
+   ],
+   "mentioned_in_manifests": [
+    "world/planets-seed-dec23/MANIFEST.sha256"
+   ]
+  },
+  {
+   "name": "god-molecule-animal-facing-dec23-contact.jpg",
+   "bytes": 634325,
+   "sha256": "9433fe7f0601be65d39370ee92a8770740a6a0d16d4899b542530496b583d284",
+   "source": "~/workspace/your_files/god-molecule-animal-facing-dec23-contact.jpg",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "world/animal-facing-dec23/proof/god-molecule-animal-facing-dec23-contact.jpg"
+   ],
+   "mentioned_in_manifests": [
+    "world/animal-facing-dec23/MANIFEST.sha256"
+   ]
+  },
+  {
+   "name": "god-molecule-animal-facing-dec23-probe.jpg",
+   "bytes": 245618,
+   "sha256": "14392cc0b1b0d055799fc9ba723a77624f46dfec34af11833a8c60722a8e6e92",
+   "source": "~/workspace/your_files/god-molecule-animal-facing-dec23-probe.jpg",
+   "status": "copied-to-repo-dec24",
+   "repo_path": "recovered-outside-repo-dec24/god-molecule-animal-facing-dec23-probe.jpg"
+  },
+  {
+   "name": "god-molecule-animal-facing-dec23.mp4",
+   "bytes": 15613998,
+   "sha256": "e4bb64f0422529eedfcb97feba58573603736d07f02ebbed9661c3cfc548aca2",
+   "source": "~/workspace/your_files/god-molecule-animal-facing-dec23.mp4",
+   "status": "release-uploaded-dec24",
+   "release_tag": "recovered-outside-repo-2026-12-24",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/recovered-outside-repo-2026-12-24/god-molecule-animal-facing-dec23.mp4"
+  },
+  {
+   "name": "god-molecule-animal-rig-labels-dec24-contact.jpg",
+   "bytes": 774667,
+   "sha256": "f48f3c2a81687c927b177f52d463369b617dbdff923483cf55c194eb14d975f8",
+   "source": "~/workspace/your_files/god-molecule-animal-rig-labels-dec24-contact.jpg",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "production/animal-rig-registry-dec24/god-molecule-animal-rig-labels-dec24-contact.jpg"
+   ]
+  },
+  {
+   "name": "god-molecule-animal-rig-labels-dec24-marine.jpg",
+   "bytes": 879610,
+   "sha256": "73a140b603218f721065c62920a4cec9867aadaaff88c97c4e0b11050b987a0f",
+   "source": "~/workspace/your_files/god-molecule-animal-rig-labels-dec24-marine.jpg",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "production/animal-rig-registry-dec24/god-molecule-animal-rig-labels-dec24-marine.jpg"
+   ]
+  },
+  {
+   "name": "god-molecule-animal-rig-labels-dec24.md",
+   "bytes": 28798,
+   "sha256": "3a21a95a7533ceb77a24c830f285d0116581ba7aa95193993ecc8743075310ae",
+   "source": "~/workspace/your_files/god-molecule-animal-rig-labels-dec24.md",
+   "status": "copied-to-repo-dec24",
+   "repo_path": "recovered-outside-repo-dec24/god-molecule-animal-rig-labels-dec24.md"
+  },
+  {
+   "name": "god-molecule-brain-organs-blood-dec23-contact.jpg",
+   "bytes": 116096,
+   "sha256": "3ba93423b32b5dec668df5fe73714c8af491bb6e818d8d26b92fd2ec8ea8cd14",
+   "source": "~/workspace/your_files/god-molecule-brain-organs-blood-dec23-contact.jpg",
+   "status": "copied-to-repo-dec24",
+   "repo_path": "recovered-outside-repo-dec24/god-molecule-brain-organs-blood-dec23-contact.jpg"
+  },
+  {
+   "name": "god-molecule-brain-organs-blood-dec23.md",
+   "bytes": 9303,
+   "sha256": "7b172706c186da8a0e154e2054e86883eecb588fc0ef4415c0019f35e880eaf9",
+   "source": "~/workspace/your_files/god-molecule-brain-organs-blood-dec23.md",
+   "status": "copied-to-repo-dec24",
+   "repo_path": "recovered-outside-repo-dec24/god-molecule-brain-organs-blood-dec23.md"
+  },
+  {
+   "name": "god-molecule-brain-organs-blood-dec23.mp4",
+   "bytes": 1140512,
+   "sha256": "7dddfbf63eed3f466ab97b31f2d34a9b34c4fdd4055116b8bd42156814417387",
+   "source": "~/workspace/your_files/god-molecule-brain-organs-blood-dec23.mp4",
+   "status": "release-uploaded-dec24",
+   "release_tag": "recovered-outside-repo-2026-12-24",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/recovered-outside-repo-2026-12-24/god-molecule-brain-organs-blood-dec23.mp4"
+  },
+  {
+   "name": "god-molecule-brain-physics-dec23-contact.jpg",
+   "bytes": 628435,
+   "sha256": "45542d747792d6d5e24641a5afa009cff0a0c7107016990e72c5e9109eed422b",
+   "source": "~/workspace/your_files/god-molecule-brain-physics-dec23-contact.jpg",
+   "status": "copied-to-repo-dec24",
+   "repo_path": "recovered-outside-repo-dec24/god-molecule-brain-physics-dec23-contact.jpg"
+  },
+  {
+   "name": "god-molecule-brain-physics-dec23.mp4",
+   "bytes": 7525303,
+   "sha256": "cd58b24d19f5ef02b6fd23593c6089804e4925d381c16d134751a182ac5a9342",
+   "source": "~/workspace/your_files/god-molecule-brain-physics-dec23.mp4",
+   "status": "release-uploaded-dec24",
+   "release_tag": "recovered-outside-repo-2026-12-24",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/recovered-outside-repo-2026-12-24/god-molecule-brain-physics-dec23.mp4"
+  },
+  {
+   "name": "god-molecule-ep02-chunk1-3d-v3-jitterfix-dec23.mp4",
+   "bytes": 25870346,
+   "sha256": "2979e51736f79f2cf4250a697946cac43838daafcd308e3c4e8f09a2e7522ee6",
+   "source": "~/workspace/your_files/god-molecule-ep02-chunk1-3d-v3-jitterfix-dec23.mp4",
+   "status": "already-in-release",
+   "release_assets": [
+    {
+     "tag": "masters-2026-12-24",
+     "asset": "god-molecule-ep02-chunk1-3d-v3-jitterfix-dec23.mp4",
+     "size": 25870346,
+     "url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunk1-3d-v3-jitterfix-dec23.mp4"
+    }
+   ],
+   "mentioned_in_manifests": [
+    "production/ep02-jitter-fix-dec23/MANIFEST.json",
+    "production/timeline-preservation-dec23/BIG_MEDIA_MANIFEST.json",
+    "production/timeline-preservation-dec23/MASTERS_RELEASE_MANIFEST.json"
+   ]
+  },
+  {
+   "name": "god-molecule-ep02-chunk1-voiced-aligned-dec24.mp4",
+   "bytes": 26143949,
+   "sha256": "c8cb6f25f4e2d67f617ec7ab516e56e311fe5c3215592a8bfb3ba5995e11e89e",
+   "source": "~/workspace/your_files/god-molecule-ep02-chunk1-voiced-aligned-dec24.mp4",
+   "status": "release-uploaded-dec24",
+   "release_tag": "recovered-outside-repo-2026-12-24",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/recovered-outside-repo-2026-12-24/god-molecule-ep02-chunk1-voiced-aligned-dec24.mp4"
+  },
+  {
+   "name": "god-molecule-ep02-chunk1-voiced-dec24.mp4",
+   "bytes": 26143536,
+   "sha256": "f0131f9503f9024e026a2d947999df31d5901a4135a857c1fd063ceb35b8a7c1",
+   "source": "~/workspace/your_files/god-molecule-ep02-chunk1-voiced-dec24.mp4",
+   "status": "release-uploaded-dec24",
+   "release_tag": "recovered-outside-repo-2026-12-24",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/recovered-outside-repo-2026-12-24/god-molecule-ep02-chunk1-voiced-dec24.mp4"
+  },
+  {
+   "name": "god-molecule-ep02-chunk2-3d-v3-jitterfix-dec23.mp4",
+   "bytes": 25614569,
+   "sha256": "a43f0b994fda2fa924cd0188dab5681c0218ab9efbef064b93e638f3d255334d",
+   "source": "~/workspace/your_files/god-molecule-ep02-chunk2-3d-v3-jitterfix-dec23.mp4",
+   "status": "already-in-release",
+   "release_assets": [
+    {
+     "tag": "masters-2026-12-24",
+     "asset": "god-molecule-ep02-chunk2-3d-v3-jitterfix-dec23.mp4",
+     "size": 25614569,
+     "url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunk2-3d-v3-jitterfix-dec23.mp4"
+    }
+   ],
+   "mentioned_in_manifests": [
+    "production/ep02-jitter-fix-dec23/MANIFEST.json",
+    "production/timeline-preservation-dec23/BIG_MEDIA_MANIFEST.json",
+    "production/timeline-preservation-dec23/MASTERS_RELEASE_MANIFEST.json"
+   ]
+  },
+  {
+   "name": "god-molecule-ep02-chunk2-voiced-aligned-dec24.mp4",
+   "bytes": 25888005,
+   "sha256": "866076a6e3d7adc925d4641ed1990694b0badda7fbdabc098b85d16f92467f86",
+   "source": "~/workspace/your_files/god-molecule-ep02-chunk2-voiced-aligned-dec24.mp4",
+   "status": "release-uploaded-dec24",
+   "release_tag": "recovered-outside-repo-2026-12-24",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/recovered-outside-repo-2026-12-24/god-molecule-ep02-chunk2-voiced-aligned-dec24.mp4"
+  },
+  {
+   "name": "god-molecule-ep02-chunk2-voiced-dec24.mp4",
+   "bytes": 25887857,
+   "sha256": "095072fe4ffe0e7bc64441d93bb77ab8eb2c81ba4f93add569f8168962001d88",
+   "source": "~/workspace/your_files/god-molecule-ep02-chunk2-voiced-dec24.mp4",
+   "status": "release-uploaded-dec24",
+   "release_tag": "recovered-outside-repo-2026-12-24",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/recovered-outside-repo-2026-12-24/god-molecule-ep02-chunk2-voiced-dec24.mp4"
+  },
+  {
+   "name": "god-molecule-ep02-chunk3-3d-v3-jitterfix-dec23.mp4",
+   "bytes": 30460113,
+   "sha256": "b6ec4244508839b18caeaa7f487700085a12b0d06f118f3fbef41ac94ea1c51a",
+   "source": "~/workspace/your_files/god-molecule-ep02-chunk3-3d-v3-jitterfix-dec23.mp4",
+   "status": "already-in-release",
+   "release_assets": [
+    {
+     "tag": "masters-2026-12-24",
+     "asset": "god-molecule-ep02-chunk3-3d-v3-jitterfix-dec23.mp4",
+     "size": 30460113,
+     "url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunk3-3d-v3-jitterfix-dec23.mp4"
+    }
+   ],
+   "mentioned_in_manifests": [
+    "production/ep02-jitter-fix-dec23/MANIFEST.json",
+    "production/timeline-preservation-dec23/BIG_MEDIA_MANIFEST.json",
+    "production/timeline-preservation-dec23/MASTERS_RELEASE_MANIFEST.json"
+   ]
+  },
+  {
+   "name": "god-molecule-ep02-chunk3-voiced-aligned-dec24.mp4",
+   "bytes": 29369001,
+   "sha256": "0a5b92f8145891311bb64464d10525b5abdae237219204fd105105901cb96e50",
+   "source": "~/workspace/your_files/god-molecule-ep02-chunk3-voiced-aligned-dec24.mp4",
+   "status": "release-uploaded-dec24",
+   "release_tag": "recovered-outside-repo-2026-12-24",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/recovered-outside-repo-2026-12-24/god-molecule-ep02-chunk3-voiced-aligned-dec24.mp4"
+  },
+  {
+   "name": "god-molecule-ep02-chunk3-voiced-dec24.mp4",
+   "bytes": 29368813,
+   "sha256": "812b513e57ffe688ae30330f1516436fbc63dfeeafab1399d31d75f43991e9d0",
+   "source": "~/workspace/your_files/god-molecule-ep02-chunk3-voiced-dec24.mp4",
+   "status": "release-uploaded-dec24",
+   "release_tag": "recovered-outside-repo-2026-12-24",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/recovered-outside-repo-2026-12-24/god-molecule-ep02-chunk3-voiced-dec24.mp4"
+  },
+  {
+   "name": "god-molecule-ep02-chunk5-3d-v3-jitterfix-dec23.mp4",
+   "bytes": 29379894,
+   "sha256": "9d02f52059da7d07ff548eb74ecfc0832fa951f314f0c400c7033ff7e0111e62",
+   "source": "~/workspace/your_files/god-molecule-ep02-chunk5-3d-v3-jitterfix-dec23.mp4",
+   "status": "already-in-release",
+   "release_assets": [
+    {
+     "tag": "masters-2026-12-24",
+     "asset": "god-molecule-ep02-chunk5-3d-v3-jitterfix-dec23.mp4",
+     "size": 29379894,
+     "url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunk5-3d-v3-jitterfix-dec23.mp4"
+    }
+   ],
+   "mentioned_in_manifests": [
+    "production/ep02-jitter-fix-dec23/MANIFEST.json",
+    "production/timeline-preservation-dec23/BIG_MEDIA_MANIFEST.json",
+    "production/timeline-preservation-dec23/MASTERS_RELEASE_MANIFEST.json"
+   ]
+  },
+  {
+   "name": "god-molecule-ep02-chunk6-3d-v3-jitterfix-dec23.mp4",
+   "bytes": 8035793,
+   "sha256": "3ca69d803eaf61999bd9c459a4420cc0ae3ae892dbb46a64661605df1540d48d",
+   "source": "~/workspace/your_files/god-molecule-ep02-chunk6-3d-v3-jitterfix-dec23.mp4",
+   "status": "already-in-release",
+   "release_assets": [
+    {
+     "tag": "masters-2026-12-24",
+     "asset": "god-molecule-ep02-chunk6-3d-v3-jitterfix-dec23.mp4",
+     "size": 8035793,
+     "url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunk6-3d-v3-jitterfix-dec23.mp4"
+    }
+   ],
+   "mentioned_in_manifests": [
+    "production/ep02-jitter-fix-dec23/MANIFEST.json",
+    "production/timeline-preservation-dec23/BIG_MEDIA_MANIFEST.json",
+    "production/timeline-preservation-dec23/MASTERS_RELEASE_MANIFEST.json"
+   ]
+  },
+  {
+   "name": "god-molecule-ep02-full-3d-v3-jitterfix-dec23-clean.mp4",
+   "bytes": 142475077,
+   "sha256": "c6e8fba8586c20f1ce524a2003eacd98ea04f63b0863f80de8c2ecaf95a60f34",
+   "source": "~/workspace/your_files/god-molecule-ep02-full-3d-v3-jitterfix-dec23-clean.mp4",
+   "status": "already-in-release",
+   "release_assets": [
+    {
+     "tag": "masters-2026-12-24",
+     "asset": "god-molecule-ep02-full-3d-v3-jitterfix-dec23-clean.mp4",
+     "size": 142475077,
+     "url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-full-3d-v3-jitterfix-dec23-clean.mp4"
+    }
+   ],
+   "mentioned_in_manifests": [
+    "production/ep02-jitter-fix-dec23/MANIFEST.json",
+    "production/timeline-preservation-dec23/BIG_MEDIA_MANIFEST.json",
+    "production/timeline-preservation-dec23/MASTERS_RELEASE_MANIFEST.json"
+   ]
+  },
+  {
+   "name": "god-molecule-ep02-full-voiced-aligned-dec24.mp4",
+   "bytes": 142664406,
+   "sha256": "65a0afc6fbf7e8363f862e06d44c267d8067c713b060f2a6d3d9009ed0be7d63",
+   "source": "~/workspace/your_files/god-molecule-ep02-full-voiced-aligned-dec24.mp4",
+   "status": "release-uploaded-dec24",
+   "release_tag": "recovered-outside-repo-2026-12-24",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/recovered-outside-repo-2026-12-24/god-molecule-ep02-full-voiced-aligned-dec24.mp4"
+  },
+  {
+   "name": "god-molecule-ep02-full-voiced-chunk1-dec24.mp4",
+   "bytes": 126963428,
+   "sha256": "0b0da62e46bdd65f089d99964b26b23fde130570d958ef3295ae6e73721e7d45",
+   "source": "~/workspace/your_files/god-molecule-ep02-full-voiced-chunk1-dec24.mp4",
+   "status": "release-uploaded-dec24",
+   "release_tag": "recovered-outside-repo-2026-12-24",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/recovered-outside-repo-2026-12-24/god-molecule-ep02-full-voiced-chunk1-dec24.mp4"
+  },
+  {
+   "name": "god-molecule-ep02-full-voiced-chunks1-3-dec24.mp4",
+   "bytes": 125341584,
+   "sha256": "7cc3e5183ad282e276cbff0d214d1cdd7934af43433440b51fd9be9a7ff0ed8d",
+   "source": "~/workspace/your_files/god-molecule-ep02-full-voiced-chunks1-3-dec24.mp4",
+   "status": "release-uploaded-dec24",
+   "release_tag": "recovered-outside-repo-2026-12-24",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/recovered-outside-repo-2026-12-24/god-molecule-ep02-full-voiced-chunks1-3-dec24.mp4"
+  },
+  {
+   "name": "god-molecule-ep02-jitter-fix-dec23-proof-opening.mp4",
+   "bytes": 2747118,
+   "sha256": "ae945bdfe5e4124918b95eb250512ed67bc1f23e6326857c00f0b9508a6baec4",
+   "source": "~/workspace/your_files/god-molecule-ep02-jitter-fix-dec23-proof-opening.mp4",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "production/ep02-jitter-fix-dec23/proof-opening-before-after.mp4"
+   ],
+   "mentioned_in_manifests": [
+    "production/ep02-jitter-fix-dec23/MANIFEST.json"
+   ]
+  },
+  {
+   "name": "god-molecule-ep02-jitter-fix-dec23-report.md",
+   "bytes": 5623,
+   "sha256": "d6410577e9f53ff8b458f266b479e5a4801ed1c21991dcc2667199dbc4b621bc",
+   "source": "~/workspace/your_files/god-molecule-ep02-jitter-fix-dec23-report.md",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "production/ep02-jitter-fix-dec23/EP02_JITTER_FIX_DEC23.md"
+   ],
+   "mentioned_in_manifests": [
+    "production/ep02-jitter-fix-dec23/MANIFEST.json"
+   ]
+  },
+  {
+   "name": "god-molecule-ep02-jitter-fix-dec23-sidebyside.jpg",
+   "bytes": 82298,
+   "sha256": "37d8380a7e7a952fa1937e04417022b33378d3449137a9633f9f9d3fc91b1f22",
+   "source": "~/workspace/your_files/god-molecule-ep02-jitter-fix-dec23-sidebyside.jpg",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "production/ep02-jitter-fix-dec23/proof/sidebyside-opening.jpg"
+   ],
+   "mentioned_in_manifests": [
+    "production/ep02-jitter-fix-dec23/MANIFEST.json"
+   ]
+  },
+  {
+   "name": "god-molecule-ep02-voice-aligned-dec24-report.md",
+   "bytes": 1995,
+   "sha256": "280a4fcd47c9558b7798823d71d6a99daf52dc62bd7a2153fdd371cb432370b7",
+   "source": "~/workspace/your_files/god-molecule-ep02-voice-aligned-dec24-report.md",
+   "status": "copied-to-repo-dec24",
+   "repo_path": "recovered-outside-repo-dec24/god-molecule-ep02-voice-aligned-dec24-report.md"
+  },
+  {
+   "name": "god-molecule-ep02-voice-dec24-report.md",
+   "bytes": 2804,
+   "sha256": "ecb2898d70ef5a4cb6868ce8e33c583e46bf07b71e5e76ac023427679037d3d7",
+   "source": "~/workspace/your_files/god-molecule-ep02-voice-dec24-report.md",
+   "status": "copied-to-repo-dec24",
+   "repo_path": "recovered-outside-repo-dec24/god-molecule-ep02-voice-dec24-report.md"
+  },
+  {
+   "name": "god-molecule-flora-fauna-dec23-contact.jpg",
+   "bytes": 403273,
+   "sha256": "f5a181d06ca01e54a6b8d7e346290119632e979eb0d3535772d1715049400292",
+   "source": "~/workspace/your_files/god-molecule-flora-fauna-dec23-contact.jpg",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "world/flora-fauna-dec23/proof/after_contact3.jpg"
+   ]
+  },
+  {
+   "name": "god-molecule-flora-fauna-dec23-creatures.jpg",
+   "bytes": 84542,
+   "sha256": "347788a5c2fc23a0bd48168026892693ea1a0ce3d50e5adc5076407e23403173",
+   "source": "~/workspace/your_files/god-molecule-flora-fauna-dec23-creatures.jpg",
+   "status": "copied-to-repo-dec24",
+   "repo_path": "recovered-outside-repo-dec24/god-molecule-flora-fauna-dec23-creatures.jpg"
+  },
+  {
+   "name": "god-molecule-flora-fauna-dec23.md",
+   "bytes": 3658,
+   "sha256": "10555133db7968047a760b3ad9691f204ed753975ce9f0c7de3e80666483a1b1",
+   "source": "~/workspace/your_files/god-molecule-flora-fauna-dec23.md",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "world/flora-fauna-dec23/REPORT.md"
+   ]
+  },
+  {
+   "name": "god-molecule-flora-fauna-dec23.mp4",
+   "bytes": 5364350,
+   "sha256": "86c8570c0f2eb7bd81bc9cc98837a6bcb13c67cb46c66f660ffd6f1ea2cc2b99",
+   "source": "~/workspace/your_files/god-molecule-flora-fauna-dec23.mp4",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "world/flora-fauna-dec23/proof/god-molecule-flora-fauna-dec23.mp4"
+   ]
+  },
+  {
+   "name": "god-molecule-full-timeline-repo-dec23.md",
+   "bytes": 10181,
+   "sha256": "1e72564bd5ad771388a76db12dce966344700b2707b090016ad35200557a6479",
+   "source": "~/workspace/your_files/god-molecule-full-timeline-repo-dec23.md",
+   "status": "copied-to-repo-dec24",
+   "repo_path": "recovered-outside-repo-dec24/god-molecule-full-timeline-repo-dec23.md"
+  },
+  {
+   "name": "god-molecule-kevin-blink-v7-dec23-contact.jpg",
+   "bytes": 133068,
+   "sha256": "6f73627a259f88b25b1b4c4291061b18f6e195783b4c4e9ecd79256e4cc0afe5",
+   "source": "~/workspace/your_files/god-molecule-kevin-blink-v7-dec23-contact.jpg",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "production/kevin-blink-v7-dec23/proof/contact_v7.jpg"
+   ],
+   "mentioned_in_manifests": [
+    "production/kevin-blink-v7-dec23/MANIFEST.json"
+   ]
+  },
+  {
+   "name": "god-molecule-kevin-blink-v7-dec23.md",
+   "bytes": 3383,
+   "sha256": "0dfcb1bf9395c361333a9d4de85e06b4d69f302ef9f927dad2a7d868e23ac393",
+   "source": "~/workspace/your_files/god-molecule-kevin-blink-v7-dec23.md",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "production/kevin-blink-v7-dec23/KEVIN_BLINK_V7_DEC23.md"
+   ],
+   "mentioned_in_manifests": [
+    "production/kevin-blink-v7-dec23/MANIFEST.json"
+   ]
+  },
+  {
+   "name": "god-molecule-kevin-blink-v7-dec23.mp4",
+   "bytes": 11972,
+   "sha256": "a560c4529c967b0ff3b01177a534885bf8af26e959d3f76e0a9faf5b5178f11f",
+   "source": "~/workspace/your_files/god-molecule-kevin-blink-v7-dec23.mp4",
+   "status": "release-uploaded-dec24",
+   "release_tag": "recovered-outside-repo-2026-12-24",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/recovered-outside-repo-2026-12-24/god-molecule-kevin-blink-v7-dec23.mp4"
+  },
+  {
+   "name": "god-molecule-kevin-canonical-dec23-contact.jpg",
+   "bytes": 133793,
+   "sha256": "5ffa1bbb54fcf33ae96443a0594f390b3643f7d2ce6430a41927a5534b6d42bc",
+   "source": "~/workspace/your_files/god-molecule-kevin-canonical-dec23-contact.jpg",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "production/kevin-canonical-dec23/proof/contact_canonical.jpg"
+   ],
+   "mentioned_in_manifests": [
+    "production/kevin-canonical-dec23/MANIFEST.json"
+   ]
+  },
+  {
+   "name": "god-molecule-kevin-canonical-dec23.md",
+   "bytes": 3338,
+   "sha256": "d4e5dbe73816932d40fb7311d2bc73287eac177b849fb4039c0cff68d9d77dc9",
+   "source": "~/workspace/your_files/god-molecule-kevin-canonical-dec23.md",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "production/kevin-canonical-dec23/KEVIN_CANONICAL_DEC23.md"
+   ],
+   "mentioned_in_manifests": [
+    "production/kevin-canonical-dec23/MANIFEST.json"
+   ]
+  },
+  {
+   "name": "god-molecule-kevin-eyes-mouth-v2-contact-dec23.jpg",
+   "bytes": 258607,
+   "sha256": "856fab3040b0d043aee5f13f46ca53c56805672088e85de215e20b503b53839e",
+   "source": "~/workspace/your_files/god-molecule-kevin-eyes-mouth-v2-contact-dec23.jpg",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "production/kevin-eyes-mouth-v2-dec23/proof/contact_v2.jpg"
+   ]
+  },
+  {
+   "name": "god-molecule-kevin-eyes-mouth-v2-dec23.md",
+   "bytes": 5241,
+   "sha256": "ece6548df4d618d672a747d024b475686b7b9c70bc594a7d27b3cbc2b138bd45",
+   "source": "~/workspace/your_files/god-molecule-kevin-eyes-mouth-v2-dec23.md",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "production/kevin-eyes-mouth-v2-dec23/KEVIN_EYES_MOUTH_V2_DEC23.md"
+   ]
+  },
+  {
+   "name": "god-molecule-kevin-eyes-mouth-v2-dec23.mp4",
+   "bytes": 91090,
+   "sha256": "dd920d51d4b86487fc084e7e61998d02a3cd55009a4eb822f29b4cc444a5db65",
+   "source": "~/workspace/your_files/god-molecule-kevin-eyes-mouth-v2-dec23.mp4",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "production/kevin-eyes-mouth-v2-dec23/proof/kevin_eyes_mouth_v2_proof.mp4"
+   ]
+  },
+  {
+   "name": "god-molecule-kevin-eyes-seated-dec23-contact.jpg",
+   "bytes": 319196,
+   "sha256": "af7c87869c70316c63af7ba3b4cb848963d0f0f33fe5d53175f67dc26345e0b8",
+   "source": "~/workspace/your_files/god-molecule-kevin-eyes-seated-dec23-contact.jpg",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "production/kevin-eyes-seated-v3-dec23/proof/contact_v3.jpg"
+   ],
+   "mentioned_in_manifests": [
+    "production/kevin-eyes-seated-v3-dec23/MANIFEST.json"
+   ]
+  },
+  {
+   "name": "god-molecule-kevin-eyes-seated-dec23.md",
+   "bytes": 4444,
+   "sha256": "cd2318f3f99b7cfe94fbe5391315f547b0bd4bdc58e278cda471b81c66e90ddb",
+   "source": "~/workspace/your_files/god-molecule-kevin-eyes-seated-dec23.md",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "production/kevin-eyes-seated-v3-dec23/KEVIN_EYES_SEATED_V3_DEC23.md"
+   ],
+   "mentioned_in_manifests": [
+    "production/kevin-eyes-seated-v3-dec23/MANIFEST.json"
+   ]
+  },
+  {
+   "name": "god-molecule-kevin-eyes-seated-dec23.mp4",
+   "bytes": 519980,
+   "sha256": "0e02af56567979ae35c708ef88e61e4e53055efe839ef90cf843785f12869b50",
+   "source": "~/workspace/your_files/god-molecule-kevin-eyes-seated-dec23.mp4",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "production/kevin-eyes-seated-v3-dec23/proof/kevin_eyes_seated_v3_proof.mp4"
+   ],
+   "mentioned_in_manifests": [
+    "production/kevin-eyes-seated-v3-dec23/MANIFEST.json"
+   ]
+  },
+  {
+   "name": "god-molecule-kevin-eyes-v4-dec23-contact.jpg",
+   "bytes": 353982,
+   "sha256": "ecffa2d923778fc637c555541dc14806fd8f9a43ac6e34068b49382ff60db0c6",
+   "source": "~/workspace/your_files/god-molecule-kevin-eyes-v4-dec23-contact.jpg",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "production/kevin-eyes-v4-dec23/proof/contact_v4.jpg"
+   ],
+   "mentioned_in_manifests": [
+    "production/kevin-eyes-v4-dec23/MANIFEST.json"
+   ]
+  },
+  {
+   "name": "god-molecule-kevin-eyes-v4-dec23.mp4",
+   "bytes": 56700,
+   "sha256": "f4d99e0b69813fc8644823b0189816228509fe37329047e5e01744bdfca96a18",
+   "source": "~/workspace/your_files/god-molecule-kevin-eyes-v4-dec23.mp4",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "production/kevin-eyes-v4-dec23/proof/kevin_eyes_v4_proof.mp4"
+   ],
+   "mentioned_in_manifests": [
+    "production/kevin-eyes-v4-dec23/MANIFEST.json"
+   ]
+  },
+  {
+   "name": "god-molecule-kevin-eyes-v5-dec23-contact.jpg",
+   "bytes": 373391,
+   "sha256": "b8542eb9c00fd6383e092c4a6686402b9f0670de26b6a7850c4525b5acc3028d",
+   "source": "~/workspace/your_files/god-molecule-kevin-eyes-v5-dec23-contact.jpg",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "production/kevin-eyes-v5-dec23/proof/contact_v5.jpg"
+   ],
+   "mentioned_in_manifests": [
+    "production/kevin-eyes-v5-dec23/MANIFEST.json"
+   ]
+  },
+  {
+   "name": "god-molecule-kevin-eyes-v5-dec23.md",
+   "bytes": 2735,
+   "sha256": "84bca53ffcd51a1524496309c05f24dbf8cb08252832b37defa403fec79483aa",
+   "source": "~/workspace/your_files/god-molecule-kevin-eyes-v5-dec23.md",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "production/kevin-eyes-v5-dec23/KEVIN_EYES_V5_DEC23.md"
+   ],
+   "mentioned_in_manifests": [
+    "production/kevin-eyes-v5-dec23/MANIFEST.json"
+   ]
+  },
+  {
+   "name": "god-molecule-kevin-eyes-v5-dec23.mp4",
+   "bytes": 42633,
+   "sha256": "037a1a3bda4cc6ea04829a8fc9a0dda1c1fcb590f335cf74ddf5d08a17a76caa",
+   "source": "~/workspace/your_files/god-molecule-kevin-eyes-v5-dec23.mp4",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "production/kevin-eyes-v5-dec23/proof/kevin_eyes_v5_proof.mp4"
+   ],
+   "mentioned_in_manifests": [
+    "production/kevin-eyes-v5-dec23/MANIFEST.json"
+   ]
+  },
+  {
+   "name": "god-molecule-kevin-eyes-v6-dec23-contact.jpg",
+   "bytes": 373360,
+   "sha256": "4cfe4cc2ce181ee3d08962378ecf8e6e58df48bf35792ac9de2118c1344e053f",
+   "source": "~/workspace/your_files/god-molecule-kevin-eyes-v6-dec23-contact.jpg",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "production/kevin-eyes-v6-dec23/proof/contact_v6.jpg"
+   ],
+   "mentioned_in_manifests": [
+    "production/kevin-eyes-v6-dec23/MANIFEST.json"
+   ]
+  },
+  {
+   "name": "god-molecule-kevin-eyes-v6-dec23.md",
+   "bytes": 2532,
+   "sha256": "d2214b81f7077b28f214dd1b8a96da72ba395dd8497d618e0632bf1e4fcb0c3d",
+   "source": "~/workspace/your_files/god-molecule-kevin-eyes-v6-dec23.md",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "production/kevin-eyes-v6-dec23/KEVIN_EYES_V6_DEC23.md"
+   ],
+   "mentioned_in_manifests": [
+    "production/kevin-eyes-v6-dec23/MANIFEST.json"
+   ]
+  },
+  {
+   "name": "god-molecule-kevin-eyes-v6-dec23.mp4",
+   "bytes": 30857,
+   "sha256": "a473cfe6b4b3a4f89daa78394c2e7e7c9de2a3786c931c98846c618ddf0499b8",
+   "source": "~/workspace/your_files/god-molecule-kevin-eyes-v6-dec23.mp4",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "production/kevin-eyes-v6-dec23/proof/kevin_eyes_v6_proof.mp4"
+   ],
+   "mentioned_in_manifests": [
+    "production/kevin-eyes-v6-dec23/MANIFEST.json"
+   ]
+  },
+  {
+   "name": "god-molecule-kevin-face-interior-candidate-dec23-contact.jpg",
+   "bytes": 203909,
+   "sha256": "c32f1529da4d33414bbeed0a4cff91c2805df53de0ba258155f93482898b6581",
+   "source": "~/workspace/your_files/god-molecule-kevin-face-interior-candidate-dec23-contact.jpg",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "production/kevin-face-interior-dec23/proof/contact.jpg"
+   ]
+  },
+  {
+   "name": "god-molecule-kevin-face-interior-candidate-dec23.md",
+   "bytes": 5602,
+   "sha256": "89f5651aafa21ff7660079bf5d7cb6a0b2dd6125c38f911db83a8bf90e5babc1",
+   "source": "~/workspace/your_files/god-molecule-kevin-face-interior-candidate-dec23.md",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "production/kevin-face-interior-dec23/KEVIN_FACE_CANDIDATE_DEC23.md"
+   ]
+  },
+  {
+   "name": "god-molecule-kevin-face-interior-candidate-dec23.mp4",
+   "bytes": 118563,
+   "sha256": "1dadf86fcae5897efb80151972a2ea19e81b9bd62a7e5d06e800ee7a800e87ee",
+   "source": "~/workspace/your_files/god-molecule-kevin-face-interior-candidate-dec23.mp4",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "production/kevin-face-interior-dec23/proof/kevin_face_candidate_proof.mp4"
+   ]
+  },
+  {
+   "name": "god-molecule-kevin-skinfix-dec23-contact.jpg",
+   "bytes": 126658,
+   "sha256": "7eba3113eee28f28dbc1986b91944c87250d8126c2fb37e6862e88a4bb063c0d",
+   "source": "~/workspace/your_files/god-molecule-kevin-skinfix-dec23-contact.jpg",
+   "status": "copied-to-repo-dec24",
+   "repo_path": "recovered-outside-repo-dec24/god-molecule-kevin-skinfix-dec23-contact.jpg"
+  },
+  {
+   "name": "god-molecule-marine-dec23-contact.jpg",
+   "bytes": 395962,
+   "sha256": "f7639c0b0f1e50cbfce39bcef137f77626b3c3ad89190f4e76fa42e1b2fd6643",
+   "source": "~/workspace/your_files/god-molecule-marine-dec23-contact.jpg",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "world/marine-dec23/proof/contact.jpg"
+   ],
+   "mentioned_in_manifests": [
+    "world/marine-dec23/MANIFEST.json"
+   ]
+  },
+  {
+   "name": "god-molecule-marine-dec23.md",
+   "bytes": 5988,
+   "sha256": "6db9986507dc0dac7a16e3d9bc56b298d1cdf116aa84e019bf039746f2f5ca78",
+   "source": "~/workspace/your_files/god-molecule-marine-dec23.md",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "world/marine-dec23/REPORT.md"
+   ],
+   "mentioned_in_manifests": [
+    "world/marine-dec23/MANIFEST.json"
+   ]
+  },
+  {
+   "name": "god-molecule-marine-dec23.mp4",
+   "bytes": 11736979,
+   "sha256": "cd5b97dca116a9ebdfc2b0fbe88ea5817f20358fb3d8ed9626e6c9654ae9d760",
+   "source": "~/workspace/your_files/god-molecule-marine-dec23.mp4",
+   "status": "release-uploaded-dec24",
+   "release_tag": "recovered-outside-repo-2026-12-24",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/recovered-outside-repo-2026-12-24/god-molecule-marine-dec23.mp4"
+  },
+  {
+   "name": "god-molecule-mars-dread-rig-dec23-contact.jpg",
+   "bytes": 44986,
+   "sha256": "2a6082d0d052b5f9c3faa7902c5bf91171c37de02032e1469fe697405cd30919",
+   "source": "~/workspace/your_files/god-molecule-mars-dread-rig-dec23-contact.jpg",
+   "status": "copied-to-repo-dec24",
+   "repo_path": "recovered-outside-repo-dec24/god-molecule-mars-dread-rig-dec23-contact.jpg"
+  },
+  {
+   "name": "god-molecule-mars-dread-rig-dec23.mp4",
+   "bytes": 4237683,
+   "sha256": "3c92d6155cf31b1690bc391263bed755ea4a318561344c09583a2110398a9a01",
+   "source": "~/workspace/your_files/god-molecule-mars-dread-rig-dec23.mp4",
+   "status": "release-uploaded-dec24",
+   "release_tag": "recovered-outside-repo-2026-12-24",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/recovered-outside-repo-2026-12-24/god-molecule-mars-dread-rig-dec23.mp4"
+  },
+  {
+   "name": "god-molecule-mars-restored-dec23-contact.jpg",
+   "bytes": 114010,
+   "sha256": "951839b7782d3309aa594996e19471ed03864740079f28c57d8c08d3a443d86e",
+   "source": "~/workspace/your_files/god-molecule-mars-restored-dec23-contact.jpg",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "mars-restored-dec23/proof/god-molecule-mars-restored-dec23-contact.jpg"
+   ]
+  },
+  {
+   "name": "god-molecule-mars-restored-dec23-sidebyside.jpg",
+   "bytes": 152491,
+   "sha256": "31c5f3d523ea25ec08373ffba17d1c9247ed2136b18f5ad556ad480771311be1",
+   "source": "~/workspace/your_files/god-molecule-mars-restored-dec23-sidebyside.jpg",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "mars-restored-dec23/proof/god-molecule-mars-restored-dec23-sidebyside.jpg"
+   ]
+  },
+  {
+   "name": "god-molecule-mars-restored-dec23.mp4",
+   "bytes": 1244656,
+   "sha256": "41e95a2ab69b921b2fe23ebbe3b446c884f6cd98cac991df6ede73a02e200690",
+   "source": "~/workspace/your_files/god-molecule-mars-restored-dec23.mp4",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "mars-restored-dec23/proof/god-molecule-mars-restored-dec23.mp4"
+   ]
+  },
+  {
+   "name": "god-molecule-mars-strand-dreads-dec23-contact.jpg",
+   "bytes": 156978,
+   "sha256": "6ca0c6dd806d816928aeb857e0014b9181b935061583cf2adac908b87e2e58d5",
+   "source": "~/workspace/your_files/god-molecule-mars-strand-dreads-dec23-contact.jpg",
+   "status": "copied-to-repo-dec24",
+   "repo_path": "recovered-outside-repo-dec24/god-molecule-mars-strand-dreads-dec23-contact.jpg"
+  },
+  {
+   "name": "god-molecule-mars-strand-dreads-dec23-sidebyside.jpg",
+   "bytes": 473819,
+   "sha256": "cc52e3c0e77882fae8ec6154b67b25fab8bad2a1f7c3d244b5c1987abe3fdbfe",
+   "source": "~/workspace/your_files/god-molecule-mars-strand-dreads-dec23-sidebyside.jpg",
+   "status": "copied-to-repo-dec24",
+   "repo_path": "recovered-outside-repo-dec24/god-molecule-mars-strand-dreads-dec23-sidebyside.jpg"
+  },
+  {
+   "name": "god-molecule-mars-strand-dreads-dec23-strandmap.jpg",
+   "bytes": 171209,
+   "sha256": "837c23d1594468218516fe60f4d81c69c73c2b684ab35e13618818c319060e63",
+   "source": "~/workspace/your_files/god-molecule-mars-strand-dreads-dec23-strandmap.jpg",
+   "status": "copied-to-repo-dec24",
+   "repo_path": "recovered-outside-repo-dec24/god-molecule-mars-strand-dreads-dec23-strandmap.jpg"
+  },
+  {
+   "name": "god-molecule-mars-strand-dreads-dec23.md",
+   "bytes": 5533,
+   "sha256": "8e4589dd38d2db47c009aaa5bcdf62e37ff4c3828d7924cee2cfd5c4f958e7a2",
+   "source": "~/workspace/your_files/god-molecule-mars-strand-dreads-dec23.md",
+   "status": "copied-to-repo-dec24",
+   "repo_path": "recovered-outside-repo-dec24/god-molecule-mars-strand-dreads-dec23.md"
+  },
+  {
+   "name": "god-molecule-mars-strand-dreads-dec23.mp4",
+   "bytes": 1383230,
+   "sha256": "c32aabc370fe73c7c7b427248c3bcc35f17446e7e01a44064001cf6c63dca467",
+   "source": "~/workspace/your_files/god-molecule-mars-strand-dreads-dec23.mp4",
+   "status": "release-uploaded-dec24",
+   "release_tag": "recovered-outside-repo-2026-12-24",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/recovered-outside-repo-2026-12-24/god-molecule-mars-strand-dreads-dec23.mp4"
+  },
+  {
+   "name": "god-molecule-new-worlds-scripts-dec23.md",
+   "bytes": 14074,
+   "sha256": "ad9ac5fbc8a9aced490f4893c167a2ef2df2d544201e9c7ff91e86a81473a038",
+   "source": "~/workspace/your_files/god-molecule-new-worlds-scripts-dec23.md",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "world/laneE-worlds-dec23/scripts_pack/NEW_WORLDS_EPISODES_SCRIPTS_DEC23.md"
+   ],
+   "mentioned_in_manifests": [
+    "world/laneE-worlds-dec23/MANIFEST.sha256"
+   ]
+  },
+  {
+   "name": "god-molecule-nms-pull-dec23-contact.jpg",
+   "bytes": 133772,
+   "sha256": "245c23e7c226344535629cd2326db9bca87ab421ea8069ca73154b291f2f1ad2",
+   "source": "~/workspace/your_files/god-molecule-nms-pull-dec23-contact.jpg",
+   "status": "copied-to-repo-dec24",
+   "repo_path": "recovered-outside-repo-dec24/god-molecule-nms-pull-dec23-contact.jpg"
+  },
+  {
+   "name": "god-molecule-nms-pull-dec23-proof.mp4",
+   "bytes": 3354445,
+   "sha256": "4c1b0bb7dea17732e1143ddea75281de7168aabb5d49d9aa3ab6253cf5138549",
+   "source": "~/workspace/your_files/god-molecule-nms-pull-dec23-proof.mp4",
+   "status": "release-uploaded-dec24",
+   "release_tag": "recovered-outside-repo-2026-12-24",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/recovered-outside-repo-2026-12-24/god-molecule-nms-pull-dec23-proof.mp4"
+  },
+  {
+   "name": "god-molecule-nms-pull-dec23-report.md",
+   "bytes": 5638,
+   "sha256": "777bb277f69cd1b8fc7d782a2900bc495908ecc8920da0b11e8393f3dd7dfb7e",
+   "source": "~/workspace/your_files/god-molecule-nms-pull-dec23-report.md",
+   "status": "copied-to-repo-dec24",
+   "repo_path": "recovered-outside-repo-dec24/god-molecule-nms-pull-dec23-report.md"
+  },
+  {
+   "name": "god-molecule-peanut-brain-skull-dec23.png",
+   "bytes": 236511,
+   "sha256": "59f781c8c177372acb5658b75fa8a2dae2ad43dca8ffd519fd4373018be9b562",
+   "source": "~/workspace/your_files/god-molecule-peanut-brain-skull-dec23.png",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "docs/peanut-interior-dec23/proof/09_brain_skull_cutaway_side.png"
+   ],
+   "mentioned_in_manifests": [
+    "docs/peanut-interior-dec23/MANIFEST.sha256"
+   ]
+  },
+  {
+   "name": "god-molecule-peanut-collision-contact-dec22.jpg",
+   "bytes": 181171,
+   "sha256": "0ffc0ec2cedf1ff036bbb3dde490dce473fde867a8d9922c5f66fbf082533f70",
+   "source": "~/workspace/your_files/god-molecule-peanut-collision-contact-dec22.jpg",
+   "status": "copied-to-repo-dec24",
+   "repo_path": "recovered-outside-repo-dec24/god-molecule-peanut-collision-contact-dec22.jpg"
+  },
+  {
+   "name": "god-molecule-peanut-collision-jaw-dec22.mp4",
+   "bytes": 164698,
+   "sha256": "248c5e3e9f4ec8869fe94743bae4084aeb0997ca3eb1b83919e5c179e54f4838",
+   "source": "~/workspace/your_files/god-molecule-peanut-collision-jaw-dec22.mp4",
+   "status": "release-uploaded-dec24",
+   "release_tag": "recovered-outside-repo-2026-12-24",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/recovered-outside-repo-2026-12-24/god-molecule-peanut-collision-jaw-dec22.mp4"
+  },
+  {
+   "name": "god-molecule-peanut-eye-cavity-dec23-contact.png",
+   "bytes": 1548888,
+   "sha256": "d9dca252adf67a8c3f024e0d20b4edb9eb2170b0c492910473ab685a36d0e8e5",
+   "source": "~/workspace/your_files/god-molecule-peanut-eye-cavity-dec23-contact.png",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "episode1-dec20/peanut-eye-dec23/proof/contact_sheet.png"
+   ],
+   "mentioned_in_manifests": [
+    "episode1-dec20/peanut-eye-dec23/MANIFEST.sha256"
+   ]
+  },
+  {
+   "name": "god-molecule-peanut-eye-cavity-dec23-proof.mp4",
+   "bytes": 140950,
+   "sha256": "a35329933ca2a59da628be6ba5ab77684b3e0ae6a1d33ed2eab9d6569e67edd6",
+   "source": "~/workspace/your_files/god-molecule-peanut-eye-cavity-dec23-proof.mp4",
+   "status": "release-uploaded-dec24",
+   "release_tag": "recovered-outside-repo-2026-12-24",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/recovered-outside-repo-2026-12-24/god-molecule-peanut-eye-cavity-dec23-proof.mp4",
+   "mentioned_in_manifests": [
+    "episode1-dec20/peanut-eye-dec23/MANIFEST.sha256"
+   ]
+  },
+  {
+   "name": "god-molecule-peanut-eye-cavity-dec23-report.md",
+   "bytes": 4056,
+   "sha256": "d4fbb6abcc3c6f1354cdb996ea54d88c39e6654f2133d1461efe5218d634a1a9",
+   "source": "~/workspace/your_files/god-molecule-peanut-eye-cavity-dec23-report.md",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "episode1-dec20/peanut-eye-dec23/PEANUT_EYE_CAVITY.md"
+   ],
+   "mentioned_in_manifests": [
+    "episode1-dec20/peanut-eye-dec23/MANIFEST.sha256"
+   ]
+  },
+  {
+   "name": "god-molecule-peanut-fix-contact-dec22.jpg",
+   "bytes": 224983,
+   "sha256": "06cc2509f736cf07e61fb142d66d995df7469dd7de7e7fb060be91bccdb34066",
+   "source": "~/workspace/your_files/god-molecule-peanut-fix-contact-dec22.jpg",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "episode1-dec20/peanut-fix-dec22/proof/contact.jpg"
+   ],
+   "mentioned_in_manifests": [
+    "episode1-dec20/peanut-fix-dec22/MANIFEST.sha256"
+   ]
+  },
+  {
+   "name": "god-molecule-peanut-fix-wholeface-dec22.mp4",
+   "bytes": 53195,
+   "sha256": "78ba1bb9bfdc6a785f30aae55ef95008a4822cf205f30b1d77fd847bf75e52d0",
+   "source": "~/workspace/your_files/god-molecule-peanut-fix-wholeface-dec22.mp4",
+   "status": "release-uploaded-dec24",
+   "release_tag": "recovered-outside-repo-2026-12-24",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/recovered-outside-repo-2026-12-24/god-molecule-peanut-fix-wholeface-dec22.mp4",
+   "mentioned_in_manifests": [
+    "episode1-dec20/peanut-fix-dec22/MANIFEST.sha256"
+   ]
+  },
+  {
+   "name": "god-molecule-peanut-gnm-rig-contact-dec22.jpg",
+   "bytes": 181099,
+   "sha256": "08fd81b8a58de512b81fdd6e94d150e083b3289469d86374ed4394ebe508e3e3",
+   "source": "~/workspace/your_files/god-molecule-peanut-gnm-rig-contact-dec22.jpg",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "episode1-dec20/peanut-gnm-dec22/contact.jpg"
+   ],
+   "mentioned_in_manifests": [
+    "episode1-dec20/peanut-gnm-dec22/MANIFEST.sha256"
+   ]
+  },
+  {
+   "name": "god-molecule-peanut-gnm-rig-proof-dec22.mp4",
+   "bytes": 255033,
+   "sha256": "7dab526532f6c28e769f2d50f072571091f414660ea03ae23b921b069ea04701",
+   "source": "~/workspace/your_files/god-molecule-peanut-gnm-rig-proof-dec22.mp4",
+   "status": "release-uploaded-dec24",
+   "release_tag": "recovered-outside-repo-2026-12-24",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/recovered-outside-repo-2026-12-24/god-molecule-peanut-gnm-rig-proof-dec22.mp4"
+  },
+  {
+   "name": "god-molecule-peanut-interior-dec23-contact.jpg",
+   "bytes": 164771,
+   "sha256": "a9308854211dbb2a99c843f2214dceb620aa63001bed6fcb7a18c270a7e8b155",
+   "source": "~/workspace/your_files/god-molecule-peanut-interior-dec23-contact.jpg",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "docs/peanut-interior-dec23/proof/contact.jpg"
+   ],
+   "mentioned_in_manifests": [
+    "docs/peanut-interior-dec23/MANIFEST.sha256"
+   ]
+  },
+  {
+   "name": "god-molecule-peanut-interior-dec23-proof.mp4",
+   "bytes": 156521,
+   "sha256": "af184633d4fbb116b2ba2139790d18fb6a1f77c254b853b7638164379f6dab58",
+   "source": "~/workspace/your_files/god-molecule-peanut-interior-dec23-proof.mp4",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "docs/peanut-interior-dec23/proof/peanut_interior_proof.mp4"
+   ],
+   "mentioned_in_manifests": [
+    "docs/peanut-interior-dec23/MANIFEST.sha256"
+   ]
+  },
+  {
+   "name": "god-molecule-peanut-mouth-dec23-contact.png",
+   "bytes": 2205593,
+   "sha256": "9c3fb9e1a0ff77f4c5ea50070b93afa23846d48762bce8d50543e636934a98d4",
+   "source": "~/workspace/your_files/god-molecule-peanut-mouth-dec23-contact.png",
+   "status": "copied-to-repo-dec24",
+   "repo_path": "recovered-outside-repo-dec24/god-molecule-peanut-mouth-dec23-contact.png"
+  },
+  {
+   "name": "god-molecule-peanut-mouth-dec23-talk.mp4",
+   "bytes": 1458084,
+   "sha256": "4a416c9424a912c3881eff9dd9243e13f209e5a6b0597c9c64038308d42483db",
+   "source": "~/workspace/your_files/god-molecule-peanut-mouth-dec23-talk.mp4",
+   "status": "release-uploaded-dec24",
+   "release_tag": "recovered-outside-repo-2026-12-24",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/recovered-outside-repo-2026-12-24/god-molecule-peanut-mouth-dec23-talk.mp4"
+  },
+  {
+   "name": "god-molecule-peanut-mouthclamp-dec23-contact.png",
+   "bytes": 2111911,
+   "sha256": "2a9b5f51c28bf95681a09de74040d9895a8434fc2b2a9c6001323c8548b6bbe8",
+   "source": "~/workspace/your_files/god-molecule-peanut-mouthclamp-dec23-contact.png",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "episode1-dec20/peanut-mouthclamp-dec23/proof/contact_sheet.png"
+   ],
+   "mentioned_in_manifests": [
+    "episode1-dec20/peanut-mouthclamp-dec23/MANIFEST.sha256"
+   ]
+  },
+  {
+   "name": "god-molecule-peanut-mouthclamp-dec23-report.md",
+   "bytes": 5969,
+   "sha256": "dbba1cca8dc2f54b3714908490d3fc43a5f312a3b1b0b95b62c716954e942a6a",
+   "source": "~/workspace/your_files/god-molecule-peanut-mouthclamp-dec23-report.md",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "episode1-dec20/peanut-mouthclamp-dec23/PEANUT_MOUTHCLAMP_DEC23.md"
+   ],
+   "mentioned_in_manifests": [
+    "episode1-dec20/peanut-mouthclamp-dec23/MANIFEST.sha256"
+   ]
+  },
+  {
+   "name": "god-molecule-peanut-mouthclamp-dec23-talk.mp4",
+   "bytes": 253536,
+   "sha256": "09f38f77802e1c14fba7a9eb8c42ac1465ff42d385a089f4339203f0869c73f8",
+   "source": "~/workspace/your_files/god-molecule-peanut-mouthclamp-dec23-talk.mp4",
+   "status": "release-uploaded-dec24",
+   "release_tag": "recovered-outside-repo-2026-12-24",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/recovered-outside-repo-2026-12-24/god-molecule-peanut-mouthclamp-dec23-talk.mp4",
+   "mentioned_in_manifests": [
+    "episode1-dec20/peanut-mouthclamp-dec23/MANIFEST.sha256"
+   ]
+  },
+  {
+   "name": "god-molecule-peanut-rig-contact-dec22.jpg",
+   "bytes": 108009,
+   "sha256": "7a63848ebe956ae7b006078460a91ef028a9de6e96ef841b1c8fb988c267dddd",
+   "source": "~/workspace/your_files/god-molecule-peanut-rig-contact-dec22.jpg",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "episode1-dec20/peanut-dec22/peanut_rig_contact.jpg"
+   ],
+   "mentioned_in_manifests": [
+    "episode1-dec20/peanut-dec22/MANIFEST.sha256"
+   ]
+  },
+  {
+   "name": "god-molecule-peanut-rig-proof-dec22.mp4",
+   "bytes": 113579,
+   "sha256": "91b1a20e75d618f7643e524b93c11a96bb47766a5a328491f68e5c3745dec4fa",
+   "source": "~/workspace/your_files/god-molecule-peanut-rig-proof-dec22.mp4",
+   "status": "release-uploaded-dec24",
+   "release_tag": "recovered-outside-repo-2026-12-24",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/recovered-outside-repo-2026-12-24/god-molecule-peanut-rig-proof-dec22.mp4",
+   "mentioned_in_manifests": [
+    "episode1-dec20/peanut-dec22/MANIFEST.sha256"
+   ]
+  },
+  {
+   "name": "god-molecule-peanut-throat-uvula-dec23.png",
+   "bytes": 340156,
+   "sha256": "9901db67dc65890d703a635e2bfc5de530c37f5e1b96b4940530625b84d5c38f",
+   "source": "~/workspace/your_files/god-molecule-peanut-throat-uvula-dec23.png",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "docs/peanut-interior-dec23/proof/03_throat_uvula_view.png"
+   ],
+   "mentioned_in_manifests": [
+    "docs/peanut-interior-dec23/MANIFEST.sha256"
+   ]
+  },
+  {
+   "name": "god-molecule-peanut-topology-dec23-contact.jpg",
+   "bytes": 455695,
+   "sha256": "76f99b95640f7d1ddefc5b93bb5b811ced3ed8679e846a11dfd4cc5e8af046a2",
+   "source": "~/workspace/your_files/god-molecule-peanut-topology-dec23-contact.jpg",
+   "status": "copied-to-repo-dec24",
+   "repo_path": "recovered-outside-repo-dec24/god-molecule-peanut-topology-dec23-contact.jpg"
+  },
+  {
+   "name": "god-molecule-peanut-topology-dec23-report.md",
+   "bytes": 6298,
+   "sha256": "d45e5dfa2dc008846e5821cb9d1807a32a301689fc6049a96f51f2fe42702af1",
+   "source": "~/workspace/your_files/god-molecule-peanut-topology-dec23-report.md",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "episode1-dec20/peanut-topology-dec23/PEANUT_TOPOLOGY_DEC23.md"
+   ],
+   "mentioned_in_manifests": [
+    "episode1-dec20/peanut-topology-dec23/MANIFEST.sha256"
+   ]
+  },
+  {
+   "name": "god-molecule-peanut-topology-dec23-talk.mp4",
+   "bytes": 772828,
+   "sha256": "ed029c7ea46836f99ea7dbf0a9d96429635ed8d0de531a2e3026a1530f877de9",
+   "source": "~/workspace/your_files/god-molecule-peanut-topology-dec23-talk.mp4",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "episode1-dec20/peanut-topology-dec23/proof/peanut_topology_talk.mp4"
+   ],
+   "mentioned_in_manifests": [
+    "episode1-dec20/peanut-topology-dec23/MANIFEST.sha256"
+   ]
+  },
+  {
+   "name": "god-molecule-peanut-weightmap-dec23.png",
+   "bytes": 358744,
+   "sha256": "d2d9999cca103cf2f539815f5cb377346e00a9a9a9f55e6be701462d864db653",
+   "source": "~/workspace/your_files/god-molecule-peanut-weightmap-dec23.png",
+   "status": "copied-to-repo-dec24",
+   "repo_path": "recovered-outside-repo-dec24/god-molecule-peanut-weightmap-dec23.png"
+  },
+  {
+   "name": "god-molecule-procedural-audit-plainlabels-dec23-zooms.jpg",
+   "bytes": 1398668,
+   "sha256": "681929fa1d0d887842891b13d55e96646b90f2127e094485eefa32d484a34053",
+   "source": "~/workspace/your_files/god-molecule-procedural-audit-plainlabels-dec23-zooms.jpg",
+   "status": "copied-to-repo-dec24",
+   "repo_path": "recovered-outside-repo-dec24/god-molecule-procedural-audit-plainlabels-dec23-zooms.jpg"
+  },
+  {
+   "name": "god-molecule-procedural-audit-plainlabels-dec23.jpg",
+   "bytes": 1868607,
+   "sha256": "20aadba794e10ac92af03a02fb6869a95bc0b93838cf42fa88d2d0a1383127ed",
+   "source": "~/workspace/your_files/god-molecule-procedural-audit-plainlabels-dec23.jpg",
+   "status": "copied-to-repo-dec24",
+   "repo_path": "recovered-outside-repo-dec24/god-molecule-procedural-audit-plainlabels-dec23.jpg"
+  },
+  {
+   "name": "god-molecule-procedural-audit-plainlabels-dec23.md",
+   "bytes": 2821,
+   "sha256": "6f79af3a24749d035195cf2f26de1994a2bf7418d71dddd57bb45adf3907b7d9",
+   "source": "~/workspace/your_files/god-molecule-procedural-audit-plainlabels-dec23.md",
+   "status": "copied-to-repo-dec24",
+   "repo_path": "recovered-outside-repo-dec24/god-molecule-procedural-audit-plainlabels-dec23.md"
+  },
+  {
+   "name": "god-molecule-procedural-fix-dec23-contact.jpg",
+   "bytes": 596564,
+   "sha256": "05a884d6d5091b276e3ec3fd942daf77f643c8c1caa10610344dcd65b86535ae",
+   "source": "~/workspace/your_files/god-molecule-procedural-fix-dec23-contact.jpg",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "world/procedural-fix-dec23/proof/god-molecule-procedural-fix-dec23-contact.jpg"
+   ],
+   "mentioned_in_manifests": [
+    "world/procedural-fix-dec23/MANIFEST.sha256"
+   ]
+  },
+  {
+   "name": "god-molecule-procedural-fix-dec23-sidebyside.jpg",
+   "bytes": 178162,
+   "sha256": "dd3fc1d1ca51b53808f5ad3a2e9ba704204a098454f9c35a8986893a1cb00495",
+   "source": "~/workspace/your_files/god-molecule-procedural-fix-dec23-sidebyside.jpg",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "world/procedural-fix-dec23/proof/god-molecule-procedural-fix-dec23-sidebyside.jpg"
+   ],
+   "mentioned_in_manifests": [
+    "world/procedural-fix-dec23/MANIFEST.sha256"
+   ]
+  },
+  {
+   "name": "god-molecule-procedural-fix-dec23.md",
+   "bytes": 6184,
+   "sha256": "41dd7eaae6df2cae47b61a720cb04e9df98eae09bc6cf146e3b3cc608e64cc25",
+   "source": "~/workspace/your_files/god-molecule-procedural-fix-dec23.md",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "world/procedural-fix-dec23/REPORT.md"
+   ],
+   "mentioned_in_manifests": [
+    "world/procedural-fix-dec23/MANIFEST.sha256"
+   ]
+  },
+  {
+   "name": "god-molecule-procedural-fix-dec23.mp4",
+   "bytes": 20865647,
+   "sha256": "52eac5c81f8c22a5d0c4f1850d074af372a146a8431b139e5f6ee00e44a3c024",
+   "source": "~/workspace/your_files/god-molecule-procedural-fix-dec23.mp4",
+   "status": "release-uploaded-dec24",
+   "release_tag": "recovered-outside-repo-2026-12-24",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/recovered-outside-repo-2026-12-24/god-molecule-procedural-fix-dec23.mp4",
+   "mentioned_in_manifests": [
+    "world/procedural-fix-dec23/MANIFEST.sha256"
+   ]
+  },
+  {
+   "name": "god-molecule-procedural-rectangles-flat-audit-dec23-labeled.jpg",
+   "bytes": 1631083,
+   "sha256": "b6a81f38bf505b3438352b66e7f480f7c3a2262ec17a54d7e89621a7b7a98b64",
+   "source": "~/workspace/your_files/god-molecule-procedural-rectangles-flat-audit-dec23-labeled.jpg",
+   "status": "copied-to-repo-dec24",
+   "repo_path": "recovered-outside-repo-dec24/god-molecule-procedural-rectangles-flat-audit-dec23-labeled.jpg"
+  },
+  {
+   "name": "god-molecule-procedural-rectangles-flat-audit-dec23.md",
+   "bytes": 15997,
+   "sha256": "5855fdadfd97d0f20b4e9ce3b9cf38c0eaf2c9be904cd46b651baa4f8f00ee36",
+   "source": "~/workspace/your_files/god-molecule-procedural-rectangles-flat-audit-dec23.md",
+   "status": "copied-to-repo-dec24",
+   "repo_path": "recovered-outside-repo-dec24/god-molecule-procedural-rectangles-flat-audit-dec23.md"
+  },
+  {
+   "name": "god-molecule-soreal-quality-dec23-contact.jpg",
+   "bytes": 484339,
+   "sha256": "0800b2631f19f9a3eea5b8de6c2def866d283e2b63fa3da1a4d65545b879b0b3",
+   "source": "~/workspace/your_files/god-molecule-soreal-quality-dec23-contact.jpg",
+   "status": "copied-to-repo-dec24",
+   "repo_path": "recovered-outside-repo-dec24/god-molecule-soreal-quality-dec23-contact.jpg"
+  },
+  {
+   "name": "god-molecule-soreal-quality-dec23-proof.mp4",
+   "bytes": 2330248,
+   "sha256": "2bf03f0354fa49f16adf273798356f5ece8b0a6c4a829b190abb606b2f575cdc",
+   "source": "~/workspace/your_files/god-molecule-soreal-quality-dec23-proof.mp4",
+   "status": "release-uploaded-dec24",
+   "release_tag": "recovered-outside-repo-2026-12-24",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/recovered-outside-repo-2026-12-24/god-molecule-soreal-quality-dec23-proof.mp4"
+  },
+  {
+   "name": "god-molecule-soreal-quality-dec23-sidebyside.jpg",
+   "bytes": 754765,
+   "sha256": "753caa0c9c89a503fb38b03c4be88dde5ad66125ff2500cc185e1bab529f200a",
+   "source": "~/workspace/your_files/god-molecule-soreal-quality-dec23-sidebyside.jpg",
+   "status": "copied-to-repo-dec24",
+   "repo_path": "recovered-outside-repo-dec24/god-molecule-soreal-quality-dec23-sidebyside.jpg"
+  },
+  {
+   "name": "god-molecule-splat-explained-dec23-blue-brain.jpg",
+   "bytes": 83467,
+   "sha256": "ef70243189387bc4b8e19828274ab3dd22be01ed37227049b6dcb6c20d9ca1a0",
+   "source": "~/workspace/your_files/god-molecule-splat-explained-dec23-blue-brain.jpg",
+   "status": "copied-to-repo-dec24",
+   "repo_path": "recovered-outside-repo-dec24/god-molecule-splat-explained-dec23-blue-brain.jpg"
+  },
+  {
+   "name": "god-molecule-splat-explained-dec23-contact.jpg",
+   "bytes": 295208,
+   "sha256": "137aa6305ae570a7ce22d79e847c97d590249ea9f47a8e8ee3decb1613daf7b4",
+   "source": "~/workspace/your_files/god-molecule-splat-explained-dec23-contact.jpg",
+   "status": "copied-to-repo-dec24",
+   "repo_path": "recovered-outside-repo-dec24/god-molecule-splat-explained-dec23-contact.jpg"
+  },
+  {
+   "name": "god-molecule-splat-explained-dec23.md",
+   "bytes": 2946,
+   "sha256": "2c3f3f8e9bfb119cf0d6944dc53145e523ad090f6d2a3fb1306722635b0a5ed7",
+   "source": "~/workspace/your_files/god-molecule-splat-explained-dec23.md",
+   "status": "copied-to-repo-dec24",
+   "repo_path": "recovered-outside-repo-dec24/god-molecule-splat-explained-dec23.md"
+  },
+  {
+   "name": "god-molecule-splat-explained-dec23.mp4",
+   "bytes": 9693659,
+   "sha256": "27496a9e5240c3f51cbd4d54e0816778bf591446c402d4569c004ad7a817e5ff",
+   "source": "~/workspace/your_files/god-molecule-splat-explained-dec23.mp4",
+   "status": "release-uploaded-dec24",
+   "release_tag": "recovered-outside-repo-2026-12-24",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/recovered-outside-repo-2026-12-24/god-molecule-splat-explained-dec23.mp4"
+  },
+  {
+   "name": "god-molecule-studio-pipeline-audit-dec23.md",
+   "bytes": 10004,
+   "sha256": "88ec1c66b17f61dbed24721b95b73e09aa0ab64c16a09ec3c76696d980883ca3",
+   "source": "~/workspace/your_files/god-molecule-studio-pipeline-audit-dec23.md",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "docs/studio-pipeline-audit-dec23/STUDIO_PIPELINE_MAP.md"
+   ],
+   "mentioned_in_manifests": [
+    "docs/studio-pipeline-audit-dec23/MANIFEST.json"
+   ]
+  },
+  {
+   "name": "god-molecule-timeline-masters-landed-dec24.md",
+   "bytes": 28302,
+   "sha256": "39f42c193b2688823f3e91ea4efc470712f95ff467602b93e2c38a8c80e22c31",
+   "source": "~/workspace/your_files/god-molecule-timeline-masters-landed-dec24.md",
+   "status": "copied-to-repo-dec24",
+   "repo_path": "recovered-outside-repo-dec24/god-molecule-timeline-masters-landed-dec24.md"
+  },
+  {
+   "name": "god-molecule-world-saves-registry-dec23.json",
+   "bytes": 46041,
+   "sha256": "f7ddf01b49a90032745fc55f5b8941da69d622d0a0d5055423eb638c585a7e9b",
+   "source": "~/workspace/your_files/god-molecule-world-saves-registry-dec23.json",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "world/laneE-worlds-dec23/registry/WORLD_SAVES_REGISTRY_DEC23.json"
+   ],
+   "mentioned_in_manifests": [
+    "world/laneE-worlds-dec23/MANIFEST.sha256"
+   ]
+  },
+  {
+   "name": "god-molecule-world-saves-registry-dec23.md",
+   "bytes": 26959,
+   "sha256": "1e2519fca3c7dc502c3a37da84a6604f52419157fc439f8ec116dea1ead64b4a",
+   "source": "~/workspace/your_files/god-molecule-world-saves-registry-dec23.md",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "world/laneE-worlds-dec23/registry/WORLD_SAVES_REGISTRY_DEC23.md"
+   ],
+   "mentioned_in_manifests": [
+    "world/laneE-worlds-dec23/MANIFEST.sha256"
+   ]
+  },
+  {
+   "name": "god-molecule-worlds-laneE-dec23-contact.jpg",
+   "bytes": 280057,
+   "sha256": "b311d6ef8ec749d3039e14d44604403e629b5f274932772d734e345c34dec340",
+   "source": "~/workspace/your_files/god-molecule-worlds-laneE-dec23-contact.jpg",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "world/laneE-worlds-dec23/proof/contact.jpg"
+   ],
+   "mentioned_in_manifests": [
+    "world/laneE-worlds-dec23/MANIFEST.sha256"
+   ]
+  },
+  {
+   "name": "god-molecule-worlds-laneE-dec23-lod-contact.jpg",
+   "bytes": 136095,
+   "sha256": "61649a944cc0e55b6c0b765882d63714ddfdf35cd8b9ba5dbcdb31082c431353",
+   "source": "~/workspace/your_files/god-molecule-worlds-laneE-dec23-lod-contact.jpg",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "world/laneE-worlds-dec23/proof/lod_contact.jpg"
+   ],
+   "mentioned_in_manifests": [
+    "world/laneE-worlds-dec23/MANIFEST.sha256"
+   ]
+  },
+  {
+   "name": "god-molecule-worlds-laneE-dec23-proof.mp4",
+   "bytes": 5788230,
+   "sha256": "31a579e2f5855d2a9e720770ebbd2658d4f624e01d75deeee9bfae28c28f9844",
+   "source": "~/workspace/your_files/god-molecule-worlds-laneE-dec23-proof.mp4",
+   "status": "release-uploaded-dec24",
+   "release_tag": "recovered-outside-repo-2026-12-24",
+   "download_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/recovered-outside-repo-2026-12-24/god-molecule-worlds-laneE-dec23-proof.mp4"
+  },
+  {
+   "name": "god-molecule-worlds-laneE-dec23-report.md",
+   "bytes": 6333,
+   "sha256": "8f1f67a30f9c6273b9ae3c21121ff21069a7305252d887fa30fb765abb701f4c",
+   "source": "~/workspace/your_files/god-molecule-worlds-laneE-dec23-report.md",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "world/laneE-worlds-dec23/REPORT.md"
+   ],
+   "mentioned_in_manifests": [
+    "world/laneE-worlds-dec23/MANIFEST.sha256"
+   ]
+  },
+  {
+   "name": "god-molecule-worlds-laneE-dec23-sidebyside.jpg",
+   "bytes": 545870,
+   "sha256": "5db06b5fc9813743d187490881576ecd5fb032852a41507c0903096e64c30e51",
+   "source": "~/workspace/your_files/god-molecule-worlds-laneE-dec23-sidebyside.jpg",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "world/laneE-worlds-dec23/proof/sidebyside.jpg"
+   ],
+   "mentioned_in_manifests": [
+    "world/laneE-worlds-dec23/MANIFEST.sha256"
+   ]
+  },
+  {
+   "name": "god-molecule-worlds-laneE-dec23-splat-sidebyside.jpg",
+   "bytes": 83746,
+   "sha256": "547d8ea17930612d0b54672260694b3c0f7270d6d75125eff2da4dd2d599734b",
+   "source": "~/workspace/your_files/god-molecule-worlds-laneE-dec23-splat-sidebyside.jpg",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "world/laneE-worlds-dec23/proof/splat_sidebyside.jpg"
+   ],
+   "mentioned_in_manifests": [
+    "world/laneE-worlds-dec23/MANIFEST.sha256"
+   ]
+  },
+  {
+   "name": "god-molecule-worlds-laneE-dec23-universes-contact.jpg",
+   "bytes": 278244,
+   "sha256": "848003faa9be83073d77a98c0b8d758b2bb8505927073aa20f5a9e6b3df334a0",
+   "source": "~/workspace/your_files/god-molecule-worlds-laneE-dec23-universes-contact.jpg",
+   "status": "already-in-repo",
+   "repo_paths": [
+    "world/laneE-worlds-dec23/proof/universes_contact.jpg"
+   ],
+   "mentioned_in_manifests": [
+    "world/laneE-worlds-dec23/MANIFEST.sha256"
+   ]
+  }
+ ]
+}
