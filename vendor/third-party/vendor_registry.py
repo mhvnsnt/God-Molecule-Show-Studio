@@ -62,6 +62,18 @@ def verify_extracted(root, manifest=None, limit=None):
             bad.append(e["member"])
     return {"checked": len(files), "bad": bad, "missing": missing}
 
+def git_bundles(registry=None):
+    reg = registry or load_registry()
+    return reg.get("git_bundles", [])
+
+def git_bundle_fetch_plan(bundle, registry=None):
+    reg = registry or load_registry()
+    return {"release": bundle["release"], "asset": bundle["asset"],
+            "asset_sha256": bundle["asset_sha256"], "asset_bytes": bundle["asset_bytes"],
+            "kind": bundle["kind"], "git_dir": bundle["git_dir"], "restore": bundle["restore"],
+            "command": "gh release download %s --repo %s --pattern %s" % (
+                bundle["release"], reg["repo"], bundle["asset"])}
+
 if __name__ == "__main__":
     reg = load_registry(); man = load_manifest()
     print("packs", len(reg["packs"]), "files", man["files_count"], "bytes", man["bytes"])

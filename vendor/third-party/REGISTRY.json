@@ -428,8 +428,489 @@
   }
  ],
  "releases": [
+  "vendor-gitbundles-dec26-2026-12-26",
   "vendor-nms-gamepass-dec25-2026-12-25",
   "vendor-residuals-dec25-2026-12-25",
   "vendor-thirdparty-dec25-2026-12-25"
- ]
+ ],
+ "git_bundles": [
+  {
+   "id": "nested-git-god-molecule-dec19-repo.git",
+   "git_dir": "god-molecule-dec19/repo/.git",
+   "urls": [
+    "https://github.com/mhvnsnt/God-Molecule-Show-Studio.git"
+   ],
+   "head_ref": "refs/heads/muse/god-molecule-dec19-qualitygate",
+   "head_sha": "eb736c52cf06236ee0a794c8028d64c41cd8627c",
+   "internal_files": 370,
+   "internal_bytes": 737426674,
+   "release": "vendor-gitbundles-dec26-2026-12-26",
+   "asset": "god-molecule-dec19-repo.git.tar",
+   "kind": "tar",
+   "asset_bytes": 822906880,
+   "asset_sha256": "4356bd1ca700842b614cf8b4401885566155b2cf18b1bf255d0c6f826d45dbbd",
+   "heads": [],
+   "consumer": "tools/vendor-packs.json",
+   "restore": "tar -xf <asset> then move .git into place; partial/promisor clone exact as preserved"
+  },
+  {
+   "id": "nested-git-god-molecule-ep02-voice-dec24-repo.git",
+   "git_dir": "god-molecule-ep02-voice-dec24/repo/.git",
+   "urls": [
+    "https://github.com/mhvnsnt/God-Molecule-Show-Studio.git"
+   ],
+   "head_ref": "refs/heads/main",
+   "head_sha": "812c59397fa5e5fcd25a47820e329a54d504d335",
+   "internal_files": 40,
+   "internal_bytes": 5456585,
+   "release": "vendor-gitbundles-dec26-2026-12-26",
+   "asset": "god-molecule-ep02-voice-dec24-repo.git.tar",
+   "kind": "tar",
+   "asset_bytes": 5560320,
+   "asset_sha256": "3e5191650dd9281909fd0633e5ba79d5c00f080613cf8c933a4f0f6b5fddb80e",
+   "heads": [],
+   "consumer": "tools/vendor-packs.json",
+   "restore": "tar -xf <asset> then move .git into place; partial/promisor clone exact as preserved"
+  },
+  {
+   "id": "nested-git-god-molecule-gta-nms-dec20-tools-HGPAKTool",
+   "git_dir": "god-molecule-gta-nms-dec20/tools/HGPAKTool/.git",
+   "urls": [
+    "https://github.com/monkeyman192/HGPAKTool.git"
+   ],
+   "head_ref": "refs/heads/master",
+   "head_sha": "8f04bfa4b1d9785dbf545d39041932e687048332",
+   "internal_files": 29,
+   "internal_bytes": 923942,
+   "release": "vendor-gitbundles-dec26-2026-12-26",
+   "asset": "god-molecule-gta-nms-dec20-tools-HGPAKTool.bundle",
+   "kind": "bundle",
+   "asset_bytes": 891883,
+   "asset_sha256": "ab874ecb9d9de774f89b865a448a4dc4337e16c2c1b87d34c1c675328e968f2d",
+   "heads": [
+    "refs/heads/master",
+    "refs/remotes/origin/HEAD",
+    "refs/remotes/origin/master",
+    "HEAD"
+   ],
+   "consumer": "tools/vendor-packs.json",
+   "restore": "git clone <asset> <dir>"
+  },
+  {
+   "id": "nested-git-god-molecule-gta-nms-dec20-tools-MBINCompiler",
+   "git_dir": "god-molecule-gta-nms-dec20/tools/MBINCompiler/.git",
+   "urls": [
+    "https://github.com/monkeyman192/MBINCompiler.git"
+   ],
+   "head_ref": "refs/heads/development",
+   "head_sha": "00532d66edfb28781cabeed95417f4a137f61c2e",
+   "internal_files": 30,
+   "internal_bytes": 3830510,
+   "release": "vendor-gitbundles-dec26-2026-12-26",
+   "asset": "god-molecule-gta-nms-dec20-tools-MBINCompiler.bundle",
+   "kind": "bundle",
+   "asset_bytes": 3317819,
+   "asset_sha256": "81117313dba36c0077095328d5ef991bdb19f75dbf975c24fdb3865a2837280f",
+   "heads": [
+    "refs/heads/development",
+    "refs/remotes/origin/HEAD",
+    "refs/remotes/origin/development",
+    "refs/tags/v7.15.2-pre1",
+    "HEAD"
+   ],
+   "consumer": "tools/vendor-packs.json",
+   "restore": "git clone <asset> <dir>"
+  },
+  {
+   "id": "nested-git-god-molecule-inventory-pull-dec21-pulls-Sky3D",
+   "git_dir": "god-molecule-inventory-pull-dec21/pulls/Sky3D/.git",
+   "urls": [
+    "https://github.com/TokisanGames/Sky3D.git"
+   ],
+   "head_ref": "refs/heads/main",
+   "head_sha": "6924a09043b021814f96e0e98b63fe4012c7fe59",
+   "internal_files": 29,
+   "internal_bytes": 12295573,
+   "release": "vendor-gitbundles-dec26-2026-12-26",
+   "asset": "god-molecule-inventory-pull-dec21-pulls-Sky3D.bundle",
+   "kind": "bundle",
+   "asset_bytes": 12253636,
+   "asset_sha256": "7925b35fc35a56444096cd1e5d51a8e5ea953aa2607ec5ee0a06f50721ee58e0",
+   "heads": [
+    "refs/heads/main",
+    "refs/remotes/origin/HEAD",
+    "refs/remotes/origin/main",
+    "HEAD"
+   ],
+   "consumer": "tools/vendor-packs.json",
+   "restore": "git clone <asset> <dir>"
+  },
+  {
+   "id": "nested-git-god-molecule-inventory-pull-dec21-pulls-cuberact-planet",
+   "git_dir": "god-molecule-inventory-pull-dec21/pulls/cuberact-planet/.git",
+   "urls": [
+    "https://github.com/cuberact/godot-cuberact-planet-chunked-lod.git"
+   ],
+   "head_ref": "refs/heads/main",
+   "head_sha": "ec074118e9a6e49f274b708e8ae3640fb447a9ca",
+   "internal_files": 29,
+   "internal_bytes": 14611585,
+   "release": "vendor-gitbundles-dec26-2026-12-26",
+   "asset": "god-molecule-inventory-pull-dec21-pulls-cuberact-planet.bundle",
+   "kind": "bundle",
+   "asset_bytes": 14578419,
+   "asset_sha256": "54db08d30d6022d6d303ad2b9795afa9c40d8bab974c98014af58336b5157797",
+   "heads": [
+    "refs/heads/main",
+    "refs/remotes/origin/HEAD",
+    "refs/remotes/origin/main",
+    "HEAD"
+   ],
+   "consumer": "tools/vendor-packs.json",
+   "restore": "git clone <asset> <dir>"
+  },
+  {
+   "id": "nested-git-god-molecule-inventory-pull-dec21-pulls-godot4-oceanfft",
+   "git_dir": "god-molecule-inventory-pull-dec21/pulls/godot4-oceanfft/.git",
+   "urls": [
+    "https://github.com/tessarakkt/godot4-oceanfft.git"
+   ],
+   "head_ref": "refs/heads/devel",
+   "head_sha": "01f32d7151a71c898e286b6f6049e6f32ff665bb",
+   "internal_files": 29,
+   "internal_bytes": 72839947,
+   "release": "vendor-gitbundles-dec26-2026-12-26",
+   "asset": "god-molecule-inventory-pull-dec21-pulls-godot4-oceanfft.bundle",
+   "kind": "bundle",
+   "asset_bytes": 72800263,
+   "asset_sha256": "a78032e313a1124b727d359affb58c0a26fa179542b46085a92266a69896fab8",
+   "heads": [
+    "refs/heads/devel",
+    "refs/remotes/origin/HEAD",
+    "refs/remotes/origin/devel",
+    "HEAD"
+   ],
+   "consumer": "tools/vendor-packs.json",
+   "restore": "git clone <asset> <dir>"
+  },
+  {
+   "id": "nested-git-god-molecule-inventory-pull-dec21-pulls-supersplat",
+   "git_dir": "god-molecule-inventory-pull-dec21/pulls/supersplat/.git",
+   "urls": [
+    "https://github.com/playcanvas/supersplat.git"
+   ],
+   "head_ref": "refs/heads/main",
+   "head_sha": "ad944eb8aca6eb0eff8c8e9f0e1848b269761b13",
+   "internal_files": 30,
+   "internal_bytes": 2556352,
+   "release": "vendor-gitbundles-dec26-2026-12-26",
+   "asset": "god-molecule-inventory-pull-dec21-pulls-supersplat.bundle",
+   "kind": "bundle",
+   "asset_bytes": 2488001,
+   "asset_sha256": "2612d62cafc0b562bb61e3e34a30bba40963490a791e95861313b8e72bb5ddd2",
+   "heads": [
+    "refs/heads/main",
+    "refs/remotes/origin/HEAD",
+    "refs/remotes/origin/main",
+    "refs/tags/v3.10.2",
+    "HEAD"
+   ],
+   "consumer": "tools/vendor-packs.json",
+   "restore": "git clone <asset> <dir>"
+  },
+  {
+   "id": "nested-git-god-molecule-mars-dread-rig-dec23-repo.git",
+   "git_dir": "god-molecule-mars-dread-rig-dec23/repo/.git",
+   "urls": [
+    "https://github.com/mhvnsnt/God-Molecule-Show-Studio.git"
+   ],
+   "head_ref": "refs/heads/main",
+   "head_sha": "402bc2a8f7e03d846693044acb1188d25229f1e4",
+   "internal_files": 112,
+   "internal_bytes": 177639026,
+   "release": "vendor-gitbundles-dec26-2026-12-26",
+   "asset": "god-molecule-mars-dread-rig-dec23-repo.git.tar",
+   "kind": "tar",
+   "asset_bytes": 177930240,
+   "asset_sha256": "ccc5d496f7f073858c970e00a2f7232c767a8816252ce7644018671e22614a29",
+   "heads": [],
+   "consumer": "tools/vendor-packs.json",
+   "restore": "tar -xf <asset> then move .git into place; partial/promisor clone exact as preserved"
+  },
+  {
+   "id": "nested-git-god-molecule-mars-strand-dreads-dec23-repo.git",
+   "git_dir": "god-molecule-mars-strand-dreads-dec23/repo/.git",
+   "urls": [
+    "https://github.com/mhvnsnt/God-Molecule-Show-Studio.git"
+   ],
+   "head_ref": "refs/heads/main",
+   "head_sha": "feae7c17d7d791088deca4ff5aea646b198ac0b1",
+   "internal_files": 36,
+   "internal_bytes": 5107220,
+   "release": "vendor-gitbundles-dec26-2026-12-26",
+   "asset": "god-molecule-mars-strand-dreads-dec23-repo.git.tar",
+   "kind": "tar",
+   "asset_bytes": 5201920,
+   "asset_sha256": "0aabc4ca92904c085ca9fa9f9684ae3a61e62ba3fd07d4149b7ee2ef3747c78f",
+   "heads": [],
+   "consumer": "tools/vendor-packs.json",
+   "restore": "tar -xf <asset> then move .git into place; partial/promisor clone exact as preserved"
+  },
+  {
+   "id": "nested-git-god-molecule-pull-registry-dec21-pulls-metadata-GodotOceanWaves.git",
+   "git_dir": "god-molecule-pull-registry-dec21/pulls-metadata/GodotOceanWaves/.git",
+   "urls": [
+    "https://github.com/2Retr0/GodotOceanWaves.git"
+   ],
+   "head_ref": "refs/heads/main",
+   "head_sha": "a171446f8174348895aaafc426576c26261058b9",
+   "internal_files": 29,
+   "internal_bytes": 32815,
+   "release": "vendor-gitbundles-dec26-2026-12-26",
+   "asset": "god-molecule-pull-registry-dec21-pulls-metadata-GodotOceanWaves.git.tar",
+   "kind": "tar",
+   "asset_bytes": 122880,
+   "asset_sha256": "fc5dadf35885a11672c1af5ac5e1d6707b32c358746a42a505eed6da0352fe3f",
+   "heads": [],
+   "consumer": "tools/vendor-packs.json",
+   "restore": "tar -xf <asset> then move .git into place; partial/promisor clone exact as preserved"
+  },
+  {
+   "id": "nested-git-god-molecule-pull-registry-dec21-pulls-metadata-Terrain3D.git",
+   "git_dir": "god-molecule-pull-registry-dec21/pulls-metadata/Terrain3D/.git",
+   "urls": [
+    "https://github.com/TokisanGames/Terrain3D.git"
+   ],
+   "head_ref": "refs/heads/main",
+   "head_sha": "ea9067bfcecf8f91d2db0cf96697b4ff7010f5a7",
+   "internal_files": 29,
+   "internal_bytes": 46112,
+   "release": "vendor-gitbundles-dec26-2026-12-26",
+   "asset": "god-molecule-pull-registry-dec21-pulls-metadata-Terrain3D.git.tar",
+   "kind": "tar",
+   "asset_bytes": 133120,
+   "asset_sha256": "7ba274e60bf02c38013bc8da21c290a0593534f8192ca2d73355bbbf94a47cf2",
+   "heads": [],
+   "consumer": "tools/vendor-packs.json",
+   "restore": "tar -xf <asset> then move .git into place; partial/promisor clone exact as preserved"
+  },
+  {
+   "id": "nested-git-god-molecule-pull-registry-dec21-pulls-metadata-gsplat.git",
+   "git_dir": "god-molecule-pull-registry-dec21/pulls-metadata/gsplat/.git",
+   "urls": [
+    "https://github.com/nerfstudio-project/gsplat.git"
+   ],
+   "head_ref": "refs/heads/main",
+   "head_sha": "512d366b67073d77ca099ede742683c165dfc23b",
+   "internal_files": 29,
+   "internal_bytes": 58819,
+   "release": "vendor-gitbundles-dec26-2026-12-26",
+   "asset": "god-molecule-pull-registry-dec21-pulls-metadata-gsplat.git.tar",
+   "kind": "tar",
+   "asset_bytes": 143360,
+   "asset_sha256": "f01418beb29cc727c5af82d3ae6e95166480a2437520ca3efe73fa92cbe1fd3d",
+   "heads": [],
+   "consumer": "tools/vendor-packs.json",
+   "restore": "tar -xf <asset> then move .git into place; partial/promisor clone exact as preserved"
+  },
+  {
+   "id": "nested-git-god-molecule-pulls-systems-dec20-TCA-Weather-System",
+   "git_dir": "god-molecule-pulls/systems-dec20/TCA_Weather_System/.git",
+   "urls": [
+    "https://github.com/kS222138/TCA_Weather_System"
+   ],
+   "head_ref": "refs/heads/main",
+   "head_sha": "42e9d4f5d56c1103a75071cf5e83dadf414fd4a8",
+   "internal_files": 29,
+   "internal_bytes": 77682,
+   "release": "vendor-gitbundles-dec26-2026-12-26",
+   "asset": "god-molecule-pulls-systems-dec20-TCA-Weather-System.bundle",
+   "kind": "bundle",
+   "asset_bytes": 37156,
+   "asset_sha256": "0d7af8f1fc01c5b2b96919e93aa7823f30d8068ee1ea22e16a06603676d36be4",
+   "heads": [
+    "refs/heads/main",
+    "refs/remotes/origin/HEAD",
+    "refs/remotes/origin/main",
+    "HEAD"
+   ],
+   "consumer": "tools/vendor-packs.json",
+   "restore": "git clone <asset> <dir>"
+  },
+  {
+   "id": "nested-git-god-molecule-pulls-systems-dec20-godot-boids",
+   "git_dir": "god-molecule-pulls/systems-dec20/godot-boids/.git",
+   "urls": [
+    "https://github.com/viniciusgerevini/godot-boids"
+   ],
+   "head_ref": "refs/heads/main",
+   "head_sha": "ef9277b239e3605d4ce6717aa0ff60078c48600f",
+   "internal_files": 29,
+   "internal_bytes": 3708751,
+   "release": "vendor-gitbundles-dec26-2026-12-26",
+   "asset": "god-molecule-pulls-systems-dec20-godot-boids.bundle",
+   "kind": "bundle",
+   "asset_bytes": 3677835,
+   "asset_sha256": "463166348337760495547c056be39895315fcbf4ea38f9e18209acfffeefffdb",
+   "heads": [
+    "refs/heads/main",
+    "refs/remotes/origin/HEAD",
+    "refs/remotes/origin/main",
+    "HEAD"
+   ],
+   "consumer": "tools/vendor-packs.json",
+   "restore": "git clone <asset> <dir>"
+  },
+  {
+   "id": "nested-git-god-molecule-pulls-systems-TCA-Weather-System",
+   "git_dir": "god-molecule-pulls/systems/TCA_Weather_System/.git",
+   "urls": [
+    "https://github.com/kS222138/TCA_Weather_System.git"
+   ],
+   "head_ref": "refs/heads/main",
+   "head_sha": "42e9d4f5d56c1103a75071cf5e83dadf414fd4a8",
+   "internal_files": 29,
+   "internal_bytes": 77698,
+   "release": "vendor-gitbundles-dec26-2026-12-26",
+   "asset": "god-molecule-pulls-systems-TCA-Weather-System.bundle",
+   "kind": "bundle",
+   "asset_bytes": 37156,
+   "asset_sha256": "0d7af8f1fc01c5b2b96919e93aa7823f30d8068ee1ea22e16a06603676d36be4",
+   "heads": [
+    "refs/heads/main",
+    "refs/remotes/origin/HEAD",
+    "refs/remotes/origin/main",
+    "HEAD"
+   ],
+   "consumer": "tools/vendor-packs.json",
+   "restore": "git clone <asset> <dir>"
+  },
+  {
+   "id": "nested-git-god-molecule-pulls-systems-scatter",
+   "git_dir": "god-molecule-pulls/systems/scatter/.git",
+   "urls": [
+    "https://github.com/HungryProton/scatter.git"
+   ],
+   "head_ref": "refs/heads/main",
+   "head_sha": "7198cc00078ebde61307578137c3f35223c6e438",
+   "internal_files": 29,
+   "internal_bytes": 10109611,
+   "release": "vendor-gitbundles-dec26-2026-12-26",
+   "asset": "god-molecule-pulls-systems-scatter.bundle",
+   "kind": "bundle",
+   "asset_bytes": 10012517,
+   "asset_sha256": "b3e8d7ebec299fae48ba57ca8f6613171248cdc2464d7d89973831b1b38427ab",
+   "heads": [
+    "refs/heads/main",
+    "refs/remotes/origin/HEAD",
+    "refs/remotes/origin/main",
+    "HEAD"
+   ],
+   "consumer": "tools/vendor-packs.json",
+   "restore": "git clone <asset> <dir>"
+  },
+  {
+   "id": "nested-git-god-molecule-recovered-dec24.git",
+   "git_dir": "god-molecule-recovered-dec24/.git",
+   "urls": [
+    "https://github.com/mhvnsnt/God-Molecule-Show-Studio.git"
+   ],
+   "head_ref": "refs/heads/recovered-outside-repo-dec24",
+   "head_sha": "812c59397fa5e5fcd25a47820e329a54d504d335",
+   "internal_files": 67,
+   "internal_bytes": 5857375,
+   "release": "vendor-gitbundles-dec26-2026-12-26",
+   "asset": "god-molecule-recovered-dec24.git.tar",
+   "kind": "tar",
+   "asset_bytes": 6010880,
+   "asset_sha256": "6e85ccc4550326baf3691de3d9d507f415f7a9066e3e28fce0ed19f30eece601",
+   "heads": [],
+   "consumer": "tools/vendor-packs.json",
+   "restore": "tar -xf <asset> then move .git into place; partial/promisor clone exact as preserved"
+  },
+  {
+   "id": "nested-git-god-molecule-soreal-quality-dec23-so-real-sparse.git",
+   "git_dir": "god-molecule-soreal-quality-dec23/so-real-sparse/.git",
+   "urls": [
+    "https://github.com/mhvnsnt/so-real.git"
+   ],
+   "head_ref": "refs/heads/main",
+   "head_sha": "987cc2911499014ba1e4b4e35194811e98c94f77",
+   "internal_files": 36,
+   "internal_bytes": 158474,
+   "release": "vendor-gitbundles-dec26-2026-12-26",
+   "asset": "god-molecule-soreal-quality-dec23-so-real-sparse.git.tar",
+   "kind": "tar",
+   "asset_bytes": 256000,
+   "asset_sha256": "345ea36767682e8aa1a0a9ac27410cae0763903ee76e3f941bdae881b182d413",
+   "heads": [],
+   "consumer": "tools/vendor-packs.json",
+   "restore": "tar -xf <asset> then move .git into place; partial/promisor clone exact as preserved"
+  },
+  {
+   "id": "nested-git-god-molecule-sweep-dec23-repo.git",
+   "git_dir": "god-molecule-sweep-dec23/repo/.git",
+   "urls": [
+    "https://github.com/mhvnsnt/God-Molecule-Show-Studio.git"
+   ],
+   "head_ref": "refs/heads/procedural-fix-dec23",
+   "head_sha": "427d8773b395007e9ce02e5ef19e707685b57bb2",
+   "internal_files": 205,
+   "internal_bytes": 56157426,
+   "release": "vendor-gitbundles-dec26-2026-12-26",
+   "asset": "god-molecule-sweep-dec23-repo.git.tar",
+   "kind": "tar",
+   "asset_bytes": 56719360,
+   "asset_sha256": "ed474fff9511fc67cfd1a4e00d822ad5475be76778f2b28b777cf39861f67212",
+   "heads": [],
+   "consumer": "tools/vendor-packs.json",
+   "restore": "tar -xf <asset> then move .git into place; partial/promisor clone exact as preserved"
+  },
+  {
+   "id": "nested-git-god-molecule-wave4c-repo.git",
+   "git_dir": "god-molecule-wave4c/repo/.git",
+   "urls": [
+    "https://github.com/mhvnsnt/God-Molecule-Show-Studio.git"
+   ],
+   "head_ref": "refs/heads/muse/god-molecule-dec19-wave4c",
+   "head_sha": "759a192a8e7620c1e2ee69275d98d11574549370",
+   "internal_files": 49,
+   "internal_bytes": 5715487,
+   "release": "vendor-gitbundles-dec26-2026-12-26",
+   "asset": "god-molecule-wave4c-repo.git.tar",
+   "kind": "tar",
+   "asset_bytes": 5847040,
+   "asset_sha256": "43acffde2ad11be2b792d909708157304c41175885ae73a0093a240b0a57b29e",
+   "heads": [],
+   "consumer": "tools/vendor-packs.json",
+   "restore": "tar -xf <asset> then move .git into place; partial/promisor clone exact as preserved"
+  },
+  {
+   "id": "nested-git-god-molecule-wave4c-work-chatterbox-src",
+   "git_dir": "god-molecule-wave4c/work/chatterbox-src/.git",
+   "urls": [
+    "https://github.com/resemble-ai/chatterbox.git"
+   ],
+   "head_ref": "refs/heads/master",
+   "head_sha": "ab55923c27757c90cfcc407baa57dc25a7d25217",
+   "internal_files": 29,
+   "internal_bytes": 1500120,
+   "release": "vendor-gitbundles-dec26-2026-12-26",
+   "asset": "god-molecule-wave4c-work-chatterbox-src.bundle",
+   "kind": "bundle",
+   "asset_bytes": 1461997,
+   "asset_sha256": "19cae9f09efbd7833b0b42cc0e84501e01465413c260e6b2b9da0b6325ddc625",
+   "heads": [
+    "refs/heads/master",
+    "refs/remotes/origin/HEAD",
+    "refs/remotes/origin/master",
+    "HEAD"
+   ],
+   "consumer": "tools/vendor-packs.json",
+   "restore": "git clone <asset> <dir>"
+  }
+ ],
+ "git_bundles_release": "vendor-gitbundles-dec26-2026-12-26",
+ "git_bundles_owner_2026_12_26_0758_cst": "Bundle the nested .git folders into the repo, then sweep local",
+ "git_bundles_owner_2026_12_26_0939_cst": "Yes, bundle the 22 nested .git folders into the God Molecule repo despite the execution-risk check, then sweep local"
 }

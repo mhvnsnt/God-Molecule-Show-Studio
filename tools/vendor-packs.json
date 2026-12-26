@@ -10,9 +10,11 @@
   "god-molecule-gta-nms-dec20-residual",
   "god-molecule-nms-gamepass-dec20-clean115",
   "god-molecule-nms-pull-dec23",
-  "god-molecule-pull-registry-dec21"
+  "god-molecule-pull-registry-dec21",
+  "nested-git-bundles-dec26"
  ],
  "releases": [
+  "vendor-gitbundles-dec26-2026-12-26",
   "vendor-nms-gamepass-dec25-2026-12-25",
   "vendor-residuals-dec25-2026-12-25",
   "vendor-thirdparty-dec25-2026-12-25"
