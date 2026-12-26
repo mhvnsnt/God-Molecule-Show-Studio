@@ -1,0 +1,4 @@
+file '/home/hatch/workspace/god-molecule-nms/render_layers/seg0.mp4'
+file '/home/hatch/workspace/god-molecule-nms/render_layers/seg1.mp4'
+file '/home/hatch/workspace/god-molecule-nms/render_layers/seg2.mp4'
+file '/home/hatch/workspace/god-molecule-nms/render_layers/seg3.mp4'

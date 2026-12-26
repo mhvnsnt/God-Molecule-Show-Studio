@@ -1,0 +1,3606 @@
+{
+ "generated": "2026-12-23",
+ "scope_note": "your_files/god-molecule* (files + dirs walked) and workspace/god-molecule*/ top-level dirs walked recursively; output dir god-molecule-sweep-dec23 excluded; skipped .git/node_modules/__pycache__; symlinks not followed",
+ "your_files_top_entries": 291,
+ "workspace_top_dirs": 80,
+ "total_count": 28302,
+ "total_bytes": 17622241873,
+ "total_gib": 16.412,
+ "by_scope": {
+  "your_files": {
+   "count": 290,
+   "bytes": 2763530771
+  },
+  "workspace_dirs": {
+   "count": 28012,
+   "bytes": 14858711102
+  }
+ },
+ "by_extension": {
+  ".mp4": {
+   "count": 355,
+   "bytes": 3980484438
+  },
+  ".bin": {
+   "count": 113,
+   "bytes": 3472826940
+  },
+  ".png": {
+   "count": 4487,
+   "bytes": 1694396390
+  },
+  ".blend": {
+   "count": 47,
+   "bytes": 1292998636
+  },
+  ".npy": {
+   "count": 14,
+   "bytes": 1173871572
+  },
+  ".glb": {
+   "count": 108,
+   "bytes": 1030535300
+  },
+  ".jpg": {
+   "count": 8693,
+   "bytes": 955559679
+  },
+  ".ppm": {
+   "count": 1103,
+   "bytes": 954563745
+  },
+  ".dll": {
+   "count": 3402,
+   "bytes": 553950224
+  },
+  ".wav": {
+   "count": 246,
+   "bytes": 517766752
+  },
+  ".npz": {
+   "count": 55,
+   "bytes": 405939320
+  },
+  ".zip": {
+   "count": 5,
+   "bytes": 185341028
+  },
+  ".onnx": {
+   "count": 2,
+   "bytes": 184722542
+  },
+  ".ctex": {
+   "count": 238,
+   "bytes": 166677714
+  },
+  "(none)": {
+   "count": 130,
+   "bytes": 153876043
+  },
+  ".so": {
+   "count": 43,
+   "bytes": 128569448
+  },
+  ".exr": {
+   "count": 141,
+   "bytes": 121653380
+  },
+  ".safetensors": {
+   "count": 1,
+   "bytes": 83423232
+  },
+  ".ply": {
+   "count": 1,
+   "bytes": 75744461
+  },
+  ".raw": {
+   "count": 22,
+   "bytes": 64375488
+  },
+  ".xml": {
+   "count": 253,
+   "bytes": 56258770
+  },
+  ".blend1": {
+   "count": 1,
+   "bytes": 46405792
+  },
+  ".scn": {
+   "count": 48,
+   "bytes": 42084817
+  },
+  ".jar": {
+   "count": 2,
+   "bytes": 34209974
+  },
+  ".hdr": {
+   "count": 5,
+   "bytes": 25043791
+  },
+  ".f32": {
+   "count": 1,
+   "bytes": 22937600
+  },
+  ".exe": {
+   "count": 24,
+   "bytes": 19670417
+  },
+  ".wasm": {
+   "count": 9,
+   "bytes": 17419580
+  },
+  ".json": {
+   "count": 445,
+   "bytes": 16100440
+  },
+  ".debug": {
+   "count": 4,
+   "bytes": 15650464
+  },
+  ".dylib": {
+   "count": 8,
+   "bytes": 12900640
+  },
+  ".obj": {
+   "count": 13,
+   "bytes": 12430662
+  },
+  ".release": {
+   "count": 4,
+   "bytes": 11232480
+  },
+  ".py": {
+   "count": 1067,
+   "bytes": 10313377
+  },
+  ".avi": {
+   "count": 3,
+   "bytes": 9679042
+  },
+  ".nupkg": {
+   "count": 6,
+   "bytes": 8906997
+  },
+  ".dict": {
+   "count": 2,
+   "bytes": 6544102
+  },
+  ".log": {
+   "count": 239,
+   "bytes": 5749594
+  },
+  ".cache": {
+   "count": 17,
+   "bytes": 5500276
+  },
+  ".mp3": {
+   "count": 1,
+   "bytes": 5065389
+  },
+  ".cs": {
+   "count": 3057,
+   "bytes": 4210581
+  },
+  ".gif": {
+   "count": 1,
+   "bytes": 3708407
+  },
+  ".md": {
+   "count": 340,
+   "bytes": 2284147
+  },
+  ".gd": {
+   "count": 276,
+   "bytes": 2130671
+  },
+  ".targets": {
+   "count": 189,
+   "bytes": 2116449
+  },
+  ".xz": {
+   "count": 1,
+   "bytes": 1838060
+  },
+  ".ts": {
+   "count": 186,
+   "bytes": 1795012
+  },
+  ".globalconfig": {
+   "count": 560,
+   "bytes": 1755871
+  },
+  ".webm": {
+   "count": 7,
+   "bytes": 1462138
+  },
+  ".gltf": {
+   "count": 48,
+   "bytes": 1407559
+  },
+  ".pem": {
+   "count": 5,
+   "bytes": 1387788
+  },
+  ".pdb": {
+   "count": 3,
+   "bytes": 1173708
+  },
+  ".a": {
+   "count": 1,
+   "bytes": 1031026
+  },
+  ".000": {
+   "count": 1,
+   "bytes": 900000
+  },
+  ".001": {
+   "count": 1,
+   "bytes": 900000
+  },
+  ".002": {
+   "count": 1,
+   "bytes": 900000
+  },
+  ".003": {
+   "count": 1,
+   "bytes": 900000
+  },
+  ".004": {
+   "count": 1,
+   "bytes": 900000
+  },
+  ".005": {
+   "count": 1,
+   "bytes": 900000
+  },
+  ".006": {
+   "count": 1,
+   "bytes": 900000
+  },
+  ".007": {
+   "count": 1,
+   "bytes": 900000
+  },
+  ".pak": {
+   "count": 6,
+   "bytes": 894336
+  },
+  ".008": {
+   "count": 1,
+   "bytes": 517640
+  },
+  ".tscn": {
+   "count": 113,
+   "bytes": 474489
+  },
+  ".svg": {
+   "count": 212,
+   "bytes": 465204
+  },
+  ".c": {
+   "count": 21,
+   "bytes": 437836
+  },
+  ".import": {
+   "count": 393,
+   "bytes": 405600
+  },
+  ".gdshader": {
+   "count": 77,
+   "bytes": 373551
+  },
+  ".ai": {
+   "count": 2,
+   "bytes": 372978
+  },
+  ".res": {
+   "count": 2,
+   "bytes": 325911
+  },
+  ".txt": {
+   "count": 123,
+   "bytes": 317237
+  },
+  ".config": {
+   "count": 44,
+   "bytes": 315640
+  },
+  ".projitems": {
+   "count": 1,
+   "bytes": 315131
+  },
+  ".lock": {
+   "count": 2,
+   "bytes": 308558
+  },
+  ".ico": {
+   "count": 1,
+   "bytes": 270398
+  },
+  ".aep": {
+   "count": 2,
+   "bytes": 253932
+  },
+  ".props": {
+   "count": 73,
+   "bytes": 212173
+  },
+  ".mjs": {
+   "count": 17,
+   "bytes": 118090
+  },
+  ".scss": {
+   "count": 31,
+   "bytes": 98340
+  },
+  ".yml": {
+   "count": 35,
+   "bytes": 91343
+  },
+  ".jsx": {
+   "count": 2,
+   "bytes": 70168
+  },
+  ".adoc": {
+   "count": 10,
+   "bytes": 69844
+  },
+  ".tres": {
+   "count": 67,
+   "bytes": 66504
+  },
+  ".js": {
+   "count": 4,
+   "bytes": 52409
+  },
+  ".ass": {
+   "count": 57,
+   "bytes": 51654
+  },
+  ".sha256": {
+   "count": 33,
+   "bytes": 50997
+  },
+  ".sample": {
+   "count": 2,
+   "bytes": 49358
+  },
+  ".sh": {
+   "count": 42,
+   "bytes": 45950
+  },
+  ".gdshaderinc": {
+   "count": 7,
+   "bytes": 37573
+  },
+  ".godot": {
+   "count": 23,
+   "bytes": 23420
+  },
+  ".md5": {
+   "count": 230,
+   "bytes": 20930
+  },
+  ".tasks": {
+   "count": 1,
+   "bytes": 19535
+  },
+  ".h": {
+   "count": 3,
+   "bytes": 19403
+  },
+  ".manifest": {
+   "count": 2,
+   "bytes": 14850
+  },
+  ".pyi": {
+   "count": 1,
+   "bytes": 14143
+  },
+  ".gdextension": {
+   "count": 4,
+   "bytes": 12060
+  },
+  ".csproj": {
+   "count": 4,
+   "bytes": 11980
+  },
+  ".orig": {
+   "count": 1,
+   "bytes": 11231
+  },
+  ".yaml": {
+   "count": 1,
+   "bytes": 10522
+  },
+  ".glsl": {
+   "count": 6,
+   "bytes": 10484
+  },
+  ".cfg": {
+   "count": 82,
+   "bytes": 9420
+  },
+  ".ps1": {
+   "count": 1,
+   "bytes": 9033
+  },
+  ".html": {
+   "count": 6,
+   "bytes": 8761
+  },
+  ".j2": {
+   "count": 2,
+   "bytes": 8500
+  },
+  ".bak": {
+   "count": 1,
+   "bytes": 8371
+  },
+  ".uid": {
+   "count": 399,
+   "bytes": 7864
+  },
+  ".sln": {
+   "count": 1,
+   "bytes": 7716
+  },
+  ".gz": {
+   "count": 1,
+   "bytes": 7070
+  },
+  ".overridetasks": {
+   "count": 1,
+   "bytes": 6537
+  },
+  ".cjs": {
+   "count": 3,
+   "bytes": 6216
+  },
+  ".bat": {
+   "count": 5,
+   "bytes": 6025
+  },
+  ".wflow": {
+   "count": 1,
+   "bytes": 5594
+  },
+  ".srt": {
+   "count": 2,
+   "bytes": 4300
+  },
+  ".xaml": {
+   "count": 5,
+   "bytes": 4229
+  },
+  ".stex": {
+   "count": 3,
+   "bytes": 3913
+  },
+  ".proj": {
+   "count": 1,
+   "bytes": 3437
+  },
+  ".toml": {
+   "count": 3,
+   "bytes": 3203
+  },
+  ".applescript": {
+   "count": 1,
+   "bytes": 2747
+  },
+  ".meta": {
+   "count": 60,
+   "bytes": 2400
+  },
+  ".pubxml": {
+   "count": 5,
+   "bytes": 2393
+  },
+  ".fish": {
+   "count": 1,
+   "bytes": 2242
+  },
+  ".csv": {
+   "count": 2,
+   "bytes": 1566
+  },
+  ".example": {
+   "count": 3,
+   "bytes": 1335
+  },
+  ".csh": {
+   "count": 1,
+   "bytes": 967
+  },
+  ".editorconfig": {
+   "count": 1,
+   "bytes": 788
+  },
+  ".shproj": {
+   "count": 1,
+   "bytes": 737
+  },
+  ".plist": {
+   "count": 1,
+   "bytes": 697
+  },
+  ".transform": {
+   "count": 2,
+   "bytes": 646
+  },
+  ".win32manifest": {
+   "count": 1,
+   "bytes": 490
+  },
+  ".typed": {
+   "count": 2,
+   "bytes": 286
+  },
+  ".12": {
+   "count": 1,
+   "bytes": 276
+  },
+  ".params": {
+   "count": 2,
+   "bytes": 258
+  },
+  ".css": {
+   "count": 1,
+   "bytes": 234
+  },
+  ".tag": {
+   "count": 1,
+   "bytes": 191
+  },
+  ".razorencconfig": {
+   "count": 1,
+   "bytes": 71
+  },
+  ".done": {
+   "count": 1,
+   "bytes": 5
+  },
+  "._": {
+   "count": 1,
+   "bytes": 0
+  }
+ },
+ "by_root": {
+  "/home/hatch/workspace/god-molecule-wave4a": {
+   "count": 501,
+   "bytes": 2229166490,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/god-molecule-ep1": {
+   "count": 7767,
+   "bytes": 1538413592,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/god-molecule-wave4d": {
+   "count": 851,
+   "bytes": 1220978681,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/god-molecule-dec19": {
+   "count": 759,
+   "bytes": 1068604570,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/god-molecule-wave4c": {
+   "count": 424,
+   "bytes": 828702598,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/god-molecule-gta-nms-dec20": {
+   "count": 8371,
+   "bytes": 651780000,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/god-molecule-promo-redo": {
+   "count": 118,
+   "bytes": 632234548,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/god-molecule-charfix-dec20": {
+   "count": 53,
+   "bytes": 522417001,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/god-molecule-wave5-work": {
+   "count": 50,
+   "bytes": 489193181,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/god-molecule-mars-dread-rig-dec23": {
+   "count": 459,
+   "bytes": 466588089,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/god-molecule-ep02-3d-dec22": {
+   "count": 646,
+   "bytes": 367885364,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/god-molecule-leonida-laneD-dec20": {
+   "count": 475,
+   "bytes": 348454307,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/god-molecule-upgradeD2-dec20": {
+   "count": 506,
+   "bytes": 288593236,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/god-molecule-mountain-depth-dec20": {
+   "count": 281,
+   "bytes": 276139972,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/god-molecule-leonida-upgrade-dec20b": {
+   "count": 530,
+   "bytes": 226982485,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/god-molecule-peanut-mouthclamp-dec23": {
+   "count": 55,
+   "bytes": 218011223,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/god-molecule-mars-restored-dec23": {
+   "count": 27,
+   "bytes": 216964850,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/god-molecule-worlds-laneE-dec23": {
+   "count": 417,
+   "bytes": 207315721,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/god-molecule-peanut-fix-dec22": {
+   "count": 37,
+   "bytes": 195754646,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/god-molecule-wave5-gnm": {
+   "count": 12,
+   "bytes": 189469386,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/god-molecule-peanut-dec22": {
+   "count": 30,
+   "bytes": 188032829,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/god-molecule-soreal-quality-dec23": {
+   "count": 530,
+   "bytes": 179238221,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/god-molecule-peanut-mouth-dec23": {
+   "count": 42,
+   "bytes": 174945080,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/god-molecule-promo-v6-work": {
+   "count": 18,
+   "bytes": 166885821,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/god-molecule-pulls": {
+   "count": 651,
+   "bytes": 160357056,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/god-molecule-peanut-collision-dec22": {
+   "count": 27,
+   "bytes": 153895587,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/god-molecule-kevin-approved-rig-dec20": {
+   "count": 20,
+   "bytes": 153839113,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/god-molecule-peanut-eye-dec23": {
+   "count": 30,
+   "bytes": 151704859,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep02-full-3d-v2-dec22-clean.mp4": {
+   "count": 1,
+   "bytes": 138632328,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-soreal-quality-dec23-clean": {
+   "count": 289,
+   "bytes": 137363857,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep02-full-3d-dec22-clean.mp4": {
+   "count": 1,
+   "bytes": 134181731,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-peanut-gnm-dec22": {
+   "count": 28,
+   "bytes": 118308244,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-promo-v6-dec19.mp4": {
+   "count": 1,
+   "bytes": 117059052,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep02-full-dec21-clean.mp4": {
+   "count": 1,
+   "bytes": 113879355,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-inventory-pull-dec21": {
+   "count": 527,
+   "bytes": 110243859,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/god-molecule-godot-world-v2-dec21": {
+   "count": 410,
+   "bytes": 109285439,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep02-full-dec21-cards.mp4": {
+   "count": 1,
+   "bytes": 105872061,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-interior-dec23": {
+   "count": 30,
+   "bytes": 100799752,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/god-molecule-godot-world-dec21": {
+   "count": 243,
+   "bytes": 82148849,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep1-fixed-clean-dec19.mp4": {
+   "count": 1,
+   "bytes": 79946925,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-godot-physics-dec21": {
+   "count": 345,
+   "bytes": 74026083,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/god-molecule-env-quality-dec20": {
+   "count": 33,
+   "bytes": 69046045,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-promo-real3d-v2-dec19.mp4": {
+   "count": 1,
+   "bytes": 66310565,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-upgradeC-chunks-in-order-dec20.mp4": {
+   "count": 1,
+   "bytes": 63354330,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-promo-v4-nosferatu-dec19.mp4": {
+   "count": 1,
+   "bytes": 63342873,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-promo-real3d-v3-dec19.mp4": {
+   "count": 1,
+   "bytes": 63218771,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep1-assembly-cards-dec19.mp4": {
+   "count": 1,
+   "bytes": 61977826,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep1-assembly-clean-dec19.mp4": {
+   "count": 1,
+   "bytes": 61872664,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-promo-real3d-dec19.mp4": {
+   "count": 1,
+   "bytes": 60993746,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep1-newlines-scene-dec19.mp4": {
+   "count": 1,
+   "bytes": 60383076,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-upgradeA2-dec20": {
+   "count": 198,
+   "bytes": 52117833,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/god-molecule-static-hair-dec20": {
+   "count": 34,
+   "bytes": 50779878,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/god-molecule-upgradeC2-dec20": {
+   "count": 314,
+   "bytes": 47349375,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/god-molecule-godot-kevin-mars-dec21": {
+   "count": 71,
+   "bytes": 43980613,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-promo-v5-godvoice2-dec19.mp4": {
+   "count": 1,
+   "bytes": 43076046,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-upgradeC-chunk04-oh-god-my-back-full.mp4": {
+   "count": 1,
+   "bytes": 42687294,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep1-fixed-cards-dec19.mp4": {
+   "count": 1,
+   "bytes": 42382920,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep1-fixed-small-dec19.mp4": {
+   "count": 1,
+   "bytes": 42381020,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-upgradeB-dec20": {
+   "count": 317,
+   "bytes": 40956208,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep1-coherent-clean-dec19.mp4": {
+   "count": 1,
+   "bytes": 40108080,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-gapA3d": {
+   "count": 470,
+   "bytes": 39189777,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-wave4d-promo-dec19.mp4": {
+   "count": 1,
+   "bytes": 36092038,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-native24-dec20": {
+   "count": 9,
+   "bytes": 34455856,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/god-molecule-quality2": {
+   "count": 17,
+   "bytes": 33092242,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep1-quality-wave-dec20.mp4": {
+   "count": 1,
+   "bytes": 30304398,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep02-chunk5-3d-v2-dec22.mp4": {
+   "count": 1,
+   "bytes": 30062966,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep02-chunk5-dec21.mp4": {
+   "count": 1,
+   "bytes": 29368387,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep02-chunk3-3d-v2-dec22.mp4": {
+   "count": 1,
+   "bytes": 28308933,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep02-chunk5-3d-dec22.mp4": {
+   "count": 1,
+   "bytes": 28145899,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep1-character-fix-wave-dec20.mp4": {
+   "count": 1,
+   "bytes": 27551364,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-western-heart-upgradeD-dec20": {
+   "count": 171,
+   "bytes": 27524458,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep02-chunk3-3d-dec22.mp4": {
+   "count": 1,
+   "bytes": 26226968,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep02-chunk1-3d-dec22.mp4": {
+   "count": 1,
+   "bytes": 25956359,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep02-chunk1-3d-v2-dec22.mp4": {
+   "count": 1,
+   "bytes": 25361905,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-world-v2-cards-dec21.mp4": {
+   "count": 1,
+   "bytes": 24260659,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep02-chunk3-dec21.mp4": {
+   "count": 1,
+   "bytes": 23651154,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep02-chunk4-3d-v2-dec22.mp4": {
+   "count": 1,
+   "bytes": 23117939,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep02-chunk2-3d-v2-dec22.mp4": {
+   "count": 1,
+   "bytes": 23100242,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep02-chunk4-3d-dec22.mp4": {
+   "count": 1,
+   "bytes": 23003008,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep02-chunk4-dec21.mp4": {
+   "count": 1,
+   "bytes": 22320363,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep02-chunk2-3d-dec22.mp4": {
+   "count": 1,
+   "bytes": 22206731,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-world-v4-clean-dec21.mp4": {
+   "count": 1,
+   "bytes": 21131162,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep1-gap-complete-dec19.mp4": {
+   "count": 1,
+   "bytes": 20877035,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-nms": {
+   "count": 20,
+   "bytes": 20634642,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep02-cut-dec21-clean.mp4": {
+   "count": 1,
+   "bytes": 20479626,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep02-chunk2-dec21.mp4": {
+   "count": 1,
+   "bytes": 20460927,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep1-coherent-v2-dec20.mp4": {
+   "count": 1,
+   "bytes": 20428788,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-planets-fly-quality-clean-dec19.mp4": {
+   "count": 1,
+   "bytes": 19871645,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-world-v2-clean-dec21.mp4": {
+   "count": 1,
+   "bytes": 19452394,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-planets-fly-quality-cards-dec19.mp4": {
+   "count": 1,
+   "bytes": 19321345,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-world-upgrade-clean-dec20.mp4": {
+   "count": 1,
+   "bytes": 19172485,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-world-v2-sidebyside-dec21.mp4": {
+   "count": 1,
+   "bytes": 18674592,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep02-cut-dec21-cards.mp4": {
+   "count": 1,
+   "bytes": 18355033,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-planets-fly-ps5gate-clean-dec19.mp4": {
+   "count": 1,
+   "bytes": 18210592,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-upgradeC-chunk01-leonida-traversal.mp4": {
+   "count": 1,
+   "bytes": 17561708,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-upgradeC-side-by-side-dec20.mp4": {
+   "count": 1,
+   "bytes": 16950717,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-planets-fly-ps5gate-cards-dec19.mp4": {
+   "count": 1,
+   "bytes": 16791024,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-gapA": {
+   "count": 31,
+   "bytes": 16322768,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/god-molecule-nms-gamepass-dec20": {
+   "count": 124,
+   "bytes": 15857500,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-world-v4-cards-dec21.mp4": {
+   "count": 1,
+   "bytes": 15841766,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-gapC": {
+   "count": 88,
+   "bytes": 14460017,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-charfix-back-full-dec20.mp4": {
+   "count": 1,
+   "bytes": 13906006,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-world-upgrade-cards-dec20.mp4": {
+   "count": 1,
+   "bytes": 13559660,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-layers-full-nms-dec19.mp4": {
+   "count": 1,
+   "bytes": 13336170,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-kevin-clean-turn-dec20": {
+   "count": 4,
+   "bytes": 13144094,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-world-v3-clean-dec21.mp4": {
+   "count": 1,
+   "bytes": 13080268,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-armfinger-dec20": {
+   "count": 58,
+   "bytes": 12364396,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-world-v2-clean-dec20.mp4": {
+   "count": 1,
+   "bytes": 12156859,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-mountain-depth-clean-dec20.mp4": {
+   "count": 1,
+   "bytes": 11536855,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-kevin-eyes-mouth-dec23": {
+   "count": 27,
+   "bytes": 11407865,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-world-v4-sidebyside-dec21.mp4": {
+   "count": 1,
+   "bytes": 11012915,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-world-v3-sidebyside-dec21.mp4": {
+   "count": 1,
+   "bytes": 10599960,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-static-live3d-clean-dec20.mp4": {
+   "count": 1,
+   "bytes": 10581412,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-kevin-mars-wave3-clean-dec21.mp4": {
+   "count": 1,
+   "bytes": 10579956,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-static-live3d-cards-dec20.mp4": {
+   "count": 1,
+   "bytes": 10386209,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-env-quality-dec20.mp4": {
+   "count": 1,
+   "bytes": 10237860,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-planets-fly-clean-nocard-dec19.mp4": {
+   "count": 1,
+   "bytes": 9873698,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-upgradeB2-dec20": {
+   "count": 34,
+   "bytes": 9815289,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-env-quality-clean-dec20.mp4": {
+   "count": 1,
+   "bytes": 9681831,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-mountain-depth-dec20.mp4": {
+   "count": 1,
+   "bytes": 9672960,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-procedural-planets-fly-dec19.mp4": {
+   "count": 1,
+   "bytes": 9604778,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-world-v3-cards-dec21.mp4": {
+   "count": 1,
+   "bytes": 9060488,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-dive-v3-solid-loop-dec19.mp4": {
+   "count": 1,
+   "bytes": 8953387,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-quality": {
+   "count": 13,
+   "bytes": 8942813,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-gapA3d-chunk02-systems-dec20.mp4": {
+   "count": 1,
+   "bytes": 8828526,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep02-chunk6-3d-v2-dec22.mp4": {
+   "count": 1,
+   "bytes": 8684452,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep02-chunk6-3d-dec22.mp4": {
+   "count": 1,
+   "bytes": 8647157,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-upgradeC-chunk02-terrain-weather-fauna-flora.mp4": {
+   "count": 1,
+   "bytes": 8572253,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-hair-live3d-clean-dec20.mp4": {
+   "count": 1,
+   "bytes": 8395001,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-world-v2-cards-dec20.mp4": {
+   "count": 1,
+   "bytes": 8363205,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-hair-live3d-cards-dec20.mp4": {
+   "count": 1,
+   "bytes": 8298941,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep02-chunk6-dec21.mp4": {
+   "count": 1,
+   "bytes": 8130353,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-leonida-living-dec20.mp4": {
+   "count": 1,
+   "bytes": 8020732,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-charfix-kevin-dec20.mp4": {
+   "count": 1,
+   "bytes": 8012362,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-gapA3d-chunk02.mp4": {
+   "count": 1,
+   "bytes": 7868911,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep1-newlines-scene-small-dec19.mp4": {
+   "count": 1,
+   "bytes": 7440782,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-gapA3d-chunk03.mp4": {
+   "count": 1,
+   "bytes": 7366645,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep1-character-fix-wave-dec20-v2.mp4": {
+   "count": 1,
+   "bytes": 7274311,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-upgradeA-kevin-mars-traversal24-dec20.mp4": {
+   "count": 1,
+   "bytes": 7142138,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-godot-kevin-mars-dec21.mp4": {
+   "count": 1,
+   "bytes": 7133134,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-dive-v2-solid-dec19.mp4": {
+   "count": 1,
+   "bytes": 6842873,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-kevin-mars-wave3-sidebyside-dec21.mp4": {
+   "count": 1,
+   "bytes": 6596459,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-ep02-chunks-dec21": {
+   "count": 64,
+   "bytes": 6538100,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-dive-dec19.mp4": {
+   "count": 1,
+   "bytes": 6258975,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-gapA3d-chunk05.mp4": {
+   "count": 1,
+   "bytes": 6242396,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-gapB3d-chunk04-systems-dec20.mp4": {
+   "count": 1,
+   "bytes": 5960805,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-leonida-upgrade-dec20b.mp4": {
+   "count": 1,
+   "bytes": 5939022,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-layers-scene-dec19.mp4": {
+   "count": 1,
+   "bytes": 5917706,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-nextcut-native24-dec20": {
+   "count": 19,
+   "bytes": 5863519,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-worlds-laneE-dec23-proof.mp4": {
+   "count": 1,
+   "bytes": 5788230,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-leonida-living-dec20": {
+   "count": 58,
+   "bytes": 5785688,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-upgradeC2-western-heart-dec20.mp4": {
+   "count": 1,
+   "bytes": 5374301,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-upgradeB-sidebyside-dec20.mp4": {
+   "count": 1,
+   "bytes": 5354430,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-leonida-before-after-laneD-dec20.mp4": {
+   "count": 1,
+   "bytes": 5293802,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-world-upgrade-sidebyside-dec20.mp4": {
+   "count": 1,
+   "bytes": 5117521,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-gapA3d-chunk01.mp4": {
+   "count": 1,
+   "bytes": 5115938,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-promo-v4": {
+   "count": 1,
+   "bytes": 5065389,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-duet-dive-cycles.mp4": {
+   "count": 1,
+   "bytes": 4940425,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-western-heart-upgradeD-dec20.mp4": {
+   "count": 1,
+   "bytes": 4714620,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-wave4b-nested-world-streaming-dec19.mp4": {
+   "count": 1,
+   "bytes": 4702447,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-leonida-living-clean-dec20.mp4": {
+   "count": 1,
+   "bytes": 4625480,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-live3d-terrain-sidebyside-dec20.mp4": {
+   "count": 1,
+   "bytes": 4605938,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-upgradeD2-leonida-live-dec20.mp4": {
+   "count": 1,
+   "bytes": 4507572,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-godot-physics-dec21.mp4": {
+   "count": 1,
+   "bytes": 4363489,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-mars-dread-rig-dec23.mp4": {
+   "count": 1,
+   "bytes": 4237683,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-gapB3d-chunk04-kevin-interaction.mp4": {
+   "count": 1,
+   "bytes": 4131760,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-gapC-chunk02-dec19.mp4": {
+   "count": 1,
+   "bytes": 3988826,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-kevin-knee-dec20": {
+   "count": 11,
+   "bytes": 3928667,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/god-molecule-kevin-face-dec23": {
+   "count": 21,
+   "bytes": 3918592,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-leonida-textured-after-laneD-dec20.mp4": {
+   "count": 1,
+   "bytes": 3903544,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-godvoice2-ab-dec19.wav": {
+   "count": 1,
+   "bytes": 3869838,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-gapA3d-chunk04.mp4": {
+   "count": 1,
+   "bytes": 3823268,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-kevin-trap-dec20": {
+   "count": 15,
+   "bytes": 3640863,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-kevin-fullanim-dec20.mp4": {
+   "count": 1,
+   "bytes": 3615229,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-kevin-fullanim-dec20": {
+   "count": 2,
+   "bytes": 3612784,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-kevin-knee-anatomical-dec20.mp4": {
+   "count": 1,
+   "bytes": 3570761,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-gapA-chunk05.mp4": {
+   "count": 1,
+   "bytes": 3468478,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-gapA-chunk03.mp4": {
+   "count": 1,
+   "bytes": 3394706,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-gapA-chunk02.mp4": {
+   "count": 1,
+   "bytes": 3316268,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-gapA-chunk01.mp4": {
+   "count": 1,
+   "bytes": 3281879,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-godot-world-v2-dec21-proof.mp4": {
+   "count": 1,
+   "bytes": 3222700,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-kevin-mars-nextcut-native24-dec20.mp4": {
+   "count": 1,
+   "bytes": 3194684,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-gapB3d-chunk05-oh-god-my-back.mp4": {
+   "count": 1,
+   "bytes": 3138000,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-world-v2-sidebyside-dec20.mp4": {
+   "count": 1,
+   "bytes": 3077701,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-godot-realtime-dec21": {
+   "count": 24,
+   "bytes": 3077225,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-gapB3d-chunk02-lines12-14.mp4": {
+   "count": 1,
+   "bytes": 3057601,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-upgradeA-kevin-mars-traversal24-contact-dec20.png": {
+   "count": 1,
+   "bytes": 3029694,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-western-heart-dec20": {
+   "count": 20,
+   "bytes": 3016500,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-upgradeC-chunk03-ship-angles.mp4": {
+   "count": 1,
+   "bytes": 3011236,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-godot-world-dec21-proof.mp4": {
+   "count": 1,
+   "bytes": 2956386,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-kevin-armfinger-dec20.mp4": {
+   "count": 1,
+   "bytes": 2954514,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-gapA-chunk04.mp4": {
+   "count": 1,
+   "bytes": 2938302,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-gapB3d-chunk03-lines15-17.mp4": {
+   "count": 1,
+   "bytes": 2937822,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-gapC-chunk01-dec19.mp4": {
+   "count": 1,
+   "bytes": 2666176,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-kevin-walk-hip-closeup-dec20.mp4": {
+   "count": 1,
+   "bytes": 2639638,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-kevin-mars-native24-dec20.mp4": {
+   "count": 1,
+   "bytes": 2597067,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-gapB-chunk01-lines09-11.mp4": {
+   "count": 1,
+   "bytes": 2529630,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-western-heart-upgradeD-clean-dec20.mp4": {
+   "count": 1,
+   "bytes": 2517415,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-upgradeB2-kevin-selfcollision-dec20.mp4": {
+   "count": 1,
+   "bytes": 2453531,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-soreal-quality-dec23-proof.mp4": {
+   "count": 1,
+   "bytes": 2330248,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-kevin-armfinger-sidebyside-dec20.mp4": {
+   "count": 1,
+   "bytes": 2329279,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-gapB3d-chunk01-lines09-11.mp4": {
+   "count": 1,
+   "bytes": 2269870,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-upgradeB-western-heart-dec20.mp4": {
+   "count": 1,
+   "bytes": 2252039,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-peanut-mouth-dec23-contact.png": {
+   "count": 1,
+   "bytes": 2205593,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-cape-shoulder-fix-reel-dec19.mp4": {
+   "count": 1,
+   "bytes": 2181693,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-kevin-mars-nextcut-sidebyside-dec20.mp4": {
+   "count": 1,
+   "bytes": 2173567,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-western-heart-facing-fix-dec20.mp4": {
+   "count": 1,
+   "bytes": 2121602,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-peanut-mouthclamp-dec23-contact.png": {
+   "count": 1,
+   "bytes": 2111911,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-ep02-cut-dec21": {
+   "count": 20,
+   "bytes": 2061466,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-gapB-chunk02-lines12-14.mp4": {
+   "count": 1,
+   "bytes": 1989616,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-gapC-chunk03-dec19.mp4": {
+   "count": 1,
+   "bytes": 1917718,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-kevin-mars-native24-sidebyside-dec20.mp4": {
+   "count": 1,
+   "bytes": 1835685,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-wave4c-voice-ab.mp4": {
+   "count": 1,
+   "bytes": 1742493,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-voice-ab-kokoro-dec19.mp4": {
+   "count": 1,
+   "bytes": 1734964,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-upgradeA2-mountains-birds-terrain-dec20.mp4": {
+   "count": 1,
+   "bytes": 1600778,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-kevin-turn-dec20": {
+   "count": 2,
+   "bytes": 1568128,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-peanut-eye-cavity-dec23-contact.png": {
+   "count": 1,
+   "bytes": 1548888,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-kevin-turn-chain-dec20.mp4": {
+   "count": 1,
+   "bytes": 1473348,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-peanut-mouth-dec23-talk.mp4": {
+   "count": 1,
+   "bytes": 1458084,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-cape-cameo-3d-dec19.mp4": {
+   "count": 1,
+   "bytes": 1419626,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-kevin-trap-clavicle-closeup-dec20.mp4": {
+   "count": 1,
+   "bytes": 1359402,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-godot-world-dec21-luph.png": {
+   "count": 1,
+   "bytes": 1344734,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-charfix-sidebyside-dec20.mp4": {
+   "count": 1,
+   "bytes": 1337385,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-godot-realtime-dec21.mp4": {
+   "count": 1,
+   "bytes": 1324029,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-mars-restored-dec23.mp4": {
+   "count": 1,
+   "bytes": 1244656,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-kevin-clean-turn-dec20.mp4": {
+   "count": 1,
+   "bytes": 1225704,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-godot-world-v2-dec21-contact.jpg": {
+   "count": 1,
+   "bytes": 1205778,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-dive-v3-contact.png": {
+   "count": 1,
+   "bytes": 1147760,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-world-v2-dec20": {
+   "count": 47,
+   "bytes": 1093073,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-planet-colors-dec21-proof.mp4": {
+   "count": 1,
+   "bytes": 948768,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-world-v4-dec21": {
+   "count": 23,
+   "bytes": 947548,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-dive-v2-contact.png": {
+   "count": 1,
+   "bytes": 921928,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-world-v3-dec21": {
+   "count": 17,
+   "bytes": 803637,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-soreal-quality-dec23-sidebyside.jpg": {
+   "count": 1,
+   "bytes": 754765,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-planet-color-presets-dec21-contact.jpg": {
+   "count": 1,
+   "bytes": 712298,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-godot-world-v2-dec21-sidebyside.jpg": {
+   "count": 1,
+   "bytes": 699992,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-world-v2-contact-dec21.jpg": {
+   "count": 1,
+   "bytes": 661142,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-quality-wave-dec20": {
+   "count": 15,
+   "bytes": 659850,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-world-v4-contact-dec21.jpg": {
+   "count": 1,
+   "bytes": 658592,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-world-v3-contact-dec21.jpg": {
+   "count": 1,
+   "bytes": 644504,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-world-v2-contact-dec20.jpg": {
+   "count": 1,
+   "bytes": 639324,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-wave4b-contact.png": {
+   "count": 1,
+   "bytes": 633510,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-cape-source-cloth-reel-dec19.mp4": {
+   "count": 1,
+   "bytes": 627359,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-world-upgrade-contact-dec20.jpg": {
+   "count": 1,
+   "bytes": 624964,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-cape-tekken-fixed-reel-dec19.mp4": {
+   "count": 1,
+   "bytes": 609674,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-duet-kevin-line01-talk.mp4": {
+   "count": 1,
+   "bytes": 605776,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-wave4c-kevin-talking-fresh-rhubarb.mp4": {
+   "count": 1,
+   "bytes": 605776,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-wave4a-mars-mouth-lid-dreads.mp4": {
+   "count": 1,
+   "bytes": 601648,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-upgradeB-sheet-dec20.jpg": {
+   "count": 1,
+   "bytes": 580481,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-godot-physics-shot-dec21.png": {
+   "count": 1,
+   "bytes": 559838,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-worlds-laneE-dec23-sidebyside.jpg": {
+   "count": 1,
+   "bytes": 545870,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-oral-gate-sheet-v2-dec19.jpg": {
+   "count": 1,
+   "bytes": 540100,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-godot-realtime-shot-dec21.png": {
+   "count": 1,
+   "bytes": 500372,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-soreal-quality-dec23-contact.jpg": {
+   "count": 1,
+   "bytes": 484339,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-kevin-talking-dec19.mp4": {
+   "count": 1,
+   "bytes": 482862,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-planet-colors-dec21-contact.jpg": {
+   "count": 1,
+   "bytes": 475481,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-western-heart-before-after-dec20.jpg": {
+   "count": 1,
+   "bytes": 455358,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-promo-v6-frame35-dec19.png": {
+   "count": 1,
+   "bytes": 455146,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-western-heart-upgradeD-sheet-dec20.jpg": {
+   "count": 1,
+   "bytes": 444876,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep02-3d-v2-dec22-contact.jpg": {
+   "count": 1,
+   "bytes": 429048,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-interior-head-dec19.png": {
+   "count": 1,
+   "bytes": 406835,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-wave4c-kevin-contact.png": {
+   "count": 1,
+   "bytes": 400046,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-upgradeC2-sheet-dec20.jpg": {
+   "count": 1,
+   "bytes": 397582,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-cape-source-cloth-sheet-dec19.png": {
+   "count": 1,
+   "bytes": 386240,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-native24-kevin-mars-dec20": {
+   "count": 11,
+   "bytes": 373075,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-static-hair-live3d-contact-dec20.jpg": {
+   "count": 1,
+   "bytes": 371400,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-cape-tekken-fixed-sheet-dec19.png": {
+   "count": 1,
+   "bytes": 363181,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-peanut-weightmap-dec23.png": {
+   "count": 1,
+   "bytes": 358744,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-godot-world-dec21-contact.jpg": {
+   "count": 1,
+   "bytes": 349029,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-gapA3d-contact.jpg": {
+   "count": 1,
+   "bytes": 342706,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-env-quality-sheet-dec20.jpg": {
+   "count": 1,
+   "bytes": 342142,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-peanut-throat-uvula-dec23.png": {
+   "count": 1,
+   "bytes": 340156,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-duet-mars-line01-talk.mp4": {
+   "count": 1,
+   "bytes": 333070,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-godot-physics-contact-dec21.jpg": {
+   "count": 1,
+   "bytes": 317052,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-kevin-kokoro-voice-dec19.mp4": {
+   "count": 1,
+   "bytes": 311186,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-kevin-knee-anatomical-contact-dec20.jpg": {
+   "count": 1,
+   "bytes": 309292,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep02-storyboard-dec20.png": {
+   "count": 1,
+   "bytes": 298664,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep02-cut-dec21-contact.jpg": {
+   "count": 1,
+   "bytes": 297588,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-gnm-dial-performance-dec19.mp4": {
+   "count": 1,
+   "bytes": 295251,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-worlds-laneE-dec23-contact.jpg": {
+   "count": 1,
+   "bytes": 280057,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-worlds-laneE-dec23-universes-contact.jpg": {
+   "count": 1,
+   "bytes": 278244,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-godot-world-v2-dec21-proof-frames.jpg": {
+   "count": 1,
+   "bytes": 275502,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-cape-shoulder-fix-sheet-dec19.png": {
+   "count": 1,
+   "bytes": 273955,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep03-storyboard-dec20.png": {
+   "count": 1,
+   "bytes": 262555,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-kevin-eyes-mouth-v2-contact-dec23.jpg": {
+   "count": 1,
+   "bytes": 258607,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-peanut-gnm-rig-proof-dec22.mp4": {
+   "count": 1,
+   "bytes": 255033,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-peanut-mouthclamp-dec23-talk.mp4": {
+   "count": 1,
+   "bytes": 253536,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-wave4c-voice-ab-contact.png": {
+   "count": 1,
+   "bytes": 253167,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-seeded-planets-contact-dec20.jpg": {
+   "count": 1,
+   "bytes": 252826,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-upgradeA2-mountains-birds-terrain-dec20-sheet.jpg": {
+   "count": 1,
+   "bytes": 246807,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-godot-world-dec21-proof-frames.jpg": {
+   "count": 1,
+   "bytes": 244243,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-peanut-brain-skull-dec23.png": {
+   "count": 1,
+   "bytes": 236511,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep02-3d-v2-dec22-sidebyside.jpg": {
+   "count": 1,
+   "bytes": 231190,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-kevin-mars-wave3-contact-dec21.jpg": {
+   "count": 1,
+   "bytes": 229260,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-kevin-mars-nextcut-contact-dec20.jpg": {
+   "count": 1,
+   "bytes": 227678,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep02-chunk3-contact-dec21.jpg": {
+   "count": 1,
+   "bytes": 227049,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-peanut-fix-contact-dec22.jpg": {
+   "count": 1,
+   "bytes": 224983,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep02-chunk5-contact-dec21.jpg": {
+   "count": 1,
+   "bytes": 223448,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-kevin-armfinger-contact-dec20.jpg": {
+   "count": 1,
+   "bytes": 217727,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep02-chunk4-contact-dec21.jpg": {
+   "count": 1,
+   "bytes": 215279,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-kevin-walk-hip-dec20": {
+   "count": 5,
+   "bytes": 206755,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-godot-world-dec21-sidebyside.jpg": {
+   "count": 1,
+   "bytes": 206653,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-kevin-face-interior-candidate-dec23-contact.jpg": {
+   "count": 1,
+   "bytes": 203909,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep1-quality-wave-contact-dec20.jpg": {
+   "count": 1,
+   "bytes": 203464,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-kevin-mars-native24-contact-dec20.jpg": {
+   "count": 1,
+   "bytes": 192363,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-kevin-walk-hip-contact-dec20.jpg": {
+   "count": 1,
+   "bytes": 185401,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep02-3d-dec22-contact.jpg": {
+   "count": 1,
+   "bytes": 185347,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-upgradeC-sheet-dec20.jpg": {
+   "count": 1,
+   "bytes": 182509,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-peanut-collision-contact-dec22.jpg": {
+   "count": 1,
+   "bytes": 181171,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-peanut-gnm-rig-contact-dec22.jpg": {
+   "count": 1,
+   "bytes": 181099,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep02-chunk2-contact-dec21.jpg": {
+   "count": 1,
+   "bytes": 172456,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-splat-world-contact-dec20.jpg": {
+   "count": 1,
+   "bytes": 169132,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-layers-full-contact-dec19.jpg": {
+   "count": 1,
+   "bytes": 167544,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-peanut-interior-dec23-contact.jpg": {
+   "count": 1,
+   "bytes": 164771,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-peanut-collision-jaw-dec22.mp4": {
+   "count": 1,
+   "bytes": 164698,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep02-full-contact-dec21.jpg": {
+   "count": 1,
+   "bytes": 157579,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-peanut-interior-dec23-proof.mp4": {
+   "count": 1,
+   "bytes": 156521,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-mars-restored-dec23-sidebyside.jpg": {
+   "count": 1,
+   "bytes": 152491,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-peanut-eye-cavity-dec23-proof.mp4": {
+   "count": 1,
+   "bytes": 140950,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-kevin-trap-clavicle-sheet-dec20.jpg": {
+   "count": 1,
+   "bytes": 140778,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep1-character-fix-wave-dec20-contact.jpg": {
+   "count": 1,
+   "bytes": 139870,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-worlds-laneE-dec23-lod-contact.jpg": {
+   "count": 1,
+   "bytes": 136095,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-kevin-mars-nextcut-closeups-dec20.jpg": {
+   "count": 1,
+   "bytes": 134460,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-mountain-depth-sheet-dec20.jpg": {
+   "count": 1,
+   "bytes": 122476,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-planets-fly-ps5gate-contact-dec19.jpg": {
+   "count": 1,
+   "bytes": 121941,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-leonida-living-dec20-sheet.jpg": {
+   "count": 1,
+   "bytes": 119552,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-kevin-face-interior-candidate-dec23.mp4": {
+   "count": 1,
+   "bytes": 118563,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-nms-fly-contact-dec19.jpg": {
+   "count": 1,
+   "bytes": 117202,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-godot-kevin-mars-contact-dec21.jpg": {
+   "count": 1,
+   "bytes": 116283,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-gapA-contact.jpg": {
+   "count": 1,
+   "bytes": 114400,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-mars-restored-dec23-contact.jpg": {
+   "count": 1,
+   "bytes": 114010,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-peanut-rig-proof-dec22.mp4": {
+   "count": 1,
+   "bytes": 113579,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-leonida-upgrade-dec20b-sheet.jpg": {
+   "count": 1,
+   "bytes": 113116,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-godot-physics-sidebyside-dec21.jpg": {
+   "count": 1,
+   "bytes": 109036,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-peanut-rig-contact-dec22.jpg": {
+   "count": 1,
+   "bytes": 108009,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep02-chunk6-contact-dec21.jpg": {
+   "count": 1,
+   "bytes": 107751,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-duet-dive-cycles-contact.jpg": {
+   "count": 1,
+   "bytes": 104728,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-upgradeD2-leonida-live-sheet-dec20.jpg": {
+   "count": 1,
+   "bytes": 100552,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-kevin-eyes-mouth-v2-dec23.mp4": {
+   "count": 1,
+   "bytes": 91090,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-world-v2-dec21": {
+   "count": 9,
+   "bytes": 90137,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-worlds-laneE-dec23-splat-sidebyside.jpg": {
+   "count": 1,
+   "bytes": 83746,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-kevin-clean-turn-contact-dec20.jpg": {
+   "count": 1,
+   "bytes": 81520,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-wave3-dec21": {
+   "count": 12,
+   "bytes": 76304,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-kevin-fullanim-contact-dec20.jpg": {
+   "count": 1,
+   "bytes": 70551,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep1-character-fix-wave-dec20-v2-contact.jpg": {
+   "count": 1,
+   "bytes": 68215,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-world-upgrade-dec20": {
+   "count": 8,
+   "bytes": 64495,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/god-molecule-pull-registry-dec21": {
+   "count": 6,
+   "bytes": 64304,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-upgradeB2-kevin-selfcollision-sheet-dec20.jpg": {
+   "count": 1,
+   "bytes": 64106,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-godot-realtime-contact-dec21.jpg": {
+   "count": 1,
+   "bytes": 61903,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-peanut-fix-wholeface-dec22.mp4": {
+   "count": 1,
+   "bytes": 53195,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-world-saves-registry-dec23.json": {
+   "count": 1,
+   "bytes": 46041,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-mars-dread-rig-dec23-contact.jpg": {
+   "count": 1,
+   "bytes": 44986,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-planet-colors-dec21": {
+   "count": 2,
+   "bytes": 38052,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-wave4a-kevin-shirt.mp4": {
+   "count": 1,
+   "bytes": 30674,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-render-speed": {
+   "count": 3,
+   "bytes": 29318,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-world-saves-registry-dec23.md": {
+   "count": 1,
+   "bytes": 26959,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-duet-kevin-line01-talk-contact.jpg": {
+   "count": 1,
+   "bytes": 26571,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-duet-mars-line01-talk-contact.jpg": {
+   "count": 1,
+   "bytes": 24220,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep03-script-dec20.md": {
+   "count": 1,
+   "bytes": 21466,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep02-script-dec20.md": {
+   "count": 1,
+   "bytes": 20572,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-planet-color-presets-dec21": {
+   "count": 4,
+   "bytes": 16304,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-new-worlds-scripts-dec23.md": {
+   "count": 1,
+   "bytes": 14074,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-worlds-laneE-dec23-report.md": {
+   "count": 1,
+   "bytes": 6333,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-peanut-mouthclamp-dec23-report.md": {
+   "count": 1,
+   "bytes": 5969,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-kevin-face-interior-candidate-dec23.md": {
+   "count": 1,
+   "bytes": 5602,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-leonida-upgrade-dec20b-report.md": {
+   "count": 1,
+   "bytes": 5563,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-kevin-eyes-mouth-v2-dec23.md": {
+   "count": 1,
+   "bytes": 5241,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/god-molecule-improve-wave3-dec21": {
+   "count": 1,
+   "bytes": 5071,
+   "scope": "workspace_dirs"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-peanut-eye-cavity-dec23-report.md": {
+   "count": 1,
+   "bytes": 4056,
+   "scope": "your_files"
+  },
+  "/home/hatch/workspace/your_files/god-molecule-ep02-recording-sheet-dec22.md": {
+   "count": 1,
+   "bytes": 1841,
+   "scope": "your_files"
+  }
+ },
+ "big_threshold_bytes": 94371840,
+ "big_over_90mib": [
+  {
+   "path": "/home/hatch/workspace/god-molecule-wave4a/work/mars_frames/frames.bin",
+   "size": 1696368384,
+   "scope": "workspace_dirs"
+  },
+  {
+   "path": "/home/hatch/workspace/god-molecule-wave4d/work/models/turbo-int8/model.bin",
+   "size": 814054531,
+   "scope": "workspace_dirs"
+  },
+  {
+   "path": "/home/hatch/workspace/god-molecule-promo-redo/work/dive.npy",
+   "size": 349251968,
+   "scope": "workspace_dirs"
+  },
+  {
+   "path": "/home/hatch/workspace/god-molecule-wave5-work/dive.npy",
+   "size": 349251968,
+   "scope": "workspace_dirs"
+  },
+  {
+   "path": "/home/hatch/workspace/god-molecule-charfix-dec20/bg_orbital_ember_35.355.npy",
+   "size": 174626048,
+   "scope": "workspace_dirs"
+  },
+  {
+   "path": "/home/hatch/workspace/your_files/god-molecule-ep02-full-3d-v2-dec22-clean.mp4",
+   "size": 138632328,
+   "scope": "your_files"
+  },
+  {
+   "path": "/home/hatch/workspace/your_files/god-molecule-ep02-full-3d-dec22-clean.mp4",
+   "size": 134181731,
+   "scope": "your_files"
+  },
+  {
+   "path": "/home/hatch/workspace/your_files/god-molecule-promo-v6-dec19.mp4",
+   "size": 117059052,
+   "scope": "your_files"
+  },
+  {
+   "path": "/home/hatch/workspace/your_files/god-molecule-ep02-full-dec21-clean.mp4",
+   "size": 113879355,
+   "scope": "your_files"
+  },
+  {
+   "path": "/home/hatch/workspace/god-molecule-ep1/fixed/video_trim.mp4",
+   "size": 113163308,
+   "scope": "workspace_dirs"
+  },
+  {
+   "path": "/home/hatch/workspace/god-molecule-leonida-laneD-dec20/leonida_textured_laneD_402.blend",
+   "size": 107665785,
+   "scope": "workspace_dirs"
+  },
+  {
+   "path": "/home/hatch/workspace/your_files/god-molecule-ep02-full-dec21-cards.mp4",
+   "size": 105872061,
+   "scope": "your_files"
+  },
+  {
+   "path": "/home/hatch/workspace/god-molecule-mars-dread-rig-dec23/repo/mars-restored-dec23/rig/mars_restored_rig_dec23.glb",
+   "size": 101958256,
+   "scope": "workspace_dirs"
+  },
+  {
+   "path": "/home/hatch/workspace/god-molecule-mars-restored-dec23/work/mars_restored_rig_dec23.glb",
+   "size": 101958256,
+   "scope": "workspace_dirs"
+  },
+  {
+   "path": "/home/hatch/workspace/god-molecule-peanut-mouthclamp-dec23/rig/peanut_mouthclamp_rig.blend",
+   "size": 99009592,
+   "scope": "workspace_dirs"
+  },
+  {
+   "path": "/home/hatch/workspace/god-molecule-interior-dec23/rig/peanut_interior_rig.blend",
+   "size": 97321474,
+   "scope": "workspace_dirs"
+  }
+ ],
+ "secret_looking_filenames_paths_only": [
+  "/home/hatch/workspace/god-molecule-dec19/repo/.env.example",
+  "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/packs/Microsoft.AspNetCore.App.Ref/8.0.34/ref/net8.0/Microsoft.AspNetCore.Authentication.BearerToken.dll",
+  "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/packs/Microsoft.AspNetCore.App.Ref/8.0.34/ref/net8.0/Microsoft.AspNetCore.Authentication.BearerToken.xml",
+  "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/DotnetTools/dotnet-user-jwts/8.0.34-servicing.26523.11/tools/net8.0/any/Microsoft.IdentityModel.JsonWebTokens.dll",
+  "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/DotnetTools/dotnet-user-jwts/8.0.34-servicing.26523.11/tools/net8.0/any/Microsoft.IdentityModel.Tokens.dll",
+  "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/DotnetTools/dotnet-user-jwts/8.0.34-servicing.26523.11/tools/net8.0/any/System.IdentityModel.Tokens.Jwt.dll",
+  "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/NuGet.Credentials.dll",
+  "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/cs/NuGet.Credentials.resources.dll",
+  "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/de/NuGet.Credentials.resources.dll",
+  "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/es/NuGet.Credentials.resources.dll",
+  "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/fr/NuGet.Credentials.resources.dll",
+  "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/it/NuGet.Credentials.resources.dll",
+  "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/ja/NuGet.Credentials.resources.dll",
+  "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/ko/NuGet.Credentials.resources.dll",
+  "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/pl/NuGet.Credentials.resources.dll",
+  "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/pt-BR/NuGet.Credentials.resources.dll",
+  "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/ru/NuGet.Credentials.resources.dll",
+  "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/tr/NuGet.Credentials.resources.dll",
+  "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/trustedroots/codesignctl.pem",
+  "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/trustedroots/timestampctl.pem",
+  "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/zh-Hans/NuGet.Credentials.resources.dll",
+  "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/zh-Hant/NuGet.Credentials.resources.dll",
+  "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/shared/Microsoft.AspNetCore.App/8.0.34/Microsoft.AspNetCore.Authentication.BearerToken.dll",
+  "/home/hatch/workspace/god-molecule-gta-nms-dec20/hgpak-venv/lib/python3.12/site-packages/pip/_vendor/certifi/cacert.pem",
+  "/home/hatch/workspace/god-molecule-gta-nms-dec20/hgpak-venv/lib/python3.12/site-packages/pip/_vendor/pygments/token.py",
+  "/home/hatch/workspace/god-molecule-gta-nms-dec20/tools/MBINCompiler/libMBIN/Source/NMS/GameComponents/GcByteBeatToken.cs",
+  "/home/hatch/workspace/god-molecule-gta-nms-dec20/tools/MBINCompiler/libMBIN/Source/NMS/GameComponents/GcExpeditionPaymentToken.cs",
+  "/home/hatch/workspace/god-molecule-mars-dread-rig-dec23/repo/.env.example",
+  "/home/hatch/workspace/god-molecule-nms-gamepass-dec20/TOKEN_CARRIER_ATTEMPT_DEC20.md",
+  "/home/hatch/workspace/god-molecule-nms-gamepass-dec20/artifact_key.txt",
+  "/home/hatch/workspace/god-molecule-nms-gamepass-dec20/nms_artifact_priv.pem",
+  "/home/hatch/workspace/god-molecule-nms-gamepass-dec20/nms_artifact_pub.pem",
+  "/home/hatch/workspace/god-molecule-wave4c/repo/.env.example",
+  "/home/hatch/workspace/god-molecule-wave4c/work/chatterbox-src/src/chatterbox/models/s3tokenizer/s3tokenizer.py",
+  "/home/hatch/workspace/god-molecule-wave4c/work/chatterbox-src/src/chatterbox/models/tokenizers/tokenizer.py",
+  "/home/hatch/workspace/god-molecule-wave4d/work/models/turbo-int8/tokenizer.json"
+ ],
+ "game_derived_or_local_only_filename_markers": {
+  "keyword_counts": {
+   "leonida": 1086,
+   "held": 12,
+   "gta": 8384,
+   "nms": 8523,
+   "private": 5,
+   "tekken": 3,
+   "wwe": 59,
+   "xbox": 5,
+   "depot": 2,
+   "2k22": 1
+  },
+  "file_count": 9638,
+  "bytes": 1441715955,
+  "files_top100_by_size": [
+   {
+    "path": "/home/hatch/workspace/god-molecule-leonida-laneD-dec20/leonida_textured_laneD_402.blend",
+    "size": 107665785,
+    "markers": [
+     "leonida"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-mars-restored-dec23/held-dread-pack-do-not-land/rig/mars_dread_rig.blend",
+    "size": 46405792,
+    "markers": [
+     "held"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/FSharp/FSharp.Compiler.Service.dll",
+    "size": 41073664,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-mars-restored-dec23/held-dread-pack-do-not-land/rig/mars_dread_rig.glb",
+    "size": 30343272,
+    "markers": [
+     "held"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-leonida-laneD-dec20/leonida_textured_laneD.blend",
+    "size": 21805854,
+    "markers": [
+     "leonida"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-leonida-laneD-dec20/leonida_textured_laneD_lite.blend",
+    "size": 21684920,
+    "markers": [
+     "leonida"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-leonida-laneD-dec20/leonida_textured_laneD_cycles.blend",
+    "size": 21678125,
+    "markers": [
+     "leonida"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/Roslyn/bincore/Microsoft.CodeAnalysis.CSharp.dll",
+    "size": 18601984,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/your_files/god-molecule-upgradeC-chunk01-leonida-traversal.mp4",
+    "size": 17561708,
+    "markers": [
+     "leonida"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/netstandard.xml",
+    "size": 16798666,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-leonida-upgrade-dec20b/godot/assets/spaceship.bin",
+    "size": 16321420,
+    "markers": [
+     "leonida"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-ep1/upgradeC-dec20/frames/test-leonida.raw",
+    "size": 14757120,
+    "markers": [
+     "leonida"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-leonida-upgrade-dec20b/godot/assets/pond.glb",
+    "size": 13948152,
+    "markers": [
+     "leonida"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/Roslyn/bincore/Microsoft.CodeAnalysis.VisualBasic.dll",
+    "size": 13686272,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/your_files/god-molecule-layers-full-nms-dec19.mp4",
+    "size": 13336170,
+    "markers": [
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/Sdks/NuGet.Build.Tasks.Pack/CoreCLR/NuGet.Build.Tasks.Pack.dll",
+    "size": 13173760,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/shared/Microsoft.NETCore.App/8.0.34/System.Private.CoreLib.dll",
+    "size": 12775936,
+    "markers": [
+     "gta",
+     "nms",
+     "private"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/hgpak-venv/lib/python3.12/site-packages/zstandard/_cffi.cpython-312-x86_64-linux-gnu.so",
+    "size": 12171072,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/hgpak-venv/lib/python3.12/site-packages/zstandard/backend_c.cpython-312-x86_64-linux-gnu.so",
+    "size": 11606496,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/packs/Microsoft.NETCore.App.Host.linux-x64/8.0.34/runtimes/linux-x64/native/singlefilehost",
+    "size": 10985344,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-ep1/upgradeC-dec20/leonida/mesh.bin",
+    "size": 10950004,
+    "markers": [
+     "leonida"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/Roslyn/bincore/Microsoft.CodeAnalysis.dll",
+    "size": 8257536,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/shared/Microsoft.NETCore.App/8.0.34/System.Private.Xml.dll",
+    "size": 8125952,
+    "markers": [
+     "gta",
+     "nms",
+     "private"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/your_files/god-molecule-leonida-living-dec20.mp4",
+    "size": 8020732,
+    "markers": [
+     "leonida"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/packs/Microsoft.NETCore.App.Ref/8.0.34/ref/net8.0/System.Runtime.xml",
+    "size": 7487681,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/shared/Microsoft.NETCore.App/8.0.34/libcoreclr.so",
+    "size": 6916456,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/DotnetTools/dotnet-format/Microsoft.CodeAnalysis.CSharp.dll",
+    "size": 6523696,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/your_files/god-molecule-leonida-upgrade-dec20b.mp4",
+    "size": 5939022,
+    "markers": [
+     "leonida"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/FSharp/FSharp.Core.dll",
+    "size": 5726208,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/templates/8.0.34/microsoft.dotnet.web.projecttemplates.8.0.8.0.34.nupkg",
+    "size": 5544841,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/Microsoft.Build.dll",
+    "size": 5334016,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/your_files/god-molecule-leonida-before-after-laneD-dec20.mp4",
+    "size": 5293802,
+    "markers": [
+     "leonida"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/Sdks/NuGet.Build.Tasks.Pack/Desktop/NuGet.Build.Tasks.Pack.dll",
+    "size": 5084704,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/tools/MBINCompiler/Tools/Build/bin/github-release.exe",
+    "size": 5046784,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/DotnetTools/dotnet-watch/8.0.428-servicing.26528.9/tools/net8.0/any/Microsoft.CodeAnalysis.Features.dll",
+    "size": 4972856,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/DotnetTools/dotnet-format/Microsoft.CodeAnalysis.Features.dll",
+    "size": 4972808,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/DotnetTools/dotnet-format/Microsoft.CodeAnalysis.VisualBasic.dll",
+    "size": 4828944,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/your_files/god-molecule-leonida-living-clean-dec20.mp4",
+    "size": 4625480,
+    "markers": [
+     "leonida"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-leonida-upgrade-dec20b/after_only.mp4",
+    "size": 4577164,
+    "markers": [
+     "leonida"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/your_files/god-molecule-upgradeD2-leonida-live-dec20.mp4",
+    "size": 4507572,
+    "markers": [
+     "leonida"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-leonida-upgrade-dec20b/pulls/industrial_sunset_puresky_2k.hdr",
+    "size": 4344656,
+    "markers": [
+     "leonida"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-leonida-upgrade-dec20b/godot/assets/sunset_sky_2k.hdr",
+    "size": 4344656,
+    "markers": [
+     "leonida"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-mars-restored-dec23/held-dread-pack-do-not-land/proof/god-molecule-mars-dread-rig-dec23.mp4",
+    "size": 4237683,
+    "markers": [
+     "held"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/DotnetTools/dotnet-watch/8.0.428-servicing.26528.9/tools/net8.0/any/Microsoft.CodeAnalysis.Workspaces.dll",
+    "size": 4126984,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/DotnetTools/dotnet-format/Microsoft.CodeAnalysis.Workspaces.dll",
+    "size": 4126984,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/your_files/god-molecule-leonida-textured-after-laneD-dec20.mp4",
+    "size": 3903544,
+    "markers": [
+     "leonida"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-leonida-upgrade-dec20b/pulls/aerial_grass_rock_nor_gl_2k.jpg",
+    "size": 3799025,
+    "markers": [
+     "leonida"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/shared/Microsoft.NETCore.App/8.0.34/System.Linq.Expressions.dll",
+    "size": 3756032,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/shared/Microsoft.NETCore.App/8.0.34/libclrjit.so",
+    "size": 3629856,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/Sdks/Microsoft.NET.Sdk.Razor/tools/Microsoft.CodeAnalysis.Razor.Compiler.dll",
+    "size": 3618816,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-nms/render_fly/seg1.mp4",
+    "size": 3279368,
+    "markers": [
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-nms/render_layers/seg2.mp4",
+    "size": 3108844,
+    "markers": [
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-nms/render_layers/seg1.mp4",
+    "size": 3100907,
+    "markers": [
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-nms/render_layers/seg0.mp4",
+    "size": 3058359,
+    "markers": [
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/DotnetTools/dotnet-format/Microsoft.CodeAnalysis.dll",
+    "size": 2985232,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/shared/Microsoft.NETCore.App/8.0.34/System.Data.Common.dll",
+    "size": 2888704,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/FSharp/library-packs/FSharp.Core.8.0.403.nupkg",
+    "size": 2842680,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/packs/Microsoft.NETCore.App.Ref/8.0.34/ref/net8.0/System.Runtime.Intrinsics.xml",
+    "size": 2775420,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-nms/render_layers/seg3.mp4",
+    "size": 2689330,
+    "markers": [
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-leonida-upgrade-dec20b/pulls/aerial_grass_rock_diff_2k.jpg",
+    "size": 2624635,
+    "markers": [
+     "leonida"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/Microsoft.Build.Tasks.Core.dll",
+    "size": 2585600,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/FSharp/Microsoft.Build.Tasks.Core.dll",
+    "size": 2585600,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/dotnet.dll",
+    "size": 2579968,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/shared/Microsoft.NETCore.App/8.0.34/libmscordaccore.so",
+    "size": 2442912,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/Sdks/Microsoft.NET.Sdk/analyzers/Microsoft.CodeAnalysis.NetAnalyzers.dll",
+    "size": 2423456,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/hgpak-venv/lib/python3.12/site-packages/lz4/frame/_frame.cpython-312-x86_64-linux-gnu.so",
+    "size": 2407632,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/tools/MBINCompiler/Build/Release/net8.0/linux-x64/publish/MBINCompiler",
+    "size": 2305896,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/shared/Microsoft.AspNetCore.App/8.0.34/Microsoft.AspNetCore.Server.Kestrel.Core.dll",
+    "size": 2304000,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/tools/MBINCompiler/MBINCompiler/obj/Release/net8.0/linux-x64/R2R/MBINCompiler.dll",
+    "size": 2231296,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/shared/Microsoft.NETCore.App/8.0.34/System.Security.Cryptography.dll",
+    "size": 2193408,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/hgpak-venv/lib/python3.12/site-packages/lz4/block/_block.cpython-312-x86_64-linux-gnu.so",
+    "size": 2167720,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-leonida-upgrade-dec20b/pulls/aerial_grass_rock_ao_2k.jpg",
+    "size": 2162395,
+    "markers": [
+     "leonida"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/DotnetTools/dotnet-format/Microsoft.CodeAnalysis.CSharp.Features.dll",
+    "size": 2125072,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/DotnetTools/dotnet-watch/8.0.428-servicing.26528.9/tools/net8.0/any/Microsoft.CodeAnalysis.CSharp.Features.dll",
+    "size": 2125064,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/shared/Microsoft.NETCore.App/8.0.34/System.Private.DataContractSerialization.dll",
+    "size": 2087936,
+    "markers": [
+     "gta",
+     "nms",
+     "private"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/DotnetTools/dotnet-format/Microsoft.Build.dll",
+    "size": 2061648,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/NuGet.Protocol.dll",
+    "size": 2052608,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/Containers/tasks/net8.0/NuGet.Protocol.dll",
+    "size": 2052608,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/SDKPrecomputedAssemblyReferences.cache",
+    "size": 1964769,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/shared/Microsoft.AspNetCore.App/8.0.34/Microsoft.AspNetCore.Mvc.Core.dll",
+    "size": 1960448,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/TestHostNetFramework/x64/msdia140.dll",
+    "size": 1893408,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/tools/MBINCompiler/MBINCompiler/obj/Release/net8.0/linux-x64/MBINCompiler.dll",
+    "size": 1879040,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/tools/MBINCompiler/Build/Release/net8.0/linux-x64/MBINCompiler.dll",
+    "size": 1879040,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/Newtonsoft.Json.dll",
+    "size": 1870848,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/Sdks/Microsoft.NET.Sdk.Razor/tools/Newtonsoft.Json.dll",
+    "size": 1870848,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/Containers/tasks/net8.0/Newtonsoft.Json.dll",
+    "size": 1870848,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-nms/render_fly/seg0.mp4",
+    "size": 1867026,
+    "markers": [
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-nms/render_fly/seg2.mp4",
+    "size": 1785084,
+    "markers": [
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/tools/MBINCompiler/MBINCompiler/obj/Release/net8.0/linux-x64/refint/MBINCompiler.dll",
+    "size": 1767424,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/tools/MBINCompiler/MBINCompiler/obj/Release/net8.0/linux-x64/ref/MBINCompiler.dll",
+    "size": 1767424,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/Sdks/Microsoft.NET.Sdk/codestyle/cs/Microsoft.CodeAnalysis.CodeStyle.dll",
+    "size": 1762576,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/Sdks/Microsoft.NET.Sdk/codestyle/vb/Microsoft.CodeAnalysis.CodeStyle.dll",
+    "size": 1762576,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/shared/Microsoft.NETCore.App/8.0.34/System.Net.Http.dll",
+    "size": 1701376,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/NuGet.Packaging.dll",
+    "size": 1693184,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/sdk/8.0.428/Containers/tasks/net8.0/NuGet.Packaging.dll",
+    "size": 1693184,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-nms/render_fly/seg3.mp4",
+    "size": 1659383,
+    "markers": [
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/shared/Microsoft.NETCore.App/8.0.34/libmscordbi.so",
+    "size": 1625384,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-leonida-living-dec20/godot/assets/pond_lite.glb",
+    "size": 1613972,
+    "markers": [
+     "leonida"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-leonida-upgrade-dec20b/godot/assets/pond_lite.glb",
+    "size": 1613972,
+    "markers": [
+     "leonida"
+    ]
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/dotnet/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/netstandard.dll",
+    "size": 1556344,
+    "markers": [
+     "gta",
+     "nms"
+    ]
+   }
+  ]
+ },
+ "content_marker_scan": {
+  "small_text_files_scanned": 2403,
+  "hits": [
+   {
+    "path": "/home/hatch/workspace/god-molecule-armfinger-dec20/world/WORLD_AUDIT_DEC20.md",
+    "marker": "local-only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-dec19/repo/AGENTS.md",
+    "marker": "do not push"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-dec19/repo/docs/NO-DATA-LOSS-RULES.md",
+    "marker": "local-only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-ep1/cameo/MOCHIICHAO-BUILD-REPORT.md",
+    "marker": "local only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/nms_extract_pipeline.py",
+    "marker": "local-only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/NMS_TOOLS_BUILD_DEC20.md",
+    "marker": "local-only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/hgpak-venv/lib/python3.12/site-packages/pip/_internal/cli/autocompletion.py",
+    "marker": "local_only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/hgpak-venv/lib/python3.12/site-packages/pip/_internal/commands/freeze.py",
+    "marker": "local_only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/hgpak-venv/lib/python3.12/site-packages/pip/_internal/commands/inspect.py",
+    "marker": "local_only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/hgpak-venv/lib/python3.12/site-packages/pip/_internal/commands/list.py",
+    "marker": "local_only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/hgpak-venv/lib/python3.12/site-packages/pip/_internal/metadata/base.py",
+    "marker": "local_only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/hgpak-venv/lib/python3.12/site-packages/pip/_internal/operations/check.py",
+    "marker": "local_only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/hgpak-venv/lib/python3.12/site-packages/pip/_internal/operations/freeze.py",
+    "marker": "local_only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/hgpak-venv/lib/python3.12/site-packages/pip/_internal/resolution/resolvelib/factory.py",
+    "marker": "local_only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-inventory-pull-dec21/INVENTORY_PULL_DEC21.md",
+    "marker": "local-only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-mars-dread-rig-dec23/repo/AGENT-PING.md",
+    "marker": "local only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-mars-dread-rig-dec23/repo/AGENTS.md",
+    "marker": "do not push"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-mars-dread-rig-dec23/repo/docs/FIVEM_BUILD_RUN_DEC20.md",
+    "marker": "local-only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-mars-dread-rig-dec23/repo/docs/FIVEM_GTA5_WIRING_DEC20.md",
+    "marker": "Game-derived"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-mars-dread-rig-dec23/repo/docs/GAME_FILES_PULL_DEC20.md",
+    "marker": "Game-derived"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-mars-dread-rig-dec23/repo/docs/GTA5_LAWFUL_ROUTES_DEC20.md",
+    "marker": "local-only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-mars-dread-rig-dec23/repo/docs/GTA5_LEONIDA_NMS_WIRING_DEC20.md",
+    "marker": "Game-derived"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-mars-dread-rig-dec23/repo/docs/GTA5_TOOLS_BUILD_DEC20.md",
+    "marker": "local-only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-mars-dread-rig-dec23/repo/docs/GTA6_NMS_PULL_WIRING_DEC20.md",
+    "marker": "local-only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-mars-dread-rig-dec23/repo/docs/INVENTORY_PULL_DEC21.md",
+    "marker": "local-only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-mars-dread-rig-dec23/repo/docs/MIT_GTA_TOOLS_BUILD_DEC20.md",
+    "marker": "local-only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-mars-dread-rig-dec23/repo/docs/NMS_LAWFUL_FREE_ROUTES_DEC20.md",
+    "marker": "local-only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-mars-dread-rig-dec23/repo/docs/NMS_TOOLS_BUILD_DEC20.md",
+    "marker": "local-only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-mars-dread-rig-dec23/repo/docs/NO-DATA-LOSS-RULES.md",
+    "marker": "local-only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-mars-dread-rig-dec23/repo/docs/OPENVI_BUILD_DEC20.md",
+    "marker": "local-only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-mars-dread-rig-dec23/repo/docs/OPENVI_GTA_ROUTE_DEC20.md",
+    "marker": "local-only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-mars-dread-rig-dec23/repo/docs/PULL_REGISTRY_DEC21.md",
+    "marker": "local-only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-mars-dread-rig-dec23/repo/docs/SCRIPT_BIBLE_UNIVERSE_INVENTORY_DEC20.md",
+    "marker": "local-only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-mars-dread-rig-dec23/repo/docs/STEAM_OWNED_PULL_DEC20.md",
+    "marker": "game-derived"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-mars-dread-rig-dec23/repo/docs/WORLD_AUDIT_DEC20.md",
+    "marker": "local-only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-mars-dread-rig-dec23/repo/docs/XBOX_READABLE_GTA6_DEC20.md",
+    "marker": "local-only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-mars-dread-rig-dec23/repo/docs/XBOX_STEAM_CONNECT_DEC20.md",
+    "marker": "Game-derived"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-mars-dread-rig-dec23/repo/docs/XBOX_STEAM_LIBRARY_ROUTES_DEC20.md",
+    "marker": "game-derived"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-mars-dread-rig-dec23/repo/docs/XBOX_TOOLS_BUILD_DEC20.md",
+    "marker": "local-only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-mars-dread-rig-dec23/repo/docs/game_files_audit_and_wire.py",
+    "marker": "Game-derived"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-mars-dread-rig-dec23/repo/docs/generation_schema.json",
+    "marker": "local-only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-mars-dread-rig-dec23/repo/docs/gta5_leonida_nms_audit.py",
+    "marker": "local-only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-mars-dread-rig-dec23/repo/docs/gta5_tools_audit.py",
+    "marker": "local-only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-mars-dread-rig-dec23/repo/docs/nms_extract_pipeline.py",
+    "marker": "local-only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-mars-dread-rig-dec23/repo/docs/registry.json",
+    "marker": "local-only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-mars-dread-rig-dec23/repo/docs/xbox_readable_audit.py",
+    "marker": "local-only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-nms/README.md",
+    "marker": "Local only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-nms-gamepass-dec20/GAMEPASS_NMS_ROUTE_DEC20.md",
+    "marker": "local-only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-nms-gamepass-dec20/INSTALL_ATTEMPT_DEC20.md",
+    "marker": "local-only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-pull-registry-dec21/build_registry.py",
+    "marker": "local-only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-pull-registry-dec21/registry.json",
+    "marker": "local-only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-pull-registry-dec21/PULL_REGISTRY_DEC21.md",
+    "marker": "local-only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-pull-registry-dec21/landing_combined_dec21.json",
+    "marker": "local_only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-soreal-quality-dec23/so-real-sparse/AGENT-PING.md",
+    "marker": "local only"
+   },
+   {
+    "path": "/home/hatch/workspace/god-molecule-wave4c/repo/AGENTS.md",
+    "marker": "do not push"
+   }
+  ]
+ },
+ "your_files_duplicates": {
+  "method": "sha256 only files in your_files scope with a duplicate size (size-group prefilter), size>0",
+  "candidate_files_hashed": 2,
+  "groups": [
+   {
+    "size_each": 605776,
+    "sha256": "8bb08c4117c5c584558a36b3b769c2989fb4a20992765dcf68a8dfa2e8f18122",
+    "count": 2,
+    "paths": [
+     "/home/hatch/workspace/your_files/god-molecule-duet-kevin-line01-talk.mp4",
+     "/home/hatch/workspace/your_files/god-molecule-wave4c-kevin-talking-fresh-rhubarb.mp4"
+    ],
+    "redundant_bytes": 605776
+   }
+  ],
+  "group_count": 1,
+  "redundant_bytes": 605776
+ },
+ "symlinks_not_followed": [
+  {
+   "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/hgpak-venv/lib64",
+   "target": "lib"
+  },
+  {
+   "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/hgpak-venv/bin/python3",
+   "target": "/usr/bin/python3"
+  },
+  {
+   "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/hgpak-venv/bin/python",
+   "target": "python3"
+  },
+  {
+   "path": "/home/hatch/workspace/god-molecule-gta-nms-dec20/hgpak-venv/bin/python3.12",
+   "target": "python3"
+  },
+  {
+   "path": "/home/hatch/workspace/god-molecule-wave4a/work/mars_mouth_frames/meta.txt",
+   "target": "../mars_frames/meta.txt"
+  },
+  {
+   "path": "/home/hatch/workspace/god-molecule-wave4a/work/mars_mouth_frames/tri.bin",
+   "target": "../mars_frames/tri.bin"
+  },
+  {
+   "path": "/home/hatch/workspace/god-molecule-wave4a/work/mars_mouth_frames/cols.bin",
+   "target": "../mars_frames/cols.bin"
+  },
+  {
+   "path": "/home/hatch/workspace/god-molecule-wave4a/work/mars_mouth_frames/frames.bin",
+   "target": "../mars_frames/frames.bin"
+  }
+ ],
+ "errors": []
+}

@@ -1,0 +1,97 @@
+[
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/concept-of-food.blend",
+  "bytes": 5109252,
+  "sha256": "aa7fc7eabad924faf1f473906c87ad736d2da33251f6e00772e484edba1ff406"
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/ep02-props-master.blend",
+  "bytes": 39652120,
+  "sha256": "dbfbdc2ad9ab53937485d720d43ef4518f10825cc08037d1916960b6431ae181"
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/kevin-farm.blend",
+  "bytes": 17086544,
+  "sha256": "0de7b61010a58f6ba4b96c61cd18ed00e1e336a9a5162a296496ce425733cc19"
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/living-restaurant.blend",
+  "bytes": 5651772,
+  "sha256": "5d8d61fc297203c7a2059010fdbc96b6f6639208dc7bf3914c35d85ebc477b4e"
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/mars-head.blend",
+  "bytes": 11090312,
+  "sha256": "e575d9caf46f1eebe7b1f5f32374812ce6eb0c053ddf8529b0662f7e522a81ce"
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/sandwich-mirage.blend",
+  "bytes": 8426208,
+  "sha256": "88a95b291b7934cc41b3619140af67c370d3f4cb005ae1a429f3f24f088d8f1c"
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/service-bell.blend",
+  "bytes": 4144500,
+  "sha256": "1f2e60e5f6885b32f09519cbd3ace490fedf86efa7a47f59bcdbddb634c54ea1"
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/vulture-waiter.blend",
+  "bytes": 9346340,
+  "sha256": "ce725a19d21816b825eabd0a9ae8a9735acc0b64a8e13bc2b7b1ea614c4631ab"
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/concept-of-food.glb",
+  "bytes": 565072,
+  "sha256": "2e0513cdecc8b4abd0b7cfc1d625992acd947c756407a1178df76325a864163e"
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/kevin-farm.glb",
+  "bytes": 6077028,
+  "sha256": "b65f68b1beda0c91dad8661c4fdde64501fd660fcf15bdf76f6bcffd5c50b694"
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/living-restaurant.glb",
+  "bytes": 869976,
+  "sha256": "be8ee0dc16ac6402b6c7bb21cece13b33cf158da21b96b68286362851e9a6a4d"
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/mars-head.glb",
+  "bytes": 3794324,
+  "sha256": "b4fb3fa839b3339ec80ec0c072e3c37628506c3b6eb81dbc744669204aef30c2"
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/sandwich-mirage.glb",
+  "bytes": 1670956,
+  "sha256": "aa79d34cfe372538dab95481c962d2064d22c75d372f4c3bca55af679aef0d10"
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/service-bell.glb",
+  "bytes": 200224,
+  "sha256": "6590b4d0efcb6da13f3779cad2e733582cb6698a588567917fab071b886c65fe"
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/vulture-waiter.glb",
+  "bytes": 1921388,
+  "sha256": "4ba9746249a648c780880d62ed17ca9e24f2ca69c43b3e45e8d026db781ffc74"
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/cameo/cape-jones-spawn-walkmasc-capecloth-frontfix.glb",
+  "bytes": 48276016,
+  "sha256": "1674299887f8eb84dd81cdcac9a885766fc2049ba8d326523d9b6e76e9cf4acd"
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/cameo/pantera/classic_V6_warpfix.glb",
+  "bytes": 10065072,
+  "sha256": "4ed2503f24e1f33a6a114fe5ac0351fd383ff1c50aec73e3175271ac494fd13a"
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/fixed/curves_ep1.npz",
+  "bytes": 441032,
+  "sha256": "fb9fceaab47e667f187e55039136a885acbc42e3e11c5668c272a14959cea819"
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/fixed/curves_trim.npz",
+  "bytes": 165034,
+  "sha256": "52ecf6f0ef2ad16555c229cdd08a38f37ddcb6b0f567706181dd8d23c72bc053"
+ }
+]

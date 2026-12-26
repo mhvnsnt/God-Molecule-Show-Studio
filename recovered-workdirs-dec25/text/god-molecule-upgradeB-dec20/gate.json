@@ -1,0 +1,21 @@
+{
+ "cloth": {
+  "max_pen": 0.0,
+  "max_stretch": 0.7493477381040364,
+  "frames": 288
+ },
+ "scene": {
+  "min_spacing_m": 1.4748379629629633,
+  "max_rope_deflect_m": 0.10289395678200011,
+  "ring_clamp_events": 0,
+  "min_facing_dot_cape": 0.5299192642332048,
+  "min_facing_dot_pantera": 0.4694715627858908,
+  "shoulder_travel_m_max": 0.0825,
+  "crowd_instances": 99,
+  "frames": 288
+ },
+ "cape_tris": 134506,
+ "pantera_tris": 16683,
+ "crowd_lod_tris": 2005,
+ "notes": "crowd_instances and shoulder travel measured on stills pass, same choreo/girdle; cloth/rope/facing/spacing from simulate pass over 288 frames"
+}

@@ -1,0 +1,9 @@
+{
+ "max_strain": 0.060585838724130925,
+ "contacts": 893,
+ "head_contacts": 4169,
+ "max_pen_after_mm": 0.17423457883614796,
+ "tip_travel_mm_max": 64.03140083367724,
+ "tip_travel_mm_p95": 14.51281789087171,
+ "collision_radius_mm_med": 22.73911480487898
+}

@@ -1,0 +1,490 @@
+truncated False blobs 3692 bytes 1542194761
+TOP [('tools', 1870, 671.1), ('world', 658, 224.8), ('episode1-dec20', 432, 35.9), ('archive', 177, 195.0), ('production', 166, 30.0), ('docs', 149, 44.8), ('voice', 55, 251.5), ('assets', 35, 73.7), ('promo', 18, 1.4), ('ops', 14, 0.0), ('.trippedd_assets', 12, 7.5), ('face', 12, 1.3), ('mars-restored-dec23', 12, 0.3), ('.github', 10, 0.0), ('src', 10, 0.0), ('.mspawn', 6, 0.0), ('agent-ping-20261220', 5, 0.0), ('ai-body-replace', 5, 0.0), ('systems-layer-dec20', 5, 0.0), ('artifacts', 4, 0.0), ('infra', 4, 0.0), ('production_conversations', 4, 0.0), ('config', 3, 0.0), ('episode1-dec19', 3, 0.0), ('.env.example', 1, 0.0), ('.gitattributes', 1, 0.0), ('.gitignore', 1, 0.0), ('2026-09-11-oral-protrusion-gate (1).md', 1, 0.0), ('6b9612a8-1f78-4b39-96a6-175b9fb18fc3.png', 1, 2.3), ('AGENT-PING.md', 1, 0.0)]
+EXT [('.png', 1043, 514.8), ('.py', 705, 3.6), ('.json', 418, 3.2), ('.md', 416, 10.6), ('.jpg', 233, 46.5), ('.import', 220, 0.2), ('.glb', 78, 122.6), ('.blend', 39, 216.9), ('.mp4', 36, 30.1), ('.sha256', 36, 0.1), ('.log', 35, 0.0), ('.wav', 33, 128.8), ('(none)', 28, 18.0), ('.gdshader', 28, 0.0), ('.txt', 26, 0.0), ('.sh', 22, 0.0), ('.npy', 21, 18.3), ('.gd', 20, 0.4), ('.uid', 18, 0.0), ('.inp', 18, 33.2), ('.ass', 13, 0.0), ('.tscn', 13, 0.0), ('.pyc', 13, 0.2), ('.godot', 12, 0.0), ('.npz', 12, 40.3), ('.c', 11, 0.2), ('.err', 10, 0.0), ('.h', 9, 0.3), ('.bat', 8, 0.0), ('.yml', 7, 0.0), ('.tsx', 7, 0.0), ('.ipynb', 6, 0.1), ('.js', 6, 0.9), ('.html', 5, 0.0), ('.bin', 5, 32.8), ('.b64', 5, 6.4), ('.ts', 4, 0.0), ('.gltf', 4, 0.0), ('.zip', 3, 11.4), ('.yaml', 3, 0.0)]
+
+==EP1 440 files 36.0MB
+       2337 agent-ping-20261220/cape-ep01-actual-material.md
+       9574 docs/SCIENCE_CHECK_PROMO_EP1.md
+       6917 docs/episode2-reusable-pack-dec20/env-settings/TIMELINE_COHERENT_V2_DEC20.md
+      11357 episode1-dec19/CROSSOVER-BIBLE.md
+       9795 episode1-dec19/DUET_INVENTORY.md
+       4833 episode1-dec19/EP1_TRANSCRIPT.md
+        353 episode1-dec20/coherent-v2/MANIFEST.txt
+       2137 episode1-dec20/coherent-v2/SYSTEMS_PULL_REGISTRY.md
+       6917 episode1-dec20/coherent-v2/TIMELINE_COHERENT_V2_DEC20.md
+        564 episode1-dec20/coherent-v2/b1.ass
+        559 episode1-dec20/coherent-v2/b2.ass
+        561 episode1-dec20/coherent-v2/b3.ass
+        541 episode1-dec20/coherent-v2/b4.ass
+        607 episode1-dec20/coherent-v2/b5.ass
+       4198 episode1-dec20/coherent-v2/build_coherent_v2.py
+       5790 episode1-dec20/env-quality/REPORT.md
+        552 episode1-dec20/ep02-3d-dec22/LICENSES.md
+      52569 episode1-dec20/ep02-3d-dec22/MANIFEST.json
+        916 episode1-dec20/ep02-3d-dec22/MANIFEST.sha256
+        271 episode1-dec20/ep02-3d-dec22/OWNER_NOTES.md
+       3836 episode1-dec20/ep02-3d-dec22/README.md
+       4830 episode1-dec20/ep02-3d-dec22/REPORT.md
+      57794 episode1-dec20/ep02-3d-dec22/build_props.py
+     440219 episode1-dec20/ep02-3d-dec22/contact-sheet-side.png
+     909178 episode1-dec20/ep02-3d-dec22/contact-sheet.png
+     185347 episode1-dec20/ep02-3d-dec22/god-molecule-ep02-3d-dec22-contact.jpg
+      22854 episode1-dec20/ep02-3d-dec22/prop_manifest.json
+       9402 episode1-dec20/ep02-3d-dec22/rerender_3d.py
+        641 episode1-dec20/ep02-3d-v2-dec22/MANIFEST.sha256
+      12018 episode1-dec20/ep02-3d-v2-dec22/OFFICIAL_RIGS.md
+       5539 episode1-dec20/ep02-3d-v2-dec22/REMAINING_BATCHES.md
+       1024 episode1-dec20/ep02-3d-v2-dec22/REPORT_V2.md
+       4312 episode1-dec20/ep02-3d-v2-dec22/gate_no_square_crop.py
+     429048 episode1-dec20/ep02-3d-v2-dec22/god-molecule-ep02-3d-v2-dec22-contact.jpg
+     231190 episode1-dec20/ep02-3d-v2-dec22/god-molecule-ep02-3d-v2-dec22-sidebyside.jpg
+      14259 episode1-dec20/ep02-3d-v2-dec22/rerender_3d_v2.py
+       1004 episode1-dec20/ep02-chunks/MANIFEST.sha256
+       4348 episode1-dec20/ep02-chunks/REPORT.md
+     157579 episode1-dec20/ep02-chunks/contact-full.jpg
+       1440 episode1-dec20/ep02-chunks/ep02-chunk2.ass
+       1416 episode1-dec20/ep02-chunks/ep02-chunk3.ass
+       1341 episode1-dec20/ep02-chunks/ep02-chunk4.ass
+       1015 episode1-dec20/ep02-chunks/ep02-chunk5.ass
+        548 episode1-dec20/ep02-chunks/ep02-chunk6.ass
+       3694 episode1-dec20/ep02-chunks/src/assemble_full.py
+      32194 episode1-dec20/ep02-chunks/src/build_chunks.py
+       2088 episode1-dec20/ep02-chunks/src/gen_kevin_rest.py
+       4210 episode1-dec20/ep02-chunks/timeline.json
+       1775 episode1-dec20/ep02-chunks/voice/kevin_lines_rest.json
+       1237 episode1-dec20/ep02-cut/MANIFEST.sha256
+       3752 episode1-dec20/ep02-cut/REPORT.md
+     297588 episode1-dec20/ep02-cut/contact.jpg
+       1762 episode1-dec20/ep02-cut/ep02-clean.ass
+       5088 episode1-dec20/ep02-cut/src/assemble_ep02.py
+      11055 episode1-dec20/ep02-cut/src/build_ep02.py
+       1401 episode1-dec20/ep02-cut/src/gen_kevin.py
+       1294 episode1-dec20/ep02-cut/src/patch_ep02.py
+       2850 episode1-dec20/ep02-cut/src/remix_audio.py
+       1122 episode1-dec20/ep02-cut/timeline.json
+     224300 episode1-dec20/ep02-cut/voice/K2-01.wav
+      93228 episode1-dec20/ep02-cut/voice/K2-02.wav
+     127020 episode1-dec20/ep02-cut/voice/K2-03.wav
+      64556 episode1-dec20/ep02-cut/voice/K2-04.wav
+      75820 episode1-dec20/ep02-cut/voice/K2-05.wav
+        477 episode1-dec20/ep02-cut/voice/kevin_lines.json
+        358 episode1-dec20/ep02-voice-dec22/MANIFEST.sha256
+       1841 episode1-dec20/ep02-voice-dec22/RECORDING_SHEET_EP02.md
+       5606 episode1-dec20/ep02-voice-dec22/REMAINING_BATCHES.md
+       1006 episode1-dec20/ep02-voice-dec22/VOICE_DECISIONS_EP02.md
+       1234 episode1-dec20/ep02-voice-dec22/voice_registry_ep02.json
+       1457 episode1-dec20/godot-kevin-mars/MANIFEST.sha256
+       7146 episode1-dec20/godot-kevin-mars/REPORT.md
+      11265 episode1-dec20/godot-kevin-mars/build_skeletal_glb.py
+       6029 episode1-dec20/godot-kevin-mars/gate_check.py
+        101 episode1-dec20/godot-kevin-mars/gate_metrics.json
+     116283 episode1-dec20/godot-kevin-mars/god-molecule-godot-kevin-mars-contact-dec21.jpg
+       1902 episode1-dec20/godot-kevin-mars/make_pack.py
+       1464 episode1-dec20/godot-kevin-mars/project/assets/kevin_rhubarb.json
+      25105 episode1-dec20/godot-kevin-mars/project/main.gd
+        178 episode1-dec20/godot-kevin-mars/project/main.tscn
+        464 episode1-dec20/godot-kevin-mars/project/project.godot
+        890 episode1-dec20/godot-kevin-mars/project/telemetry.json
+       3297 episode1-dec20/godot-kevin-mars/skeletal_build_report.json
+       1222 episode1-dec20/godot-physics/MANIFEST.sha256
+       3690 episode1-dec20/godot-physics/REPORT.md
+     317052 episode1-dec20/godot-physics/contact.jpg
+       1428 episode1-dec20/godot-physics/gate_check.py
+         43 episode1-dec20/godot-physics/gate_metrics.json
+       3573 episode1-dec20/godot-physics/gen_presets.py
+        838 episode1-dec20/godot-physics/install_addons.sh
+        854 episode1-dec20/godot-physics/project/canopy_sway.gdshader
+      22850 episode1-dec20/godot-physics/project/main.gd
+        181 episode1-dec20/godot-physics/project/main.tscn
+      14729 episode1-dec20/godot-physics/project/planet_presets.json
+       1157 episode1-dec20/godot-physics/project/project.godot
+       2455 episode1-dec20/godot-physics/project/telemetry.json
+       2244 episode1-dec20/godot-physics/project/water_fallback.gdshader
+     109036 episode1-dec20/godot-physics/sidebyside.jpg
+        695 episode1-dec20/godot-realtime/MANIFEST.sha256
+       2575 episode1-dec20/godot-realtime/REPORT.md
+      61903 episode1-dec20/godot-realtime/contact.jpg
+        838 episode1-dec20/godot-realtime/install_addons.sh
+      13200 episode1-dec20/godot-realtime/project/main.gd
+        181 episode1-dec20/godot-realtime/project/main.tscn
+       1018 episode1-dec20/godot-realtime/project/project.godot
+        343 episode1-dec20/godot-realtime/project/telemetry.json
+       2063 episode1-dec20/godot-realtime/project/water_fallback.gdshader
+       3201 episode1-dec20/godot-world-v2/MANIFEST.sha256
+       4615 episode1-dec20/godot-world-v2/REPORT.md
+       4856 episode1-dec20/godot-world-v2/build_lod2.py
+    1205778 episode1-dec20/godot-world-v2/contact.jpg
+       3716 episode1-dec20/godot-world-v2/gate_check.py
+         43 episode1-dec20/godot-world-v2/gate_metrics.json
+        100 episode1-dec20/godot-world-v2/lod2_report.json
+       1363 episode1-dec20/godot-world-v2/make_proof.py
+     528304 episode1-dec20/godot-world-v2/project/assets/island_tree_02/textures/island_tree_02_branches_diff_1k.jpg
+     738738 episode1-dec20/godot-world-v2/project/assets/island_tree_02/textures/island_tree_02_diff_1k.jpg
+     191886 episode1-dec20/godot-world-v2/project/assets/island_tree_02/textures/island_tree_02_leaves_diff_1k.jpg
+        854 episode1-dec20/godot-world-v2/project/canopy_sway.gdshader
+         20 episode1-dec20/godot-world-v2/project/canopy_sway.gdshader.uid
+ ... 320 more
+
+==EP2 79 files 4.0MB
+       1920 docs/episode2-reusable-pack-dec20/MANIFEST.sha256
+       1929 docs/episode2-reusable-pack-dec20/README_EPISODE2_REUSE.md
+      16679 docs/episode2-reusable-pack-dec20/env-settings/GOD-MOLECULE-UNIFIED-BIBLE.md
+       1699 docs/episode2-reusable-pack-dec20/env-settings/GTA_CLASS_BASE_RESKIN.md
+      21217 docs/episode2-reusable-pack-dec20/env-settings/PRODUCTION_BIBLE.md
+       9079 docs/episode2-reusable-pack-dec20/env-settings/QUALITY_LAW.md
+      19603 docs/episode2-reusable-pack-dec20/env-settings/RESEARCH_PULL_LIST.md
+       6259 docs/episode2-reusable-pack-dec20/env-settings/SHOW_BIBLE_DIRECTION.md
+       6917 docs/episode2-reusable-pack-dec20/env-settings/TIMELINE_COHERENT_V2_DEC20.md
+      16025 docs/episode2-reusable-pack-dec20/env-settings/seed_registry.json
+       6333 docs/episode2-reusable-pack-dec20/gates/QUALITY_GATE.md
+       9079 docs/episode2-reusable-pack-dec20/gates/QUALITY_LAW.md
+       2653 docs/episode2-reusable-pack-dec20/leonida/GAPC_CHUNK01_BEFORE_AS_IS.md
+       3288 docs/episode2-reusable-pack-dec20/leonida/LEONIDA_HELD_INVENTORY_AS_IS.md
+      18455 docs/episode2-reusable-pack-dec20/systems/PULL_REGISTRY.md
+       2556 docs/episode2-reusable-pack-dec20/systems/SYSTEMS_PULL_REGISTRY.md
+       5502 docs/episode2-reusable-pack-dec20/systems/renderer_paths.json
+       8830 docs/episode2-reusable-pack-dec20/systems/textures_manifest.json
+       4763 docs/episode2-reusable-pack-dec20/voice-post/POST_CHAIN_AS_IS_DEC20.md
+      10188 docs/episode2-reusable-pack-dec20/voice-post/REGISTRY_MUSIC_VOICES_SFX.md
+       1688 docs/episodes/README_EP02_EP03_DRAFTS_DEC20.md
+      20572 docs/episodes/ep02-the-customer-is-always-right/EP02_SCRIPT_THE_CUSTOMER_IS_ALWAYS_RIGHT.md
+     298664 docs/episodes/ep02-the-customer-is-always-right/EP02_STORYBOARD.png
+        552 episode1-dec20/ep02-3d-dec22/LICENSES.md
+      52569 episode1-dec20/ep02-3d-dec22/MANIFEST.json
+        916 episode1-dec20/ep02-3d-dec22/MANIFEST.sha256
+        271 episode1-dec20/ep02-3d-dec22/OWNER_NOTES.md
+       3836 episode1-dec20/ep02-3d-dec22/README.md
+       4830 episode1-dec20/ep02-3d-dec22/REPORT.md
+      57794 episode1-dec20/ep02-3d-dec22/build_props.py
+     440219 episode1-dec20/ep02-3d-dec22/contact-sheet-side.png
+     909178 episode1-dec20/ep02-3d-dec22/contact-sheet.png
+     185347 episode1-dec20/ep02-3d-dec22/god-molecule-ep02-3d-dec22-contact.jpg
+      22854 episode1-dec20/ep02-3d-dec22/prop_manifest.json
+       9402 episode1-dec20/ep02-3d-dec22/rerender_3d.py
+        641 episode1-dec20/ep02-3d-v2-dec22/MANIFEST.sha256
+      12018 episode1-dec20/ep02-3d-v2-dec22/OFFICIAL_RIGS.md
+       5539 episode1-dec20/ep02-3d-v2-dec22/REMAINING_BATCHES.md
+       1024 episode1-dec20/ep02-3d-v2-dec22/REPORT_V2.md
+       4312 episode1-dec20/ep02-3d-v2-dec22/gate_no_square_crop.py
+     429048 episode1-dec20/ep02-3d-v2-dec22/god-molecule-ep02-3d-v2-dec22-contact.jpg
+     231190 episode1-dec20/ep02-3d-v2-dec22/god-molecule-ep02-3d-v2-dec22-sidebyside.jpg
+      14259 episode1-dec20/ep02-3d-v2-dec22/rerender_3d_v2.py
+       1004 episode1-dec20/ep02-chunks/MANIFEST.sha256
+       4348 episode1-dec20/ep02-chunks/REPORT.md
+     157579 episode1-dec20/ep02-chunks/contact-full.jpg
+       1440 episode1-dec20/ep02-chunks/ep02-chunk2.ass
+       1416 episode1-dec20/ep02-chunks/ep02-chunk3.ass
+       1341 episode1-dec20/ep02-chunks/ep02-chunk4.ass
+       1015 episode1-dec20/ep02-chunks/ep02-chunk5.ass
+        548 episode1-dec20/ep02-chunks/ep02-chunk6.ass
+       3694 episode1-dec20/ep02-chunks/src/assemble_full.py
+      32194 episode1-dec20/ep02-chunks/src/build_chunks.py
+       2088 episode1-dec20/ep02-chunks/src/gen_kevin_rest.py
+       4210 episode1-dec20/ep02-chunks/timeline.json
+       1775 episode1-dec20/ep02-chunks/voice/kevin_lines_rest.json
+       1237 episode1-dec20/ep02-cut/MANIFEST.sha256
+       3752 episode1-dec20/ep02-cut/REPORT.md
+     297588 episode1-dec20/ep02-cut/contact.jpg
+       1762 episode1-dec20/ep02-cut/ep02-clean.ass
+       5088 episode1-dec20/ep02-cut/src/assemble_ep02.py
+      11055 episode1-dec20/ep02-cut/src/build_ep02.py
+       1401 episode1-dec20/ep02-cut/src/gen_kevin.py
+       1294 episode1-dec20/ep02-cut/src/patch_ep02.py
+       2850 episode1-dec20/ep02-cut/src/remix_audio.py
+       1122 episode1-dec20/ep02-cut/timeline.json
+     224300 episode1-dec20/ep02-cut/voice/K2-01.wav
+      93228 episode1-dec20/ep02-cut/voice/K2-02.wav
+     127020 episode1-dec20/ep02-cut/voice/K2-03.wav
+      64556 episode1-dec20/ep02-cut/voice/K2-04.wav
+      75820 episode1-dec20/ep02-cut/voice/K2-05.wav
+        477 episode1-dec20/ep02-cut/voice/kevin_lines.json
+        358 episode1-dec20/ep02-voice-dec22/MANIFEST.sha256
+       1841 episode1-dec20/ep02-voice-dec22/RECORDING_SHEET_EP02.md
+       5606 episode1-dec20/ep02-voice-dec22/REMAINING_BATCHES.md
+       1006 episode1-dec20/ep02-voice-dec22/VOICE_DECISIONS_EP02.md
+       1234 episode1-dec20/ep02-voice-dec22/voice_registry_ep02.json
+       1541 systems-layer-dec20/SYSTEMS_LAYER_PRESET_EP2.md
+       5918 tools/animation-kit/pose-extract/batch_ep02.py
+
+==TIMELINE_EDL 27 files 0.1MB
+       6917 docs/episode2-reusable-pack-dec20/env-settings/TIMELINE_COHERENT_V2_DEC20.md
+       2653 docs/episode2-reusable-pack-dec20/leonida/GAPC_CHUNK01_BEFORE_AS_IS.md
+       6917 episode1-dec20/coherent-v2/TIMELINE_COHERENT_V2_DEC20.md
+        564 episode1-dec20/coherent-v2/b1.ass
+        559 episode1-dec20/coherent-v2/b2.ass
+        561 episode1-dec20/coherent-v2/b3.ass
+        541 episode1-dec20/coherent-v2/b4.ass
+        607 episode1-dec20/coherent-v2/b5.ass
+       4348 episode1-dec20/ep02-chunks/REPORT.md
+       1440 episode1-dec20/ep02-chunks/ep02-chunk2.ass
+       1416 episode1-dec20/ep02-chunks/ep02-chunk3.ass
+       1341 episode1-dec20/ep02-chunks/ep02-chunk4.ass
+       1015 episode1-dec20/ep02-chunks/ep02-chunk5.ass
+        548 episode1-dec20/ep02-chunks/ep02-chunk6.ass
+       3694 episode1-dec20/ep02-chunks/src/assemble_full.py
+      32194 episode1-dec20/ep02-chunks/src/build_chunks.py
+       2088 episode1-dec20/ep02-chunks/src/gen_kevin_rest.py
+       4210 episode1-dec20/ep02-chunks/timeline.json
+       1775 episode1-dec20/ep02-chunks/voice/kevin_lines_rest.json
+       1762 episode1-dec20/ep02-cut/ep02-clean.ass
+       1122 episode1-dec20/ep02-cut/timeline.json
+        472 episode1-dec20/kevin-mars-wave3/wave3-clean.ass
+       2885 promo/redo-real3d-dec19/promo.ass
+       1305 promo/redo-real3d-dec19/subtitle_gate.py
+       8461 voice/mars/owner-lines/edl.json
+       5111 voice/mars/owner-lines/promo_timeline.json
+       2150 voice/mars/owner-lines/transcript.srt
+
+==BLEND_GODOT 64 files 216.9MB
+     860756 .trippedd_assets/mars_source_1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl.blend
+    1993560 .trippedd_assets/mars_source_1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl_proxy.blend
+   37134524 archive/work_container_dec18/kevin/kevin_face_a.blend
+   38941508 archive/work_container_dec18/kevin/kevin_face_b.blend
+   12299066 archive/work_container_dec18/stream2/derived/proper_v1/MARS_LOD2_proper.blend
+    8133082 archive/work_container_dec18/stream2/derived/proper_v1/_work_remeshed.blend
+   24703324 archive/work_container_dec18/stream2/derived/proper_v2/MARS_proper_v2.blend
+   12338033 archive/work_container_dec18/stream2/derived/proper_v2/_work_cut.blend
+   12668940 archive/work_container_dec18/stream2/derived/proper_v2/_work_fitted.blend
+   35487713 assets/characters/kevin/face_rig/kevin_face_c.blend
+        178 episode1-dec20/godot-kevin-mars/project/main.tscn
+        464 episode1-dec20/godot-kevin-mars/project/project.godot
+        181 episode1-dec20/godot-physics/project/main.tscn
+       1157 episode1-dec20/godot-physics/project/project.godot
+        181 episode1-dec20/godot-realtime/project/main.tscn
+       1018 episode1-dec20/godot-realtime/project/project.godot
+        181 episode1-dec20/godot-world-v2/project/main.tscn
+       1157 episode1-dec20/godot-world-v2/project/project.godot
+        181 episode1-dec20/godot-world/project/main.tscn
+       1157 episode1-dec20/godot-world/project/project.godot
+        133 mars-restored-dec23/rig/mars_restored_rig_dec23.blend
+        351 production/dec21-lanes/world/godot/main.tscn
+        153 production/dec21-lanes/world/godot/project.godot
+        178 systems-layer-dec20/godot/main.tscn
+        465 systems-layer-dec20/godot/project.godot
+    7146292 tools/character/Marshead_rigged_v1.blend
+        133 tools/character/mars-dec2026/MARS_LOD2_mouth_v2.blend
+        133 tools/character/mars-dec2026/MARS_LOD2_mouth_v3.blend
+        133 tools/character/mars-dec2026/MARS_LOD2_mouth_v3b.blend
+        133 tools/character/mars-dec2026/MARS_LOD2_mouth_v3c.blend
+        133 tools/character/mars-dec2026/MARS_LOD2_oral.blend
+        132 tools/character/mars-dec2026/MARS_LOD2_textured.blend
+        132 tools/character/mars-dec2026/MARS_LOD2_v2.blend
+        132 tools/character/mars-dec2026/MARS_LOD2_v3_holefilled.blend
+        132 tools/character/mars-dec2026/MARS_LOD2_v4_voxel.blend
+        133 tools/character/mars-dec2026/proper_v1/MARS_LOD2_proper.blend
+        132 tools/character/mars-dec2026/proper_v1/_work_remeshed.blend
+        132 tools/character/mars-dec2026/proper_v1/decimate_only.blend
+        133 tools/character/mars-dec2026/proper_v1/weld_fill_attempt.blend
+        133 tools/character/mars-dec2026/proper_v2/MARS_proper_v2.blend
+        133 tools/character/mars-dec2026/proper_v2/MARS_proper_v2_clip.blend
+        133 tools/character/mars-dec2026/proper_v2/MARS_proper_v2_eyes_fixed.blend
+        133 tools/character/mars-dec2026/proper_v2/MARS_proper_v2_hair.blend
+        133 tools/character/mars-dec2026/proper_v2/MARS_proper_v2_hair_clip.blend
+        133 tools/character/mars-dec2026/proper_v2/_test_boolean.blend
+        133 tools/character/mars-dec2026/proper_v2/_test_cut.blend
+        133 tools/character/mars-dec2026/proper_v2/_work_cut.blend
+        133 tools/character/mars-dec2026/proper_v2/_work_fitted.blend
+   25163630 tools/character/mars-dec2026/rebuild_dec18/MARS_proper_v2_auto.blend
+        133 tools/character/mars-dec2026/v3_clean/MARS_LOD2_v3clean.blend
+        132 tools/character/mars-dec2026/v3_clean/_work_remeshed.blend
+        133 tools/character/mars-dec2026/v3_clean/_work_remeshed_v0p002_1p24M.blend
+        133 tools/character/mars-dec2026/v3_clean/_work_source_import.blend
+        155 world/flora-fauna-dec23/project/contact.tscn
+        174 world/flora-fauna-dec23/project/main.tscn
+        808 world/flora-fauna-dec23/project/project.godot
+        192 world/godot_streaming/main.tscn
+        580 world/godot_streaming/project.godot
+        174 world/laneE-worlds-dec23/project/main.tscn
+        612 world/laneE-worlds-dec23/project/project.godot
+        174 world/procedural-fix-dec23/project/main.tscn
+        612 world/procedural-fix-dec23/project/project.godot
+        174 world/soreal-quality-dec23/project/main.tscn
+        567 world/soreal-quality-dec23/project/project.godot
+
+==AUDIO 33 files 128.8MB
+     261164 assets/characters/kevin/face_rig/voice/kevin_line01.wav
+     224300 episode1-dec20/ep02-cut/voice/K2-01.wav
+      93228 episode1-dec20/ep02-cut/voice/K2-02.wav
+     127020 episode1-dec20/ep02-cut/voice/K2-03.wav
+      64556 episode1-dec20/ep02-cut/voice/K2-04.wav
+      75820 episode1-dec20/ep02-cut/voice/K2-05.wav
+     238636 tools/character/mars-dec2026/rebuild_dec18/round3/mars/mars_line01.wav
+     170444 tools/voice/kokoro_test.wav
+     134700 tools/voice/piper_test.wav
+     333868 voice/ab/kevin_kokoro_am_adam.wav
+     388140 voice/ab/kevin_kokoro_am_michael.wav
+     368684 voice/ab/kevin_kokoro_am_puck.wav
+     299052 voice/ab/mars_kokoro_am_fenrir.wav
+     304172 voice/ab/mars_kokoro_am_onyx.wav
+     321580 voice/ab/mars_kokoro_bm_george.wav
+    2146638 voice/chains/examples/atmospheric.wav
+    1728078 voice/chains/examples/distorted.wav
+    1881678 voice/chains/examples/dramatic.wav
+    1874958 voice/chains/examples/god-voice-1.wav
+    2007438 voice/chains/examples/god-voice-2.wav
+    1877262 voice/chains/examples/musical.wav
+    1783758 voice/chains/examples/underwater.wav
+    9258274 voice/mars/owner-lines/mastered/mars_layers_mastered.wav
+    6609702 voice/mars/owner-lines/mastered/mars_line1_mastered.wav
+    9432102 voice/mars/owner-lines/mastered/mars_line2_mastered.wav
+    9388902 voice/mars/owner-lines/mastered/mars_line3_mastered.wav
+    7243302 voice/mars/owner-lines/mastered/mars_line4_mastered.wav
+   33537702 voice/mars/owner-lines/mastered/mars_promo_sequence_mastered.wav
+    8410752 voice/mars/owner-lines/raw/becomes_real_6_29d7.wav
+    7281792 voice/mars/owner-lines/raw/darkest_fears_line_2_2_dn0t.wav
+    6886656 voice/mars/owner-lines/raw/let_me_show_u_line_1_0_cqkl.wav
+    7676928 voice/mars/owner-lines/raw/the_molecule_line_3_1_eqwm.wav
+    6322176 voice/mars/owner-lines/raw/you_are_real_line_4_3_shee.wav
+
+==VIDEO 36 files 30.1MB
+       7145 .trippedd_assets/mars_source_1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl_proxy_render.mp4
+       9143 .trippedd_assets/mars_source_1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl_render.mp4
+     605776 assets/characters/kevin/face_rig/renders/kevin_line01_kokoro_fresh_rhubarb_talking.mp4
+     311186 assets/characters/kevin/face_rig/renders/kevin_line01_kokoro_talking.mp4
+     482862 assets/characters/kevin/face_rig/renders/kevin_line01_talking.mp4
+     156521 docs/peanut-interior-dec23/proof/peanut_interior_proof.mp4
+     772828 episode1-dec20/peanut-topology-dec23/proof/peanut_topology_talk.mp4
+        133 episode1-dec20/world-upgrade/god-molecule-world-upgrade-cards-dec20.mp4
+        133 episode1-dec20/world-upgrade/god-molecule-world-upgrade-clean-dec20.mp4
+        132 episode1-dec20/world-upgrade/god-molecule-world-upgrade-sidebyside-dec20.mp4
+        131 face/gnm/proof/gnm_dial_performance.mp4
+        132 mars-restored-dec23/proof/god-molecule-mars-restored-dec23.mp4
+      91090 production/kevin-eyes-mouth-v2-dec23/proof/kevin_eyes_mouth_v2_proof.mp4
+     519980 production/kevin-eyes-seated-v3-dec23/proof/kevin_eyes_seated_v3_proof.mp4
+      56700 production/kevin-eyes-v4-dec23/proof/kevin_eyes_v4_proof.mp4
+      42633 production/kevin-eyes-v5-dec23/proof/kevin_eyes_v5_proof.mp4
+      30857 production/kevin-eyes-v6-dec23/proof/kevin_eyes_v6_proof.mp4
+     118563 production/kevin-face-interior-dec23/proof/kevin_face_candidate_proof.mp4
+        133 promo/god-molecule-wave4d-promo-dec19.mp4
+     115298 tools/animation-kit/ebsynth/test-proof/test-output.mp4
+        131 tools/character/mars-dec2026/proper_v2/renders/mars_hair_proof.mp4
+        131 tools/character/mars-dec2026/proper_v2/renders/mars_proper_v2_proof.mp4
+      64250 tools/character/mars-dec2026/rebuild_dec18/renders_round2/mars_round2_clip.mp4
+     333070 tools/character/mars-dec2026/rebuild_dec18/round3/mars/mars_line01_talk.mp4
+        130 tools/character/wave4a-dec19/proof/god-molecule-wave4a-kevin-shirt.mp4
+        131 tools/character/wave4a-dec19/proof/god-molecule-wave4a-mars-mouth-lid-dreads.mp4
+    1835529 tools/puppet/wizard-rig-proof/ashes/proofs/ashes-turnfix-turn-nod-20261029.mp4
+     782296 tools/puppet/wizard-rig-proof/ashes/proofs/ashes-turnfix2-turn-nod-20261029.mp4
+     142396 tools/puppet/wizard-rig-proof/ashes/proofs/ashes_braidfix_turn_nod_20261029.mp4
+    1734964 voice/ab/god-molecule-voice-ab-kokoro-dec19.mp4
+    1742493 voice/ab/god-molecule-wave4c-voice-ab.mp4
+        132 world/flora-fauna-dec23/proof/god-molecule-flora-fauna-dec23.mp4
+    8953387 world/god_molecule_nested/renders/god-molecule-dive-v3-solid-loop-dec19.mp4
+    6258975 world/god_molecule_nested/renders/god_molecule_dive.mp4
+    4940425 world/god_molecule_nested/renders/god_molecule_dive_cycles.mp4
+        132 world/godot_streaming/proof/god-molecule-wave4b-nested-world-streaming-dec19.mp4
+
+==RENDER_EDIT_SCRIPTS 207 files 1.4MB
+        500 archive/work_container_dec18/stream2/derived/proper_v1/import_and_render.py
+      14889 archive/work_container_dec18/stream2/derived/proper_v2/scripts/build_b_fit.py
+       5889 archive/work_container_dec18/stream2/derived/proper_v2/scripts/build_e_lidskin.py
+       4932 archive/work_container_dec18/stream2/derived/proper_v2/scripts/build_eyes_fixed.py
+       5790 archive/work_container_dec18/stream2/derived/proper_v2/scripts/build_hair.py
+       7644 archive/work_container_dec18/stream2/derived/proper_v2/scripts/build_mouth_v3.py
+       7246 archive/work_container_dec18/stream2/derived/proper_v2/scripts/build_mouth_v3b.py
+       5430 archive/work_container_dec18/stream2/derived/proper_v2/scripts/build_mouth_v3c.py
+       1990 archive/work_container_dec18/stream2/derived/proper_v2/scripts/build_mouth_v3c2.py
+       1854 archive/work_container_dec18/stream2/derived/proper_v2/scripts/diag_eye_render.py
+       5053 archive/work_container_dec18/stream2/derived/proper_v2/scripts/render_clip.py
+       2157 archive/work_container_dec18/stream2/derived/proper_v2/scripts/render_hair_clip.py
+       2708 archive/work_container_dec18/stream2/derived/proper_v2/scripts/render_hair_stills.py
+       4973 archive/work_container_dec18/stream2/derived/proper_v2/scripts/render_stills.py
+       1727 archive/work_container_dec18/stream2/derived/proper_v2/scripts/test_jaw_render_v3.py
+       4117 archive/work_container_dec18/stream2/derived/scripts/render_eye_markers.py
+       2018 archive/work_container_dec18/stream2/derived/scripts/render_eye_measure_ortho.py
+       1668 archive/work_container_dec18/stream2/derived/scripts/render_jaw_open.py
+       2276 archive/work_container_dec18/stream2/derived/scripts/render_mouth_v2.py
+       2522 archive/work_container_dec18/stream2/derived/scripts/render_mouth_v2_closeup.py
+       2010 archive/work_container_dec18/stream2/derived/scripts/render_mouth_v2_closeup2.py
+       4999 archive/work_container_dec18/stream2/derived/scripts/render_mouth_v3.py
+       6426 archive/work_container_dec18/stream2/derived/scripts/render_mouth_v3b.py
+       6426 archive/work_container_dec18/stream2/derived/scripts/render_mouth_v3c.py
+       2244 archive/work_container_dec18/stream2/derived/scripts/render_source_ab.py
+       2556 archive/work_container_dec18/stream2/derived/scripts/render_v2_front.py
+       5890 assets/characters/kevin/face_rig/scripts/kevin_export.py
+       2044 assets/characters/kevin/face_rig/scripts/kevin_frames_export.py
+      15327 build_mars_oral_bridge (1).py
+      16555 docs/peanut-interior-dec23/src/build_interior.py
+        414 docs/peanut-interior-dec23/src/export_glb.py
+       4198 episode1-dec20/coherent-v2/build_coherent_v2.py
+      57794 episode1-dec20/ep02-3d-dec22/build_props.py
+       9402 episode1-dec20/ep02-3d-dec22/rerender_3d.py
+      14259 episode1-dec20/ep02-3d-v2-dec22/rerender_3d_v2.py
+       3694 episode1-dec20/ep02-chunks/src/assemble_full.py
+      32194 episode1-dec20/ep02-chunks/src/build_chunks.py
+       5088 episode1-dec20/ep02-cut/src/assemble_ep02.py
+      11055 episode1-dec20/ep02-cut/src/build_ep02.py
+      11265 episode1-dec20/godot-kevin-mars/build_skeletal_glb.py
+       4856 episode1-dec20/godot-world-v2/build_lod2.py
+      11733 episode1-dec20/godot-world/build_assets.py
+      11964 episode1-dec20/kevin-approved-rig/controllers/build_v6_weights.py
+       5446 episode1-dec20/kevin-approved-rig/controllers/render_fullanim.py
+       2203 episode1-dec20/kevin-armfinger/assemble.sh
+      11306 episode1-dec20/kevin-armfinger/render_armfinger.py
+       3624 episode1-dec20/kevin-clean-turn/render_clean.py
+       5446 episode1-dec20/kevin-fullanim/render_fullanim.py
+      11964 episode1-dec20/kevin-knee/build_v6_weights.py
+       5964 episode1-dec20/kevin-knee/render_proof.py
+       2153 episode1-dec20/kevin-mars-native24/assemble.sh
+      10508 episode1-dec20/kevin-mars-native24/render_native24.py
+       2237 episode1-dec20/kevin-mars-nextcut-native24/assemble.sh
+      16562 episode1-dec20/kevin-mars-nextcut-native24/render_nextcut.py
+       4580 episode1-dec20/kevin-mars-wave3/assemble.py
+      23998 episode1-dec20/kevin-mars-wave3/render_wave3.py
+       3189 episode1-dec20/kevin-turn/render_turn.py
+      10658 episode1-dec20/kevin-walk-hip/build_hip_weights.py
+       5656 episode1-dec20/kevin-walk-hip/render_closeup.py
+       2473 episode1-dec20/leonida-textured-laneD/assemble_after.py
+        491 episode1-dec20/leonida-textured-laneD/render_evens.py
+        535 episode1-dec20/leonida-textured-laneD/render_plates.py
+        477 episode1-dec20/peanut-collision-dec22/src/export_glb.py
+      11624 episode1-dec20/peanut-dec22/build_rig.py
+        393 episode1-dec20/peanut-dec22/export_glb.py
+      13365 episode1-dec20/peanut-fix-dec22/src/build_gnm_rig.py
+        406 episode1-dec20/peanut-fix-dec22/src/export_glb.py
+      11562 episode1-dec20/peanut-gnm-dec22/build_gnm_rig.py
+        406 episode1-dec20/peanut-gnm-dec22/export_glb.py
+       2175 episode1-dec20/planet-color-presets/build_presets.py
+      20186 episode1-dec20/planet-colors/build_colors.py
+       4391 episode1-dec20/static-hair-live3d/assemble.py
+      15306 episode1-dec20/static-hair-live3d/render_cuts.py
+       8371 episode1-dec20/world-upgrade/src/assemble.py
+       1183 episode1-dec20/world-upgrade/src/export_raw.py
+       9428 episode1-dec20/world-v2-dec21/src/assemble.py
+       1183 episode1-dec20/world-v2-dec21/src/export_raw.py
+       8506 episode1-dec20/world-v2/src/assemble.py
+       1239 episode1-dec20/world-v2/src/export_raw.py
+       8266 episode1-dec20/world-v3/src/assemble.py
+ ... 127 more
+
+LARGEST
+92361271 voice/kokoro/kokoro-v1.0.int8.onnx
+75744461 world/god_molecule_nested/data/god_molecule_world.ply
+63201294 tools/voice/models/en_US-lessac-medium.onnx
+61846048 tools/character/Marshead_Tripo_63779a1f.glb
+38941508 archive/work_container_dec18/kevin/kevin_face_b.blend
+37134524 archive/work_container_dec18/kevin/kevin_face_a.blend
+35487713 assets/characters/kevin/face_rig/kevin_face_c.blend
+33537702 voice/mars/owner-lines/mastered/mars_promo_sequence_mastered.wav
+28214398 voice/kokoro/voices-v1.0.bin
+25474876 archive/work_container_dec18/stream2/derived/proper_v2/MARS_proper_v2.glb
+25163630 tools/character/mars-dec2026/rebuild_dec18/MARS_proper_v2_auto.blend
+24703324 archive/work_container_dec18/stream2/derived/proper_v2/MARS_proper_v2.blend
+23796696 assets/characters/kevin/source/kevin_tripo_A1_rigged.glb
+19952902 world/god_molecule_nested/data/god_molecule_world.npz
+14680024 docs/game-file-pull-dec20/tools/rage-linux-x86_64
+13163201 docs/game-file-pull-dec20/tools/UAssetGUI.exe
+12668940 archive/work_container_dec18/stream2/derived/proper_v2/_work_fitted.blend
+12338033 archive/work_container_dec18/stream2/derived/proper_v2/_work_cut.blend
+12299066 archive/work_container_dec18/stream2/derived/proper_v1/MARS_LOD2_proper.blend
+9432102 voice/mars/owner-lines/mastered/mars_line2_mastered.wav
+9388902 voice/mars/owner-lines/mastered/mars_line3_mastered.wav
+9258274 voice/mars/owner-lines/mastered/mars_layers_mastered.wav
+8953387 world/god_molecule_nested/renders/god-molecule-dive-v3-solid-loop-dec19.mp4
+8758673 docs/game-file-pull-dec20/tools/UE4SS_v4.0.0.zip
+8473628 assets/characters/kevin/source/kevin_tripo_A1.glb
+8410752 voice/mars/owner-lines/raw/becomes_real_6_29d7.wav
+8133082 archive/work_container_dec18/stream2/derived/proper_v1/_work_remeshed.blend
+7676928 voice/mars/owner-lines/raw/the_molecule_line_3_1_eqwm.wav
+7556614 world/god_molecule_nested/data/mars_head.npz
+7281792 voice/mars/owner-lines/raw/darkest_fears_line_2_2_dn0t.wav

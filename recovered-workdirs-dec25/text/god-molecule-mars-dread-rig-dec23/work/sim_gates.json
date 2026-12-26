@@ -1,0 +1,8 @@
+{
+ "lag_peak_rad": 0.1233723403805822,
+ "lag_peak_frame": 89,
+ "lag_settle_rad": 0.07731715247603319,
+ "max_stretch_pct": 1.1960233195128511,
+ "tip_speed_peak_m_s": 0.2957389713137344,
+ "tip_speed_settle_m_s": 0.017152684736435553
+}

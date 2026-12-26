@@ -1,0 +1,1 @@
+AFTER, full mesh, arms down, cloth collision, rigged crowd

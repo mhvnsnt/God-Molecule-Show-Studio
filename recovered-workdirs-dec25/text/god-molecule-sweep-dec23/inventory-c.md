@@ -1,0 +1,363 @@
+# God Molecule sweep — inventory C (outside ~/workspace/god-molecule* and your_files)
+
+Date: 2026-12-23 (task time America/Chicago). Inventory only: no push/delete, no secret values read/opened. Bounded walk: max_depth=6, max_entries=20000 per root, skipped caches/toolchains/node_modules/.git/__pycache__/venv etc. (skipped dirs listed). Secret-looking = filename regex only, paths only.
+
+## Pattern ~/workspace/proactivity/*god*
+- Base: `/home/hatch/workspace/proactivity` exists=True
+- Matches: 2
+  - `/home/hatch/workspace/proactivity/god-molecule-ep02-recording` (dir)
+  - `/home/hatch/workspace/proactivity/god-molecule-verdict-pack-dec20` (dir)
+
+## Match /home/hatch/workspace/proactivity/god-molecule-ep02-recording
+- Path: `/home/hatch/workspace/proactivity/god-molecule-ep02-recording`
+- Exists: True  IsDir: True
+- Files: 2  Dirs (counted, excl. root): 0  Total: 3819 bytes (3.7 KiB, 0.00 MiB)  Truncated: False
+- Files (2):
+  - `/home/hatch/workspace/proactivity/god-molecule-ep02-recording/mars-chunk1-recording-sheet.md` — 1841 bytes
+  - `/home/hatch/workspace/proactivity/god-molecule-ep02-recording/mars-chunks2-6-recording-sheet.md` — 1978 bytes
+
+## Match /home/hatch/workspace/proactivity/god-molecule-verdict-pack-dec20
+- Path: `/home/hatch/workspace/proactivity/god-molecule-verdict-pack-dec20`
+- Exists: True  IsDir: True
+- Files: 1  Dirs (counted, excl. root): 0  Total: 3101 bytes (3.0 KiB, 0.00 MiB)  Truncated: False
+- Files (1):
+  - `/home/hatch/workspace/proactivity/god-molecule-verdict-pack-dec20/VERDICT_AND_LANDING_PACK.md` — 3101 bytes
+
+## Pattern ~/workspace/goals/*god*
+- Base: `/home/hatch/workspace/goals` exists=True
+- Matches: 1
+  - `/home/hatch/workspace/goals/god-molecule-show-promo-and-episode` (dir)
+
+## Match /home/hatch/workspace/goals/god-molecule-show-promo-and-episode
+- Path: `/home/hatch/workspace/goals/god-molecule-show-promo-and-episode`
+- Exists: True  IsDir: True
+- Files: 1  Dirs (counted, excl. root): 6  Total: 435 bytes (0.4 KiB, 0.00 MiB)  Truncated: False
+- Files (1):
+  - `/home/hatch/workspace/goals/god-molecule-show-promo-and-episode/GOAL.md` — 435 bytes
+
+## Pattern ~/memory/topics/god-molecule*
+- Base: `/home/hatch/memory/topics` exists=True
+- Matches: 1
+  - `/home/hatch/memory/topics/god-molecule.md` (file)
+
+## Match /home/hatch/memory/topics/god-molecule.md
+- Path: `/home/hatch/memory/topics/god-molecule.md`
+- Exists: True  IsDir: False
+- Files: 1  Dirs (counted, excl. root): 0  Total: 23694 bytes (23.1 KiB, 0.02 MiB)  Truncated: False
+- Files (1):
+  - `/home/hatch/memory/topics/god-molecule.md` — 23694 bytes
+
+## ~/workspace/user/files (Mars recordings)
+- Path: `/home/hatch/workspace/user/files` exists=True
+- Files: 253 Dirs: 0 Total: 246116920 bytes (240348.6 KiB, 234.72 MiB) Truncated: False
+- Mars/god/molecule/peanut/kevin-named files: 4 total 43295616 bytes (42280.9 KiB, 41.29 MiB)
+  - `/home/hatch/workspace/user/files/God_molecule_mats_lines_16_improv_lines_12_38r7.wav` — 26135424 bytes
+  - `/home/hatch/workspace/user/files/oh_God_my_back_mars_line_1_11_i5cx.wav` — 8862336 bytes
+  - `/home/hatch/workspace/user/files/oh_my_God_random_announcer_on_hard_hit_49_m765.wav` — 620928 bytes
+  - `/home/hatch/workspace/user/files/the_molecule_line_3_1_eqwm.wav` — 7676928 bytes
+- All files in ~/workspace/user/files (253):
+  - `/home/hatch/workspace/user/files/1000005022_0_wf5l.mp4` — 7920221 bytes
+  - `/home/hatch/workspace/user/files/1000005023_0_lc1o.png` — 175184 bytes
+  - `/home/hatch/workspace/user/files/1000005024_1_l2qp.png` — 176401 bytes
+  - `/home/hatch/workspace/user/files/1000005025_0_tq3d.png` — 174267 bytes
+  - `/home/hatch/workspace/user/files/1000005026_1_h7ei.png` — 145076 bytes
+  - `/home/hatch/workspace/user/files/1000005027_0_pp47.png` — 223508 bytes
+  - `/home/hatch/workspace/user/files/10_count__continue_countdown_actual_count__93_hbph.wav` — 3612672 bytes
+  - `/home/hatch/workspace/user/files/1_2_3_3_lfjq.wav` — 903168 bytes
+  - `/home/hatch/workspace/user/files/3351_30_gqgb.png` — 305978 bytes
+  - `/home/hatch/workspace/user/files/3352_31_k3jb.png` — 265920 bytes
+  - `/home/hatch/workspace/user/files/3353_32_jujq.png` — 244065 bytes
+  - `/home/hatch/workspace/user/files/3354_33_wtvt.png` — 273644 bytes
+  - `/home/hatch/workspace/user/files/3355_34_jwx9.png` — 262595 bytes
+  - `/home/hatch/workspace/user/files/3356_35_exkv.png` — 273200 bytes
+  - `/home/hatch/workspace/user/files/3357_36_t861.png` — 256853 bytes
+  - `/home/hatch/workspace/user/files/3358_29_xrr5.png` — 199804 bytes
+  - `/home/hatch/workspace/user/files/3358_37_j340.png` — 199804 bytes
+  - `/home/hatch/workspace/user/files/3362_28_oeo9.png` — 228439 bytes
+  - `/home/hatch/workspace/user/files/3362_38_uq58.png` — 228439 bytes
+  - `/home/hatch/workspace/user/files/3366_27_zjpd.png` — 144869 bytes
+  - `/home/hatch/workspace/user/files/3366_39_00zq.png` — 144869 bytes
+  - `/home/hatch/workspace/user/files/3367_26_2k94.png` — 164179 bytes
+  - `/home/hatch/workspace/user/files/3371_25_6wdg.png` — 218451 bytes
+  - `/home/hatch/workspace/user/files/3372_24_8vpy.png` — 184153 bytes
+  - `/home/hatch/workspace/user/files/3375_23_mg4u.png` — 209667 bytes
+  - `/home/hatch/workspace/user/files/3376_22_qx9y.png` — 23595 bytes
+  - `/home/hatch/workspace/user/files/3377_21_0kvv.png` — 21330 bytes
+  - `/home/hatch/workspace/user/files/3378_20_b055.png` — 35428 bytes
+  - `/home/hatch/workspace/user/files/3379_19_h3lo.png` — 239449 bytes
+  - `/home/hatch/workspace/user/files/3380_18_r1sd.png` — 178595 bytes
+  - `/home/hatch/workspace/user/files/3382_17_h9mz.png` — 203753 bytes
+  - `/home/hatch/workspace/user/files/3383_16_p2fm.png` — 264589 bytes
+  - `/home/hatch/workspace/user/files/3384_15_ep5m.png` — 239971 bytes
+  - `/home/hatch/workspace/user/files/3385_14_7vq6.png` — 89417 bytes
+  - `/home/hatch/workspace/user/files/3386_13_z6e3.png` — 156128 bytes
+  - `/home/hatch/workspace/user/files/3387_12_hp6m.png` — 191576 bytes
+  - `/home/hatch/workspace/user/files/3388_11_j4ra.png` — 224037 bytes
+  - `/home/hatch/workspace/user/files/3389_10_v3ui.png` — 253905 bytes
+  - `/home/hatch/workspace/user/files/3390_9_zw5b.png` — 247327 bytes
+  - `/home/hatch/workspace/user/files/3391_8_aol0.png` — 242146 bytes
+  - `/home/hatch/workspace/user/files/3392_7_stj3.png` — 246392 bytes
+  - `/home/hatch/workspace/user/files/3393_6_v7yc.png` — 235542 bytes
+  - `/home/hatch/workspace/user/files/3394_5_yzao.png` — 235216 bytes
+  - `/home/hatch/workspace/user/files/3395_4_4vaf.png` — 241853 bytes
+  - `/home/hatch/workspace/user/files/3396_3_mw5a.png` — 233370 bytes
+  - `/home/hatch/workspace/user/files/3397_2_a2x1.png` — 269426 bytes
+  - `/home/hatch/workspace/user/files/3398_1_zzak.png` — 335315 bytes
+  - `/home/hatch/workspace/user/files/3399_0_rfij.png` — 219276 bytes
+  - `/home/hatch/workspace/user/files/3987_0_wtc4.png` — 79470 bytes
+  - `/home/hatch/workspace/user/files/4076_10_wp33.png` — 177987 bytes
+  - `/home/hatch/workspace/user/files/4078_11_hey3.png` — 170014 bytes
+  - `/home/hatch/workspace/user/files/4079_12_o0tr.png` — 170397 bytes
+  - `/home/hatch/workspace/user/files/4081_13_h506.png` — 145660 bytes
+  - `/home/hatch/workspace/user/files/4084_9_ve29.png` — 127049 bytes
+  - `/home/hatch/workspace/user/files/4086_14_v6hi.png` — 116413 bytes
+  - `/home/hatch/workspace/user/files/4087_15_rjqo.png` — 110903 bytes
+  - `/home/hatch/workspace/user/files/4088_16_yzsg.png` — 144874 bytes
+  - `/home/hatch/workspace/user/files/4089_17_wxfp.png` — 122061 bytes
+  - `/home/hatch/workspace/user/files/4090_18_g63b.png` — 123772 bytes
+  - `/home/hatch/workspace/user/files/4091_19_hjtc.png` — 137508 bytes
+  - `/home/hatch/workspace/user/files/4092_8_6da6.png` — 144290 bytes
+  - `/home/hatch/workspace/user/files/4094_7_sgma.png` — 151534 bytes
+  - `/home/hatch/workspace/user/files/4095_6_67o5.png` — 158323 bytes
+  - `/home/hatch/workspace/user/files/4096_5_y06x.png` — 150766 bytes
+  - `/home/hatch/workspace/user/files/4097_4_9uie.png` — 136738 bytes
+  - `/home/hatch/workspace/user/files/4099_3_cnmr.png` — 126951 bytes
+  - `/home/hatch/workspace/user/files/4104_2_1ssq.png` — 181812 bytes
+  - `/home/hatch/workspace/user/files/4105_1_vj6o.png` — 120214 bytes
+  - `/home/hatch/workspace/user/files/4106_0_az7z.png` — 161885 bytes
+  - `/home/hatch/workspace/user/files/5505_4_4gc5.png` — 281054 bytes
+  - `/home/hatch/workspace/user/files/5506_3_o78h.png` — 281270 bytes
+  - `/home/hatch/workspace/user/files/5507_2_lb20.png` — 283654 bytes
+  - `/home/hatch/workspace/user/files/5508_1_0690.png` — 305190 bytes
+  - `/home/hatch/workspace/user/files/5509_0_vevl.png` — 280797 bytes
+  - `/home/hatch/workspace/user/files/5860_1_er2v.png` — 177810 bytes
+  - `/home/hatch/workspace/user/files/5861_0_k7fb.png` — 162047 bytes
+  - `/home/hatch/workspace/user/files/5931_2_qssu.png` — 232805 bytes
+  - `/home/hatch/workspace/user/files/5932_1_hs05.png` — 209991 bytes
+  - `/home/hatch/workspace/user/files/5933_0_whxu.png` — 222752 bytes
+  - `/home/hatch/workspace/user/files/6057_12_72py.png` — 288521 bytes
+  - `/home/hatch/workspace/user/files/6069_11_uw6g.png` — 164447 bytes
+  - `/home/hatch/workspace/user/files/6070_10_qnk4.png` — 172299 bytes
+  - `/home/hatch/workspace/user/files/6071_9_rilg.png` — 190192 bytes
+  - `/home/hatch/workspace/user/files/6072_8_1884.png` — 172008 bytes
+  - `/home/hatch/workspace/user/files/6073_7_ougv.png` — 220540 bytes
+  - `/home/hatch/workspace/user/files/6074_6_z8az.png` — 222350 bytes
+  - `/home/hatch/workspace/user/files/6075_5_e121.png` — 222125 bytes
+  - `/home/hatch/workspace/user/files/6076_4_biu1.webp` — 102173 bytes
+  - `/home/hatch/workspace/user/files/6077_3_7y81.png` — 232076 bytes
+  - `/home/hatch/workspace/user/files/6316_0_2i3y.png` — 127899 bytes
+  - `/home/hatch/workspace/user/files/6319_1_ncnz.png` — 68675 bytes
+  - `/home/hatch/workspace/user/files/6359_4_70l4.png` — 180504 bytes
+  - `/home/hatch/workspace/user/files/6370_4_aaxh.mp4` — 14561591 bytes
+  - `/home/hatch/workspace/user/files/6372_3_ere1.png` — 87592 bytes
+  - `/home/hatch/workspace/user/files/6391_2_xfct.jpg` — 255675 bytes
+  - `/home/hatch/workspace/user/files/6392_1_gu8r.jpg` — 248202 bytes
+  - `/home/hatch/workspace/user/files/6393_0_gc8c.jpg` — 247203 bytes
+  - `/home/hatch/workspace/user/files/6508_10_zut2.png` — 210665 bytes
+  - `/home/hatch/workspace/user/files/6509_9_7zne.png` — 249740 bytes
+  - `/home/hatch/workspace/user/files/6510_8_iotl.png` — 200821 bytes
+  - `/home/hatch/workspace/user/files/6531_13_gv2r.jpg` — 247310 bytes
+  - `/home/hatch/workspace/user/files/6532_14_tg7h.jpg` — 246165 bytes
+  - `/home/hatch/workspace/user/files/6585_16_oilc.png` — 251140 bytes
+  - `/home/hatch/workspace/user/files/6586_15_ojyc.png` — 240203 bytes
+  - `/home/hatch/workspace/user/files/6599_3_6wsm.png` — 195371 bytes
+  - `/home/hatch/workspace/user/files/6600_2_uw63.png` — 151413 bytes
+  - `/home/hatch/workspace/user/files/6601_1_xo8l.png` — 144246 bytes
+  - `/home/hatch/workspace/user/files/6602_0_eilu.png` — 146639 bytes
+  - `/home/hatch/workspace/user/files/6_ft_under_random_announcer_saying_20_6oys.wav` — 564480 bytes
+  - `/home/hatch/workspace/user/files/6_ft_under_random_announcer_saying_21_28gl.wav` — 564480 bytes
+  - `/home/hatch/workspace/user/files/7056_11_7nh0.png` — 117364 bytes
+  - `/home/hatch/workspace/user/files/7057_12_q2et.png` — 107175 bytes
+  - `/home/hatch/workspace/user/files/7096_1_7b2e.jpg` — 372893 bytes
+  - `/home/hatch/workspace/user/files/7097_0_25u2.jpg` — 362607 bytes
+  - `/home/hatch/workspace/user/files/7108_0_8kkd.png` — 43355 bytes
+  - `/home/hatch/workspace/user/files/God_molecule_mats_lines_16_improv_lines_12_38r7.wav` — 26135424 bytes
+  - `/home/hatch/workspace/user/files/Western_heart__title_call_72_ri4b.wav` — 733824 bytes
+  - `/home/hatch/workspace/user/files/a_beautiful_example_of_the_art_of_war__clean_hit_82_pz2g.wav` — 790272 bytes
+  - `/home/hatch/workspace/user/files/aggressive_laughing_announcer_random_powerful_hit_13_x9xl.wav` — 677376 bytes
+  - `/home/hatch/workspace/user/files/ahhh_quick_strike_question_107_spvo.wav` — 451584 bytes
+  - `/home/hatch/workspace/user/files/amazing_random_announcer_saying_on._clean_hit_15_0ljj.wav` — 451584 bytes
+  - `/home/hatch/workspace/user/files/annihilated_on_kill_or_ko_random_announcer_saying_14_9rhw.wav` — 508032 bytes
+  - `/home/hatch/workspace/user/files/announcer_random_growl_argh_argghhhh_12_eu51.wav` — 564480 bytes
+  - `/home/hatch/workspace/user/files/are_you_ready_for_this_78_ms1n.wav` — 1185408 bytes
+  - `/home/hatch/workspace/user/files/aw_shit_random_announcer_comment_59_8hbv.wav` — 564480 bytes
+  - `/home/hatch/workspace/user/files/aw_shit_random_announcer_comment_61_2mqg.wav` — 564480 bytes
+  - `/home/hatch/workspace/user/files/banger_random_announcer_saying_on_hard_hit_46_7xsa.wav` — 338688 bytes
+  - `/home/hatch/workspace/user/files/banger_random_announcer_saying_on_hard_hit_53_5c3o.wav` — 338688 bytes
+  - `/home/hatch/workspace/user/files/beautifulllllll______combo__98_ovp3.wav` — 677376 bytes
+  - `/home/hatch/workspace/user/files/becomes_real_6_29d7.wav` — 8410752 bytes
+  - `/home/hatch/workspace/user/files/bury_them_random_announcer_saying_19_de2i.wav` — 395136 bytes
+  - `/home/hatch/workspace/user/files/calm_before_the_storm_near_death_announcement_102_juak.wav` — 620928 bytes
+  - `/home/hatch/workspace/user/files/cape_Jones_episode_1_dialogue_starts_at_title_card_0_ij2m.wav` — 19022976 bytes
+  - `/home/hatch/workspace/user/files/cape_jones_took_my_hoes_lines_1_7_l54s.wav` — 8410752 bytes
+  - `/home/hatch/workspace/user/files/conclude_this_random_announcer_saying_18_7og0.wav` — 564480 bytes
+  - `/home/hatch/workspace/user/files/continue__continue_countdown__94_28h8.wav` — 395136 bytes
+  - `/home/hatch/workspace/user/files/count_out_8_uucy.wav` — 451584 bytes
+  - `/home/hatch/workspace/user/files/darkest_fears_line_2_2_dn0t.wav` — 7281792 bytes
+  - `/home/hatch/workspace/user/files/destroy_them_random_announcer_shriek_17_9fcs.wav` — 677376 bytes
+  - `/home/hatch/workspace/user/files/devastating_random_announcer_on_hard_hit_44_mgmc.wav` — 508032 bytes
+  - `/home/hatch/workspace/user/files/didn_t_see_that_coming_quick_strike_question_109_tjgc.wav` — 620928 bytes
+  - `/home/hatch/workspace/user/files/die_alone__74_r1hq.wav` — 508032 bytes
+  - `/home/hatch/workspace/user/files/die_with_me____force_tie_comeback_kill_opp_too__75_yv8i.wav` — 564480 bytes
+  - `/home/hatch/workspace/user/files/do_it__big_damage_113_vn61.wav` — 451584 bytes
+  - `/home/hatch/workspace/user/files/don_t_stop_now___continue_countdown__89_rkno.wav` — 564480 bytes
+  - `/home/hatch/workspace/user/files/don_t_stop_now___continue_countdown__90_hv9a.wav` — 564480 bytes
+  - `/home/hatch/workspace/user/files/double_kill___tie__76_kqxo.wav` — 451584 bytes
+  - `/home/hatch/workspace/user/files/end_them_random_announcer_saying_23_kgz0.wav` — 564480 bytes
+  - `/home/hatch/workspace/user/files/end_this_random_announcer_saying_24_l5c6.wav` — 451584 bytes
+  - `/home/hatch/workspace/user/files/fight_3_z390.wav` — 395136 bytes
+  - `/home/hatch/workspace/user/files/fight_of_the_century_random_announcer_28_61fv.wav` — 620928 bytes
+  - `/home/hatch/workspace/user/files/fight_of_the_milennia_random_saying_27_ewiq.wav` — 677376 bytes
+  - `/home/hatch/workspace/user/files/flawlessss____121_lkfp.wav` — 564480 bytes
+  - `/home/hatch/workspace/user/files/get_them__big_damage_115_tmdh.wav` — 564480 bytes
+  - `/home/hatch/workspace/user/files/get_them_random_announcer_saying_25_u4rn.wav` — 395136 bytes
+  - `/home/hatch/workspace/user/files/go_for_broke__119_isb0.wav` — 677376 bytes
+  - `/home/hatch/workspace/user/files/growling_2_random_announcer_96_8jr3.wav` — 508032 bytes
+  - `/home/hatch/workspace/user/files/growling_3_random_announcer_99_mgks.wav` — 620928 bytes
+  - `/home/hatch/workspace/user/files/have_what_it_takes_3_34_9mhl.wav` — 903168 bytes
+  - `/home/hatch/workspace/user/files/have_what_it_takes_before_fight_2_35_tfzc.wav` — 733824 bytes
+  - `/home/hatch/workspace/user/files/he_s_about_to_explode__random_announcement_116_3exc.wav` — 846720 bytes
+  - `/home/hatch/workspace/user/files/he_s_gonna_give_up___laugh__continue_countdown__91_vcas.wav` — 790272 bytes
+  - `/home/hatch/workspace/user/files/he_s_making_a_comeback_comeback_117_995j.wav` — 620928 bytes
+  - `/home/hatch/workspace/user/files/here_they_come.__new_challenger__79_8mk9.wav` — 508032 bytes
+  - `/home/hatch/workspace/user/files/hmmm_quick_strike_question_106_4kdn.wav` — 395136 bytes
+  - `/home/hatch/workspace/user/files/holy_fuck_random_announcer_saying_on_hard_hit_50_oilh.wav` — 508032 bytes
+  - `/home/hatch/workspace/user/files/holy_fuck_random_announcer_saying_on_hard_hit_54_6xth.wav` — 508032 bytes
+  - `/home/hatch/workspace/user/files/holy_shit_random_announcer_saying_on_clean_hardhit_58_gyt9.wav` — 564480 bytes
+  - `/home/hatch/workspace/user/files/holy_shit_random_announcer_saying_on_hard_hit_47_2d3h.wav` — 564480 bytes
+  - `/home/hatch/workspace/user/files/holy_shit_random_announcer_saying_on_hard_hit_56_c788.wav` — 564480 bytes
+  - `/home/hatch/workspace/user/files/hurry___times_running_out__101_ue4n.wav` — 508032 bytes
+  - `/home/hatch/workspace/user/files/it_s_gettin_groovyyyy______118_1mdb.wav` — 677376 bytes
+  - `/home/hatch/workspace/user/files/it_s_over_near_death_2_random_announcer_saying_33_d3xa.wav` — 564480 bytes
+  - `/home/hatch/workspace/user/files/it_s_over_near_death_random_announcer_saying_3_29_1upk.wav` — 451584 bytes
+  - `/home/hatch/workspace/user/files/it_s_over_near_death_random_announcer_saying_3_31_nxgs.wav` — 451584 bytes
+  - `/home/hatch/workspace/user/files/it_s_over_random_announcer_saying_near_death_41_za1t.wav` — 508032 bytes
+  - `/home/hatch/workspace/user/files/k.o._64_pusb.wav` — 564480 bytes
+  - `/home/hatch/workspace/user/files/k.o._8_7tg6.wav` — 564480 bytes
+  - `/home/hatch/workspace/user/files/keep_fighting___continue_countdown__86_43ep.wav` — 733824 bytes
+  - `/home/hatch/workspace/user/files/keep_swinging__combo_111_0bps.wav` — 564480 bytes
+  - `/home/hatch/workspace/user/files/kick_out_1_xhg5.wav` — 395136 bytes
+  - `/home/hatch/workspace/user/files/kill_himmmm__big_damage_112_v2w1.wav` — 564480 bytes
+  - `/home/hatch/workspace/user/files/kill_them_both__draw_tie__85_i0s7.wav` — 564480 bytes
+  - `/home/hatch/workspace/user/files/killer_random_announcer_saying_on_clean_critical_39_ovxe.wav` — 338688 bytes
+  - `/home/hatch/workspace/user/files/killshot_62_irpl.wav` — 451584 bytes
+  - `/home/hatch/workspace/user/files/let_me_show_u_line_1_0_cqkl.wav` — 6886656 bytes
+  - `/home/hatch/workspace/user/files/live_and_let_die__fight__73_gacx.wav` — 846720 bytes
+  - `/home/hatch/workspace/user/files/live_and_let_die_standalone_70_tokf.wav` — 564480 bytes
+  - `/home/hatch/workspace/user/files/locked_up_0_9tqy.wav` — 451584 bytes
+  - `/home/hatch/workspace/user/files/look_at_their_faces____random_announcement_104_iiky.wav` — 733824 bytes
+  - `/home/hatch/workspace/user/files/match_Point_10_ciku.wav` — 677376 bytes
+  - `/home/hatch/workspace/user/files/match_point_2_4_auub.wav` — 508032 bytes
+  - `/home/hatch/workspace/user/files/nobody_believed_but_you_see_it_s_true_95_4vq4.wav` — 1806336 bytes
+  - `/home/hatch/workspace/user/files/oh_God_my_back_mars_line_1_11_i5cx.wav` — 8862336 bytes
+  - `/home/hatch/workspace/user/files/oh_damn_on_hard_hit_random_announcer_saying_55_9zyc.wav` — 620928 bytes
+  - `/home/hatch/workspace/user/files/oh_damn_random_announcer_on_hard_hit_45_1350.wav` — 395136 bytes
+  - `/home/hatch/workspace/user/files/oh_damn_random_announcer_on_hard_hit_51_4o14.wav` — 395136 bytes
+  - `/home/hatch/workspace/user/files/oh_my_God_random_announcer_on_hard_hit_49_m765.wav` — 620928 bytes
+  - `/home/hatch/workspace/user/files/oh_quick_strike_question_108_5fdc.wav` — 395136 bytes
+  - `/home/hatch/workspace/user/files/pay_the_pri_missed_counter_random_announcer_saying_32_9ksg.wav` — 620928 bytes
+  - `/home/hatch/workspace/user/files/perfect_1_xyic.wav` — 451584 bytes
+  - `/home/hatch/workspace/user/files/perfect_2_120_wzhx.wav` — 620928 bytes
+  - `/home/hatch/workspace/user/files/phenomenal_random_announcer_saying_on_clean_hit_42_xmgg.wav` — 564480 bytes
+  - `/home/hatch/workspace/user/files/pinfall_2_az9q.wav` — 564480 bytes
+  - `/home/hatch/workspace/user/files/random_announcer_saying_on_clean_critical_hit_43_s29t.wav` — 508032 bytes
+  - `/home/hatch/workspace/user/files/random_saying_kill_them_announcer_26_tv2a.wav` — 508032 bytes
+  - `/home/hatch/workspace/user/files/rope_break_5_2ma4.wav` — 451584 bytes
+  - `/home/hatch/workspace/user/files/round_1_2_l9pw.wav` — 451584 bytes
+  - `/home/hatch/workspace/user/files/round_2_5_uwwc.wav` — 508032 bytes
+  - `/home/hatch/workspace/user/files/round_2_68_7wrf.wav` — 508032 bytes
+  - `/home/hatch/workspace/user/files/round_4_67_mag8.wav` — 677376 bytes
+  - `/home/hatch/workspace/user/files/round_4_6_skac.wav` — 677376 bytes
+  - `/home/hatch/workspace/user/files/round_5_66_jdpi.wav` — 508032 bytes
+  - `/home/hatch/workspace/user/files/round_5_7_yhu0.wav` — 508032 bytes
+  - `/home/hatch/workspace/user/files/round_random_laugh_57_0ip4.wav` — 677376 bytes
+  - `/home/hatch/workspace/user/files/round_random_laugh_60_zqpr.wav` — 677376 bytes
+  - `/home/hatch/workspace/user/files/round_three_4_wx1f.wav` — 508032 bytes
+  - `/home/hatch/workspace/user/files/round_three_69_dr5k.wav` — 508032 bytes
+  - `/home/hatch/workspace/user/files/secret_maneuver_saying_announcer_48_xqrz.wav` — 1016064 bytes
+  - `/home/hatch/workspace/user/files/secret_maneuver_saying_announcer_52_lnvx.wav` — 1016064 bytes
+  - `/home/hatch/workspace/user/files/sneaky_surprise_announcer_line_71_b71l.wav` — 620928 bytes
+  - `/home/hatch/workspace/user/files/stage_select_select_your_arena_9_7qku.wav` — 564480 bytes
+  - `/home/hatch/workspace/user/files/stop_him___counter_hit__100_jnlr.wav` — 451584 bytes
+  - `/home/hatch/workspace/user/files/submission_he_submits_6_49by.wav` — 508032 bytes
+  - `/home/hatch/workspace/user/files/sudden_death_10_vdgy.wav` — 564480 bytes
+  - `/home/hatch/workspace/user/files/sudden_death_63_haf5.wav` — 564480 bytes
+  - `/home/hatch/workspace/user/files/sunset_punch_Cape_Jones_dialogue_17_eb7u.wav` — 18966528 bytes
+  - `/home/hatch/workspace/user/files/take_him_to_the_grave_announcer_saying_22_lv3y.wav` — 508032 bytes
+  - `/home/hatch/workspace/user/files/tap_ouuuttt_7_f1vw.wav` — 508032 bytes
+  - `/home/hatch/workspace/user/files/the_calm_before_the_thunder_strikes_random_annou_87_qqeq.wav` — 959616 bytes
+  - `/home/hatch/workspace/user/files/the_molecule_line_3_1_eqwm.wav` — 7676928 bytes
+  - `/home/hatch/workspace/user/files/their_dead___tie_double_ko_draw__105_w26s.wav` — 508032 bytes
+  - `/home/hatch/workspace/user/files/their_too_strong_random_mid_fight_announcement_88_fhur.wav` — 1580544 bytes
+  - `/home/hatch/workspace/user/files/this_is_gonna_be_a_match_to_remember__fight._77_4chw.wav` — 1185408 bytes
+  - `/home/hatch/workspace/user/files/this_is_what_s_it_s_like_to_be_alive__random_annou_81_y2cu.wav` — 846720 bytes
+  - `/home/hatch/workspace/user/files/this_may_be_the_best_fight_I_ve_ever_seen_random_30_vyav.wav` — 677376 bytes
+  - `/home/hatch/workspace/user/files/times_running_out_whisper__times_running_out__103_0y3f.wav` — 846720 bytes
+  - `/home/hatch/workspace/user/files/times_up__time_over__92_tox5.wav` — 508032 bytes
+  - `/home/hatch/workspace/user/files/ughhhhh_what_a_rushhhh__pre_fight_match_start__80_m804.wav` — 1185408 bytes
+  - `/home/hatch/workspace/user/files/unstoppable_______combo__97_v0xu.wav` — 564480 bytes
+  - `/home/hatch/workspace/user/files/violent_laughter_announcer_random_11_3omz.wav` — 790272 bytes
+  - `/home/hatch/workspace/user/files/will_he_perform_when_the_moneys_right_in_front_of_84_mp9v.wav` — 790272 bytes
+  - `/home/hatch/workspace/user/files/winner_announcer_saying_random_win_37_0q7i.wav` — 451584 bytes
+  - `/home/hatch/workspace/user/files/wonderful_random_announcer_shriek_on_clean_hit_16_495a.wav` — 733824 bytes
+  - `/home/hatch/workspace/user/files/yesssss_____big_damage_114_kanc.wav` — 508032 bytes
+  - `/home/hatch/workspace/user/files/you_are_real_line_4_3_shee.wav` — 6322176 bytes
+  - `/home/hatch/workspace/user/files/you_can_feel_your_heart_beating_out_of_random_line_110_twdv.wav` — 846720 bytes
+  - `/home/hatch/workspace/user/files/you_can_see_the_intensity_in_their_eyes_mid_fight_83_rub3.wav` — 1580544 bytes
+  - `/home/hatch/workspace/user/files/you_lose_65_xsyr.wav` — 508032 bytes
+  - `/home/hatch/workspace/user/files/you_lose_9_69q8.wav` — 508032 bytes
+  - `/home/hatch/workspace/user/files/you_lose_number_2_I_think_38_2dz8.wav` — 620928 bytes
+  - `/home/hatch/workspace/user/files/you_think_you_have_what_it_takes_before_fight_say_40_el3k.wav` — 564480 bytes
+  - `/home/hatch/workspace/user/files/you_win_random_announcer_win_36_wklx.wav` — 564480 bytes
+- Secret-looking (paths only): ['/home/hatch/workspace/user/files/secret_maneuver_saying_announcer_48_xqrz.wav', '/home/hatch/workspace/user/files/secret_maneuver_saying_announcer_52_lnvx.wav']
+
+## ~/agents
+- Path: `/home/hatch/agents`
+- Exists: True  IsDir: True
+- Files: 0  Dirs (counted, excl. root): 1  Total: 0 bytes (0.0 KiB, 0.00 MiB)  Truncated: False
+
+## Hidden dirs in ~ (names/sizes only)
+- Hidden entries in ~: 14
+- `/home/hatch/.bun` — dir, files=0, dirs=0, total=0 bytes (0.0 KiB, 0.00 MiB), truncated=False, skipped=0
+- `/home/hatch/.cache` — dir, files=934, dirs=327, total=15944516 bytes (15570.8 KiB, 15.21 MiB), truncated=True, skipped=0
+- `/home/hatch/.config` — dir, files=138, dirs=43, total=30278 bytes (29.6 KiB, 0.03 MiB), truncated=True, skipped=3
+  - secret-looking filenames (1, paths only, not opened):
+    - `/home/hatch/.config/spawn-agent/token.json`
+- `/home/hatch/.dotnet` — dir, files=192, dirs=41, total=951367 bytes (929.1 KiB, 0.91 MiB), truncated=True, skipped=0
+- `/home/hatch/.hatch-db-change-signals` — dir, files=0, dirs=0, total=0 bytes (0.0 KiB, 0.00 MiB), truncated=False, skipped=0
+- `/home/hatch/.local` — dir, files=162, dirs=194, total=188021326 bytes (183614.6 KiB, 179.31 MiB), truncated=True, skipped=0
+- `/home/hatch/.npm` — dir, files=6, dirs=14, total=4988 bytes (4.9 KiB, 0.00 MiB), truncated=True, skipped=0
+- `/home/hatch/.pki` — dir, files=3, dirs=1, total=65989 bytes (64.4 KiB, 0.06 MiB), truncated=False, skipped=0
+- `/home/hatch/.profile` — file/symlink, 53 bytes
+- `/home/hatch/.rustup` — dir, files=0, dirs=0, total=0 bytes (0.0 KiB, 0.00 MiB), truncated=False, skipped=0
+- `/home/hatch/.ssh` — dir, files=2, dirs=0, total=474 bytes (0.5 KiB, 0.00 MiB), truncated=False, skipped=0
+  - secret-looking filenames (2, paths only, not opened):
+    - `/home/hatch/.ssh/id_ed25519`
+    - `/home/hatch/.ssh/id_ed25519.pub`
+- `/home/hatch/.stagged-uploads` — dir, files=0, dirs=0, total=0 bytes (0.0 KiB, 0.00 MiB), truncated=False, skipped=0
+- `/home/hatch/.wget-hsts` — file/symlink, 165 bytes
+- `/home/hatch/.zshenv` — file/symlink, 53 bytes
+- Hidden dirs flagged for god-molecule/trippedd filenames: 0
+
+## /tmp god-molecule dirs
+- Matches in /tmp top level (god|molecule|trippedd|mars in name): 0
+
+## Secret-looking filenames summary (paths only, values not read)
+- Total unique: 5
+- `/home/hatch/.config/spawn-agent/token.json`
+- `/home/hatch/.ssh/id_ed25519`
+- `/home/hatch/.ssh/id_ed25519.pub`
+- `/home/hatch/workspace/user/files/secret_maneuver_saying_announcer_48_xqrz.wav`
+- `/home/hatch/workspace/user/files/secret_maneuver_saying_announcer_52_lnvx.wav`
+
+## Notes / bounds
+- Did not scan ~/workspace/god-molecule* or ~/workspace/your_files per task scope (except writing this inventory into ~/workspace/god-molecule-sweep-dec23/).
+- Hidden dirs: contents not listed except god-molecule/trippedd-named files and secret-looking paths; sizes are bounded-walk totals (depth 4, 8000 entries, caches/toolchains/node_modules/.git skipped), so large hidden dirs may be truncated/undercounted — see truncated/skipped flags.
+- Other roots bounded depth 6 / 20000 entries.
+
+
+## Amendment (verification pass)
+- `~/.stagged-uploads`: Permission denied on scandir; size/count unknown (shown as 0 above, do not treat as empty). No contents read.
+- `~/.bun`, `~/.rustup`, `~/.hatch-db-change-signals`: 0 top-level entries verified.
+- `~/agents`: 1 subdir `agent-efdceada-764b-4839-8683-222f933afa2e`, 0 files, 0 bytes in bounded walk.
+- Hidden-dir totals with truncated=True hit depth-4 bound (not necessarily entry cap); treat as lower bounds, especially `.cache`, `.config`, `.dotnet`, `.local`, `.npm`.

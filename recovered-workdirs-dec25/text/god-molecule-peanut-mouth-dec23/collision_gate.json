@@ -1,0 +1,62 @@
+{
+ "rest": {
+  "pen_gt_0p5mm": 0,
+  "max_mm": -2.67
+ },
+ "jaw1": {
+  "pen_gt_0p5mm": 0,
+  "max_mm": -6.23
+ },
+ "AA": {
+  "pen_gt_0p5mm": 0,
+  "max_mm": -6.58
+ },
+ "talk": {
+  "pen_gt_0p5mm": 0,
+  "max_mm": -7.84
+ },
+ "OH": {
+  "pen_gt_0p5mm": 0,
+  "max_mm": -7.21
+ },
+ "OO": {
+  "pen_gt_0p5mm": 0,
+  "max_mm": -1.03
+ },
+ "OO_pure": {
+  "pen_gt_0p5mm": 0,
+  "max_mm": -1.32
+ },
+ "EE": {
+  "pen_gt_0p5mm": 0,
+  "max_mm": -5.77
+ },
+ "MM": {
+  "pen_gt_0p5mm": 0,
+  "max_mm": -6.7
+ },
+ "FV": {
+  "pen_gt_0p5mm": 0,
+  "max_mm": -2.45
+ },
+ "upperlip": {
+  "pen_gt_0p5mm": 0,
+  "max_mm": -8.86
+ },
+ "smile": {
+  "pen_gt_0p5mm": 0,
+  "max_mm": -4.79
+ },
+ "jawAA": {
+  "pen_gt_0p5mm": 0,
+  "max_mm": -7.83
+ },
+ "blink": {
+  "pen_gt_0p5mm": 0,
+  "max_mm": -2.67
+ },
+ "random60": {
+  "worst_mm": 0.0,
+  "verts_gt_0p5_total": 0
+ }
+}

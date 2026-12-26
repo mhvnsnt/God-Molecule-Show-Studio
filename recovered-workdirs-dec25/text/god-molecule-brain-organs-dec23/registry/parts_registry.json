@@ -1,0 +1,2219 @@
+{
+ "parts": [
+  {
+   "part": "brain_FJ1759_Left_hippocampus",
+   "kind": "deep_organs",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 492,
+   "faces": 980
+  },
+  {
+   "part": "brain_FJ1807_Right_hippocampus",
+   "kind": "deep_organs",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 515,
+   "faces": 1020
+  },
+  {
+   "part": "brain_FJ1753_Left_amygdala",
+   "kind": "deep_organs",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 202,
+   "faces": 382
+  },
+  {
+   "part": "brain_FJ1829_Right_amygdala",
+   "kind": "deep_organs",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 202,
+   "faces": 384
+  },
+  {
+   "part": "brain_FJ1782_Left_thalamus",
+   "kind": "deep_organs",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 853,
+   "faces": 1702
+  },
+  {
+   "part": "brain_FJ1827_Right_thalamus",
+   "kind": "deep_organs",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 381,
+   "faces": 758
+  },
+  {
+   "part": "brain_FJ1760_Hypothalamus",
+   "kind": "deep_organs",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 1183,
+   "faces": 2050
+  },
+  {
+   "part": "brain_FJ1808_Hypothalamus",
+   "kind": "deep_organs",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 1191,
+   "faces": 2028
+  },
+  {
+   "part": "brain_FJ1780_Tuber_cinereum",
+   "kind": "deep_organs",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 627,
+   "faces": 804
+  },
+  {
+   "part": "brain_FJ1828_Tuber_cinereum",
+   "kind": "deep_organs",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 715,
+   "faces": 802
+  },
+  {
+   "part": "brain_FJ1796_Pituitary_gland",
+   "kind": "deep_organs",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 609,
+   "faces": 1164
+  },
+  {
+   "part": "brain_FJ1795_Pineal_body",
+   "kind": "deep_organs",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 292,
+   "faces": 580
+  },
+  {
+   "part": "brain_FJ1781_Cerebellum",
+   "kind": "cerebellum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 3200,
+   "faces": 6527
+  },
+  {
+   "part": "brain_FJ1830_Cerebellum",
+   "kind": "cerebellum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 3199,
+   "faces": 6550
+  },
+  {
+   "part": "brain_FJ1770_Midbrain",
+   "kind": "brainstem",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 2399,
+   "faces": 4798
+  },
+  {
+   "part": "brain_FJ1817_Midbrain",
+   "kind": "brainstem",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 2399,
+   "faces": 4805
+  },
+  {
+   "part": "brain_FJ1775_Pons",
+   "kind": "brainstem",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 2399,
+   "faces": 4862
+  },
+  {
+   "part": "brain_FJ1822_Pons",
+   "kind": "brainstem",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 2400,
+   "faces": 4849
+  },
+  {
+   "part": "brain_FJ1769_Medulla_oblongata",
+   "kind": "brainstem",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 2398,
+   "faces": 4795
+  },
+  {
+   "part": "brain_FJ1831_Medulla_oblongata",
+   "kind": "brainstem",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 2400,
+   "faces": 4805
+  },
+  {
+   "part": "brain_FJ1762_Left_inferior_colliculus",
+   "kind": "brainstem",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 81,
+   "faces": 156
+  },
+  {
+   "part": "brain_FJ1810_Right_inferior_colliculus",
+   "kind": "brainstem",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 104,
+   "faces": 204
+  },
+  {
+   "part": "brain_FJ1779_Left_superior_colliculus",
+   "kind": "brainstem",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 93,
+   "faces": 180
+  },
+  {
+   "part": "brain_FJ1826_Right_superior_colliculus",
+   "kind": "brainstem",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 91,
+   "faces": 176
+  },
+  {
+   "part": "brain_FJ1744_Left_inferior_frontal_gyrus",
+   "kind": "cerebrum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 1927,
+   "faces": 3290
+  },
+  {
+   "part": "brain_FJ1745_Right_inferior_frontal_gyrus",
+   "kind": "cerebrum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 1928,
+   "faces": 3292
+  },
+  {
+   "part": "brain_FJ1787_Left_middle_frontal_gyrus",
+   "kind": "cerebrum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 1973,
+   "faces": 3416
+  },
+  {
+   "part": "brain_FJ1788_Right_middle_frontal_gyrus",
+   "kind": "cerebrum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 1960,
+   "faces": 3326
+  },
+  {
+   "part": "brain_FJ1800_Left_precentral_gyrus",
+   "kind": "cerebrum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 2336,
+   "faces": 4042
+  },
+  {
+   "part": "brain_FJ1801_Right_precentral_gyrus",
+   "kind": "cerebrum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 2382,
+   "faces": 4042
+  },
+  {
+   "part": "brain_FJ1833_Left_superior_frontal_gyrus",
+   "kind": "cerebrum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 2399,
+   "faces": 4800
+  },
+  {
+   "part": "brain_FJ1834_Right_superior_frontal_gyrus",
+   "kind": "cerebrum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 2400,
+   "faces": 4808
+  },
+  {
+   "part": "brain_FJ1793_Orbital_gyrus",
+   "kind": "cerebrum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 1587,
+   "faces": 2750
+  },
+  {
+   "part": "brain_FJ1794_Orbital_gyrus",
+   "kind": "cerebrum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 1568,
+   "faces": 2568
+  },
+  {
+   "part": "brain_FJ1797_Left_postcentral_gyrus",
+   "kind": "cerebrum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 2033,
+   "faces": 3604
+  },
+  {
+   "part": "brain_FJ1798_Right_postcentral_gyrus",
+   "kind": "cerebrum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 2045,
+   "faces": 3604
+  },
+  {
+   "part": "brain_FJ1841_Left_supramarginal_gyrus",
+   "kind": "cerebrum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 1323,
+   "faces": 2344
+  },
+  {
+   "part": "brain_FJ1842_Right_supramarginal_gyrus",
+   "kind": "cerebrum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 1368,
+   "faces": 2314
+  },
+  {
+   "part": "brain_FJ1732_Left_angular_gyrus",
+   "kind": "cerebrum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 2048,
+   "faces": 3588
+  },
+  {
+   "part": "brain_FJ1733_Right_angular_gyrus",
+   "kind": "cerebrum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 2084,
+   "faces": 3554
+  },
+  {
+   "part": "brain_FJ1835_Left_superior_parietal_lobule",
+   "kind": "cerebrum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 2400,
+   "faces": 4799
+  },
+  {
+   "part": "brain_FJ1836_Right_superior_parietal_lobule",
+   "kind": "cerebrum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 2400,
+   "faces": 4800
+  },
+  {
+   "part": "brain_FJ1837_Anterior_part_of_left_superior_temporal_gyrus",
+   "kind": "cerebrum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 1039,
+   "faces": 1804
+  },
+  {
+   "part": "brain_FJ1838_Anterior_part_of_right_superior_temporal_gyrus",
+   "kind": "cerebrum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 1082,
+   "faces": 1892
+  },
+  {
+   "part": "brain_FJ1839_Posterior_part_of_left_superior_temporal_gyrus",
+   "kind": "cerebrum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 1200,
+   "faces": 2264
+  },
+  {
+   "part": "brain_FJ1840_Posterior_part_of_right_superior_temporal_gyrus",
+   "kind": "cerebrum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 1220,
+   "faces": 2264
+  },
+  {
+   "part": "brain_FJ1746_Left_inferior_temporal_gyrus",
+   "kind": "cerebrum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 1573,
+   "faces": 2732
+  },
+  {
+   "part": "brain_FJ1747_Right_inferior_temporal_gyrus",
+   "kind": "cerebrum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 1610,
+   "faces": 2768
+  },
+  {
+   "part": "brain_FJ1789_Left_middle_temporal_gyrus",
+   "kind": "cerebrum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 1528,
+   "faces": 2710
+  },
+  {
+   "part": "brain_FJ1790_Right_middle_temporal_gyrus",
+   "kind": "cerebrum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 1563,
+   "faces": 2754
+  },
+  {
+   "part": "brain_FJ1783_Left_fusiform_gyrus",
+   "kind": "cerebrum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 869,
+   "faces": 1550
+  },
+  {
+   "part": "brain_FJ1784_Right_fusiform_gyrus",
+   "kind": "cerebrum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 909,
+   "faces": 1626
+  },
+  {
+   "part": "brain_FJ1785_Left_parahippocampal_gyrus",
+   "kind": "cerebrum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 435,
+   "faces": 740
+  },
+  {
+   "part": "brain_FJ1786_Right_parahippocampal_gyrus",
+   "kind": "cerebrum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 482,
+   "faces": 882
+  },
+  {
+   "part": "brain_FJ1791_Left_occipital_lobe",
+   "kind": "cerebrum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 2197,
+   "faces": 4390
+  },
+  {
+   "part": "brain_FJ1792_Right_occipital_lobe",
+   "kind": "cerebrum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 2284,
+   "faces": 4564
+  },
+  {
+   "part": "brain_FJ1748_Left_insula",
+   "kind": "cerebrum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 1250,
+   "faces": 2448
+  },
+  {
+   "part": "brain_FJ1749_Right_insula",
+   "kind": "cerebrum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 1261,
+   "faces": 2448
+  },
+  {
+   "part": "brain_FJ1739_Left_cingulate_gyrus",
+   "kind": "cerebrum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 1365,
+   "faces": 2416
+  },
+  {
+   "part": "brain_FJ1740_Right_cingulate_gyrus",
+   "kind": "cerebrum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 1330,
+   "faces": 2346
+  },
+  {
+   "part": "brain_FJ1742_Corpus_callosum",
+   "kind": "deep_organs",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 3200,
+   "faces": 6802
+  },
+  {
+   "part": "brain_FJ1754_Left_caudate_nucleus",
+   "kind": "deep_organs",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 1334,
+   "faces": 2544
+  },
+  {
+   "part": "brain_FJ1802_Right_caudate_nucleus",
+   "kind": "deep_organs",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 1334,
+   "faces": 2570
+  },
+  {
+   "part": "brain_FJ1776_Left_putamen",
+   "kind": "deep_organs",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 2400,
+   "faces": 4807
+  },
+  {
+   "part": "brain_FJ1823_Right_putamen",
+   "kind": "deep_organs",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 2399,
+   "faces": 4809
+  },
+  {
+   "part": "brain_FJ1757_Left_globus_pallidus",
+   "kind": "deep_organs",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 2400,
+   "faces": 4829
+  },
+  {
+   "part": "brain_FJ1805_Right_globus_pallidus",
+   "kind": "deep_organs",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 2399,
+   "faces": 4798
+  },
+  {
+   "part": "brain_FJ1750_Left_internal_capsule",
+   "kind": "deep_organs",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 2400,
+   "faces": 4836
+  },
+  {
+   "part": "brain_FJ1751_Right_internal_capsule",
+   "kind": "deep_organs",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 2399,
+   "faces": 4831
+  },
+  {
+   "part": "brain_FJ1767_Left_lateral_ventricle",
+   "kind": "ventricles_csf",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 3200,
+   "faces": 6527
+  },
+  {
+   "part": "brain_FJ1814_Right_lateral_ventricle",
+   "kind": "ventricles_csf",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 3200,
+   "faces": 6512
+  },
+  {
+   "part": "brain_FJ1730_Third_ventricle",
+   "kind": "ventricles_csf",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 1994,
+   "faces": 3870
+  },
+  {
+   "part": "brain_FJ1731_Fourth_ventricle",
+   "kind": "ventricles_csf",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 2399,
+   "faces": 4823
+  },
+  {
+   "part": "brain_FJ1756_Left_fornix_of_forebrain",
+   "kind": "deep_organs",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 2400,
+   "faces": 4825
+  },
+  {
+   "part": "brain_FJ1804_Right_fornix_of_forebrain",
+   "kind": "deep_organs",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 2399,
+   "faces": 4824
+  },
+  {
+   "part": "brain_FJ1768_Mammillary_body",
+   "kind": "deep_organs",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 104,
+   "faces": 204
+  },
+  {
+   "part": "brain_FJ1815_Mammillary_body",
+   "kind": "deep_organs",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 112,
+   "faces": 220
+  },
+  {
+   "part": "brain_FJ1743_Habenula",
+   "kind": "deep_organs",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 283,
+   "faces": 384
+  },
+  {
+   "part": "brain_FJ1766_Left_lateral_geniculate_body",
+   "kind": "brainstem",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 112,
+   "faces": 196
+  },
+  {
+   "part": "brain_FJ1813_Right_lateral_geniculate_body",
+   "kind": "brainstem",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 305,
+   "faces": 604
+  },
+  {
+   "part": "brain_FJ1816M_Left_medial_geniculate_body",
+   "kind": "brainstem",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 101,
+   "faces": 198
+  },
+  {
+   "part": "brain_FJ1816_Right_medial_geniculate_body",
+   "kind": "brainstem",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 101,
+   "faces": 198
+  },
+  {
+   "part": "brain_FJ1738_Cerebral_aqueduct",
+   "kind": "ventricles_csf",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 310,
+   "faces": 518
+  },
+  {
+   "part": "brain_FJ1772_Left_optic_nerve",
+   "kind": "cranial_nerves",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 420,
+   "faces": 865
+  },
+  {
+   "part": "brain_FJ1819_Right_optic_nerve",
+   "kind": "cranial_nerves",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 420,
+   "faces": 870
+  },
+  {
+   "part": "brain_FJ1771_Optic_chiasm",
+   "kind": "deep_organs",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 420,
+   "faces": 836
+  },
+  {
+   "part": "brain_FJ1818_Optic_chiasm",
+   "kind": "deep_organs",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 420,
+   "faces": 836
+  },
+  {
+   "part": "brain_FJ1773_Left_optic_tract",
+   "kind": "cranial_nerves",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 420,
+   "faces": 848
+  },
+  {
+   "part": "brain_FJ1820_Right_optic_tract",
+   "kind": "cranial_nerves",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 420,
+   "faces": 849
+  },
+  {
+   "part": "brain_FJ1321_Superior_branch_of_left_oculomotor_nerve",
+   "kind": "cranial_nerves",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 407,
+   "faces": 810
+  },
+  {
+   "part": "brain_FJ1372_Superior_branch_of_right_oculomotor_nerve",
+   "kind": "cranial_nerves",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 419,
+   "faces": 834
+  },
+  {
+   "part": "brain_FJ1293_Inferior_branch_of_left_oculomotor_nerve",
+   "kind": "cranial_nerves",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 420,
+   "faces": 884
+  },
+  {
+   "part": "brain_FJ1344_Inferior_branch_of_right_oculomotor_nerve",
+   "kind": "cranial_nerves",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 420,
+   "faces": 881
+  },
+  {
+   "part": "brain_FJ1330_Left_trochlear_nerve",
+   "kind": "cranial_nerves",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 420,
+   "faces": 961
+  },
+  {
+   "part": "brain_FJ1381_Right_trochlear_nerve",
+   "kind": "cranial_nerves",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 420,
+   "faces": 984
+  },
+  {
+   "part": "brain_FJ1734_Anterior_commissure",
+   "kind": "deep_organs",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 260,
+   "faces": 517
+  },
+  {
+   "part": "brain_FJ1799_Posterior_commissure",
+   "kind": "deep_organs",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 260,
+   "faces": 518
+  },
+  {
+   "part": "brain_FJ1741_Commissure_of_fornix_of_forebrain",
+   "kind": "deep_organs",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 420,
+   "faces": 1041
+  },
+  {
+   "part": "brain_FJ1832_Septum_of_telencephalon",
+   "kind": "deep_organs",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 420,
+   "faces": 910
+  },
+  {
+   "part": "brain_FJ1755_Choroid_plexus_of_cerebral_hemisphere",
+   "kind": "ventricles_csf",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 419,
+   "faces": 822
+  },
+  {
+   "part": "brain_FJ1803_Choroid_plexus_of_cerebral_hemisphere",
+   "kind": "ventricles_csf",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 420,
+   "faces": 856
+  },
+  {
+   "part": "brain_FJ1774_Peduncle_of_midbrain",
+   "kind": "brainstem",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 420,
+   "faces": 878
+  },
+  {
+   "part": "brain_FJ1821_Peduncle_of_midbrain",
+   "kind": "brainstem",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 420,
+   "faces": 891
+  },
+  {
+   "part": "brain_FJ1778_Left_stria_terminalis",
+   "kind": "deep_organs",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 260,
+   "faces": 519
+  },
+  {
+   "part": "brain_FJ1825_Stria_terminalis",
+   "kind": "deep_organs",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 260,
+   "faces": 529
+  },
+  {
+   "part": "brain_FJ1777_Left_stria_medullaris_of_thalamus",
+   "kind": "brainstem",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 260,
+   "faces": 523
+  },
+  {
+   "part": "brain_FJ1824_Right_stria_medullaris_of_thalamus",
+   "kind": "brainstem",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 260,
+   "faces": 523
+  },
+  {
+   "part": "brain_FJ1764_Lamina_terminalis",
+   "kind": "cerebrum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 246,
+   "faces": 286
+  },
+  {
+   "part": "brain_FJ1812_Lamina_terminalis",
+   "kind": "cerebrum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 239,
+   "faces": 278
+  },
+  {
+   "part": "brain_FJ1752_Interventricular_foramen",
+   "kind": "ventricles_csf",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 260,
+   "faces": 521
+  },
+  {
+   "part": "brain_FJ1843_Tentorium_cerebelli",
+   "kind": "cerebellum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 420,
+   "faces": 1075
+  },
+  {
+   "part": "brain_FJ1758_White_matter_of_left_cerebral_hemisphere",
+   "kind": "cerebrum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 2600,
+   "faces": 5572
+  },
+  {
+   "part": "brain_FJ1806_White_matter_of_right_cerebral_hemisphere",
+   "kind": "cerebrum",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 2600,
+   "faces": 5565
+  },
+  {
+   "part": "skull_FJ3200_Frontal_bone",
+   "kind": "skull",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 3600,
+   "faces": 7245
+  },
+  {
+   "part": "skull_FJ3274_Left_parietal_bone",
+   "kind": "skull",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 3595,
+   "faces": 7230
+  },
+  {
+   "part": "skull_FJ3380_Right_parietal_bone",
+   "kind": "skull",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 3600,
+   "faces": 7223
+  },
+  {
+   "part": "skull_FJ3281_Left_temporal_bone",
+   "kind": "skull",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 3013,
+   "faces": 4936
+  },
+  {
+   "part": "skull_FJ3386_Right_temporal_bone",
+   "kind": "skull",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 3102,
+   "faces": 4928
+  },
+  {
+   "part": "skull_FJ3309_Occipital_bone",
+   "kind": "skull",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 3600,
+   "faces": 7226
+  },
+  {
+   "part": "skull_FJ3394_Sphenoid_bone",
+   "kind": "skull",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 3600,
+   "faces": 7224
+  },
+  {
+   "part": "skull_FJ3199_Ethmoid",
+   "kind": "skull",
+   "source": "held interior_skull_brain.obj (BodyParts3D)",
+   "verts": 3599,
+   "faces": 7278
+  },
+  {
+   "part": "left anterior cerebral artery",
+   "kind": "artery",
+   "file": "FJ1654M.obj",
+   "representation": "BP10236",
+   "sha256": "889d4454938fd7d9b8a0c15c998eb3bf37c81c72723a311b9cdc7f35c428880a",
+   "verts": 213,
+   "faces": 400,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "anterior communicating artery",
+   "kind": "artery",
+   "file": "FJ1655.obj",
+   "representation": "BP6365",
+   "sha256": "93ffc6b9760bacfd4299f7a5071883e9595aaf527b5b1bdcfc9e205277f549ce",
+   "verts": 63,
+   "faces": 80,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "anterior inferior cerebellar artery",
+   "kind": "artery",
+   "file": "FJ1656M.obj",
+   "representation": "BP8960",
+   "sha256": "8c945d916931f75bf88ea7f81888346b71d7be095dab2f9c0801eb10d2094b21",
+   "verts": 519,
+   "faces": 766,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "right anterior choroidal artery",
+   "kind": "artery",
+   "file": "FJ1658.obj",
+   "representation": "BP7601",
+   "sha256": "9f4799225a14381e79828800780c6d7a01b50d78ab4451204c262f61b18754de",
+   "verts": 343,
+   "faces": 418,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "left anterior choroidal artery",
+   "kind": "artery",
+   "file": "FJ1658M.obj",
+   "representation": "BP8625",
+   "sha256": "af38902ae0e0ac1b003c1420a28eab11b77cc92a43e1784e14fc363b35b5f7ff",
+   "verts": 343,
+   "faces": 418,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "left anterior temporal artery",
+   "kind": "artery",
+   "file": "FJ1659M.obj",
+   "representation": "BP10237",
+   "sha256": "005653a35f7f50c2ca4ca73095b21317cc26505996564b9aaa3fdd7facb0fa92",
+   "verts": 1104,
+   "faces": 1214,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "insular part of left middle cerebral artery",
+   "kind": "artery",
+   "file": "FJ1660M.obj",
+   "representation": "BP10240",
+   "sha256": "15ff9f42f098a4533084d0a95f018bf819f627242360bfee635121836e581e9b",
+   "verts": 579,
+   "faces": 1154,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "anterior temporal branch of right lateral occipital artery",
+   "kind": "artery",
+   "file": "FJ1661.obj",
+   "representation": "BP7604",
+   "sha256": "4e452af9ccdc625c3ffc1597ade69616545c07033e2938edcaa287908d65eb85",
+   "verts": 1473,
+   "faces": 2488,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "anterior temporal branch of left lateral occipital artery",
+   "kind": "artery",
+   "file": "FJ1661M.obj",
+   "representation": "BP8849",
+   "sha256": "a3b7dff6d43e29ed8ca9cb386447bd57d7b9cfc8b5137e5cdfe069c451a738cb",
+   "verts": 1471,
+   "faces": 2488,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "anterolateral central branch of left middle cerebral artery",
+   "kind": "artery",
+   "file": "FJ1662M.obj",
+   "representation": "BP10238",
+   "sha256": "d80fcc06630591f765a8649e4978d1a8ff4d8cf4b4012de3c261b91cf1e5c2f6",
+   "verts": 1424,
+   "faces": 1226,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "anterolateral central branch of left middle cerebral artery",
+   "kind": "artery",
+   "file": "FJ1663M.obj",
+   "representation": "BP10238",
+   "sha256": "5f0b87a9fb0bf12961e975ffa20e0a9ce84f35359a326f91bc992064a0cee8bf",
+   "verts": 370,
+   "faces": 316,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "artery of central sulcus",
+   "kind": "artery",
+   "file": "FJ1664M.obj",
+   "representation": "BP8121",
+   "sha256": "9f8909d301cabf6e11c84f3ac17992583ffeab30d6788dd61397b2a2bdd24f45",
+   "verts": 1967,
+   "faces": 3890,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "artery of central sulcus",
+   "kind": "artery",
+   "file": "FJ1665M.obj",
+   "representation": "BP8121",
+   "sha256": "e71f06b209e5af7e0c0349ad2a46b27ac67c1ffd300021add0ff9ac67c4683ab",
+   "verts": 1791,
+   "faces": 3518,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "artery of right postcentral sulcus",
+   "kind": "artery",
+   "file": "FJ1666.obj",
+   "representation": "BP7606",
+   "sha256": "2c703cd06843fd866e7e6790389ae40ce92d5ca226d47dfeb0a3219e92692097",
+   "verts": 1414,
+   "faces": 2816,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "artery of left postcentral sulcus",
+   "kind": "artery",
+   "file": "FJ1666M.obj",
+   "representation": "BP9104",
+   "sha256": "9c541be696e11245988ba9911b00223aa1e96baec5a9dac1aae67aeaf94bce65",
+   "verts": 1412,
+   "faces": 2816,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "right anterior parietal artery",
+   "kind": "artery",
+   "file": "FJ1667.obj",
+   "representation": "BP7607",
+   "sha256": "ae67eb6ca75a3a68d40a8b373f6b9347a872ae63b1ef4154d67655dc472bd426",
+   "verts": 964,
+   "faces": 1908,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "left anterior parietal artery",
+   "kind": "artery",
+   "file": "FJ1667M.obj",
+   "representation": "BP8639",
+   "sha256": "53d05f7990a8163eb722ac622ad211899714371553f6025e44ddb4fc8ce63a03",
+   "verts": 963,
+   "faces": 1908,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "artery of right precentral sulcus",
+   "kind": "artery",
+   "file": "FJ1668.obj",
+   "representation": "BP7608",
+   "sha256": "2e707c0bdc8ad8433bbf11414269da6ec33f97c7945abf1e5018d25d428c6b86",
+   "verts": 1757,
+   "faces": 3486,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "artery of left precentral sulcus",
+   "kind": "artery",
+   "file": "FJ1668M.obj",
+   "representation": "BP7944",
+   "sha256": "45162e3ecfe3447689cf4e2f62824fd2a3c620e84c38123139e2cf81a261853d",
+   "verts": 1758,
+   "faces": 3486,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "artery of right precentral sulcus",
+   "kind": "artery",
+   "file": "FJ1669.obj",
+   "representation": "BP7608",
+   "sha256": "d813d2369e83e21e504a5139421f09a0eb220a817094b804a5585aa641d6b53f",
+   "verts": 637,
+   "faces": 1266,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "artery of left precentral sulcus",
+   "kind": "artery",
+   "file": "FJ1669M.obj",
+   "representation": "BP7944",
+   "sha256": "1ec4facda47821b965ea8418da839ca75102dd88bcfcd80e77e837c7b6671ad4",
+   "verts": 637,
+   "faces": 1266,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "artery of right precentral sulcus",
+   "kind": "artery",
+   "file": "FJ1670.obj",
+   "representation": "BP7608",
+   "sha256": "6b3d7a827876ee7ec8f2593a155492f95cbecf96bc8378edb0aad9b9ecb33775",
+   "verts": 450,
+   "faces": 886,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "artery of left precentral sulcus",
+   "kind": "artery",
+   "file": "FJ1670M.obj",
+   "representation": "BP7944",
+   "sha256": "a826cc6797a4429e682f130de0489bd2086aa9e03027ea6268d95fd997e26803",
+   "verts": 450,
+   "faces": 886,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "precuneal branch of right pericallosal artery",
+   "kind": "artery",
+   "file": "FJ1671.obj",
+   "representation": "BP7609",
+   "sha256": "cc24475fead33464b0d89674393dbd0afdce3058a15670a3a8612870e98701ae",
+   "verts": 932,
+   "faces": 1266,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "precuneal branch of left pericallosal artery",
+   "kind": "artery",
+   "file": "FJ1671M.obj",
+   "representation": "BP9052",
+   "sha256": "a492579e5d4cea58f0a118cf0960f63d5fc9ad7dc7641015390dbc7dabe1fe4e",
+   "verts": 938,
+   "faces": 1266,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "basilar artery",
+   "kind": "artery",
+   "file": "FJ1672.obj",
+   "representation": "BP6340",
+   "sha256": "ff6aa1a69e919db6268ca29606b9335d5c2df30546a71f0553c2e26f49a08aa3",
+   "verts": 140,
+   "faces": 262,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "branch of right middle cerebral artery to right angular gyrus",
+   "kind": "artery",
+   "file": "FJ1673.obj",
+   "representation": "BP7610",
+   "sha256": "375f7a89a2f8896e8ef961bd885c8940290848243801da4a5e84b5cfcd327a2f",
+   "verts": 928,
+   "faces": 1736,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "branch of left middle cerebral artery to left angular gyrus",
+   "kind": "artery",
+   "file": "FJ1673M.obj",
+   "representation": "BP8550",
+   "sha256": "e98860c034829e7c88aceabb2815334665e6b5894a9f713e82302fc3e54694aa",
+   "verts": 924,
+   "faces": 1736,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "branch of right anterior choroidal artery to posterior limb of right internal capsule",
+   "kind": "artery",
+   "file": "FJ1674.obj",
+   "representation": "BP7611",
+   "sha256": "fbbc233c343409286bc7094471893a469a02dc1d565bcb4b9eb7c0e05e7e47b5",
+   "verts": 400,
+   "faces": 346,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "branch of left anterior choroidal artery to posterior limb of left internal capsule",
+   "kind": "artery",
+   "file": "FJ1674M.obj",
+   "representation": "BP9083",
+   "sha256": "4380879d962b2efe0518088392a1c2f4721cf90ec57397aba8e4680cd8dac4a4",
+   "verts": 400,
+   "faces": 346,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "right thalamogeniculate artery",
+   "kind": "artery",
+   "file": "FJ1675.obj",
+   "representation": "BP7612",
+   "sha256": "708071386c2ea878796a055ce2ebae3422e72173869119cad90a6cdc9a7ee928",
+   "verts": 882,
+   "faces": 778,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "left thalamogeniculate artery",
+   "kind": "artery",
+   "file": "FJ1675M.obj",
+   "representation": "BP8898",
+   "sha256": "5e5221b4f961d5908fbe678701837ac94e42273c8ee09f5164848a2b949ae9ba",
+   "verts": 883,
+   "faces": 778,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "right callosomarginal artery",
+   "kind": "artery",
+   "file": "FJ1676.obj",
+   "representation": "BP7613",
+   "sha256": "3b82c46a49c6c5a9bd1e5ba5c0dd4c5acae053b5ce80ece6aefc78a0fe5837d1",
+   "verts": 334,
+   "faces": 578,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "left callosomarginal artery",
+   "kind": "artery",
+   "file": "FJ1676M.obj",
+   "representation": "BP8782",
+   "sha256": "b52e6ea54134165737c455d5c051e30c5a5364d686da0203f5e590f6d31914c4",
+   "verts": 337,
+   "faces": 578,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "right splenial artery",
+   "kind": "artery",
+   "file": "FJ1677.obj",
+   "representation": "BP7614",
+   "sha256": "408743fcd35f024cf9d2dcec8beaaef812bbf382eb243ffbc93c493f4e38850e",
+   "verts": 142,
+   "faces": 262,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "left splenial artery",
+   "kind": "artery",
+   "file": "FJ1677M.obj",
+   "representation": "BP8663",
+   "sha256": "e7ed2ec612e2ca884652dda0aca0a299693a24560b4e5b3e86089ee6735ca31d",
+   "verts": 144,
+   "faces": 262,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "right splenial artery",
+   "kind": "artery",
+   "file": "FJ1678.obj",
+   "representation": "BP7614",
+   "sha256": "100506ca1f748aff2935644b013c57e29aa95b8d8dfef621d0d351089ee8159f",
+   "verts": 648,
+   "faces": 1276,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "left splenial artery",
+   "kind": "artery",
+   "file": "FJ1678M.obj",
+   "representation": "BP8663",
+   "sha256": "bdb09fa29ee1e158a69bfa0cd1d4b0cb9d972ba6f7ea608d0adc0484f6823680",
+   "verts": 649,
+   "faces": 1276,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "hypothalamic branch of right posterior communicating artery",
+   "kind": "artery",
+   "file": "FJ1679.obj",
+   "representation": "BP7615",
+   "sha256": "22c43e4f017292785195051200310e66ced916e7f0f0458030e743c64b234126",
+   "verts": 193,
+   "faces": 156,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "hypothalamic branch of left posterior communicating artery",
+   "kind": "artery",
+   "file": "FJ1679M.obj",
+   "representation": "BP9258",
+   "sha256": "c5429652a564a931e053d4b66920cca755f033c908cf644b6cbd261f369bb667",
+   "verts": 195,
+   "faces": 156,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "middle temporal branch of right lateral occipital artery",
+   "kind": "artery",
+   "file": "FJ1680.obj",
+   "representation": "BP7616",
+   "sha256": "15a9789b25be21618bec5706de0560d8be0ea20ecf508b5c0e90b785a2626c4b",
+   "verts": 855,
+   "faces": 1486,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "middle temporal branch of left lateral occipital artery",
+   "kind": "artery",
+   "file": "FJ1680M.obj",
+   "representation": "BP9027",
+   "sha256": "e2e3f6781ca04b466d81caa287857884bcd566b941ad65f7786a18a51bcff8b7",
+   "verts": 853,
+   "faces": 1486,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "intermediomedial branch of right callosomarginal artery",
+   "kind": "artery",
+   "file": "FJ1681.obj",
+   "representation": "BP7617",
+   "sha256": "72dfef645441b072b538f36c0121f75cbdb7cac67ba30299a0a7122ca861a4a3",
+   "verts": 619,
+   "faces": 1098,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "intermediomedial branch of left callosomarginal artery",
+   "kind": "artery",
+   "file": "FJ1681M.obj",
+   "representation": "BP8757",
+   "sha256": "041395cd64c4dd1f20a0808da64e900d70f3d17d04f442bed881ca1c76eb304a",
+   "verts": 615,
+   "faces": 1098,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "right internal carotid artery",
+   "kind": "artery",
+   "file": "FJ1682.obj",
+   "representation": "BP7618",
+   "sha256": "4746344b2a7e504735632a9f3b3a288a993c7ba35e828e906cc81a7f83cfcfbc",
+   "verts": 540,
+   "faces": 1041,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "left internal carotid artery",
+   "kind": "artery",
+   "file": "FJ1682M.obj",
+   "representation": "BP8900",
+   "sha256": "7cbf804a2e3e34eed4669574fd8ab169c1b336131d1b25092f4f921d435c883c",
+   "verts": 540,
+   "faces": 1041,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "lateral branch of right superior cerebellar artery",
+   "kind": "artery",
+   "file": "FJ1683.obj",
+   "representation": "BP7619",
+   "sha256": "bcb99bd769e2107cc5e628a80e21c155cabba8f7ec40d4105c0347c4ed47ce77",
+   "verts": 713,
+   "faces": 728,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "lateral branch of left superior cerebellar artery",
+   "kind": "artery",
+   "file": "FJ1683M.obj",
+   "representation": "BP8766",
+   "sha256": "5923b623f27a687c328753bd6a4eb01daaef808163e8b670a5552aa521b09242",
+   "verts": 720,
+   "faces": 728,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "lateral branch of right pontine artery",
+   "kind": "artery",
+   "file": "FJ1684.obj",
+   "representation": "BP7620",
+   "sha256": "e088cd5205a68865e46a9ee55663adc28881a9eecf43b72eae25c78c80162cc3",
+   "verts": 515,
+   "faces": 558,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "lateral branch of left pontine artery",
+   "kind": "artery",
+   "file": "FJ1684M.obj",
+   "representation": "BP8838",
+   "sha256": "4aba3fdcf361836dc96781880a9f725a39ad58c26f0c318404e18a3b10226f47",
+   "verts": 524,
+   "faces": 558,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "right lateral frontobasal artery",
+   "kind": "artery",
+   "file": "FJ1685.obj",
+   "representation": "BP7621",
+   "sha256": "4af737689abb5fd8f74917914022d5cb00f9a0770e2bcad12f2d4a5106e6f4e2",
+   "verts": 1818,
+   "faces": 3580,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "left lateral frontobasal artery",
+   "kind": "artery",
+   "file": "FJ1685M.obj",
+   "representation": "BP8589",
+   "sha256": "618020770d8f41ff90a6eacac5ce079c00ce6ad2a8d0c15cd2c183a928420e43",
+   "verts": 1821,
+   "faces": 3580,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "right lateral frontobasal artery",
+   "kind": "artery",
+   "file": "FJ1686.obj",
+   "representation": "BP7621",
+   "sha256": "fb5f31deef4bcb17535ab14a5326c1415c41eaa4ddc7df131505786f27959513",
+   "verts": 411,
+   "faces": 804,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "left lateral frontobasal artery",
+   "kind": "artery",
+   "file": "FJ1686M.obj",
+   "representation": "BP8589",
+   "sha256": "def9f846e7f275548a4ce31f59fccb6f4a285af690b27075d525d04556ae696a",
+   "verts": 411,
+   "faces": 804,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "right lateral occipital artery",
+   "kind": "artery",
+   "file": "FJ1687.obj",
+   "representation": "BP7622",
+   "sha256": "6a132599bf1920e41438c5413307d73e7004410aa6328cce94d8c1e6fa0d85ba",
+   "verts": 1198,
+   "faces": 2204,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "left lateral occipital artery",
+   "kind": "artery",
+   "file": "FJ1687M.obj",
+   "representation": "BP8301",
+   "sha256": "7f75d668e6151d19e9df060efb83b80459425a650efcd867510350921ccbda89",
+   "verts": 1202,
+   "faces": 2204,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "medial branch of right superior cerebellar artery",
+   "kind": "artery",
+   "file": "FJ1688.obj",
+   "representation": "BP7623",
+   "sha256": "46cb888d6077db6c3453c0eec3b7fd647313ae33b080d7b24067727ed8d38dfa",
+   "verts": 342,
+   "faces": 354,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "medial branch of left superior cerebellar artery",
+   "kind": "artery",
+   "file": "FJ1688M.obj",
+   "representation": "BP8697",
+   "sha256": "25965e62b8c0380f494cdded7936df1bd81535733974c5debae31698333dbf15",
+   "verts": 343,
+   "faces": 354,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "medial branch of right pontine artery",
+   "kind": "artery",
+   "file": "FJ1689.obj",
+   "representation": "BP7624",
+   "sha256": "204820870272ac6e49392592033da115e486fe79b6a612281413062476b46e22",
+   "verts": 282,
+   "faces": 294,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "medial branch of left pontine artery",
+   "kind": "artery",
+   "file": "FJ1689M.obj",
+   "representation": "BP8320",
+   "sha256": "dfdd5412097b3a623ad3261e40facfed1fccbee610835d610da3f330bdbbc1b6",
+   "verts": 282,
+   "faces": 294,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "right medial frontobasal artery",
+   "kind": "artery",
+   "file": "FJ1690.obj",
+   "representation": "BP7625",
+   "sha256": "82e46c42901fa042927ff000fd38a205841a68e2447c36d3c9b3571fc54c87e9",
+   "verts": 553,
+   "faces": 698,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "left medial frontobasal artery",
+   "kind": "artery",
+   "file": "FJ1690M.obj",
+   "representation": "BP9050",
+   "sha256": "9679066e4e24047ad87dba4cb50e6aee730317e13d78a27b3faa6eb8a55e5283",
+   "verts": 557,
+   "faces": 698,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "right medial occipital artery",
+   "kind": "artery",
+   "file": "FJ1691.obj",
+   "representation": "BP7626",
+   "sha256": "4fdf7a580282e4fac2f9486c61c5e0c36c20e0038049564c4437a20e3fbaf851",
+   "verts": 1724,
+   "faces": 2588,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "left medial occipital artery",
+   "kind": "artery",
+   "file": "FJ1691M.obj",
+   "representation": "BP8486",
+   "sha256": "0bc185de0800cb48a4611369036435d62dc3fa820e5a3aa6187e5549d87dd101",
+   "verts": 1713,
+   "faces": 2588,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "sphenoid part of right middle cerebral artery",
+   "kind": "artery",
+   "file": "FJ1692.obj",
+   "representation": "BP7627",
+   "sha256": "d77ba2d99c472f0cc556bb357502089dbf7dfa40679708a1e7418aa5aa1d26bb",
+   "verts": 402,
+   "faces": 800,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "sphenoid part of left middle cerebral artery",
+   "kind": "artery",
+   "file": "FJ1692M.obj",
+   "representation": "BP8591",
+   "sha256": "e32a76e980aa702c25661474eac84814f475bd7faa16a3c9cc3882afe8aa7fee",
+   "verts": 402,
+   "faces": 800,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "middle temporal branch of left middle cerebral artery",
+   "kind": "artery",
+   "file": "FJ1693M.obj",
+   "representation": "BP10239",
+   "sha256": "249992d0e015c2db85340b76ecc87b326bfcf7f70ffe13ee75a8c23e28cbcfdc",
+   "verts": 701,
+   "faces": 818,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "insular part of left middle cerebral artery",
+   "kind": "artery",
+   "file": "FJ1694M.obj",
+   "representation": "BP10240",
+   "sha256": "ae1454f4cfb9d8e04e590a12c400cdc06111de4d0a16ca9b420eb76a64f108d2",
+   "verts": 2362,
+   "faces": 4706,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "right ophthalmic artery",
+   "kind": "artery",
+   "file": "FJ1695.obj",
+   "representation": "BP7629",
+   "sha256": "0e6fb26188361c7309498e952e76ada533ee2cb7eb3c27e5f803c7ee87fded39",
+   "verts": 1207,
+   "faces": 2410,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "left ophthalmic artery",
+   "kind": "artery",
+   "file": "FJ1695M.obj",
+   "representation": "BP9113",
+   "sha256": "b0afec3fc3acb583104002c84aa6661fa581a313bf8f0a377357c1821bfab31e",
+   "verts": 1207,
+   "faces": 2410,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "paracentral branch of right callosomarginal artery",
+   "kind": "artery",
+   "file": "FJ1696.obj",
+   "representation": "BP7630",
+   "sha256": "c6f579f33af585410a80a0430c614bc5aa8c21d62239429a9a46c477c7a8181b",
+   "verts": 1170,
+   "faces": 2172,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "paracentral branch of left callosomarginal artery",
+   "kind": "artery",
+   "file": "FJ1696M.obj",
+   "representation": "BP7773",
+   "sha256": "b02b459c1c30267e4229da60146aef4f107d14e3e571e39ca85681f05c7b9936",
+   "verts": 1176,
+   "faces": 2172,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "paracentral branch of right callosomarginal artery",
+   "kind": "artery",
+   "file": "FJ1697.obj",
+   "representation": "BP7630",
+   "sha256": "cc34bf416d2da4818ecf99eac1fb741e5492d024e6341729aaba809d07e63dab",
+   "verts": 551,
+   "faces": 692,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "paracentral branch of left callosomarginal artery",
+   "kind": "artery",
+   "file": "FJ1697M.obj",
+   "representation": "BP7773",
+   "sha256": "428559bb891655bb1cbb5b44fb86d4e5e982f031f1c3941b1e2f66be92cfe717",
+   "verts": 553,
+   "faces": 692,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "paracentral branch of right callosomarginal artery",
+   "kind": "artery",
+   "file": "FJ1698.obj",
+   "representation": "BP7630",
+   "sha256": "70aa8364e71acd1b5da354d9a871ceff4317a986624fd324b4671458271ee9a9",
+   "verts": 553,
+   "faces": 782,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "paracentral branch of left callosomarginal artery",
+   "kind": "artery",
+   "file": "FJ1698M.obj",
+   "representation": "BP7773",
+   "sha256": "dfdaf29ff10b8fb7913268e2996c8359238e8fa1339416ac874d6153c3cd0d4e",
+   "verts": 557,
+   "faces": 782,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "right pericallosal artery",
+   "kind": "artery",
+   "file": "FJ1699.obj",
+   "representation": "BP7631",
+   "sha256": "7139fe60350875ada0d068c311e2ca3405671bcf2371273fdf68144910e9503a",
+   "verts": 984,
+   "faces": 1080,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "left pericallosal artery",
+   "kind": "artery",
+   "file": "FJ1699M.obj",
+   "representation": "BP9285",
+   "sha256": "efed727e7e3ae8f2dbe912e60e96222b4afea3374475b451888854ebb75cd920",
+   "verts": 972,
+   "faces": 1080,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "right posterior inferior cerebellar artery",
+   "kind": "artery",
+   "file": "FJ1700.obj",
+   "representation": "BP7632",
+   "sha256": "3f6355b340fe84fffabd7ad9229afea56ad2b72b0fc9f2d781df82d73f100ff2",
+   "verts": 272,
+   "faces": 326,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "left posterior inferior cerebellar artery",
+   "kind": "artery",
+   "file": "FJ1700M.obj",
+   "representation": "BP7796",
+   "sha256": "a26523b10562cd7c408c16e99f3bda3bd1506928f5c0eeffdb988b3f62fe0f01",
+   "verts": 274,
+   "faces": 326,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "right posterior inferior cerebellar artery",
+   "kind": "artery",
+   "file": "FJ1701.obj",
+   "representation": "BP7632",
+   "sha256": "73e8f05fcf89582437bb00ee5d0572407738a1b1e1ec756b11f5a571d807b859",
+   "verts": 427,
+   "faces": 306,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "left posterior inferior cerebellar artery",
+   "kind": "artery",
+   "file": "FJ1701M.obj",
+   "representation": "BP7796",
+   "sha256": "a4371a14619dc28115472ae6c323303cee887ca7a1b59197dc60b26a8d7a0b88",
+   "verts": 428,
+   "faces": 306,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "right posterior inferior cerebellar artery",
+   "kind": "artery",
+   "file": "FJ1702.obj",
+   "representation": "BP7632",
+   "sha256": "401022e1b446e598387f3e04de4943993b07bf8fb32a4c67e830d0f8ace16be3",
+   "verts": 356,
+   "faces": 240,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "left posterior inferior cerebellar artery",
+   "kind": "artery",
+   "file": "FJ1702M.obj",
+   "representation": "BP7796",
+   "sha256": "0fa341cc9ecdc82a50b6733dcaa9d15da40a2136faf671dd23dadc1b104d9e6d",
+   "verts": 356,
+   "faces": 240,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "right posterior inferior cerebellar artery",
+   "kind": "artery",
+   "file": "FJ1703.obj",
+   "representation": "BP7632",
+   "sha256": "d925aa17756ba8446c2c799f4b66e7955b465ca6ac4846632cc22dbad0a8f83c",
+   "verts": 348,
+   "faces": 224,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "left posterior inferior cerebellar artery",
+   "kind": "artery",
+   "file": "FJ1703M.obj",
+   "representation": "BP7796",
+   "sha256": "5d0a064f09080bde76df7f098a147c6b39733078762d3227427a7a2f53165993",
+   "verts": 344,
+   "faces": 224,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "right posterior inferior cerebellar artery",
+   "kind": "artery",
+   "file": "FJ1704.obj",
+   "representation": "BP7632",
+   "sha256": "b7e96d5dde44f1e68157c4419a7d5e288f6fea232ffa37d1fc03138013b02a37",
+   "verts": 261,
+   "faces": 286,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "left posterior inferior cerebellar artery",
+   "kind": "artery",
+   "file": "FJ1704M.obj",
+   "representation": "BP7796",
+   "sha256": "7e3deed2eb8153d12f30137ebb294c6adcb75e78f76d03d3e7aab621b37e8006",
+   "verts": 258,
+   "faces": 286,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "right posterior inferior cerebellar artery",
+   "kind": "artery",
+   "file": "FJ1705.obj",
+   "representation": "BP7632",
+   "sha256": "8444416b8dc501ca21e38c67c70c329b5ed1d6d416d94102d70731bb9f2ad7fc",
+   "verts": 277,
+   "faces": 322,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "left posterior inferior cerebellar artery",
+   "kind": "artery",
+   "file": "FJ1705M.obj",
+   "representation": "BP7796",
+   "sha256": "d8cf048d403682a1fbb294336b5b232b102c0c3729efd7c615ca53c6c44aa90e",
+   "verts": 280,
+   "faces": 322,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "right posterior inferior cerebellar artery",
+   "kind": "artery",
+   "file": "FJ1706.obj",
+   "representation": "BP7632",
+   "sha256": "4c92671ddebffc20a05a9e508d7c69f97382c827f90f7ede30a1ddfe70e83941",
+   "verts": 290,
+   "faces": 292,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "left posterior inferior cerebellar artery",
+   "kind": "artery",
+   "file": "FJ1706M.obj",
+   "representation": "BP7796",
+   "sha256": "dc1452a3ef051ed547c809d215e6adf5eaa13997d383b823a8a25414e0c56214",
+   "verts": 284,
+   "faces": 292,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "right posterior inferior cerebellar artery",
+   "kind": "artery",
+   "file": "FJ1707.obj",
+   "representation": "BP7632",
+   "sha256": "dff737d2a5a00047e48b5ad0fc21efc6d4cbb14ce71a96ee3e769c8390bdbd42",
+   "verts": 122,
+   "faces": 84,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "left posterior inferior cerebellar artery",
+   "kind": "artery",
+   "file": "FJ1707M.obj",
+   "representation": "BP7796",
+   "sha256": "d546808450d66697ed8a7da211a2303d2dca8d8a2902065be22d9e0a6a940a72",
+   "verts": 122,
+   "faces": 84,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "right posterior inferior cerebellar artery",
+   "kind": "artery",
+   "file": "FJ1708.obj",
+   "representation": "BP7632",
+   "sha256": "2e07cba6d2db5766018540342c63fc84ef63f0ce9862fddcfaa732a5c84f4958",
+   "verts": 136,
+   "faces": 86,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "left posterior inferior cerebellar artery",
+   "kind": "artery",
+   "file": "FJ1708M.obj",
+   "representation": "BP7796",
+   "sha256": "9f1776a55f44462ac05d09b0b34e55c1a6bb348e66f88b2de9a0489894ffc672",
+   "verts": 136,
+   "faces": 86,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "right posterior inferior cerebellar artery",
+   "kind": "artery",
+   "file": "FJ1709.obj",
+   "representation": "BP7632",
+   "sha256": "09271b5d74555abbdf0dd131eb63ba7cf9c074dca744a8349e37fc1aa3352891",
+   "verts": 238,
+   "faces": 176,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "left posterior inferior cerebellar artery",
+   "kind": "artery",
+   "file": "FJ1709M.obj",
+   "representation": "BP7796",
+   "sha256": "3630c28fb6d09efd9580cf27a6250da750567cf9dc09cee7a822cd19f5c247e1",
+   "verts": 238,
+   "faces": 176,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "right posterior inferior cerebellar artery",
+   "kind": "artery",
+   "file": "FJ1710.obj",
+   "representation": "BP7632",
+   "sha256": "39744ab21f2675708114c944e742c520917216ac2586d1b11fc25a561cce38d9",
+   "verts": 212,
+   "faces": 166,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "left posterior inferior cerebellar artery",
+   "kind": "artery",
+   "file": "FJ1710M.obj",
+   "representation": "BP7796",
+   "sha256": "efaac934b5270b640f1e3cdb718c8aeb3819e98c2082c83cc01ad4d77caa2b32",
+   "verts": 210,
+   "faces": 166,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "right posterior inferior cerebellar artery",
+   "kind": "artery",
+   "file": "FJ1711.obj",
+   "representation": "BP7632",
+   "sha256": "f670a91f424f2cd61d005f3b98974f6c98c88b6b074b4ab7e7cf19a18170ca3a",
+   "verts": 821,
+   "faces": 736,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "left posterior inferior cerebellar artery",
+   "kind": "artery",
+   "file": "FJ1711M.obj",
+   "representation": "BP7796",
+   "sha256": "3b1bbaa3cd507c00b5fa1abbe10a6a48cfa0f03589411bf58922e138748d98f7",
+   "verts": 817,
+   "faces": 736,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "right polar temporal artery",
+   "kind": "artery",
+   "file": "FJ1712.obj",
+   "representation": "BP7633",
+   "sha256": "b7be8d1bccb8681f7ebaccbdc40ed82265700cbac13743bd706ec1acbd97bb34",
+   "verts": 269,
+   "faces": 360,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "left polar temporal artery",
+   "kind": "artery",
+   "file": "FJ1712M.obj",
+   "representation": "BP9188",
+   "sha256": "2c929bb9173d37a03c1806cd747fc51e00bb078784341179968843ee360ce56b",
+   "verts": 271,
+   "faces": 360,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "right posterior communicating artery",
+   "kind": "artery",
+   "file": "FJ1713.obj",
+   "representation": "BP7634",
+   "sha256": "359dbbb69f01bc3448213a659e1c5ba7c2379e4b01e161844d717905e2794ec3",
+   "verts": 122,
+   "faces": 204,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "left posterior communicating artery",
+   "kind": "artery",
+   "file": "FJ1713M.obj",
+   "representation": "BP8194",
+   "sha256": "47c95523f14c90696d7065d3ae49d18ea36923230c289cf78fa5fd127399a6a5",
+   "verts": 122,
+   "faces": 204,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "postcommunicating part of right posterior cerebral artery",
+   "kind": "artery",
+   "file": "FJ1714.obj",
+   "representation": "BP7635",
+   "sha256": "715fec354168aa6e2b7898df1f1fee48f3f7e4b9f1cde7db92e3fabd35c5c790",
+   "verts": 280,
+   "faces": 544,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "postcommunicating part of left posterior cerebral artery",
+   "kind": "artery",
+   "file": "FJ1714M.obj",
+   "representation": "BP7835",
+   "sha256": "50b5ba311d836b57faab4e7456596acb035e33460dff04cb81ec6c1f9c459f3a",
+   "verts": 280,
+   "faces": 544,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "right posterior inferior cerebellar artery",
+   "kind": "artery",
+   "file": "FJ1715.obj",
+   "representation": "BP7632",
+   "sha256": "c522f043284f7dad76a1d1b6742957748f13d92b9b63b52b663331f298a095d9",
+   "verts": 668,
+   "faces": 796,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "left posterior inferior cerebellar artery",
+   "kind": "artery",
+   "file": "FJ1715M.obj",
+   "representation": "BP7796",
+   "sha256": "51744d407b171bd389ff9f5881a5aee5fe32b5a655ebc7464bc364c10a2c3da8",
+   "verts": 673,
+   "faces": 796,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "right posterior parietal artery",
+   "kind": "artery",
+   "file": "FJ1716.obj",
+   "representation": "BP7636",
+   "sha256": "3221cbc86fb56c90254b1af26a00af8af542cae4079764661f969a38df67a24d",
+   "verts": 3447,
+   "faces": 6812,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "left posterior parietal artery",
+   "kind": "artery",
+   "file": "FJ1716M.obj",
+   "representation": "BP8879",
+   "sha256": "b1279954f17adb0cdb2dad44efced82f710f360bbca69144167ad0455b1e37af",
+   "verts": 3447,
+   "faces": 6812,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "posterior temporal branch of left middle cerebral artery",
+   "kind": "artery",
+   "file": "FJ1717M.obj",
+   "representation": "BP10242",
+   "sha256": "2801b724dd7dac85177844595055d23204bc3f448c7e8cbad6e472a6248ec019",
+   "verts": 1701,
+   "faces": 3328,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "trunk of inferior terminal branch of left middle cerebral artery",
+   "kind": "artery",
+   "file": "FJ1718M.obj",
+   "representation": "BP10241",
+   "sha256": "aa157b0f369d4cab48c1010c86007ccb77668339e06148b3fb4e3df6859e2ad6",
+   "verts": 210,
+   "faces": 368,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "set of posterior temporal branches of lateral occipital artery",
+   "kind": "artery",
+   "file": "FJ1719M.obj",
+   "representation": "BP8125",
+   "sha256": "db05bbdccbef99d400f6926a75c452c90f3ef10e1c31374295bb43ea1cb52516",
+   "verts": 979,
+   "faces": 1694,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "right thalamoperforating artery",
+   "kind": "artery",
+   "file": "FJ1720.obj",
+   "representation": "BP7639",
+   "sha256": "868621fa27a6fb795be8c4cf4734a49747765e8eed0aebcec35bb1bcb9486815",
+   "verts": 503,
+   "faces": 706,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "left thalamoperforating artery",
+   "kind": "artery",
+   "file": "FJ1720M.obj",
+   "representation": "BP7893",
+   "sha256": "b579ec870c5515fca2683a737af29572a769bfc0239384d15d41ed73fd245894",
+   "verts": 505,
+   "faces": 706,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "posteromedial central branch of right posterior cerebral artery",
+   "kind": "artery",
+   "file": "FJ1721.obj",
+   "representation": "BP7640",
+   "sha256": "9356f8cb880597b1a9e3b1fb7877d329e97e1eda0284e93482d17fd39a78b877",
+   "verts": 196,
+   "faces": 252,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "posteromedial central branch of left posterior cerebral artery",
+   "kind": "artery",
+   "file": "FJ1721M.obj",
+   "representation": "BP9000",
+   "sha256": "f23f98b640a8083bd61acdcde8dba2bde0336a3ffccf14c5b430fbded26495ec",
+   "verts": 196,
+   "faces": 252,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "posteromedial branch of right callosomarginal artery",
+   "kind": "artery",
+   "file": "FJ1722.obj",
+   "representation": "BP7641",
+   "sha256": "dadc2f38d9806ac968c7c264b2732091050d142e77a05a18167f8ab96e342587",
+   "verts": 394,
+   "faces": 530,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "posteromedial branch of left callosomarginal artery",
+   "kind": "artery",
+   "file": "FJ1722M.obj",
+   "representation": "BP9124",
+   "sha256": "f2228e6616483efcb08f310ec2e6abeba7f1b9efc398d0b8cb606f963d7c8677",
+   "verts": 394,
+   "faces": 530,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "precommunicating part of right posterior cerebral artery",
+   "kind": "artery",
+   "file": "FJ1723.obj",
+   "representation": "BP7642",
+   "sha256": "7d211bc933282f3b5f22eb5cec1e9753c5add0de05e79b4c91e3cf908c1d2c7f",
+   "verts": 155,
+   "faces": 282,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "precommunicating part of left posterior cerebral artery",
+   "kind": "artery",
+   "file": "FJ1723M.obj",
+   "representation": "BP7976",
+   "sha256": "f981678d80c1baabbb5d15900eaf67be19859f46e78c3c157d7ee9ebb6f87629",
+   "verts": 155,
+   "faces": 282,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "right prefrontal artery",
+   "kind": "artery",
+   "file": "FJ1724.obj",
+   "representation": "BP7643",
+   "sha256": "a7033ddd5711fa8ec410e375470af7ff20e15f960ab97fc740de1e99293992b0",
+   "verts": 2789,
+   "faces": 5424,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "left prefrontal artery",
+   "kind": "artery",
+   "file": "FJ1724M.obj",
+   "representation": "BP8807",
+   "sha256": "6a41f78e40c6fd36587fb71acc8bda3bff619309cbfb96a3034175a13cd81b89",
+   "verts": 2786,
+   "faces": 5424,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "right vertebral artery",
+   "kind": "artery",
+   "file": "FJ1725.obj",
+   "representation": "BP7644",
+   "sha256": "2bb0b3489efef8772ec2b6c51d03608c83ad55bbc49de3ca0ed03b5c019b006b",
+   "verts": 376,
+   "faces": 605,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "left vertebral artery",
+   "kind": "artery",
+   "file": "FJ1725M.obj",
+   "representation": "BP8812",
+   "sha256": "96241a2dd811fc13a15aa6af9e221224455bdcaf2d7984f59ee750f2c5f9e11b",
+   "verts": 376,
+   "faces": 605,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "right superior cerebellar artery",
+   "kind": "artery",
+   "file": "FJ1726.obj",
+   "representation": "BP7645",
+   "sha256": "6cfcd2f9ea2bb5b5990d4bda2d00c270f1ae610637805a22e126d343355528f8",
+   "verts": 226,
+   "faces": 406,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "left superior cerebellar artery",
+   "kind": "artery",
+   "file": "FJ1726M.obj",
+   "representation": "BP9290",
+   "sha256": "835ed8f4009d0b92409567a2c642a279d8503e6ece4131f0e1489bee765da5fb",
+   "verts": 226,
+   "faces": 406,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "right posterior medial choroidal artery",
+   "kind": "artery",
+   "file": "FJ1727.obj",
+   "representation": "BP7646",
+   "sha256": "77a9b37e376dde2b819688727a2015ceec0f9570ff58d116fce197e5dfde8544",
+   "verts": 557,
+   "faces": 880,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "left posterior medial choroidal artery",
+   "kind": "artery",
+   "file": "FJ1727M.obj",
+   "representation": "BP9134",
+   "sha256": "f7c2fcc9a2f7dce8d5ba3bacf95b0d3616b2c34a729be0df0027fe93db2f9af8",
+   "verts": 557,
+   "faces": 880,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "superior vermian branch of medial branch of right superior cerebellar artery",
+   "kind": "artery",
+   "file": "FJ1728.obj",
+   "representation": "BP7647",
+   "sha256": "1f299cb30e7b957f1e19d2448199dd99dd6e9f1cecd5b49eb3d26bea49b40bb8",
+   "verts": 283,
+   "faces": 412,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "superior vermian branch of medial branch of left superior cerebellar artery",
+   "kind": "artery",
+   "file": "FJ1728M.obj",
+   "representation": "BP9238",
+   "sha256": "682b5355449f9ec07ceb4c76df9afebf7741e496eb49bd7f18f34de62d748ce4",
+   "verts": 285,
+   "faces": 412,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "temporo-occipital branch of right middle cerebral artery",
+   "kind": "artery",
+   "file": "FJ1729.obj",
+   "representation": "BP7648",
+   "sha256": "7164e78f004afb429a209737b4d8cd7a6c6814543b7c3859135ef047c6e00959",
+   "verts": 1538,
+   "faces": 2416,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "temporo-occipital branch of left middle cerebral artery",
+   "kind": "artery",
+   "file": "FJ1729M.obj",
+   "representation": "BP8854",
+   "sha256": "874d72ff8437ef0a9490a047b6fed0dce79cd45624cb4bc3ac852a82b3c5c7c6",
+   "verts": 1540,
+   "faces": 2416,
+   "clipped_below_skull_base_mm": 1460.0
+  },
+  {
+   "part": "left internal jugular vein",
+   "kind": "vein_kevin_only",
+   "file": "FJ3485.obj",
+   "representation": "BP10367",
+   "sha256": "9f8120a4c37d46c33b3ad2905f3fe075b28f62974e0d29b3260615554ed55cbb",
+   "verts": 158,
+   "faces": 280
+  },
+  {
+   "part": "right internal jugular vein",
+   "kind": "vein_kevin_only",
+   "file": "FJ3585.obj",
+   "representation": "BP10334",
+   "sha256": "4140f038fe83ba7689c7adb0ce49135c77a33c824e75ccb8ce19370fcb01cbae",
+   "verts": 153,
+   "faces": 226
+  }
+ ]
+}

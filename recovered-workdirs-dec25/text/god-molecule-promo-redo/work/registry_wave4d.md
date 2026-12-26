@@ -1,0 +1,26 @@
+# Approval Registry — God Molecule
+
+Every character / concept / rig / cut version is tracked here as
+**APPROVED**, **NOT APPROVED**, or **SUPERSEDED**, with date and the owner's
+words. Nothing NOT APPROVED or SUPERSEDED may be used as a build base or
+shown as canon. Merging a branch to `main` preserves the work; it does not
+approve it. Approval is the owner's verdict only, recorded here.
+
+| Date (CST) | Item | Verdict | Build base? | Owner words / basis |
+|---|---|---|---|---|
+| 2026-12-19 13:06 | Wave4D promo cut — `promo/god-molecule-wave4d-promo-dec19.mp4` (branch `muse/god-molecule-dec19-wave4d`, head `247dc91`) | **NOT APPROVED** — unapproved draft concept only | **No. Never canon, never a build base.** | Owner verdict Dec 19 13:06 CST (summary of his words): promo is NOT APPROVED — lazy fake-blink 2D cutout; keep it only as an unapproved draft concept, never canon/build base. Owner also said yes Dec 19 to merge promo + wave4a to main and keep going — merge preserves the draft and its voice/transcript/Rhubarb assets; it is not approval of the cut. |
+| 2026-12-19 13:06 | Wave4A Mars rig route — `tools/character/wave4a-dec19/` + `MARS_proper_v2_auto.blend` updates (branch `muse/god-molecule-dec19-wave4a`, head `02efa9c`) | **BUILD BASE for the promo redo** (rig route, not a finished cut) | **Yes — this is the route the redo performs on.** | Owner direction Dec 19: merge wave4a to main and keep going; the promo redo performs on the real Mars rig (mouth corners/tongue/lid/dreads work in wave4A), under `docs/REAL_3D_MODEL_PERFORMANCE_GATE.md`. Wave4A's own honest gates still stand (Kevin shirt GATE A FAIL; Mars gum slab remains) — build base does not mean finished. |
+| 2026-12-19 04:42–04:43 | Kevin voice — Kokoro `am_michael`, speed 0.95 (`voice/voices.json`, weights in `voice/kokoro/`) | **APPROVED / LOCKED** | Yes — locked default | Owner: "That's works don't regress his voice or voice weights." Regression gate: `voice/check_kevin_voice_gate.py`. (Recorded here from `docs/DEVLOG_2026-12-19.md`.) |
+| 2026-12-19 04:56–04:58 | Mars voice for promo lines L1–L4 — owner recorded lines (`voice/mars/owner-lines/`) | **APPROVED source** (voice/assets, not the promo cut) | Yes — audio/transcript/Rhubarb assets are the redo's input | Owner recorded Mars lines L1–L4; Mars voice = owner recorded voice, never TTS-replaced. The NOT APPROVED verdict above is on the wave4D cut's performance method, not on these recordings. |
+
+## Rules
+- New verdicts get a row here the same session, with date (CST) and the
+  owner's words. Do not paraphrase a verdict into a softer one.
+- A NOT APPROVED item stays in the repo as a labeled draft concept (no
+  deletion of owner/agent work) and is never presented as canon, proof of
+  performance, or a base for new work.
+- Superseding a version: mark the old row SUPERSEDED and add the new row;
+  never silently overwrite history.
+- 3D performance proof is judged under
+  `docs/REAL_3D_MODEL_PERFORMANCE_GATE.md`. A cut that fails that gate
+  cannot be entered as APPROVED.

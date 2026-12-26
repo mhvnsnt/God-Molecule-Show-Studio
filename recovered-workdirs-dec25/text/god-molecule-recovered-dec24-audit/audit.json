@@ -1,0 +1,2008 @@
+{
+ "origin_main": "812c59397fa5e5fcd25a47820e329a54d504d335",
+ "items": [
+  {
+   "name": "god-molecule-18500000001-planets-dec23-contact.jpg",
+   "bytes": 703931,
+   "sha256": "86d2a71035451d40f317ab8a811b0eed03dda458e39375c70128c7552c64ae27",
+   "blob_sha1": "e01e1718df684c8a7470a4ab087bc4ea93574047",
+   "mtime": 1798061675.5604212,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-18500000001-planets-dec23-reel.mp4",
+   "bytes": 2594495,
+   "sha256": "b0beb1f5c9d0eccc8d7c64528093c89521697c6c478f6d1f87304e2e5592888c",
+   "blob_sha1": "c3176697850bdbd74171d23179127366b329f71a",
+   "mtime": 1798061675.5749426,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-18500000001-planets-dec23-registry.json",
+   "bytes": 4944,
+   "sha256": "82b4c98a56843c33d9b76f3d5afbe048d6a1059debc7c2163833f797596b666e",
+   "blob_sha1": "aeb8f3e2a7b0668bafd2bb3c8e2c12a26bd5f007",
+   "mtime": 1798061676.2704015,
+   "repo_paths": [
+    "world/planets-seed-dec23/registry.json"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "world/planets-seed-dec23/MANIFEST.sha256"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-18500000001-planets-dec23.md",
+   "bytes": 5604,
+   "sha256": "b1e294e0280a224d52771397c9b9fe6aec12748d146b4acd05bfced5912a9bab",
+   "blob_sha1": "8f82b78a4bacd32af89596ed646f7a515dbbbb2c",
+   "mtime": 1798061675.6519425,
+   "repo_paths": [
+    "world/planets-seed-dec23/REPORT.md"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "world/planets-seed-dec23/MANIFEST.sha256"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-animal-facing-dec23-contact.jpg",
+   "bytes": 634325,
+   "sha256": "9433fe7f0601be65d39370ee92a8770740a6a0d16d4899b542530496b583d284",
+   "blob_sha1": "5a3fcc9b865b8550a3154cccdf64fede090dc12d",
+   "mtime": 1798081734.5965233,
+   "repo_paths": [
+    "world/animal-facing-dec23/proof/god-molecule-animal-facing-dec23-contact.jpg"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "world/animal-facing-dec23/MANIFEST.sha256"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-animal-facing-dec23-probe.jpg",
+   "bytes": 245618,
+   "sha256": "14392cc0b1b0d055799fc9ba723a77624f46dfec34af11833a8c60722a8e6e92",
+   "blob_sha1": "660bd078d5df2eca4174c8c095f68b4215abeb66",
+   "mtime": 1798081734.6985233,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-animal-facing-dec23.mp4",
+   "bytes": 15613998,
+   "sha256": "e4bb64f0422529eedfcb97feba58573603736d07f02ebbed9661c3cfc548aca2",
+   "blob_sha1": "1b4e9517f282a85d02ae1f83274f763a139a59aa",
+   "mtime": 1798081733.573523,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-animal-rig-labels-dec24-contact.jpg",
+   "bytes": 774667,
+   "sha256": "f48f3c2a81687c927b177f52d463369b617dbdff923483cf55c194eb14d975f8",
+   "blob_sha1": "f5d8d9c3260b30a276666bfaead05ec734c70126",
+   "mtime": 1798093565.6173387,
+   "repo_paths": [
+    "production/animal-rig-registry-dec24/god-molecule-animal-rig-labels-dec24-contact.jpg"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-animal-rig-labels-dec24-marine.jpg",
+   "bytes": 879610,
+   "sha256": "73a140b603218f721065c62920a4cec9867aadaaff88c97c4e0b11050b987a0f",
+   "blob_sha1": "f63867d3c18ba56089a58953ed4ffbc2c7b5fbf4",
+   "mtime": 1798093571.0503387,
+   "repo_paths": [
+    "production/animal-rig-registry-dec24/god-molecule-animal-rig-labels-dec24-marine.jpg"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-animal-rig-labels-dec24.md",
+   "bytes": 28798,
+   "sha256": "3a21a95a7533ceb77a24c830f285d0116581ba7aa95193993ecc8743075310ae",
+   "blob_sha1": "0cb1f678e12c3c32cdc0234cb3bfe10a4c643e1b",
+   "mtime": 1798093733.823338,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-brain-organs-blood-dec23-contact.jpg",
+   "bytes": 116096,
+   "sha256": "3ba93423b32b5dec668df5fe73714c8af491bb6e818d8d26b92fd2ec8ea8cd14",
+   "blob_sha1": "ee57dd1aa0bf29ac43017c439c083de87cc00830",
+   "mtime": 1798070136.2709744,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-brain-organs-blood-dec23.md",
+   "bytes": 9303,
+   "sha256": "7b172706c186da8a0e154e2054e86883eecb588fc0ef4415c0019f35e880eaf9",
+   "blob_sha1": "a83f6f8eb5a08a4d2fa1d57cfca1306358249d20",
+   "mtime": 1798070143.477614,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-brain-organs-blood-dec23.mp4",
+   "bytes": 1140512,
+   "sha256": "7dddfbf63eed3f466ab97b31f2d34a9b34c4fdd4055116b8bd42156814417387",
+   "blob_sha1": "dc38fd57c01e9305babcedc664186eacdbef61c2",
+   "mtime": 1798070136.270832,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-brain-physics-dec23-contact.jpg",
+   "bytes": 628435,
+   "sha256": "45542d747792d6d5e24641a5afa009cff0a0c7107016990e72c5e9109eed422b",
+   "blob_sha1": "3a2883f2b0da51c432616fd65bb7a17d6b56cbd3",
+   "mtime": 1798068405.4927237,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-brain-physics-dec23.mp4",
+   "bytes": 7525303,
+   "sha256": "cd58b24d19f5ef02b6fd23593c6089804e4925d381c16d134751a182ac5a9342",
+   "blob_sha1": "94df5672ea7e66b075a561d24518fa6ed133decd",
+   "mtime": 1798068405.492314,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-ep02-chunk1-3d-v3-jitterfix-dec23.mp4",
+   "bytes": 25870346,
+   "sha256": "2979e51736f79f2cf4250a697946cac43838daafcd308e3c4e8f09a2e7522ee6",
+   "blob_sha1": "da7eef0247c2c131972ebca6c72346289e302467",
+   "mtime": 1798089184.0606015,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "production/ep02-jitter-fix-dec23/MANIFEST.json",
+    "production/timeline-preservation-dec23/BIG_MEDIA_MANIFEST.json",
+    "production/timeline-preservation-dec23/MASTERS_RELEASE_MANIFEST.json"
+   ],
+   "in_masters_manifest": true,
+   "release_assets": [
+    {
+     "tag": "masters-2026-12-24",
+     "asset": "god-molecule-ep02-chunk1-3d-v3-jitterfix-dec23.mp4",
+     "size": 25870346,
+     "url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunk1-3d-v3-jitterfix-dec23.mp4"
+    }
+   ],
+   "status": "already-in-release"
+  },
+  {
+   "name": "god-molecule-ep02-chunk1-voiced-aligned-dec24.mp4",
+   "bytes": 26143949,
+   "sha256": "c8cb6f25f4e2d67f617ec7ab516e56e311fe5c3215592a8bfb3ba5995e11e89e",
+   "blob_sha1": "c66fb1196a5a66efd786ac9e7a0443330720d138",
+   "mtime": 1798099278.241316,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-ep02-chunk1-voiced-dec24.mp4",
+   "bytes": 26143536,
+   "sha256": "f0131f9503f9024e026a2d947999df31d5901a4135a857c1fd063ceb35b8a7c1",
+   "blob_sha1": "9a948781d43bf4ea07b7d3089e9dce043a90bf4c",
+   "mtime": 1798095564.2453308,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-ep02-chunk2-3d-v3-jitterfix-dec23.mp4",
+   "bytes": 25614569,
+   "sha256": "a43f0b994fda2fa924cd0188dab5681c0218ab9efbef064b93e638f3d255334d",
+   "blob_sha1": "7da74919f62ebcbcaac7b8c7367b5f5c0f9effee",
+   "mtime": 1798087981.261555,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "production/ep02-jitter-fix-dec23/MANIFEST.json",
+    "production/timeline-preservation-dec23/BIG_MEDIA_MANIFEST.json",
+    "production/timeline-preservation-dec23/MASTERS_RELEASE_MANIFEST.json"
+   ],
+   "in_masters_manifest": true,
+   "release_assets": [
+    {
+     "tag": "masters-2026-12-24",
+     "asset": "god-molecule-ep02-chunk2-3d-v3-jitterfix-dec23.mp4",
+     "size": 25614569,
+     "url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunk2-3d-v3-jitterfix-dec23.mp4"
+    }
+   ],
+   "status": "already-in-release"
+  },
+  {
+   "name": "god-molecule-ep02-chunk2-voiced-aligned-dec24.mp4",
+   "bytes": 25888005,
+   "sha256": "866076a6e3d7adc925d4641ed1990694b0badda7fbdabc098b85d16f92467f86",
+   "blob_sha1": "9817cc8c015fe30b9d02424147b699a61449ee3f",
+   "mtime": 1798099298.173316,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-ep02-chunk2-voiced-dec24.mp4",
+   "bytes": 25887857,
+   "sha256": "095072fe4ffe0e7bc64441d93bb77ab8eb2c81ba4f93add569f8168962001d88",
+   "blob_sha1": "78c347028b606d446e1d28e3156babf42854953f",
+   "mtime": 1798096891.8563256,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-ep02-chunk3-3d-v3-jitterfix-dec23.mp4",
+   "bytes": 30460113,
+   "sha256": "b6ec4244508839b18caeaa7f487700085a12b0d06f118f3fbef41ac94ea1c51a",
+   "blob_sha1": "b91d6036e8bd89f5460395258f137cc0239d3cf7",
+   "mtime": 1798088243.257565,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "production/ep02-jitter-fix-dec23/MANIFEST.json",
+    "production/timeline-preservation-dec23/BIG_MEDIA_MANIFEST.json",
+    "production/timeline-preservation-dec23/MASTERS_RELEASE_MANIFEST.json"
+   ],
+   "in_masters_manifest": true,
+   "release_assets": [
+    {
+     "tag": "masters-2026-12-24",
+     "asset": "god-molecule-ep02-chunk3-3d-v3-jitterfix-dec23.mp4",
+     "size": 30460113,
+     "url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunk3-3d-v3-jitterfix-dec23.mp4"
+    }
+   ],
+   "status": "already-in-release"
+  },
+  {
+   "name": "god-molecule-ep02-chunk3-voiced-aligned-dec24.mp4",
+   "bytes": 29369001,
+   "sha256": "0a5b92f8145891311bb64464d10525b5abdae237219204fd105105901cb96e50",
+   "blob_sha1": "66fb5104e28d511171dc01eede2aea8c95312dc8",
+   "mtime": 1798099313.637316,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-ep02-chunk3-voiced-dec24.mp4",
+   "bytes": 29368813,
+   "sha256": "812b513e57ffe688ae30330f1516436fbc63dfeeafab1399d31d75f43991e9d0",
+   "blob_sha1": "2c8cd8b5bfe705a58263bbb4fdc7e8ef0a96779a",
+   "mtime": 1798096951.8233254,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-ep02-chunk5-3d-v3-jitterfix-dec23.mp4",
+   "bytes": 29379894,
+   "sha256": "9d02f52059da7d07ff548eb74ecfc0832fa951f314f0c400c7033ff7e0111e62",
+   "blob_sha1": "a24f4a5e4dfb5840d5018d35101c2d0719eefa60",
+   "mtime": 1798088506.2715752,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "production/ep02-jitter-fix-dec23/MANIFEST.json",
+    "production/timeline-preservation-dec23/BIG_MEDIA_MANIFEST.json",
+    "production/timeline-preservation-dec23/MASTERS_RELEASE_MANIFEST.json"
+   ],
+   "in_masters_manifest": true,
+   "release_assets": [
+    {
+     "tag": "masters-2026-12-24",
+     "asset": "god-molecule-ep02-chunk5-3d-v3-jitterfix-dec23.mp4",
+     "size": 29379894,
+     "url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunk5-3d-v3-jitterfix-dec23.mp4"
+    }
+   ],
+   "status": "already-in-release"
+  },
+  {
+   "name": "god-molecule-ep02-chunk6-3d-v3-jitterfix-dec23.mp4",
+   "bytes": 8035793,
+   "sha256": "3ca69d803eaf61999bd9c459a4420cc0ae3ae892dbb46a64661605df1540d48d",
+   "blob_sha1": "1229b28068e989e9e5b7a8807bb3b364ddaa4458",
+   "mtime": 1798088643.9975805,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "production/ep02-jitter-fix-dec23/MANIFEST.json",
+    "production/timeline-preservation-dec23/BIG_MEDIA_MANIFEST.json",
+    "production/timeline-preservation-dec23/MASTERS_RELEASE_MANIFEST.json"
+   ],
+   "in_masters_manifest": true,
+   "release_assets": [
+    {
+     "tag": "masters-2026-12-24",
+     "asset": "god-molecule-ep02-chunk6-3d-v3-jitterfix-dec23.mp4",
+     "size": 8035793,
+     "url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-chunk6-3d-v3-jitterfix-dec23.mp4"
+    }
+   ],
+   "status": "already-in-release"
+  },
+  {
+   "name": "god-molecule-ep02-full-3d-v3-jitterfix-dec23-clean.mp4",
+   "bytes": 142475077,
+   "sha256": "c6e8fba8586c20f1ce524a2003eacd98ea04f63b0863f80de8c2ecaf95a60f34",
+   "blob_sha1": "93f247d38d962d39bc6e260280ca7995c7bce3fc",
+   "mtime": 1798089199.673602,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "production/ep02-jitter-fix-dec23/MANIFEST.json",
+    "production/timeline-preservation-dec23/BIG_MEDIA_MANIFEST.json",
+    "production/timeline-preservation-dec23/MASTERS_RELEASE_MANIFEST.json"
+   ],
+   "in_masters_manifest": true,
+   "release_assets": [
+    {
+     "tag": "masters-2026-12-24",
+     "asset": "god-molecule-ep02-full-3d-v3-jitterfix-dec23-clean.mp4",
+     "size": 142475077,
+     "url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/download/masters-2026-12-24/god-molecule-ep02-full-3d-v3-jitterfix-dec23-clean.mp4"
+    }
+   ],
+   "status": "already-in-release"
+  },
+  {
+   "name": "god-molecule-ep02-full-voiced-aligned-dec24.mp4",
+   "bytes": 142664406,
+   "sha256": "65a0afc6fbf7e8363f862e06d44c267d8067c713b060f2a6d3d9009ed0be7d63",
+   "blob_sha1": "9aea8b7f90e7e4caf989dd418d72f6aedbf1fb99",
+   "mtime": 1798099364.5503159,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-ep02-full-voiced-chunk1-dec24.mp4",
+   "bytes": 126963428,
+   "sha256": "0b0da62e46bdd65f089d99964b26b23fde130570d958ef3295ae6e73721e7d45",
+   "blob_sha1": "b9744cfb86be8196d6d1a0725ad8601102be83a2",
+   "mtime": 1798096104.2403288,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-ep02-full-voiced-chunks1-3-dec24.mp4",
+   "bytes": 125341584,
+   "sha256": "7cc3e5183ad282e276cbff0d214d1cdd7934af43433440b51fd9be9a7ff0ed8d",
+   "blob_sha1": "3c3f29bfd03b81197dc836845d903cb550fc3e8d",
+   "mtime": 1798097217.5213244,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-ep02-jitter-fix-dec23-proof-opening.mp4",
+   "bytes": 2747118,
+   "sha256": "ae945bdfe5e4124918b95eb250512ed67bc1f23e6326857c00f0b9508a6baec4",
+   "blob_sha1": "d0fe26788758dc948a7aac640396b921dcba2638",
+   "mtime": 1798089215.5646029,
+   "repo_paths": [
+    "production/ep02-jitter-fix-dec23/proof-opening-before-after.mp4"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "production/ep02-jitter-fix-dec23/MANIFEST.json"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-ep02-jitter-fix-dec23-report.md",
+   "bytes": 5623,
+   "sha256": "d6410577e9f53ff8b458f266b479e5a4801ed1c21991dcc2667199dbc4b621bc",
+   "blob_sha1": "d17fd65d83e0fd0f0941c4bd788d847816d56563",
+   "mtime": 1798089277.474605,
+   "repo_paths": [
+    "production/ep02-jitter-fix-dec23/EP02_JITTER_FIX_DEC23.md"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "production/ep02-jitter-fix-dec23/MANIFEST.json"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-ep02-jitter-fix-dec23-sidebyside.jpg",
+   "bytes": 82298,
+   "sha256": "37d8380a7e7a952fa1937e04417022b33378d3449137a9633f9f9d3fc91b1f22",
+   "blob_sha1": "2b2c93617d5d517a43970b0e09e3a8befe788235",
+   "mtime": 1798089215.6625338,
+   "repo_paths": [
+    "production/ep02-jitter-fix-dec23/proof/sidebyside-opening.jpg"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "production/ep02-jitter-fix-dec23/MANIFEST.json"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-ep02-voice-aligned-dec24-report.md",
+   "bytes": 1995,
+   "sha256": "280a4fcd47c9558b7798823d71d6a99daf52dc62bd7a2153fdd371cb432370b7",
+   "blob_sha1": "6f7ec673c18bcacbfab6310838940fae046c50bd",
+   "mtime": 1798099371.4653158,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-ep02-voice-dec24-report.md",
+   "bytes": 2804,
+   "sha256": "ecb2898d70ef5a4cb6868ce8e33c583e46bf07b71e5e76ac023427679037d3d7",
+   "blob_sha1": "fe662bf06e20e4eb78b6900b48c21d1e2abf0b37",
+   "mtime": 1798097327.8443239,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-flora-fauna-dec23-contact.jpg",
+   "bytes": 403273,
+   "sha256": "f5a181d06ca01e54a6b8d7e346290119632e979eb0d3535772d1715049400292",
+   "blob_sha1": "5f1642ef2758240c54d66ba39f595bdf7fe14399",
+   "mtime": 1798064113.1777449,
+   "repo_paths": [
+    "world/flora-fauna-dec23/proof/after_contact3.jpg"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-flora-fauna-dec23-creatures.jpg",
+   "bytes": 84542,
+   "sha256": "347788a5c2fc23a0bd48168026892693ea1a0ce3d50e5adc5076407e23403173",
+   "blob_sha1": "d421dc97fa481a3b3e7c9c018a51df94837e9482",
+   "mtime": 1798064114.1805818,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-flora-fauna-dec23.md",
+   "bytes": 3658,
+   "sha256": "10555133db7968047a760b3ad9691f204ed753975ce9f0c7de3e80666483a1b1",
+   "blob_sha1": "e48982e66e590a49ab839ea3560ebf424a588ccc",
+   "mtime": 1798064122.491683,
+   "repo_paths": [
+    "world/flora-fauna-dec23/REPORT.md"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-flora-fauna-dec23.mp4",
+   "bytes": 5364350,
+   "sha256": "86c8570c0f2eb7bd81bc9cc98837a6bcb13c67cb46c66f660ffd6f1ea2cc2b99",
+   "blob_sha1": "6794af62a2843e176c5a7489cd9ff98e09f86f45",
+   "mtime": 1798064107.7686832,
+   "repo_paths": [],
+   "repo_lfs_paths": [
+    "world/flora-fauna-dec23/proof/god-molecule-flora-fauna-dec23.mp4"
+   ],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-full-timeline-repo-dec23.md",
+   "bytes": 10181,
+   "sha256": "1e72564bd5ad771388a76db12dce966344700b2707b090016ad35200557a6479",
+   "blob_sha1": "f17c6eaf189ca3c99c3efdb87869035d1b4f578c",
+   "mtime": 1798087456.8645382,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-kevin-blink-v7-dec23-contact.jpg",
+   "bytes": 133068,
+   "sha256": "6f73627a259f88b25b1b4c4291061b18f6e195783b4c4e9ecd79256e4cc0afe5",
+   "blob_sha1": "b393c9857246dfcd26ff074f053726c42fed4dec",
+   "mtime": 1798084982.7056615,
+   "repo_paths": [
+    "production/kevin-blink-v7-dec23/proof/contact_v7.jpg"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "production/kevin-blink-v7-dec23/MANIFEST.json"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-kevin-blink-v7-dec23.md",
+   "bytes": 3383,
+   "sha256": "0dfcb1bf9395c361333a9d4de85e06b4d69f302ef9f927dad2a7d868e23ac393",
+   "blob_sha1": "3e04c63ff38cd6c620819f3523d45cc7c98d665a",
+   "mtime": 1798085458.4803874,
+   "repo_paths": [
+    "production/kevin-blink-v7-dec23/KEVIN_BLINK_V7_DEC23.md"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "production/kevin-blink-v7-dec23/MANIFEST.json"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-kevin-blink-v7-dec23.mp4",
+   "bytes": 11972,
+   "sha256": "a560c4529c967b0ff3b01177a534885bf8af26e959d3f76e0a9faf5b5178f11f",
+   "blob_sha1": "bacb1d9d311ff437617725e4418e84c16465dbdc",
+   "mtime": 1798085457.8716817,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-kevin-canonical-dec23-contact.jpg",
+   "bytes": 133793,
+   "sha256": "5ffa1bbb54fcf33ae96443a0594f390b3643f7d2ce6430a41927a5534b6d42bc",
+   "blob_sha1": "b66b142db5fda10b083eab43cf2689e9ebbce49e",
+   "mtime": 1798088658.1985812,
+   "repo_paths": [
+    "production/kevin-canonical-dec23/proof/contact_canonical.jpg"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "production/kevin-canonical-dec23/MANIFEST.json"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-kevin-canonical-dec23.md",
+   "bytes": 3338,
+   "sha256": "d4e5dbe73816932d40fb7311d2bc73287eac177b849fb4039c0cff68d9d77dc9",
+   "blob_sha1": "41118c504da75d07f77cd158b522bb7085dec0d5",
+   "mtime": 1798088669.2535815,
+   "repo_paths": [
+    "production/kevin-canonical-dec23/KEVIN_CANONICAL_DEC23.md"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "production/kevin-canonical-dec23/MANIFEST.json"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-kevin-eyes-mouth-v2-contact-dec23.jpg",
+   "bytes": 258607,
+   "sha256": "856fab3040b0d043aee5f13f46ca53c56805672088e85de215e20b503b53839e",
+   "blob_sha1": "04d253fa8e6532aa57de92f498334a50aae64670",
+   "mtime": 1798046114.5096092,
+   "repo_paths": [
+    "production/kevin-eyes-mouth-v2-dec23/proof/contact_v2.jpg"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-kevin-eyes-mouth-v2-dec23.md",
+   "bytes": 5241,
+   "sha256": "ece6548df4d618d672a747d024b475686b7b9c70bc594a7d27b3cbc2b138bd45",
+   "blob_sha1": "7bac77f458f6b3b7dcb89adba25c2c2fe4a1d71d",
+   "mtime": 1798046114.5284584,
+   "repo_paths": [
+    "production/kevin-eyes-mouth-v2-dec23/KEVIN_EYES_MOUTH_V2_DEC23.md"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-kevin-eyes-mouth-v2-dec23.mp4",
+   "bytes": 91090,
+   "sha256": "dd920d51d4b86487fc084e7e61998d02a3cd55009a4eb822f29b4cc444a5db65",
+   "blob_sha1": "2a9609c47a9e337ebf9976c09cbe36d9352c9aa4",
+   "mtime": 1798046114.436613,
+   "repo_paths": [
+    "production/kevin-eyes-mouth-v2-dec23/proof/kevin_eyes_mouth_v2_proof.mp4"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-kevin-eyes-seated-dec23-contact.jpg",
+   "bytes": 319196,
+   "sha256": "af7c87869c70316c63af7ba3b4cb848963d0f0f33fe5d53175f67dc26345e0b8",
+   "blob_sha1": "a2222a296f383e142a12b93971942711ccf75d31",
+   "mtime": 1798060771.9049425,
+   "repo_paths": [
+    "production/kevin-eyes-seated-v3-dec23/proof/contact_v3.jpg"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "production/kevin-eyes-seated-v3-dec23/MANIFEST.json"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-kevin-eyes-seated-dec23.md",
+   "bytes": 4444,
+   "sha256": "cd2318f3f99b7cfe94fbe5391315f547b0bd4bdc58e278cda471b81c66e90ddb",
+   "blob_sha1": "f1f5a6c6a98a1310eabccec84f79d668400146fc",
+   "mtime": 1798060771.9799821,
+   "repo_paths": [
+    "production/kevin-eyes-seated-v3-dec23/KEVIN_EYES_SEATED_V3_DEC23.md"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "production/kevin-eyes-seated-v3-dec23/MANIFEST.json"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-kevin-eyes-seated-dec23.mp4",
+   "bytes": 519980,
+   "sha256": "0e02af56567979ae35c708ef88e61e4e53055efe839ef90cf843785f12869b50",
+   "blob_sha1": "a9de6cdbbfb7e22bfac669d518684f8fc770ef68",
+   "mtime": 1798060771.8189425,
+   "repo_paths": [
+    "production/kevin-eyes-seated-v3-dec23/proof/kevin_eyes_seated_v3_proof.mp4"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "production/kevin-eyes-seated-v3-dec23/MANIFEST.json"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-kevin-eyes-v4-dec23-contact.jpg",
+   "bytes": 353982,
+   "sha256": "ecffa2d923778fc637c555541dc14806fd8f9a43ac6e34068b49382ff60db0c6",
+   "blob_sha1": "483f0536b5c65824e7a0398d53612d743a2218e7",
+   "mtime": 1798069231.5966244,
+   "repo_paths": [
+    "production/kevin-eyes-v4-dec23/proof/contact_v4.jpg"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "production/kevin-eyes-v4-dec23/MANIFEST.json"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-kevin-eyes-v4-dec23.mp4",
+   "bytes": 56700,
+   "sha256": "f4d99e0b69813fc8644823b0189816228509fe37329047e5e01744bdfca96a18",
+   "blob_sha1": "2bc96b547aeafb7757af3e6bee406bb5cf03286e",
+   "mtime": 1798069484.0925083,
+   "repo_paths": [
+    "production/kevin-eyes-v4-dec23/proof/kevin_eyes_v4_proof.mp4"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "production/kevin-eyes-v4-dec23/MANIFEST.json"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-kevin-eyes-v5-dec23-contact.jpg",
+   "bytes": 373391,
+   "sha256": "b8542eb9c00fd6383e092c4a6686402b9f0670de26b6a7850c4525b5acc3028d",
+   "blob_sha1": "0ecef99b5923e96652a33c5839cace83c017e0f2",
+   "mtime": 1798073715.530741,
+   "repo_paths": [
+    "production/kevin-eyes-v5-dec23/proof/contact_v5.jpg"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "production/kevin-eyes-v5-dec23/MANIFEST.json"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-kevin-eyes-v5-dec23.md",
+   "bytes": 2735,
+   "sha256": "84bca53ffcd51a1524496309c05f24dbf8cb08252832b37defa403fec79483aa",
+   "blob_sha1": "acf885129cb5df37fc2d994625635544f05a6baa",
+   "mtime": 1798073729.3145058,
+   "repo_paths": [
+    "production/kevin-eyes-v5-dec23/KEVIN_EYES_V5_DEC23.md"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "production/kevin-eyes-v5-dec23/MANIFEST.json"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-kevin-eyes-v5-dec23.mp4",
+   "bytes": 42633,
+   "sha256": "037a1a3bda4cc6ea04829a8fc9a0dda1c1fcb590f335cf74ddf5d08a17a76caa",
+   "blob_sha1": "f8f7f855188cccfb6b61ab9bddbf92ee7222a053",
+   "mtime": 1798074707.939963,
+   "repo_paths": [
+    "production/kevin-eyes-v5-dec23/proof/kevin_eyes_v5_proof.mp4"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "production/kevin-eyes-v5-dec23/MANIFEST.json"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-kevin-eyes-v6-dec23-contact.jpg",
+   "bytes": 373360,
+   "sha256": "4cfe4cc2ce181ee3d08962378ecf8e6e58df48bf35792ac9de2118c1344e053f",
+   "blob_sha1": "6fe66e151690ec7f198abe13e41880f98251a699",
+   "mtime": 1798079966.221448,
+   "repo_paths": [
+    "production/kevin-eyes-v6-dec23/proof/contact_v6.jpg"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "production/kevin-eyes-v6-dec23/MANIFEST.json"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-kevin-eyes-v6-dec23.md",
+   "bytes": 2532,
+   "sha256": "d2214b81f7077b28f214dd1b8a96da72ba395dd8497d618e0632bf1e4fcb0c3d",
+   "blob_sha1": "61958c3bedad8e4973b8001a76e87453a53e84b6",
+   "mtime": 1798080982.662491,
+   "repo_paths": [
+    "production/kevin-eyes-v6-dec23/KEVIN_EYES_V6_DEC23.md"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "production/kevin-eyes-v6-dec23/MANIFEST.json"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-kevin-eyes-v6-dec23.mp4",
+   "bytes": 30857,
+   "sha256": "a473cfe6b4b3a4f89daa78394c2e7e7c9de2a3786c931c98846c618ddf0499b8",
+   "blob_sha1": "53681b2adc4d1f6ae45073f5c5e9fa2a36dbfe6b",
+   "mtime": 1798080982.6014912,
+   "repo_paths": [
+    "production/kevin-eyes-v6-dec23/proof/kevin_eyes_v6_proof.mp4"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "production/kevin-eyes-v6-dec23/MANIFEST.json"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-kevin-face-interior-candidate-dec23-contact.jpg",
+   "bytes": 203909,
+   "sha256": "c32f1529da4d33414bbeed0a4cff91c2805df53de0ba258155f93482898b6581",
+   "blob_sha1": "73569c1d82d1f110ed2d23d39c6e68992d78e52e",
+   "mtime": 1798014271.0757577,
+   "repo_paths": [
+    "production/kevin-face-interior-dec23/proof/contact.jpg"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-kevin-face-interior-candidate-dec23.md",
+   "bytes": 5602,
+   "sha256": "89f5651aafa21ff7660079bf5d7cb6a0b2dd6125c38f911db83a8bf90e5babc1",
+   "blob_sha1": "c247748b85156ada53c450504e73e54cbdca4edd",
+   "mtime": 1798014271.0968068,
+   "repo_paths": [
+    "production/kevin-face-interior-dec23/KEVIN_FACE_CANDIDATE_DEC23.md"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-kevin-face-interior-candidate-dec23.mp4",
+   "bytes": 118563,
+   "sha256": "1dadf86fcae5897efb80151972a2ea19e81b9bd62a7e5d06e800ee7a800e87ee",
+   "blob_sha1": "ddf284e20d7fc82dae99aa2be566136814553ca9",
+   "mtime": 1798014270.998301,
+   "repo_paths": [
+    "production/kevin-face-interior-dec23/proof/kevin_face_candidate_proof.mp4"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-kevin-skinfix-dec23-contact.jpg",
+   "bytes": 126658,
+   "sha256": "7eba3113eee28f28dbc1986b91944c87250d8126c2fb37e6862e88a4bb063c0d",
+   "blob_sha1": "d20a0344467decd628da13c90b68cf4cd9048c02",
+   "mtime": 1798067069.966649,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-marine-dec23-contact.jpg",
+   "bytes": 395962,
+   "sha256": "f7639c0b0f1e50cbfce39bcef137f77626b3c3ad89190f4e76fa42e1b2fd6643",
+   "blob_sha1": "b074e1b3c701e19b457ea3b78775e7b2fdd8c27f",
+   "mtime": 1798092558.7523427,
+   "repo_paths": [
+    "world/marine-dec23/proof/contact.jpg"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "world/marine-dec23/MANIFEST.json"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-marine-dec23.md",
+   "bytes": 5988,
+   "sha256": "6db9986507dc0dac7a16e3d9bc56b298d1cdf116aa84e019bf039746f2f5ca78",
+   "blob_sha1": "9262e1bd74037dbd8f6c7ba56facb5c555ac7f76",
+   "mtime": 1798092561.468801,
+   "repo_paths": [
+    "world/marine-dec23/REPORT.md"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "world/marine-dec23/MANIFEST.json"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-marine-dec23.mp4",
+   "bytes": 11736979,
+   "sha256": "cd5b97dca116a9ebdfc2b0fbe88ea5817f20358fb3d8ed9626e6c9654ae9d760",
+   "blob_sha1": "07c57a84d0fa0b048ecf217f618a96b95554416f",
+   "mtime": 1798092558.1633427,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-mars-dread-rig-dec23-contact.jpg",
+   "bytes": 44986,
+   "sha256": "2a6082d0d052b5f9c3faa7902c5bf91171c37de02032e1469fe697405cd30919",
+   "blob_sha1": "0940bc5991ada7b221ea7bcf6bff431ec85604cf",
+   "mtime": 1798013112.67832,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-mars-dread-rig-dec23.mp4",
+   "bytes": 4237683,
+   "sha256": "3c92d6155cf31b1690bc391263bed755ea4a318561344c09583a2110398a9a01",
+   "blob_sha1": "7d9d389fa97921dfa0cb798b6e23065c55ab9ac5",
+   "mtime": 1798013102.8947167,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-mars-restored-dec23-contact.jpg",
+   "bytes": 114010,
+   "sha256": "951839b7782d3309aa594996e19471ed03864740079f28c57d8c08d3a443d86e",
+   "blob_sha1": "cd67fe40f2648cdcef7841fe056b8d1992308be2",
+   "mtime": 1798046209.4336085,
+   "repo_paths": [
+    "mars-restored-dec23/proof/god-molecule-mars-restored-dec23-contact.jpg"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-mars-restored-dec23-sidebyside.jpg",
+   "bytes": 152491,
+   "sha256": "31c5f3d523ea25ec08373ffba17d1c9247ed2136b18f5ad556ad480771311be1",
+   "blob_sha1": "a66f8bda7e18ec48c6d407fc7529c8ba235ab978",
+   "mtime": 1798044947.0366182,
+   "repo_paths": [
+    "mars-restored-dec23/proof/god-molecule-mars-restored-dec23-sidebyside.jpg"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-mars-restored-dec23.mp4",
+   "bytes": 1244656,
+   "sha256": "41e95a2ab69b921b2fe23ebbe3b446c884f6cd98cac991df6ede73a02e200690",
+   "blob_sha1": "394fa3cbc7b49c24c707164190e6c9527c434aed",
+   "mtime": 1798046207.8566084,
+   "repo_paths": [],
+   "repo_lfs_paths": [
+    "mars-restored-dec23/proof/god-molecule-mars-restored-dec23.mp4"
+   ],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-mars-strand-dreads-dec23-contact.jpg",
+   "bytes": 156978,
+   "sha256": "6ca0c6dd806d816928aeb857e0014b9181b935061583cf2adac908b87e2e58d5",
+   "blob_sha1": "29b3ef6fbc47f14b8df16cd2d2f885653b16f431",
+   "mtime": 1798061734.1939425,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-mars-strand-dreads-dec23-sidebyside.jpg",
+   "bytes": 473819,
+   "sha256": "cc52e3c0e77882fae8ec6154b67b25fab8bad2a1f7c3d244b5c1987abe3fdbfe",
+   "blob_sha1": "21cf264d401ad8635af4cb8f1c6890c4ab5ec65a",
+   "mtime": 1798061734.2678971,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-mars-strand-dreads-dec23-strandmap.jpg",
+   "bytes": 171209,
+   "sha256": "837c23d1594468218516fe60f4d81c69c73c2b684ab35e13618818c319060e63",
+   "blob_sha1": "2f37ccffa6fe6b5a2cb7b429ca458dcb7f27467e",
+   "mtime": 1798061734.3509426,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-mars-strand-dreads-dec23.md",
+   "bytes": 5533,
+   "sha256": "8e4589dd38d2db47c009aaa5bcdf62e37ff4c3828d7924cee2cfd5c4f958e7a2",
+   "blob_sha1": "f26fd535355e923d4b6be5f61308f51ebe69ddfb",
+   "mtime": 1798061734.3650398,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-mars-strand-dreads-dec23.mp4",
+   "bytes": 1383230,
+   "sha256": "c32aabc370fe73c7c7b427248c3bcc35f17446e7e01a44064001cf6c63dca467",
+   "blob_sha1": "8a8221120c7653ef3f4fdca04571b035142229da",
+   "mtime": 1798061734.1799426,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-new-worlds-scripts-dec23.md",
+   "bytes": 14074,
+   "sha256": "ad9ac5fbc8a9aced490f4893c167a2ef2df2d544201e9c7ff91e86a81473a038",
+   "blob_sha1": "b647504edd01e22311ac0d3be3507da9087ef6be",
+   "mtime": 1798046870.0334227,
+   "repo_paths": [
+    "world/laneE-worlds-dec23/scripts_pack/NEW_WORLDS_EPISODES_SCRIPTS_DEC23.md"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "world/laneE-worlds-dec23/MANIFEST.sha256"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-nms-pull-dec23-contact.jpg",
+   "bytes": 133772,
+   "sha256": "245c23e7c226344535629cd2326db9bca87ab421ea8069ca73154b291f2f1ad2",
+   "blob_sha1": "61bcf4a2b2f891b16af603a4dd6cbb7cb74bf046",
+   "mtime": 1798059616.8639429,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-nms-pull-dec23-proof.mp4",
+   "bytes": 3354445,
+   "sha256": "4c1b0bb7dea17732e1143ddea75281de7168aabb5d49d9aa3ab6253cf5138549",
+   "blob_sha1": "71854cc26246d1957bd48cf0b93c64fbec9ba201",
+   "mtime": 1798061796.9759426,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-nms-pull-dec23-report.md",
+   "bytes": 5638,
+   "sha256": "777bb277f69cd1b8fc7d782a2900bc495908ecc8920da0b11e8393f3dd7dfb7e",
+   "blob_sha1": "6196bf473579fc417ddbdd15204d5a31d9eebfef",
+   "mtime": 1798059648.1629426,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-peanut-brain-skull-dec23.png",
+   "bytes": 236511,
+   "sha256": "59f781c8c177372acb5658b75fa8a2dae2ad43dca8ffd519fd4373018be9b562",
+   "blob_sha1": "3c6b768b3dadbbf9b29ffab5951f6fd593e054f1",
+   "mtime": 1798015573.3008032,
+   "repo_paths": [
+    "docs/peanut-interior-dec23/proof/09_brain_skull_cutaway_side.png"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "docs/peanut-interior-dec23/MANIFEST.sha256"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-peanut-collision-contact-dec22.jpg",
+   "bytes": 181171,
+   "sha256": "0ffc0ec2cedf1ff036bbb3dde490dce473fde867a8d9922c5f66fbf082533f70",
+   "blob_sha1": "6360a1be63fc63768c6f6e6dd0bc2958b91cad9b",
+   "mtime": 1798003173.8019216,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-peanut-collision-jaw-dec22.mp4",
+   "bytes": 164698,
+   "sha256": "248c5e3e9f4ec8869fe94743bae4084aeb0997ca3eb1b83919e5c179e54f4838",
+   "blob_sha1": "92cfa154ec56cd295c22fa265d6eca4c95a768ee",
+   "mtime": 1798004186.1179101,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-peanut-eye-cavity-dec23-contact.png",
+   "bytes": 1548888,
+   "sha256": "d9dca252adf67a8c3f024e0d20b4edb9eb2170b0c492910473ab685a36d0e8e5",
+   "blob_sha1": "cd6edfc088bd7c1f85c5ba72be655ebfb176227c",
+   "mtime": 1798012587.391882,
+   "repo_paths": [
+    "episode1-dec20/peanut-eye-dec23/proof/contact_sheet.png"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "episode1-dec20/peanut-eye-dec23/MANIFEST.sha256"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-peanut-eye-cavity-dec23-proof.mp4",
+   "bytes": 140950,
+   "sha256": "a35329933ca2a59da628be6ba5ab77684b3e0ae6a1d33ed2eab9d6569e67edd6",
+   "blob_sha1": "9f9c4c05c79f5baa87f5af5c42a32886fcc987fc",
+   "mtime": 1798013852.169743,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "episode1-dec20/peanut-eye-dec23/MANIFEST.sha256"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-peanut-eye-cavity-dec23-report.md",
+   "bytes": 4056,
+   "sha256": "d4fbb6abcc3c6f1354cdb996ea54d88c39e6654f2133d1461efe5218d634a1a9",
+   "blob_sha1": "57991e851c293748c533ad01fc61f25fe565e32e",
+   "mtime": 1798012587.4780426,
+   "repo_paths": [
+    "episode1-dec20/peanut-eye-dec23/PEANUT_EYE_CAVITY.md"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "episode1-dec20/peanut-eye-dec23/MANIFEST.sha256"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-peanut-fix-contact-dec22.jpg",
+   "bytes": 224983,
+   "sha256": "06cc2509f736cf07e61fb142d66d995df7469dd7de7e7fb060be91bccdb34066",
+   "blob_sha1": "becb1da483bc8b9f8db551cda64692c8ac24fe50",
+   "mtime": 1797997356.5872376,
+   "repo_paths": [
+    "episode1-dec20/peanut-fix-dec22/proof/contact.jpg"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "episode1-dec20/peanut-fix-dec22/MANIFEST.sha256"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-peanut-fix-wholeface-dec22.mp4",
+   "bytes": 53195,
+   "sha256": "78ba1bb9bfdc6a785f30aae55ef95008a4822cf205f30b1d77fd847bf75e52d0",
+   "blob_sha1": "e7a8ece1592b76111e878fe872234eff4f98f927",
+   "mtime": 1797998851.5319712,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "episode1-dec20/peanut-fix-dec22/MANIFEST.sha256"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-peanut-gnm-rig-contact-dec22.jpg",
+   "bytes": 181099,
+   "sha256": "08fd81b8a58de512b81fdd6e94d150e083b3289469d86374ed4394ebe508e3e3",
+   "blob_sha1": "2294d291e58457c1a57fb94793d12e31ab14dcab",
+   "mtime": 1797993242.855974,
+   "repo_paths": [
+    "episode1-dec20/peanut-gnm-dec22/contact.jpg"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "episode1-dec20/peanut-gnm-dec22/MANIFEST.sha256"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-peanut-gnm-rig-proof-dec22.mp4",
+   "bytes": 255033,
+   "sha256": "7dab526532f6c28e769f2d50f072571091f414660ea03ae23b921b069ea04701",
+   "blob_sha1": "cb14e90a5a6a72ae6957888883c02a144ae1fe2d",
+   "mtime": 1797993242.843489,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-peanut-interior-dec23-contact.jpg",
+   "bytes": 164771,
+   "sha256": "a9308854211dbb2a99c843f2214dceb620aa63001bed6fcb7a18c270a7e8b155",
+   "blob_sha1": "28523e6adf46f5dceb08beb35346876e8c022ca8",
+   "mtime": 1798015573.20384,
+   "repo_paths": [
+    "docs/peanut-interior-dec23/proof/contact.jpg"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "docs/peanut-interior-dec23/MANIFEST.sha256"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-peanut-interior-dec23-proof.mp4",
+   "bytes": 156521,
+   "sha256": "af184633d4fbb116b2ba2139790d18fb6a1f77c254b853b7638164379f6dab58",
+   "blob_sha1": "4b19d5e3de75a4df1e72f48ba8873bff19cc99e0",
+   "mtime": 1798015573.1822345,
+   "repo_paths": [
+    "docs/peanut-interior-dec23/proof/peanut_interior_proof.mp4"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "docs/peanut-interior-dec23/MANIFEST.sha256"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-peanut-mouth-dec23-contact.png",
+   "bytes": 2205593,
+   "sha256": "9c3fb9e1a0ff77f4c5ea50070b93afa23846d48762bce8d50543e636934a98d4",
+   "blob_sha1": "78584df80ddc6880b003c4d5673e66ce390b0a4f",
+   "mtime": 1798010406.2958353,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-peanut-mouth-dec23-talk.mp4",
+   "bytes": 1458084,
+   "sha256": "4a416c9424a912c3881eff9dd9243e13f209e5a6b0597c9c64038308d42483db",
+   "blob_sha1": "be12da00186b16d25c8925d80c080cbb6f366d91",
+   "mtime": 1798010784.4753907,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-peanut-mouthclamp-dec23-contact.png",
+   "bytes": 2111911,
+   "sha256": "2a9b5f51c28bf95681a09de74040d9895a8434fc2b2a9c6001323c8548b6bbe8",
+   "blob_sha1": "f33d491fafc7475c5ab120fb5a0112c516210e58",
+   "mtime": 1798049500.0477874,
+   "repo_paths": [
+    "episode1-dec20/peanut-mouthclamp-dec23/proof/contact_sheet.png"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "episode1-dec20/peanut-mouthclamp-dec23/MANIFEST.sha256"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-peanut-mouthclamp-dec23-report.md",
+   "bytes": 5969,
+   "sha256": "dbba1cca8dc2f54b3714908490d3fc43a5f312a3b1b0b95b62c716954e942a6a",
+   "blob_sha1": "75a6dbd0d5e8d1545d8b1876cd040a2e5b2dfe4f",
+   "mtime": 1798049500.05841,
+   "repo_paths": [
+    "episode1-dec20/peanut-mouthclamp-dec23/PEANUT_MOUTHCLAMP_DEC23.md"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "episode1-dec20/peanut-mouthclamp-dec23/MANIFEST.sha256"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-peanut-mouthclamp-dec23-talk.mp4",
+   "bytes": 253536,
+   "sha256": "09f38f77802e1c14fba7a9eb8c42ac1465ff42d385a089f4339203f0869c73f8",
+   "blob_sha1": "d1bdb2aa86561de7add976050fb042de65acbe0c",
+   "mtime": 1798049500.0547874,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "episode1-dec20/peanut-mouthclamp-dec23/MANIFEST.sha256"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-peanut-rig-contact-dec22.jpg",
+   "bytes": 108009,
+   "sha256": "7a63848ebe956ae7b006078460a91ef028a9de6e96ef841b1c8fb988c267dddd",
+   "blob_sha1": "f275949a7a712a78a98146ec23c0834d81363a72",
+   "mtime": 1797988155.768648,
+   "repo_paths": [
+    "episode1-dec20/peanut-dec22/peanut_rig_contact.jpg"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "episode1-dec20/peanut-dec22/MANIFEST.sha256"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-peanut-rig-proof-dec22.mp4",
+   "bytes": 113579,
+   "sha256": "91b1a20e75d618f7643e524b93c11a96bb47766a5a328491f68e5c3745dec4fa",
+   "blob_sha1": "c52e90836cb4e645cc07a572e49a57b843e25851",
+   "mtime": 1797988155.7606478,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "episode1-dec20/peanut-dec22/MANIFEST.sha256"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-peanut-throat-uvula-dec23.png",
+   "bytes": 340156,
+   "sha256": "9901db67dc65890d703a635e2bfc5de530c37f5e1b96b4940530625b84d5c38f",
+   "blob_sha1": "d5f46fc20927d6a5815ac5fa7e4dabb5ee20a6c6",
+   "mtime": 1798015573.2888033,
+   "repo_paths": [
+    "docs/peanut-interior-dec23/proof/03_throat_uvula_view.png"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "docs/peanut-interior-dec23/MANIFEST.sha256"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-peanut-topology-dec23-contact.jpg",
+   "bytes": 455695,
+   "sha256": "76f99b95640f7d1ddefc5b93bb5b811ced3ed8679e846a11dfd4cc5e8af046a2",
+   "blob_sha1": "eaef850869a53263db24fd48b7a906f7c472245a",
+   "mtime": 1798062258.1019425,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-peanut-topology-dec23-report.md",
+   "bytes": 6298,
+   "sha256": "d45e5dfa2dc008846e5821cb9d1807a32a301689fc6049a96f51f2fe42702af1",
+   "blob_sha1": "08606bebf5e1e8710b51364cb1368c20eb210cb1",
+   "mtime": 1798065787.0924616,
+   "repo_paths": [
+    "episode1-dec20/peanut-topology-dec23/PEANUT_TOPOLOGY_DEC23.md"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "episode1-dec20/peanut-topology-dec23/MANIFEST.sha256"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-peanut-topology-dec23-talk.mp4",
+   "bytes": 772828,
+   "sha256": "ed029c7ea46836f99ea7dbf0a9d96429635ed8d0de531a2e3026a1530f877de9",
+   "blob_sha1": "4674d776de84b4feceb850051e300af4256e5a25",
+   "mtime": 1798065771.9986641,
+   "repo_paths": [
+    "episode1-dec20/peanut-topology-dec23/proof/peanut_topology_talk.mp4"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "episode1-dec20/peanut-topology-dec23/MANIFEST.sha256"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-peanut-weightmap-dec23.png",
+   "bytes": 358744,
+   "sha256": "d2d9999cca103cf2f539815f5cb377346e00a9a9a9f55e6be701462d864db653",
+   "blob_sha1": "324f9db31be8a6b22646dcf92657c5415a98a78d",
+   "mtime": 1798049500.064491,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-procedural-audit-plainlabels-dec23-zooms.jpg",
+   "bytes": 1398668,
+   "sha256": "681929fa1d0d887842891b13d55e96646b90f2127e094485eefa32d484a34053",
+   "blob_sha1": "aea2c1630f485f3ad123ef8883dbb6ece2acb5e9",
+   "mtime": 1798069084.801626,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-procedural-audit-plainlabels-dec23.jpg",
+   "bytes": 1868607,
+   "sha256": "20aadba794e10ac92af03a02fb6869a95bc0b93838cf42fa88d2d0a1383127ed",
+   "blob_sha1": "9739c28f74f329054ab5fe25b41c6638bbd6b32f",
+   "mtime": 1798069083.109626,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-procedural-audit-plainlabels-dec23.md",
+   "bytes": 2821,
+   "sha256": "6f79af3a24749d035195cf2f26de1994a2bf7418d71dddd57bb45adf3907b7d9",
+   "blob_sha1": "e85d6849d95a5fa066f86a460ae52f5f3ac262f6",
+   "mtime": 1798069085.0656261,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-procedural-fix-dec23-contact.jpg",
+   "bytes": 596564,
+   "sha256": "05a884d6d5091b276e3ec3fd942daf77f643c8c1caa10610344dcd65b86535ae",
+   "blob_sha1": "28944eaa59bf59a224b3561c5e74870b6fc749f1",
+   "mtime": 1798075952.9077153,
+   "repo_paths": [
+    "world/procedural-fix-dec23/proof/god-molecule-procedural-fix-dec23-contact.jpg"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "world/procedural-fix-dec23/MANIFEST.sha256"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-procedural-fix-dec23-sidebyside.jpg",
+   "bytes": 178162,
+   "sha256": "dd3fc1d1ca51b53808f5ad3a2e9ba704204a098454f9c35a8986893a1cb00495",
+   "blob_sha1": "82857afd41e132ff61b38821567e89478696070d",
+   "mtime": 1798075953.1087153,
+   "repo_paths": [
+    "world/procedural-fix-dec23/proof/god-molecule-procedural-fix-dec23-sidebyside.jpg"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "world/procedural-fix-dec23/MANIFEST.sha256"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-procedural-fix-dec23.md",
+   "bytes": 6184,
+   "sha256": "41dd7eaae6df2cae47b61a720cb04e9df98eae09bc6cf146e3b3cc608e64cc25",
+   "blob_sha1": "340cd4b786859f06926fffc109718fd16a358a57",
+   "mtime": 1798075985.9564285,
+   "repo_paths": [
+    "world/procedural-fix-dec23/REPORT.md"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "world/procedural-fix-dec23/MANIFEST.sha256"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-procedural-fix-dec23.mp4",
+   "bytes": 20865647,
+   "sha256": "52eac5c81f8c22a5d0c4f1850d074af372a146a8431b139e5f6ee00e44a3c024",
+   "blob_sha1": "ad7660e3840a360b8814d6b9a263a245742073f8",
+   "mtime": 1798075952.6777153,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "world/procedural-fix-dec23/MANIFEST.sha256"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-procedural-rectangles-flat-audit-dec23-labeled.jpg",
+   "bytes": 1631083,
+   "sha256": "b6a81f38bf505b3438352b66e7f480f7c3a2262ec17a54d7e89621a7b7a98b64",
+   "blob_sha1": "ad64b467ac895f1c1a5858f7b46646adc3603a01",
+   "mtime": 1798067064.7986493,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-procedural-rectangles-flat-audit-dec23.md",
+   "bytes": 15997,
+   "sha256": "5855fdadfd97d0f20b4e9ce3b9cf38c0eaf2c9be904cd46b651baa4f8f00ee36",
+   "blob_sha1": "248f01275d1b1e8161aa1162f009517326c35532",
+   "mtime": 1798067097.7996488,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-soreal-quality-dec23-contact.jpg",
+   "bytes": 484339,
+   "sha256": "0800b2631f19f9a3eea5b8de6c2def866d283e2b63fa3da1a4d65545b879b0b3",
+   "blob_sha1": "9ac4a761c83da5e374b73b6b21f5e0a3b5646190",
+   "mtime": 1798016325.2967591,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-soreal-quality-dec23-proof.mp4",
+   "bytes": 2330248,
+   "sha256": "2bf03f0354fa49f16adf273798356f5ece8b0a6c4a829b190abb606b2f575cdc",
+   "blob_sha1": "e49fa396a0365ae6a96e64d905c8ad35e347c5ef",
+   "mtime": 1798016325.2868297,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-soreal-quality-dec23-sidebyside.jpg",
+   "bytes": 754765,
+   "sha256": "753caa0c9c89a503fb38b03c4be88dde5ad66125ff2500cc185e1bab529f200a",
+   "blob_sha1": "9d1780ca16e47c2755d5f8b50fbe05f28f435c93",
+   "mtime": 1798016325.302929,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-splat-explained-dec23-blue-brain.jpg",
+   "bytes": 83467,
+   "sha256": "ef70243189387bc4b8e19828274ab3dd22be01ed37227049b6dcb6c20d9ca1a0",
+   "blob_sha1": "28ad1269734eb165ea1bf193b4ce66047d43bff5",
+   "mtime": 1798060108.3589427,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-splat-explained-dec23-contact.jpg",
+   "bytes": 295208,
+   "sha256": "137aa6305ae570a7ce22d79e847c97d590249ea9f47a8e8ee3decb1613daf7b4",
+   "blob_sha1": "1fe406c3799fc4ae42208a074c252b8b3cfd2db2",
+   "mtime": 1798060108.2879426,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-splat-explained-dec23.md",
+   "bytes": 2946,
+   "sha256": "2c3f3f8e9bfb119cf0d6944dc53145e523ad090f6d2a3fb1306722635b0a5ed7",
+   "blob_sha1": "b61d2c3127576d6b6cded44e964eda8cbca17b20",
+   "mtime": 1798060035.5964177,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-splat-explained-dec23.mp4",
+   "bytes": 9693659,
+   "sha256": "27496a9e5240c3f51cbd4d54e0816778bf591446c402d4569c004ad7a817e5ff",
+   "blob_sha1": "ba0e12ac6f1378fc7f26a7b8d79889dd13e620dd",
+   "mtime": 1798060107.1009426,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-studio-pipeline-audit-dec23.md",
+   "bytes": 10004,
+   "sha256": "88ec1c66b17f61dbed24721b95b73e09aa0ab64c16a09ec3c76696d980883ca3",
+   "blob_sha1": "2a7cad50c399d380fd6cb2ef5017d2f4629b88ae",
+   "mtime": 1798087306.9525287,
+   "repo_paths": [
+    "docs/studio-pipeline-audit-dec23/STUDIO_PIPELINE_MAP.md"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "docs/studio-pipeline-audit-dec23/MANIFEST.json"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-timeline-masters-landed-dec24.md",
+   "bytes": 28302,
+   "sha256": "39f42c193b2688823f3e91ea4efc470712f95ff467602b93e2c38a8c80e22c31",
+   "blob_sha1": "c62b3d13b129ff9bcc70bcc39c8c1a0cb76b6362",
+   "mtime": 1798094235.2533362,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-world-saves-registry-dec23.json",
+   "bytes": 46041,
+   "sha256": "f7ddf01b49a90032745fc55f5b8941da69d622d0a0d5055423eb638c585a7e9b",
+   "blob_sha1": "6e97fc02cb3e30b10685de0ecbb74049d40feac3",
+   "mtime": 1798046870.0186033,
+   "repo_paths": [
+    "world/laneE-worlds-dec23/registry/WORLD_SAVES_REGISTRY_DEC23.json"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "world/laneE-worlds-dec23/MANIFEST.sha256"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-world-saves-registry-dec23.md",
+   "bytes": 26959,
+   "sha256": "1e2519fca3c7dc502c3a37da84a6604f52419157fc439f8ec116dea1ead64b4a",
+   "blob_sha1": "8ad5f961939282bb2746787375c87eba9a324451",
+   "mtime": 1798046870.0096033,
+   "repo_paths": [
+    "world/laneE-worlds-dec23/registry/WORLD_SAVES_REGISTRY_DEC23.md"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "world/laneE-worlds-dec23/MANIFEST.sha256"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-worlds-laneE-dec23-contact.jpg",
+   "bytes": 280057,
+   "sha256": "b311d6ef8ec749d3039e14d44604403e629b5f274932772d734e345c34dec340",
+   "blob_sha1": "d2d2f6591aa1a2c83962a229a496ea3ce6e5d181",
+   "mtime": 1798046869.8310533,
+   "repo_paths": [
+    "world/laneE-worlds-dec23/proof/contact.jpg"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "world/laneE-worlds-dec23/MANIFEST.sha256"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-worlds-laneE-dec23-lod-contact.jpg",
+   "bytes": 136095,
+   "sha256": "61649a944cc0e55b6c0b765882d63714ddfdf35cd8b9ba5dbcdb31082c431353",
+   "blob_sha1": "b6af5e03ccc1204ccdd6b01087bb0012958bd346",
+   "mtime": 1798046869.9176033,
+   "repo_paths": [
+    "world/laneE-worlds-dec23/proof/lod_contact.jpg"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "world/laneE-worlds-dec23/MANIFEST.sha256"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-worlds-laneE-dec23-proof.mp4",
+   "bytes": 5788230,
+   "sha256": "31a579e2f5855d2a9e720770ebbd2658d4f624e01d75deeee9bfae28c28f9844",
+   "blob_sha1": "8f28868dc260544de29f491932fb8180704c9838",
+   "mtime": 1798046869.8224063,
+   "repo_paths": [],
+   "repo_lfs_paths": [],
+   "manifest_paths": [],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "missing"
+  },
+  {
+   "name": "god-molecule-worlds-laneE-dec23-report.md",
+   "bytes": 6333,
+   "sha256": "8f1f67a30f9c6273b9ae3c21121ff21069a7305252d887fa30fb765abb701f4c",
+   "blob_sha1": "f08fb3dca2cbb77e050cd3948496b8bc3b1d853d",
+   "mtime": 1798046870.0462174,
+   "repo_paths": [
+    "world/laneE-worlds-dec23/REPORT.md"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "world/laneE-worlds-dec23/MANIFEST.sha256"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-worlds-laneE-dec23-sidebyside.jpg",
+   "bytes": 545870,
+   "sha256": "5db06b5fc9813743d187490881576ecd5fb032852a41507c0903096e64c30e51",
+   "blob_sha1": "f35b0784978feb49b4be2ebd724affc6b76fef06",
+   "mtime": 1798046869.8350632,
+   "repo_paths": [
+    "world/laneE-worlds-dec23/proof/sidebyside.jpg"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "world/laneE-worlds-dec23/MANIFEST.sha256"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-worlds-laneE-dec23-splat-sidebyside.jpg",
+   "bytes": 83746,
+   "sha256": "547d8ea17930612d0b54672260694b3c0f7270d6d75125eff2da4dd2d599734b",
+   "blob_sha1": "4821deb120275b80124508afdd99d83bb30c947c",
+   "mtime": 1798046869.9416034,
+   "repo_paths": [
+    "world/laneE-worlds-dec23/proof/splat_sidebyside.jpg"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "world/laneE-worlds-dec23/MANIFEST.sha256"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  },
+  {
+   "name": "god-molecule-worlds-laneE-dec23-universes-contact.jpg",
+   "bytes": 278244,
+   "sha256": "848003faa9be83073d77a98c0b8d758b2bb8505927073aa20f5a9e6b3df334a0",
+   "blob_sha1": "9742b52ab1e688fb0c19e9143810603e6b4c3659",
+   "mtime": 1798046869.8410337,
+   "repo_paths": [
+    "world/laneE-worlds-dec23/proof/universes_contact.jpg"
+   ],
+   "repo_lfs_paths": [],
+   "manifest_paths": [
+    "world/laneE-worlds-dec23/MANIFEST.sha256"
+   ],
+   "in_masters_manifest": false,
+   "release_assets": [],
+   "status": "already-in-repo"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Sub,DejaVu Sans,30,&H00FFFFFF,&H00000000,&H64000000,-1,1,2,1,2,40,40,26
+Style: Title,DejaVu Sans,64,&H00FFE6BE,&H00000000,&H64000000,-1,1,3,2,5,20,20,0
+Style: TitleSub,DejaVu Sans,24,&H00DCBEA0,&H00000000,&H64000000,0,1,2,1,5,20,20,0
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:00.20,0:00:03.40,Sub,Oh yeah, what the fuck is this?
+Dialogue: 0,0:00:05.40,0:00:07.10,Sub,Oh— oh, what?
+Dialogue: 0,0:00:07.40,0:00:08.20,Sub,Oh, hey.
+Dialogue: 0,0:00:08.70,0:00:10.10,Sub,I didn't see you there.
+Dialogue: 0,0:00:11.20,0:00:12.90,Sub,How long were you there?
+Dialogue: 0,0:00:14.05,0:00:16.55,Sub,I was just busy working on a couple things.
+Dialogue: 0,0:00:17.85,0:00:20.55,Sub,The universe is vast and expansive.
+Dialogue: 0,0:00:21.45,0:00:22.65,Sub,Let me show you.
+Dialogue: 0,0:00:24.15,0:00:29.25,Sub,So this is the inside of my head,
+Dialogue: 0,0:00:30.20,0:00:32.90,Sub,and these are my thoughts,
+Dialogue: 0,0:00:33.95,0:00:37.05,Sub,and those over there, those are my ideas.
+Dialogue: 0,0:00:37.90,0:00:39.70,Sub,You don't want to mess with those.
+Dialogue: 0,0:00:41.10,0:00:43.50,Sub,Oh shit.
+Dialogue: 0,0:00:44.75,0:00:47.65,Sub,Don't tell me. He's right behind me,
+Dialogue: 0,0:00:48.30,0:00:49.70,Sub,isn't he?
+Dialogue: 0,0:00:50.85,0:00:53.35,Sub,My deepest, darkest fears.
+Dialogue: 0,0:00:54.60,0:00:56.40,Sub,Yeah, let's just ignore that.
+Dialogue: 0,0:00:58.00,0:01:00.50,Sub,Okay, now that we've gotten away from that
+Dialogue: 0,0:01:01.25,0:01:04.65,Sub,and avoided that bullshit,
+Dialogue: 0,0:01:05.50,0:01:07.10,Sub,back to what I was saying:
+Dialogue: 0,0:01:08.20,0:01:12.30,Sub,the world is just worlds on top of worlds
+Dialogue: 0,0:01:13.00,0:01:15.80,Sub,on top of thoughts on top of ideas
+Dialogue: 0,0:01:16.40,0:01:18.60,Sub,on top of imagination,
+Dialogue: 0,0:01:19.45,0:01:22.65,Sub,and it all starts with one little spark
+Dialogue: 0,0:01:23.50,0:01:25.70,Sub,within an atom,
+Dialogue: 0,0:01:26.55,0:01:28.05,Sub,on an atomic scale—
+Dialogue: 0,0:01:28.90,0:01:30.10,Sub,the molecule.
+Dialogue: 0,0:01:31.50,0:01:34.20,Sub,And all of this is just to tell you,
+Dialogue: 0,0:01:35.45,0:01:37.85,Sub,I know nothing.
+Dialogue: 0,0:01:39.25,0:01:41.15,Sub,What you're looking at right now,
+Dialogue: 0,0:01:42.00,0:01:43.10,Sub,it's nothing.
+Dialogue: 0,0:01:43.95,0:01:45.65,Sub,It doesn't exist.
+Dialogue: 0,0:01:46.50,0:01:48.40,Sub,I'm not real.
+Dialogue: 0,0:01:49.25,0:01:51.65,Sub,But that doesn't change one thing.
+Dialogue: 0,0:01:52.40,0:01:53.80,Sub,You are.
+Dialogue: 0,0:01:54.65,0:01:56.25,Sub,And I know it.
+Dialogue: 0,0:01:56.70,0:01:59.35,Title,{\pos(427,190)}GOD MOLECULE
+Dialogue: 0,0:01:56.70,0:01:59.35,TitleSub,{\pos(427,252)}PROMO — Episode 1 reuses these scenes, extended

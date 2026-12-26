@@ -1,0 +1,20 @@
+{
+ "pr": 148,
+ "pr_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/pull/148",
+ "commit": "2092c1f4cb712ba5d2d3e3c970769930bf3b12bb",
+ "merge_sha": "324903f36ef79ddf4af39b15d69648c4080786da",
+ "origin_main": "324903f36ef79ddf4af39b15d69648c4080786da",
+ "readback_bad": [],
+ "counts": {
+  "copied-to-repo-dec24": 33,
+  "release-uploaded-dec24": 29,
+  "already-in-repo": 63,
+  "already-in-release": 6
+ },
+ "bytes_by_status": {
+  "copied-to-repo-dec24": 12717702,
+  "release-uploaded-dec24": 646486055,
+  "already-in-repo": 23925314,
+  "already-in-release": 261835792
+ }
+}

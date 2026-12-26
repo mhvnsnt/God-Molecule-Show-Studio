@@ -1,0 +1,1 @@
+seed 20264 tri 615916 culled 721382 flora 41057 flora_culled 156943

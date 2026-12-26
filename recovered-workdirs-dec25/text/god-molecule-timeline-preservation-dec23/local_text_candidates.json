@@ -1,0 +1,1028 @@
+[
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/OFFICIAL_RIGS.md",
+  "bytes": 12018,
+  "sha256": "6232181516775d368d79cd9d8c5a4f3e3faff3b7dfb70030329c20246ca3fca6",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-3d-v2-dec22/OFFICIAL_RIGS.md"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/OWNER_NOTES.md",
+  "bytes": 271,
+  "sha256": "1d4403cb577052bb1f3e5a049537f76b835ed2ba82abd2cc0972157c38846a01",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-3d-dec22/OWNER_NOTES.md"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/RECORDING_SHEET_EP02.md",
+  "bytes": 1841,
+  "sha256": "babc0a8b7150b7edbed030678ff8f5df13e7fc79e7fd0a95b6f8d5260ef09a91",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-voice-dec22/RECORDING_SHEET_EP02.md"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/REMAINING_BATCHES.md",
+  "bytes": 5606,
+  "sha256": "7b713421031bf22d12b99b923c26a19b2474e62f4d48aaa87751f7c102c3148f",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-voice-dec22/REMAINING_BATCHES.md"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/VOICE_DECISIONS_EP02.md",
+  "bytes": 1006,
+  "sha256": "cd4b72a135a7da5ba61acad5107c547e3a6b08990fe6e79bd48dd20463811e1c",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-voice-dec22/VOICE_DECISIONS_EP02.md"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/gate_no_square_crop.py",
+  "bytes": 4312,
+  "sha256": "4dfbb9223e49622f622fa363d4f2ed5f34923718f84b2e831401723956c535b3",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-3d-v2-dec22/gate_no_square_crop.py"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/integration/README.md",
+  "bytes": 9083,
+  "sha256": "595d4b6b359f73c53400812ed780cc2b689ba0164795f768d8e5dd6753fb4802",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/integration/composite_props.py",
+  "bytes": 19526,
+  "sha256": "5555d6f46a69fd0ae9e0e19f547193feffa8d0550f5dfb065b69b1c699ad7a64",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/integration/prop_manifest.json",
+  "bytes": 22854,
+  "sha256": "21e20a04daa7c3710af76252d719ba8bcc9acf00e455d4285839a3f3eab8dff2",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-3d-dec22/prop_manifest.json"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/integration/rhubarb_kevin.py",
+  "bytes": 3235,
+  "sha256": "94298230655013d199b4324d4a45ff25b1266d9f0091ac4d03a73c9eca453385",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/out-v2/full-list.txt",
+  "bytes": 486,
+  "sha256": "f4178ca2d0e156e9d396978cc3bbdafb09ec635cf76148bf4d812a6875aad4bc",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/out/full-list.txt",
+  "bytes": 468,
+  "sha256": "0234df4028413c73786e920b1174f80d77b9a5fb3f18d3329b56b2d71aa5e571",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/pack/LICENSES.md",
+  "bytes": 552,
+  "sha256": "957602b74f169391f49842a61982fc19a20b667f2c37d7784468401e5a90ae9d",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-3d-dec22/LICENSES.md"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/pack/MANIFEST.json",
+  "bytes": 52569,
+  "sha256": "3afc65b6239dfdb16dca5302f6e8cf05ebbfad70f9384bf57c0f8b8e0dd58942",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-3d-dec22/MANIFEST.json"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/pack/OWNER_NOTES.md",
+  "bytes": 271,
+  "sha256": "1d4403cb577052bb1f3e5a049537f76b835ed2ba82abd2cc0972157c38846a01",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-3d-dec22/OWNER_NOTES.md"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/pack/README.md",
+  "bytes": 3836,
+  "sha256": "2edd2e5ef5d1bc0715c72b372aa8af0bb9d7f5bf6f599a5154851f9005635352",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-3d-dec22/README.md"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/pack/REPORT.md",
+  "bytes": 4830,
+  "sha256": "1566618e2b28dd457a681b1b773e330c4f3af12cc48c8e38baea0ad588c29462",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-3d-dec22/REPORT.md"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/pack/build_props.py",
+  "bytes": 57794,
+  "sha256": "0cd7ecbabcd57ca796a5e668f1c106b247f7246a19b033e6fa8fa8d448e88d13",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-3d-dec22/build_props.py"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/pack/prop_manifest.json",
+  "bytes": 22854,
+  "sha256": "21e20a04daa7c3710af76252d719ba8bcc9acf00e455d4285839a3f3eab8dff2",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-3d-dec22/prop_manifest.json"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/pack/rerender_3d.py",
+  "bytes": 9402,
+  "sha256": "91c1c2d830cb694210de3d92f095b2c12e3172aab5d6106cc48e22176d91abd2",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-3d-dec22/rerender_3d.py"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/REPORT.md",
+  "bytes": 4830,
+  "sha256": "1566618e2b28dd457a681b1b773e330c4f3af12cc48c8e38baea0ad588c29462",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-3d-dec22/REPORT.md"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/anim-v2/gate.py",
+  "bytes": 1423,
+  "sha256": "05e22e320caeafdb44c33baf5f2e74ab6c9dc9e288092e32510edf6e3e331600",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/anim-v2/render_fit.py",
+  "bytes": 3854,
+  "sha256": "ae614e05e6d6d887f66304484d7c226d508864fd622f908d778c6c51dfb44b0f",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/build_props.py",
+  "bytes": 57794,
+  "sha256": "0cd7ecbabcd57ca796a5e668f1c106b247f7246a19b033e6fa8fa8d448e88d13",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-3d-dec22/build_props.py"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/fit_living_restaurant_v2.py",
+  "bytes": 5721,
+  "sha256": "6e3747e7038b4664e9d2a87f34d830ead8f34dfef0ca0d1e147727637e5fc899",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/fixup_facing.py",
+  "bytes": 3505,
+  "sha256": "3139d6bdc94bc5f930e39a80cbd4c9653aad6eca51ed3575d0bafca1af755edd",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/gate_living_restaurant_v2.py",
+  "bytes": 2633,
+  "sha256": "9d4533541302810bdda3c60ae3e71e6a312553ad0b88ebd0fdd89a5cd3b46d84",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/props/inventory.json",
+  "bytes": 526,
+  "sha256": "36ed6e4ddeb7df0ebc12d77b9856e780281c5d31378a479c99fc005db8802f40",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/rerender_3d.py",
+  "bytes": 9402,
+  "sha256": "91c1c2d830cb694210de3d92f095b2c12e3172aab5d6106cc48e22176d91abd2",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-3d-dec22/rerender_3d.py"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/rerender_3d_v2.py",
+  "bytes": 14259,
+  "sha256": "236a436a985805acbc3bda68abc1db143103b4f4abf5d254235398061001fe5f",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-3d-v2-dec22/rerender_3d_v2.py"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-3d-dec22/voice_registry_ep02.json",
+  "bytes": 1234,
+  "sha256": "91fd479fc5e4438eec956f46c944373e431ca51263256193a1b1000fa0ec958c",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-voice-dec22/voice_registry_ep02.json"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/pack/REPORT.md",
+  "bytes": 4348,
+  "sha256": "258140a0020af485e7fa4dc01994da91a07428b0edf0da74569123941b9719b9",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-chunks/REPORT.md"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/pack/ep02-chunk2.ass",
+  "bytes": 1440,
+  "sha256": "fd3a5ba8a424bf59a9cefdd1c94ed2a22f36e82df9275e61be7e0269728987e9",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-chunks/ep02-chunk2.ass"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/pack/ep02-chunk3.ass",
+  "bytes": 1416,
+  "sha256": "e5a0d765fdd4dc71fda2edf38bf6730469bda5bddd9b9922bfc1a9dd31cb0353",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-chunks/ep02-chunk3.ass"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/pack/ep02-chunk4.ass",
+  "bytes": 1341,
+  "sha256": "932167849707320ed5a8db9956cfb9434139ceeb65691837787e15bf9b79e04f",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-chunks/ep02-chunk4.ass"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/pack/ep02-chunk5.ass",
+  "bytes": 1015,
+  "sha256": "2b565633da543e90a57abbe6b371fa51ff27f6db9bd8de31d70ff5fee2d37646",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-chunks/ep02-chunk5.ass"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/pack/ep02-chunk6.ass",
+  "bytes": 548,
+  "sha256": "94cab6c0628766d70336ff2f0b5117b0b69ef21040c5a29a18eb3aec9069c341",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-chunks/ep02-chunk6.ass"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/pack/src/assemble_full.py",
+  "bytes": 3694,
+  "sha256": "629b645c98a6c6e8ac32b833593dfb095506bfef8d3996df5409e0102adcd1d1",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-chunks/src/assemble_full.py"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/pack/src/build_chunks.py",
+  "bytes": 32194,
+  "sha256": "0838a334ad73b76ff6d5fd5d3e640942ff59d60ab53c557f6311cdbb21d7c4fa",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-chunks/src/build_chunks.py"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/pack/src/gen_kevin_rest.py",
+  "bytes": 2088,
+  "sha256": "e9c3f3682057eb108cccb22fe6404c4925768c4fbcf5076f3bb73af8bf367df0",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-chunks/src/gen_kevin_rest.py"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/pack/timeline.json",
+  "bytes": 4210,
+  "sha256": "88c632373c3bd4595443a988839536881d6138ff6046f4536914747129e59c5c",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-chunks/timeline.json"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/pack/voice/kevin_lines_rest.json",
+  "bytes": 1775,
+  "sha256": "513bc6b82aa942eea7650a2057d27f60a28febf76f9f48791a6887f18e18e495",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-chunks/voice/kevin_lines_rest.json"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/assemble_full.py",
+  "bytes": 3694,
+  "sha256": "629b645c98a6c6e8ac32b833593dfb095506bfef8d3996df5409e0102adcd1d1",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-chunks/src/assemble_full.py"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/build_chunks.py",
+  "bytes": 32194,
+  "sha256": "0838a334ad73b76ff6d5fd5d3e640942ff59d60ab53c557f6311cdbb21d7c4fa",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-chunks/src/build_chunks.py"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/chunk_totals.json",
+  "bytes": 14,
+  "sha256": "9d50ee4af48e9c5f03aeab794f252a6c68deaea5db50b184b0c2f8e60b2d62ce",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/ep02-chunk2.ass",
+  "bytes": 1440,
+  "sha256": "fd3a5ba8a424bf59a9cefdd1c94ed2a22f36e82df9275e61be7e0269728987e9",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-chunks/ep02-chunk2.ass"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/ep02-chunk3.ass",
+  "bytes": 1416,
+  "sha256": "e5a0d765fdd4dc71fda2edf38bf6730469bda5bddd9b9922bfc1a9dd31cb0353",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-chunks/ep02-chunk3.ass"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/ep02-chunk4.ass",
+  "bytes": 1341,
+  "sha256": "932167849707320ed5a8db9956cfb9434139ceeb65691837787e15bf9b79e04f",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-chunks/ep02-chunk4.ass"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/ep02-chunk5.ass",
+  "bytes": 1015,
+  "sha256": "2b565633da543e90a57abbe6b371fa51ff27f6db9bd8de31d70ff5fee2d37646",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-chunks/ep02-chunk5.ass"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/ep02-chunk6.ass",
+  "bytes": 548,
+  "sha256": "94cab6c0628766d70336ff2f0b5117b0b69ef21040c5a29a18eb3aec9069c341",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-chunks/ep02-chunk6.ass"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/full-list.txt",
+  "bytes": 453,
+  "sha256": "26662495d1c026725105021c1bfcd7a3a1ed926edf4cf815fee6e4a5e1848bdd",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/gen_kevin_rest.py",
+  "bytes": 2088,
+  "sha256": "e9c3f3682057eb108cccb22fe6404c4925768c4fbcf5076f3bb73af8bf367df0",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-chunks/src/gen_kevin_rest.py"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-chunks-dec21/work/voice/kevin_lines_rest.json",
+  "bytes": 1775,
+  "sha256": "513bc6b82aa942eea7650a2057d27f60a28febf76f9f48791a6887f18e18e495",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-chunks/voice/kevin_lines_rest.json"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-cut-dec21/work/assemble_ep02.py",
+  "bytes": 5088,
+  "sha256": "4cdb0e51f0ffaf5a3f1057542bca63d0b971dc8d20acfe0f0d73c5685e559945",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-cut/src/assemble_ep02.py"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-cut-dec21/work/build_ep02.py",
+  "bytes": 11055,
+  "sha256": "f721ab56dfabaa68794477acaac1177c42942a476f30ab55488851ebbf83622e",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-cut/src/build_ep02.py"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-cut-dec21/work/ep02-clean.ass",
+  "bytes": 1762,
+  "sha256": "6c00a7a26968095501a35aa1ffb2a026286b86083f73fc6e30e5ec27d68f0fad",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-cut/ep02-clean.ass"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-cut-dec21/work/finalize.py",
+  "bytes": 1052,
+  "sha256": "99e19c122c3c88716f1338143bd86ee54f5e36c313e6d8e24896a3e26a8e5f6a",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-cut-dec21/work/gen_kevin.py",
+  "bytes": 1401,
+  "sha256": "83d22a25cc099dd3ec89fbf102ca8a4e3d49642026ef84d90481265ac1d43ce4",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-cut/src/gen_kevin.py"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-cut-dec21/work/patch_ep02.py",
+  "bytes": 1294,
+  "sha256": "c584e1d5a71e2b3ac5ee46103c29060202215e2daed96b9de88dd5fcb3bf3605",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-cut/src/patch_ep02.py"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-cut-dec21/work/remix_audio.py",
+  "bytes": 2850,
+  "sha256": "89a8c15a1a52bc1cac417e5f0a96b63c0faf69cddf4716f71960b6989da9c275",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-cut/src/remix_audio.py"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-cut-dec21/work/timeline.json",
+  "bytes": 1122,
+  "sha256": "ed8911166b6596b79c52545e78c78c4918458107c94a15add6254e30aa299bd1",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-cut/timeline.json"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep02-cut-dec21/work/voice/kevin_lines.json",
+  "bytes": 477,
+  "sha256": "84db9dbc3ef0eddd3a4a8fcb31f8748a929dda90055d289766dd030bea5ee62a",
+  "repo_same_name_size": [
+   "episode1-dec20/ep02-cut/voice/kevin_lines.json"
+  ]
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/EP1_ASSEMBLY_DEC19.md",
+  "bytes": 1417,
+  "sha256": "4f8f478d7ea5c077c80316d71bdf0bbd3992fe6798ce3138767b9982c4601789",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/EXACT_UPGRADES_HANDOFF_DEC20.md",
+  "bytes": 1033,
+  "sha256": "45c3a3aba71f72ab30ee4b4227e20300f97a0e17af9b4b3401ecfe21084a902f",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/MARS_RECORDING_LIST_EP1.md",
+  "bytes": 1256,
+  "sha256": "5382791bbdf50d6342fad363f9ba07b7805a96ba5e1d63eea0263a0b5c3d299c",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/assembly/build_ep1.py",
+  "bytes": 2816,
+  "sha256": "83ad2c42f81d8b03655da80f3d2dc922383d89cd03a8ac103a5f0c7ec93371b4",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/assembly/build_ep1_v2.py",
+  "bytes": 4356,
+  "sha256": "d3c4ab96cf977dc9fd66d2e452757b90c402e530af38a2dcf124bb0852150065",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/cameo/MOCHIICHAO-BUILD-REPORT.md",
+  "bytes": 4238,
+  "sha256": "0780c8a813ecaa95e994515a88972db4d0dd7b5d36140ee6937b674c6a3e6f3b",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/cameo/dance_keys.py",
+  "bytes": 948,
+  "sha256": "4048891597800446f29c3d9ea949f07c5ab2b2f08040a7195678eb474897c4c9",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/cameo/pantera/REPORT.md",
+  "bytes": 4181,
+  "sha256": "8cfecec81d16cfab4a495f7b52324e331565e2d97165cbcbfcbc8d5927cbe4f3",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/cameo/render_cameo.py",
+  "bytes": 3617,
+  "sha256": "42d1ca5fefd7962e60842e340db1747a2f1b1da44f79e9663dc393fdf3bbc874",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/cameo/render_lib_cameo.py",
+  "bytes": 9639,
+  "sha256": "8e56bcb64b8214c497a347c04369d92e5ae04b7f6ab54f643827899776c128ca",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/coherent-v2/land_docs.py",
+  "bytes": 2782,
+  "sha256": "cc31352d75102ad42c18cc6abff381d343bc30d07a910a22fb9d9039b755dffb",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/fixed/assemble_video.py",
+  "bytes": 1260,
+  "sha256": "3001271d32f9ee2f7339aab8f55bde78351c890501ed612f8234c86b285c4c28",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/fixed/back_cues.json",
+  "bytes": 6314,
+  "sha256": "7d396696e8f7cd566d1877627d9f3e483ea4052ff95433dcbb387639b92f6847",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/fixed/build_final.py",
+  "bytes": 4570,
+  "sha256": "13aa38cd8e217d33d8b3e947c87dadcd800403b5f6db784af93ec92f63ec84eb",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/fixed/build_trimmed.py",
+  "bytes": 4682,
+  "sha256": "ce747a3c510cbcc41803dd335ebfa3833f4b6d21ce4547c0e9f3ad2dbdf60a1c",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/fixed/cards2.ass",
+  "bytes": 2790,
+  "sha256": "2fb2edfc7dda188116f7fb456644c4670d660d873c45c6f0ba732cb37ec368f4",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/fixed/clean2.ass",
+  "bytes": 2734,
+  "sha256": "c731209f500a59691fcc8e12a5d050162f2133ed60cf6df56c826370784c6748",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/fixed/concat.txt",
+  "bytes": 1212,
+  "sha256": "c40a2f7f56dd43c074e1aa563dd29a76ed6a4f7e40441e5d0bec5afa43d65c72",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/fixed/gen_cues.py",
+  "bytes": 1074,
+  "sha256": "187b4d39428455b603c3d4f04f858bc3bdbfa26dc1a44d6cde5120c7576d488b",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/fixed/gen_curves.py",
+  "bytes": 5679,
+  "sha256": "d08020c5858bbe29ed0786f4685f085a127f02cfc48e6726834c258c21bc71d1",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/fixed/gen_trimmed.py",
+  "bytes": 6386,
+  "sha256": "204866fde28b43abe2dbcb76248f463e9b12b830195fc23519583ed724e02194",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/fixed/lines_cues.json",
+  "bytes": 22040,
+  "sha256": "3fa29aaa1151b610fa0a367ffda95a3942c09209f2dd8e1b0575863d4bb59db2",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/fixed/pick_frames.py",
+  "bytes": 954,
+  "sha256": "a0c05292769a65585b6f66f9969a134f44f799d1bb294f4c22683e018f0d1894",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/fixed/render_ep1.py",
+  "bytes": 4889,
+  "sha256": "8ebbec79cafebf6434d4014fae6052769060f8db8e99f5681e3825f9ac7cc48d",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/fixed/segconcat.txt",
+  "bytes": 118,
+  "sha256": "9d142cb017b7a37e81918afd92aa35ba744b9cce3a81f3d51738cc39f53e9a0b",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/fixed/timeline.json",
+  "bytes": 6300,
+  "sha256": "af2adb74ca89908cda62eadafa5213952f3c05899ef1fe1dcad774bf7d229656",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/gapB/god-molecule-gapB-chunk01-lines09-11.ass",
+  "bytes": 567,
+  "sha256": "170b67517c53501ac0570a26952d2a7421dc5c06e2ffcabe8a9d836e16d75349",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/gapB/god-molecule-gapB-chunk02-lines12-14.ass",
+  "bytes": 566,
+  "sha256": "7b3698adf85c19c61fbef23327c8bf79ecb56dc066d6f8cd51b9b94fac328080",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/gapB/god-molecule-gapB3d-chunk01-lines09-11.ass",
+  "bytes": 618,
+  "sha256": "7007dd967e992a3067cf6be51ed27e32f2a3f409d18b10b4f47e2b80e2783d0e",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/gapB/god-molecule-gapB3d-chunk02-lines12-14.ass",
+  "bytes": 617,
+  "sha256": "618f9d2024c9353c4a68da9bca794f68c7f8d82ef7ebc441d0e96d2bd050427e",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/gapB/god-molecule-gapB3d-chunk03-lines15-17.ass",
+  "bytes": 608,
+  "sha256": "3393e8fe34e5b435b2468b2837b3e409e698687182b91ba904a6fb8ad2638024",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/gapB/god-molecule-gapB3d-chunk04-kevin-interaction.ass",
+  "bytes": 592,
+  "sha256": "125dc17830c1f7ebfc13b8e3ec05c2bbea6ac26f093f1fe721188df9a90f2aeb",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/gapB/god-molecule-gapB3d-chunk05-oh-god-my-back.ass",
+  "bytes": 760,
+  "sha256": "8b55e3b914f9c0e16e688392270fdf4ff466f81edb973b21911c90b1beebcc15",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/gapB/render_gapB.py",
+  "bytes": 10811,
+  "sha256": "32bbd83f8d0e84243059abf666a2a66ad8a3c0bcd0544fd5ac82a2aa57a16016",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/gapB/render_gapB3d.py",
+  "bytes": 12560,
+  "sha256": "ebc5f43701b5b98a72ce0bfb1a595cafda7cf3a49fd7a7a992e80309269f3af2",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/lines/dialog/mars_back_scene.txt",
+  "bytes": 197,
+  "sha256": "a19d00395b34db6d5f725038501886f2d58878cef5b6a4f0600dfe3d539bde23",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/lines/dialog/mars_ep1_line01.txt",
+  "bytes": 10,
+  "sha256": "c77f42cc1fbcd9a3713f6aa709f96407624cd051860fd810db785903e1b13281",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/lines/dialog/mars_ep1_line02.txt",
+  "bytes": 51,
+  "sha256": "d855fd3f2e2a653f0802ce9350aa05ebffd09287acfc567757de2e89e54a75be",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/lines/dialog/mars_ep1_line03.txt",
+  "bytes": 118,
+  "sha256": "75f9092cfa2d858a1056ed7a7b3e31e2d91eb95579daff01025767ad03740053",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/lines/dialog/mars_ep1_line04.txt",
+  "bytes": 31,
+  "sha256": "2b0e4c1e21624dff77b1d4651f639cd13827c8a67c0cda7f78dea56aec0dd4be",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/lines/dialog/mars_ep1_line05.txt",
+  "bytes": 73,
+  "sha256": "33a756e963b814810e2ce691b4c9e78eadb5444e49ee7a8605d87c29c944ac99",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/lines/dialog/mars_ep1_line06.txt",
+  "bytes": 45,
+  "sha256": "beeda6f11a5e723da60c6912eecd31719a9365f30dbff60802a72028967b40c3",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/lines/dialog/mars_ep1_line07.txt",
+  "bytes": 97,
+  "sha256": "de547a72b5ac3b3ee41c4682e185d141e2184727f249f01a78113c929e8e0b9e",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/lines/dialog/mars_ep1_line08.txt",
+  "bytes": 95,
+  "sha256": "31a4804ff00e46121b65d6f0e079a752af1005893c13fca3b01ddbd12bf69f7b",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/lines/dialog/mars_ep1_line09.txt",
+  "bytes": 41,
+  "sha256": "531b17f6e994b0ac3e1678c161b0311cbcf5b676b72dd92a2422f1e5041af790",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/lines/dialog/mars_ep1_line10.txt",
+  "bytes": 30,
+  "sha256": "8b2dca3c1aae848b4bf835d57800e40dfc07bbd4210df9903ce722c0553814a5",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/lines/dialog/mars_ep1_line11.txt",
+  "bytes": 27,
+  "sha256": "872af7e886bf00a20123c9243abfdbe60858e2cce04aa1d276bf8765229bc4fe",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/lines/dialog/mars_ep1_line12.txt",
+  "bytes": 22,
+  "sha256": "d70e90889923b239825ea313502fdd91fbcec063a2124be2e76e9370021449f2",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/lines/dialog/mars_ep1_line13.txt",
+  "bytes": 43,
+  "sha256": "40aab4bc182ed9b693b4cd18a784bd419d23ae118abb56b469791e81633e7f5e",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/lines/dialog/mars_ep1_line14.txt",
+  "bytes": 28,
+  "sha256": "35f0a5e6d027a6a55b715cb5684cd340c55768ebd196fdbb4671ae34e5782527",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/lines/dialog/mars_ep1_line15.txt",
+  "bytes": 48,
+  "sha256": "5ff379535e644967d04001e161f6e313a809c587e7fb83619711c446a799b01a",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/lines/dialog/mars_ep1_line16.txt",
+  "bytes": 23,
+  "sha256": "aef92bcd592a9bd5dab3de6efa2e1d1a0c35ac67b6ae11de29fce492c493b243",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/lines/dialog/mars_ep1_line17.txt",
+  "bytes": 22,
+  "sha256": "6623fa546e635fccc5509f359d315181fbd431148b8b1fef57bb7ab4fef4805f",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/lines/rhubarb/mars_ep1_line04_rhubarb.json",
+  "bytes": 707,
+  "sha256": "0c578eea0c88788c965678ce0341d3fe018a89e67fe1a2fcee100b341a5b3d64",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/lines/timings.json",
+  "bytes": 33577,
+  "sha256": "8d35d338b202ca4b0cb2a89f7deca39b9674c54bf4494c289f94505220558760",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/upgrade-dec20/LANE-B-REPORT-DEC20.md",
+  "bytes": 1294,
+  "sha256": "47d4317e603e5e3c845837c1ac5998d4f6c0c4524a9abae666c5b7210f77e6f4",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/upgrade-dec20/laneA/LANE-A-REPORT-DEC20.md",
+  "bytes": 2525,
+  "sha256": "5311d66b953573bde22fc9f75b84f21fecdc47860ece1bd9e072544e5d0b6c78",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/upgrade-dec20/laneA/after.ass",
+  "bytes": 791,
+  "sha256": "40339c0330f95a75da368064f1dc18ec35d05111d7623d01ef51ee50f891258a",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/upgrade-dec20/laneA/analyze_shirt.py",
+  "bytes": 2828,
+  "sha256": "e12a26fc31d4f895c5232d11dff40ad5bdff277975f3dad60e056d2574e22865",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/upgrade-dec20/laneA/clearance.py",
+  "bytes": 1909,
+  "sha256": "2343155c5197be2322aebf567ef3667d31604be3efddee842a89feb346dd9482",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/upgrade-dec20/laneA/clearance2.py",
+  "bytes": 1969,
+  "sha256": "390d4049faa82369a79f0d8aefe8249cee3218003321f1561c7c7f321b8401c1",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/upgrade-dec20/laneA/mars_line08_rhubarb.json",
+  "bytes": 2451,
+  "sha256": "839dab48e34989ddfdbc27268e65b4170e44c75c0650fa2344de50e8f6974630",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/upgrade-dec20/laneA/mars_line09_rhubarb.json",
+  "bytes": 1001,
+  "sha256": "0b3b07bd6ca0e6bae05982962a67a9765a36378dbcf3dc0aca6cc02a5b1cbe96",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/upgrade-dec20/laneA/render_laneA.py",
+  "bytes": 17240,
+  "sha256": "b827d05109ed40153b50d1777e64983141030760b820f1a509281cd846186d74",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/upgrade-dec20/laneA/shirt_metrics.json",
+  "bytes": 292,
+  "sha256": "b9550e01b31494237287f554187fab02532831ce2f4618abaf2b9df3622986cc",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/upgrade-dec20/laneA/static-laneA/meta.txt",
+  "bytes": 44,
+  "sha256": "9ba3799c47ae657bf3a5a17e177057d223b2cd3af4fc8bbb6546e10503e4feab",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/upgrade-dec20/laneA/static-laneA/skin.json",
+  "bytes": 460,
+  "sha256": "f0e1350705d5eb3fa8c9319b2f4b3ca9eae0e2edca2ceb79e9bc1c333cdece07",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/upgradeC-dec20/REPORT-LANE-C-DEC20.md",
+  "bytes": 3878,
+  "sha256": "7bc208d2604cedab69b32f1472b7287567b879c04f253aef833efe7a2041386c",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/upgradeC-dec20/back-list.txt",
+  "bytes": 450,
+  "sha256": "8ef4824b8eb81b78fe5615f836005bb916b87e489a99eb54a1dfd0d092d85bc9",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/upgradeC-dec20/build_scenes.py",
+  "bytes": 29698,
+  "sha256": "3286290882a3f695310f7d8964c19274c2b0691ae2543e430b0d3e7eabc8f002",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/upgradeC-dec20/god-molecule-upgradeC-chunk01-leonida-traversal.ass",
+  "bytes": 486,
+  "sha256": "75ffdaaaca42353016e7613e612885848afeec6a8d0155ceb580e3d1184e0a4e",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/upgradeC-dec20/god-molecule-upgradeC-chunk02-terrain-weather-fauna-flora.ass",
+  "bytes": 433,
+  "sha256": "94ee2462ede3e20f79b474d785c2ca6af1e3acfdefc332fc335d9d3b0706052a",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/upgradeC-dec20/god-molecule-upgradeC-chunk03-ship-angles.ass",
+  "bytes": 433,
+  "sha256": "94ee2462ede3e20f79b474d785c2ca6af1e3acfdefc332fc335d9d3b0706052a",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/upgradeC-dec20/god-molecule-upgradeC-chunk04-oh-god-my-back-full.ass",
+  "bytes": 777,
+  "sha256": "6bfd6a0ba147a53831671c7962419442a6f9544d6e4b5f40aa9a653b5549e2e8",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/upgradeC-dec20/make_proof.py",
+  "bytes": 4686,
+  "sha256": "31ed78a74427c93f4efd314b6ccb0b06ae44a47d6d2010da5224fcc884f1fc79",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/upgradeC-dec20/reel-list.txt",
+  "bytes": 374,
+  "sha256": "9584ac57cfda4091bb3fd67fc4cf432a773d81f01373ee9c52ae87259b3e89fe",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/upgradeC-dec20/render_back.py",
+  "bytes": 9536,
+  "sha256": "3d81204235e0fa0e96868190bc1c99519298ea3c71a1afb6cb8d0a81f7e54860",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/upgradeC-dec20/render_chunks.py",
+  "bytes": 8737,
+  "sha256": "6a38a56632557352daecb54986e70cbc697d0d45619b6a87e7df83b2a952a391",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/upgradeC-dec20/sbs-list.txt",
+  "bytes": 300,
+  "sha256": "12d165acac4f87f51c8e0eb8525103bdb6497b8d6a34aa0e820511b0a80f10bf",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/work/back_base.json",
+  "bytes": 5639,
+  "sha256": "63278982b03af196a62c68d94a432efb347e5048c6cef6215005f5a1285900c8",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/work/chunks_base.json",
+  "bytes": 26173,
+  "sha256": "ef3d9e5a7fb6d629f31235c382eb64d41a21fa3d93099988ad82c50d7f2d72f2",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/work/cut_master.py",
+  "bytes": 2176,
+  "sha256": "3f3d89fbc73578c18c211aa652bdd245f4075200fff3b77bdfa2f253cd8e0763",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/work/cuts.json",
+  "bytes": 6603,
+  "sha256": "580adbe3e7a3aff15ef324bd225c2d340644b6ce03edc844bad871492e46ac85",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/work/final_text.json",
+  "bytes": 1214,
+  "sha256": "33b05c85c604d039d88ed2f80b89e2af1890a49c3634274760a9023ec0191b55",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/work/finalize.py",
+  "bytes": 2190,
+  "sha256": "a1ac37fcf7aa7326d3c35ac9dbac39953c9d1db605c44029a72dd9ba5f3eb581",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/work/lines_base.json",
+  "bytes": 16500,
+  "sha256": "a3c2d4eb80bca85eef8c3549914c4378742ec6448af0ea5c4cb9acf68be47e37",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/work/make_docs.py",
+  "bytes": 1690,
+  "sha256": "ba07bc47fc3c357cd2759ed0815ec65ca02c92bf9a65c79901e1c82d97b00c20",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/work/transcribe.py",
+  "bytes": 1220,
+  "sha256": "2bc48de3f0d004e957f0b55a2f84c9da4b2d7b024d3440feffc44b0a9320d2b5",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/work/transcribe_chunks.py",
+  "bytes": 1647,
+  "sha256": "f84c40fee15aba58b6fc08226ad9e7c4d3b3717966e9638b234aa498387a9f42",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/work/transcribe_turbo.py",
+  "bytes": 1547,
+  "sha256": "4d24a25013f1de941252e1b14b78a09eb2dc7db8e711da241608254bf807cda9",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/god-molecule-ep1/work/turbo_chunk.py",
+  "bytes": 1065,
+  "sha256": "2b848dffa670b8a76f5853d08f1e75df326c0213c75e0b78677b2564b40fceef",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/proactivity/god-molecule-ep02-recording/mars-chunk1-recording-sheet.md",
+  "bytes": 1841,
+  "sha256": "babc0a8b7150b7edbed030678ff8f5df13e7fc79e7fd0a95b6f8d5260ef09a91",
+  "repo_same_name_size": []
+ },
+ {
+  "local_path": "~/workspace/proactivity/god-molecule-ep02-recording/mars-chunks2-6-recording-sheet.md",
+  "bytes": 1978,
+  "sha256": "7a8e05204158510c08e49215797265955a6114d16afbe028a250a3abcbc9211a",
+  "repo_same_name_size": []
+ }
+]

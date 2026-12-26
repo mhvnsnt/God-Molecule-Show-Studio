@@ -1,0 +1,14 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Sub,DejaVu Sans,29,&H00FFFFFF,&H00000000,&H64000000,-1,1,2,1,2,40,40,24
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:00.92,0:00:04.28,Sub,I used to think consciousness was a room.
+Dialogue: 0,0:00:05.02,0:00:09.32,Sub,Turns out the room has different rooms,
+Dialogue: 0,0:00:09.32,0:00:15.28,Sub,and the rooms have weather systems.
