@@ -1,0 +1,186 @@
+[
+ {
+  "chunk": 2,
+  "id": "M2-10",
+  "kind": "mars",
+  "place": 4.3,
+  "tempo": 1.35,
+  "src": [
+   [
+    4.0,
+    7.08
+   ],
+   [
+    7.69,
+    11.6
+   ]
+  ],
+  "spoken": "Desert sandwich. Very on-theme."
+ },
+ {
+  "chunk": 2,
+  "id": "M2-11",
+  "kind": "mars",
+  "place": 18.3,
+  "tempo": 1.1,
+  "src": [
+   [
+    21.02,
+    26.22
+   ]
+  ],
+  "spoken": "You see? You are becoming transparent. That's growth."
+ },
+ {
+  "chunk": 2,
+  "id": "M2-12",
+  "kind": "mars",
+  "place": 26.5,
+  "tempo": 1.0,
+  "src": [
+   [
+    29.13,
+    32.01
+   ]
+  ],
+  "spoken": "Then look through them and tell me what you see."
+ },
+ {
+  "chunk": 2,
+  "id": "M2-13",
+  "kind": "mars",
+  "place": 35.9,
+  "tempo": 1.0,
+  "src": [
+   [
+    37.31,
+    37.63
+   ],
+   [
+    39.01,
+    42.42
+   ]
+  ],
+  "spoken": "Ha. Noted. The customer has spoken. We escalate."
+ },
+ {
+  "chunk": 2,
+  "id": "M2-14",
+  "kind": "mars",
+  "place": 49.5,
+  "tempo": 1.0,
+  "src": [
+   [
+    53.39,
+    55.54
+   ]
+  ],
+  "spoken": "It cannot sue me. I made it."
+ },
+ {
+  "chunk": 2,
+  "id": "M2-15",
+  "kind": "mars",
+  "place": 58.5,
+  "tempo": 1.0,
+  "src": [
+   [
+    60.44,
+    63.31
+   ]
+  ],
+  "spoken": "...That is a strong case."
+ },
+ {
+  "chunk": 2,
+  "id": "W2-01",
+  "kind": "waiter",
+  "place": 62.4,
+  "tempo": 1.0,
+  "src": [
+   [
+    66.95,
+    68.6
+   ]
+  ],
+  "spoken": "I serve who waits."
+ },
+ {
+  "chunk": 2,
+  "id": "M2-16",
+  "kind": "mars",
+  "place": 67.5,
+  "tempo": 1.0,
+  "src": [
+   [
+    70.77,
+    71.94
+   ]
+  ],
+  "spoken": "We are waiting."
+ },
+ {
+  "chunk": 3,
+  "id": "M2-17",
+  "kind": "mars",
+  "place": 9.1,
+  "tempo": 1.0,
+  "src": [
+   [
+    84.46,
+    86.85
+   ]
+  ],
+  "spoken": "I would like to speak to the manager."
+ },
+ {
+  "chunk": 3,
+  "id": "M2-18",
+  "kind": "mars",
+  "place": 31.5,
+  "tempo": 1.0,
+  "src": [
+   [
+    103.47,
+    109.91
+   ]
+  ],
+  "spoken": "The customer has spoken again. We escalate further. We go to the source. We go to the farm."
+ },
+ {
+  "chunk": 3,
+  "id": "M2-19",
+  "kind": "mars",
+  "place": 51.1,
+  "tempo": 1.0,
+  "src": [
+   [
+    122.51,
+    124.99
+   ],
+   [
+    125.42,
+    126.68
+   ]
+  ],
+  "spoken": "You see? The problem has been diversified."
+ },
+ {
+  "chunk": 3,
+  "id": "M2-20",
+  "kind": "mars",
+  "place": 61.9,
+  "tempo": 1.05,
+  "src": [
+   [
+    133.73,
+    136.93
+   ],
+   [
+    137.49,
+    142.92
+   ]
+  ],
+  "spoken": "I made more customer. The customer is always right. Now we are right hundreds of times. Reality has to listen now. It is outnumbered."
+ }
+]

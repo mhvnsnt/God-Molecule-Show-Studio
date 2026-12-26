@@ -1,0 +1,1544 @@
+{
+ "signed": "Muse Fringe",
+ "release_tag": "your-files-proof-2026-12-25",
+ "release_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/tag/your-files-proof-2026-12-25",
+ "count": 175,
+ "total_bytes": 1764521099,
+ "audit": "your_files god-molecule 376 files: 147 by-name in main/recovered, masters release 121, blob-sha1 vs main tree 812c593 found 34 more under other names, remaining 175 uploaded",
+ "assets": [
+  {
+   "name": "god-molecule-dive-v2-solid-dec19.mp4",
+   "bytes": 6842873,
+   "sha256": "23464efcdfb62a06010d6de4600878595124779edab499cd4ceb51071073bebf",
+   "blob_sha1": "301001eb896bb6e9ac23425562350e1389d19f61",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-dive-v2-contact.png",
+   "bytes": 921928,
+   "sha256": "93ff6901c6e5d9c2d4d10612d2ca729bfc80821cbdbbd59fa840ae264c93b32b",
+   "blob_sha1": "cf77c4c3ea374906b2ff25758aaf3227be3b68b1",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-wave4c-kevin-contact.png",
+   "bytes": 400046,
+   "sha256": "c28236be33c42153b8617fd905d97c461f93fd6c6f2765835333aec91478acaa",
+   "blob_sha1": "73f03faa6f8fe6338441d82457cb5c969a89d398",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-wave4c-voice-ab-contact.png",
+   "bytes": 253167,
+   "sha256": "bf3017dbab1cc54d2264b217dc94eb8a542faeb842eac00c2927e13bfee3c850",
+   "blob_sha1": "6789502a91146e63f94d5fb70e0bf79642f40ca8",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-promo-real3d-dec19.mp4",
+   "bytes": 60993746,
+   "sha256": "7b2a5b466153fcfc45a60115dec3870a46a62df68effa2480632d84136d6f724",
+   "blob_sha1": "0b812601212baec0c9eaeb82a184af8b2fae102b",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-promo-real3d-v2-dec19.mp4",
+   "bytes": 66310565,
+   "sha256": "3b6ce7c5ceb146e825dfab0637944c0524cdfe4b21c772aeb87298f900af2a43",
+   "blob_sha1": "8c677e69cf32ce8044de30e098f57142e306afd3",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-oral-gate-sheet-v2-dec19.jpg",
+   "bytes": 540100,
+   "sha256": "38f1f6da6b84f3f4a0d33d24a829c7beb74cfd6d5f87f538b81df53aeae73a41",
+   "blob_sha1": "e37996a84c06567b08200dbc2c3dbfa2e0380747",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-promo-real3d-v3-dec19.mp4",
+   "bytes": 63218771,
+   "sha256": "a9113b42cd554facc629da391722116e15bdeec3fd3c0f599bdecca1f617f84c",
+   "blob_sha1": "db98db154d05b4f42652f2a5924bb6906d124267",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-layers-scene-dec19.mp4",
+   "bytes": 5917706,
+   "sha256": "b495b89f88ee3e3253b482adb3ef10c61741454bc76eb2f3d6fea0e18d5c5bbe",
+   "blob_sha1": "ff8902428ed7ef4d5b6d576c397e7f9c718252f8",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-gnm-dial-performance-dec19.mp4",
+   "bytes": 295251,
+   "sha256": "b4fddf4d70cec69ad0d4b34f75c6560c27dd11b6cc24488549930585c4d7e56f",
+   "blob_sha1": "01911599c621852c83404cfcb2b97171c198bd9a",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-promo-v4-nosferatu-dec19.mp4",
+   "bytes": 63342873,
+   "sha256": "6be6c7a0605300b08b5e8e0b875649a0a91068bc0fe366ef16292d02275d93c2",
+   "blob_sha1": "ef1f0f5ecf9adb31b192cd7815cb539b93c98532",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-layers-full-nms-dec19.mp4",
+   "bytes": 13336170,
+   "sha256": "9900bb1ad302de80e909dcf23baac5615864f076a5ef6c56a4ec5b4668912914",
+   "blob_sha1": "db3b0fd19660cc84b72d4d3f1f9a70fab2195929",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-procedural-planets-fly-dec19.mp4",
+   "bytes": 9604778,
+   "sha256": "b16130535b90f5d757e5240b169f805dcc697f337174615fb8b0eb33d16c890a",
+   "blob_sha1": "8d3c2c7c1cb4859fcdec4fb9ee2f9578c5977ce9",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-nms-fly-contact-dec19.jpg",
+   "bytes": 117202,
+   "sha256": "1fa304069dd1217cecf30707cd103a79a05d906a8ed546716953f1bfd84aca8f",
+   "blob_sha1": "d986aa3c36abe5fab22a9a04befa61e7e9042333",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-layers-full-contact-dec19.jpg",
+   "bytes": 167544,
+   "sha256": "17b0bfa036fe97c7d4b5101165a81288355529040c54b53a55d1a0d90dc4b5ee",
+   "blob_sha1": "d651f1d7202aa6924614725d77b5dc3d2e12df50",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-promo-v5-godvoice2-dec19.mp4",
+   "bytes": 43076046,
+   "sha256": "ee17fdb925b2f05c07f4ef231e5f5fb8cd2447db90fc6734a2d3be2a6053e13d",
+   "blob_sha1": "2f46feb1f18e953c686fe70b7567af1d20d28c04",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-planets-fly-quality-cards-dec19.mp4",
+   "bytes": 19321345,
+   "sha256": "e187216fd0442344766adc830ac7c0ba035f409f799a0ed1ddc69f9fb250786a",
+   "blob_sha1": "adc13e56c8fccc3a107f7b51c43065b8ffdd4752",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-godvoice2-ab-dec19.wav",
+   "bytes": 3869838,
+   "sha256": "6970ba34f334ad6daf0181091a386ad40cf04205eb8d2272222a3f0d589a1232",
+   "blob_sha1": "8a7bec4ad99800b4c9a43abc37675bec5aa2adca",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-planets-fly-clean-nocard-dec19.mp4",
+   "bytes": 9873698,
+   "sha256": "08dea0f12b890c209f4aa7a91f42a6e7409a38920a584520d58219e02cf6a092",
+   "blob_sha1": "2327c5c9ca059219c5173501f5c7d0f6fea6fff5",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-planets-fly-quality-clean-dec19.mp4",
+   "bytes": 19871645,
+   "sha256": "4bc7c3e9299317903283cf4a96f7568b05bf67450685f8237a3f799b732d2461",
+   "blob_sha1": "fbdafaea88e3290d2efee7982ad109cfb274ce84",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-promo-v6-dec19.mp4",
+   "bytes": 117059052,
+   "sha256": "2bb1d40badd43b30fe820984c108f1443db222a9547ffb2de7306ad80d7da118",
+   "blob_sha1": "d915d9c687d5a390d5340f47fe1329b992a3905e",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-duet-dive-cycles-contact.jpg",
+   "bytes": 104728,
+   "sha256": "7a287d5b65762609f625cef12330db4a39f1f09fb64370e9cd6caac9620b749b",
+   "blob_sha1": "9e015d820fc815f10850f5e34c2fcedd7efb9de5",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-duet-mars-line01-talk-contact.jpg",
+   "bytes": 24220,
+   "sha256": "04f777bd9a160a877fa46995fb8fa389cf309d74dbd1271ee0df6937ef1c32fd",
+   "blob_sha1": "14aab86a8a6e8abbc25cd7b33cced7961715e796",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-duet-kevin-line01-talk-contact.jpg",
+   "bytes": 26571,
+   "sha256": "90cc6be65105765dc13dee77c91775731b2aefafe4189cd142104f44f812ebb0",
+   "blob_sha1": "4fcb05c89e6e5041bcce2acdd8cd41907c243828",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-promo-v6-frame35-dec19.png",
+   "bytes": 455146,
+   "sha256": "871d91666a6054046507c7c5b3d808f3bacdc9966b78d1eb1a1c846da40d49b0",
+   "blob_sha1": "b19e9d16ac2e81a463371764cc7d3a8c747eeeac",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-cape-cameo-3d-dec19.mp4",
+   "bytes": 1419626,
+   "sha256": "bc8abe4bb8b1f5fae12b03a35df90a7b3609a83a504b91c78a4171bab90eeab0",
+   "blob_sha1": "fe3d00612c4c82d93e7aeca0b6969af3a37b333b",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-ep1-assembly-clean-dec19.mp4",
+   "bytes": 61872664,
+   "sha256": "881af0587ef21f7131855d0f0cba4c3bcda952e341c5167ff9f07ced002baddb",
+   "blob_sha1": "01a720c06b386b8ccdee9dc7322731151936e8cf",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-planets-fly-ps5gate-cards-dec19.mp4",
+   "bytes": 16791024,
+   "sha256": "022bfd92434843433fabc56bd0516f6ca371c6d3d57032543bbc340fbd8a1359",
+   "blob_sha1": "a959c736758f7f5a573bbbf9694c0001344a5c82",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-planets-fly-ps5gate-clean-dec19.mp4",
+   "bytes": 18210592,
+   "sha256": "3772f27874b20b084e71ada5faa16e0c49dbfb98aea525ef18746407c3f44304",
+   "blob_sha1": "04cfe718da68b489aa52ffa9431e0cdc7f0ad698",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-ep1-assembly-cards-dec19.mp4",
+   "bytes": 61977826,
+   "sha256": "060cbfe4f17a5ce03b94338294bda66a1e2b2b1ef66292491c440cda1acdfeec",
+   "blob_sha1": "b782941a9b8a7e38473d7cf5b7ae392a019862a1",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-planets-fly-ps5gate-contact-dec19.jpg",
+   "bytes": 121941,
+   "sha256": "8aaf4da16f854fc555663c1b4978b2e50da984f5e70bfe4b029e740a6607c75b",
+   "blob_sha1": "827b2db3b8005eda9ec8d0b58ee759e32595b077",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-cape-shoulder-fix-reel-dec19.mp4",
+   "bytes": 2181693,
+   "sha256": "3b77c6a7a1b31fc8707c16fdeb4533108d6217442aafaaaed833c6a28185cfd1",
+   "blob_sha1": "6dbe5f30e8c9c7307bf8c89632f583d974f00206",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-cape-shoulder-fix-sheet-dec19.png",
+   "bytes": 273955,
+   "sha256": "31cd65d779d835dba7b70ccebedef3242d3ab1da256c20c295ed0193b12b278f",
+   "blob_sha1": "a66e5c1231a30793681b0c4ea00cec2916404c17",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-ep1-newlines-scene-dec19.mp4",
+   "bytes": 60383076,
+   "sha256": "60917f5cabe389246b126e01d76ea2154bb66b83fa38f16c4e444f58f999eba7",
+   "blob_sha1": "cdbf88a7b1eeb2fd191a28fa7f6d08b859778548",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-ep1-coherent-clean-dec19.mp4",
+   "bytes": 40108080,
+   "sha256": "74188422ca6986fb5da0ba445686088a8bf1eac5b4238c76f798b364fbb97d08",
+   "blob_sha1": "514df71777b5360a9af98e88e95747f4cb9592a0",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-ep1-newlines-scene-small-dec19.mp4",
+   "bytes": 7440782,
+   "sha256": "876f78f7003f55ab9a29e1d2a5c9da28600251dab0c16b47af6ac63a10b0f693",
+   "blob_sha1": "c7910b0de280eec46a7490d6d9e910f6d3269e92",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-gapA-chunk02.mp4",
+   "bytes": 3316268,
+   "sha256": "4df3d2248e34d35288650047088297172b1addb2239667094c8ff8a018cb19a5",
+   "blob_sha1": "1e3a4c97efd30e4028531d4d7f8fdce63ac05a17",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-gapA-chunk05.mp4",
+   "bytes": 3468478,
+   "sha256": "7f037be43595295f85dde142fc994fd01c0452321568c1344e82f36000e0c7bc",
+   "blob_sha1": "13c5190e508cab413a8727cb4246c4e9f918da17",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-gapA-chunk01.mp4",
+   "bytes": 3281879,
+   "sha256": "d628bfcc28d1b8e8bbf50ba1efbb91dabaa6acf194104eb3e1576dac248637aa",
+   "blob_sha1": "9ccbf128b00e6bc76c0aaff2644e8716583de4ea",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-gapA-chunk03.mp4",
+   "bytes": 3394706,
+   "sha256": "e240b98d6500b96d35f0c92e05e1303f614b8274c1dea64e1cb22dcad9189763",
+   "blob_sha1": "f5e68f96c1d17ab14a0068833b14f53b52f22d3d",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-gapA-chunk04.mp4",
+   "bytes": 2938302,
+   "sha256": "c9d403d3d7137f818d8fd398bd7715265b9318bd9b6b2e3b665f460d3c6b72f4",
+   "blob_sha1": "2b32ad97dd372a5faa8c964e872fe176b1de6538",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-gapA-contact.jpg",
+   "bytes": 114400,
+   "sha256": "9ebd5f2fcd6787f9a358c67156412af44b446250cee12010a0ed45a40c8dc55b",
+   "blob_sha1": "2ce81a56f9317699257a92ef7d646804b497f31a",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-gapB-chunk01-lines09-11.mp4",
+   "bytes": 2529630,
+   "sha256": "b2466dac16ed9eeee7dcf30039cdeaafa4fed39b4d01b0d880ade78baebd0967",
+   "blob_sha1": "1c150e5a52fff82bf8003687aa6ab195a37391c1",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-cape-source-cloth-reel-dec19.mp4",
+   "bytes": 627359,
+   "sha256": "a98ff8f1820dd02f2b48be69376d59a194776a70335bb7e2b314c047e202739a",
+   "blob_sha1": "31b82e64e1ea944097fa7797d2aaaa96fb3e2b35",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-cape-source-cloth-sheet-dec19.png",
+   "bytes": 386240,
+   "sha256": "d37500c97d2c8e63cee2e16ccc5834da3ee5492df515d33f3520bd7eaa6312f2",
+   "blob_sha1": "8efcbd496f8b983d2638851a2bdf682e1e59b430",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-gapB-chunk02-lines12-14.mp4",
+   "bytes": 1989616,
+   "sha256": "5a40b049b8c0cda8865919c4eabec6bc324ebd31fa89ec0ab4da880a6d15ab9a",
+   "blob_sha1": "010e1a56a322bd46b12e954a0af9e861191c0ed3",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-gapA3d-chunk01.mp4",
+   "bytes": 5115938,
+   "sha256": "5bce94474604a12cc43b9aa5ed3ab41049dc600ec9c4a489ee30cbaba2a668f5",
+   "blob_sha1": "10bf8943183c015e51a432c915ff4cf95f4101a4",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-gapC-chunk01-dec19.mp4",
+   "bytes": 2666176,
+   "sha256": "008bec60a91599dd14702f3502dd3b2f79644ce321168cfbdd1cd7d2e6e7fd34",
+   "blob_sha1": "39ac6e6fae29316683c15d5d59a83899ea46fd03",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-gapB3d-chunk01-lines09-11.mp4",
+   "bytes": 2269870,
+   "sha256": "ab7b73b566821a4000e0dec786ba2b827a6a237634258f148b30f140f9cf6757",
+   "blob_sha1": "1f9850e149854598812e59b459bed3820c210f11",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-gapA3d-chunk02.mp4",
+   "bytes": 7868911,
+   "sha256": "af761effecdd9477af80f9b62d536b155abe8069c939675bb83b318f990c88f5",
+   "blob_sha1": "85e0cd6aa517ad211e4335087bbb6b459c10bbec",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-gapA3d-chunk03.mp4",
+   "bytes": 7366645,
+   "sha256": "ab8ad048c498d3c38664438c5c247bae7d6aa409936cacef631ae26b0b12629c",
+   "blob_sha1": "21cad059dd72e89e17a02c7bd4ca464f2251d5b1",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-gapA3d-chunk05.mp4",
+   "bytes": 6242396,
+   "sha256": "437e11392cdac8709ef01a2dec52b210fd50a185e51b5b89711efb1f387658b0",
+   "blob_sha1": "a541a9278ef9afbe7c7474e7a6c5d181077ebc14",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-gapA3d-chunk04.mp4",
+   "bytes": 3823268,
+   "sha256": "894ee3306c6b8bd396481bbecdc5c116c87b7b009659d91388e11716493d7c7a",
+   "blob_sha1": "c8efce71a5c2bc6d8fe6ba4178d49d5c68e21f5f",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-gapB3d-chunk02-lines12-14.mp4",
+   "bytes": 3057601,
+   "sha256": "1de8f4f675abae430d3ab20a1ac15befce6eed5afda671c2cad90f8dfa86f0d5",
+   "blob_sha1": "9cbdd3eb22c18839a04404a4d457f2ae09be8d67",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-gapA3d-contact.jpg",
+   "bytes": 342706,
+   "sha256": "f503c60b535e33fb9efe3de4f500e2617b69d4c03023dd23ece6790e3873fd62",
+   "blob_sha1": "18fc0bb06073c93cea2ee63e2bf24aa44edd25fc",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-gapC-chunk02-dec19.mp4",
+   "bytes": 3988826,
+   "sha256": "8ef65db7fc772bb6275369c7f833bd08d2c47d7f3626130227d49482d9a0237b",
+   "blob_sha1": "7a7e31740dddb3a657d660a867b0f5311e4f3795",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-ep1-fixed-small-dec19.mp4",
+   "bytes": 42381020,
+   "sha256": "a6121db621da71b8ac290540e424ee08f2dac19475432d227dcb76c77ca7aae9",
+   "blob_sha1": "79063db3a1be8ad058d44240a11a94644bf7bd92",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-ep1-fixed-cards-dec19.mp4",
+   "bytes": 42382920,
+   "sha256": "5c5b5deab3705efdd16779483d0ca53ee8410c6ccfc08729a553a5cf374df705",
+   "blob_sha1": "5d7a9da98e6a943391b57dbfcebab1e6267d4eb1",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-ep1-fixed-clean-dec19.mp4",
+   "bytes": 79946925,
+   "sha256": "f7e15b3f53f01e2a8d441822c224893eb61b42e92ed062f6d9d97a7dfab31c5f",
+   "blob_sha1": "16859bf051fca82dd7339924237281abafea6526",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-gapC-chunk03-dec19.mp4",
+   "bytes": 1917718,
+   "sha256": "4ac89ebf3b97f332c01eb5d9f320b3bb063c30f3d21a500dce8abd379c414b51",
+   "blob_sha1": "30db42481b4a7a40b930b4d4ce7cc03726019e1c",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-gapB3d-chunk03-lines15-17.mp4",
+   "bytes": 2937822,
+   "sha256": "07087ab7181a322495b94f4ca6eecf9bab8d56775b68cdb29a6584b7f1911073",
+   "blob_sha1": "312c751a6d6948f750ba8ece0d3870bfb9a64c99",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-cape-tekken-fixed-reel-dec19.mp4",
+   "bytes": 609674,
+   "sha256": "ff476c000ca20b496f04738c3dafd7ca02a4e5a5ad95ce0bf3825350ddc42879",
+   "blob_sha1": "c964b23602adc249f79ba700c6f3f285ebfb2f5b",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-cape-tekken-fixed-sheet-dec19.png",
+   "bytes": 363181,
+   "sha256": "b01c6340305cf832d1235e75cd167c79d996c42b835e4b8b9a7a75c647f5863b",
+   "blob_sha1": "1177bec62b3d107b81d8416c3d61ac5de97b10da",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-gapB3d-chunk04-kevin-interaction.mp4",
+   "bytes": 4131760,
+   "sha256": "b537f80447a427346d7928ca1bd0dbe6f87aa08f70b2c5701cc9c2590a7a784c",
+   "blob_sha1": "ab573113fe1343c33dd79c0fada70da87b5b76f3",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-gapB3d-chunk05-oh-god-my-back.mp4",
+   "bytes": 3138000,
+   "sha256": "64bb2cbacea8c5faf1093856a1a5b346d5bf12a86cfe39da80f921f53230eec7",
+   "blob_sha1": "2b2a74e26c6b6e9740b6054d166a4829d7638fc7",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-ep1-character-fix-wave-dec20-contact.jpg",
+   "bytes": 139870,
+   "sha256": "6e2f013b52065fef9a76aebff326aa98ea704adeb92658295d6b7bb4ee40e8e3",
+   "blob_sha1": "fd0a772900a099e3cf081d0d31106528419ee51c",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-ep1-quality-wave-contact-dec20.jpg",
+   "bytes": 203464,
+   "sha256": "449969c49cf6b24c4d862cb22a533cf3cc65d0180a850503ce4ffaf5049b20db",
+   "blob_sha1": "03e7ac0bd6dfb89c2870c174c1369cd2a22da3b1",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-gapA3d-chunk02-systems-dec20.mp4",
+   "bytes": 8828526,
+   "sha256": "2f59c8ca07c100460871f8b88395f1161107bd278c9844e2abea6a3420b8bbb7",
+   "blob_sha1": "9a2fe72b476099d1b07f725e171f70362a1fa914",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-gapB3d-chunk04-systems-dec20.mp4",
+   "bytes": 5960805,
+   "sha256": "9fc80d4b578fd47919e017ff8b59e100245a8e88385ec8cfd8c03776b2acb9e9",
+   "blob_sha1": "d64c65a0c92e681a6ade01ac5eac38bcd4fac6c2",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-western-heart-facing-fix-dec20.mp4",
+   "bytes": 2121602,
+   "sha256": "dced9ff1b8a02517613edbe8aa523b4a22b21926758ba15c8fb95cff548081b9",
+   "blob_sha1": "3ef3a5cfccdd256d421dcf7320461829526ee383",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-western-heart-before-after-dec20.jpg",
+   "bytes": 455358,
+   "sha256": "d1de6e70dcdba45d0e95dcc8e6480beb2b89486390bcaadb393243f9a8ad84e0",
+   "blob_sha1": "144662afd645382aa9b9df0a67302fcdab12b123",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-upgradeC-chunk02-terrain-weather-fauna-flora.mp4",
+   "bytes": 8572253,
+   "sha256": "472df04f28385308086f669d04d29fbd429881b6a1c513bee07708a17c53eedb",
+   "blob_sha1": "3e8cdf4b2066bc5ca9ed42c4d340e4a5ceb38544",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-upgradeC-chunk03-ship-angles.mp4",
+   "bytes": 3011236,
+   "sha256": "661a7528d642c12f554fbb99e893344b724a020804e97bcc78e7b37d55110aa1",
+   "blob_sha1": "5461698a88a8cb4a84cf869f80380c50916b5df0",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-upgradeC-chunk01-leonida-traversal.mp4",
+   "bytes": 17561708,
+   "sha256": "ebad1edd4acfcefe2ad172a3a70813af8949c7932e35ebc78e5f6e4073db6b1e",
+   "blob_sha1": "6f6f7182feb2dbe9a2a3926e60c36e5938013206",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-upgradeC-chunk04-oh-god-my-back-full.mp4",
+   "bytes": 42687294,
+   "sha256": "fd263580293f92b7908c3e5cdf74b6a50c14e743046e0423aac15561df86298b",
+   "blob_sha1": "9ae79dbed2ed26df408415d9870b4abb0781a9c3",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-charfix-kevin-dec20.mp4",
+   "bytes": 8012362,
+   "sha256": "ec1f49e79b16cd6a69e30af1f7ecb35ea84e7aa2789de7c909f376739feee2c6",
+   "blob_sha1": "1ddec85354885d03778fd959d7d8217c0b377c9c",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-upgradeB-western-heart-dec20.mp4",
+   "bytes": 2252039,
+   "sha256": "02a557bf9cabaeffd5e56a93b0d19ef0473ed1f298d521867c89e515c9bbf741",
+   "blob_sha1": "8142c8711e722fcdbcc45313e9933a7b33527118",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-upgradeB-sidebyside-dec20.mp4",
+   "bytes": 5354430,
+   "sha256": "14578e40b427a642b6df10af2061ba8f1ccb7d30716c0436277818b77833a2f8",
+   "blob_sha1": "e179528a3520adcd6fea2f8cca6a2ac44d6323be",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-upgradeB-sheet-dec20.jpg",
+   "bytes": 580481,
+   "sha256": "8ea882a86d27a4eb071365e25b7c965d9bcb6ca2c791154f4e689b2dad7c2655",
+   "blob_sha1": "3dfef54e65667cc5ed18f1b2a208c03c23e202d4",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-charfix-back-full-dec20.mp4",
+   "bytes": 13906006,
+   "sha256": "0b953d92576173f7b4065c76b9b2f9a2853f03d715aff4520f1ddb0937c1460a",
+   "blob_sha1": "06f090411860e975f7bf961a66b868c3eeb40086",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-upgradeA-kevin-mars-traversal24-dec20.mp4",
+   "bytes": 7142138,
+   "sha256": "b87953b24e9ecb774b56e7cc5955e67d6c84cd2b5f7c9148b939e867ab23daa6",
+   "blob_sha1": "a716a85d8bc056ec8b2d165110d0d505303f6c4d",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-ep1-character-fix-wave-dec20-v2.mp4",
+   "bytes": 7274311,
+   "sha256": "6f6189d9030b283ea14ae13302560ee36058e4259263274f701e9797212dc2b3",
+   "blob_sha1": "70f99f3662c4e9a9fd20f6e0121756ed1ca7353d",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-charfix-sidebyside-dec20.mp4",
+   "bytes": 1337385,
+   "sha256": "f4b1e1d4beed40e798c8908816f31ed2ef9ec896daec1a7ed542a1a4d45edb56",
+   "blob_sha1": "eecc3afddd310971290e3f52cc99b8f4ea0048e8",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-ep1-character-fix-wave-dec20-v2-contact.jpg",
+   "bytes": 68215,
+   "sha256": "2b1e0ba55dcccb360d1d2034a831c29b84d0fea5dcdad8a5886d830576f56ccb",
+   "blob_sha1": "670dbdf7ea0f6240a3c17124582e4f72644c0658",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-leonida-textured-after-laneD-dec20.mp4",
+   "bytes": 3903544,
+   "sha256": "c474a81e476d7552a55a38544db3b1ed85174056561e821f6dff5a8e6bf4449a",
+   "blob_sha1": "7959cb165d8421a4e3b3d8c201f1386760dd49bf",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-leonida-before-after-laneD-dec20.mp4",
+   "bytes": 5293802,
+   "sha256": "f5cfea646fdc669744212520e0d06ddf625db5e5c5922a2caebdcaffb3cd5b70",
+   "blob_sha1": "8dcd49d0749653d1aecf24ec9480065b537d80a1",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-upgradeA-kevin-mars-traversal24-contact-dec20.png",
+   "bytes": 3029694,
+   "sha256": "18bc1abef4b02e82dafe35cabf62f6ef9de16d7f7d3f5348b56c9a2645166a4f",
+   "blob_sha1": "baa3f46ec800096b4acaab0cb9702888076d32fc",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-upgradeC-side-by-side-dec20.mp4",
+   "bytes": 16950717,
+   "sha256": "da7024718007fe88c832f7c8354b902a0d3777d2c3d6d3fbd3e3f7d085def658",
+   "blob_sha1": "2476c2d9558a216863d47359d27dfc2023501b87",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-upgradeC-chunks-in-order-dec20.mp4",
+   "bytes": 63354330,
+   "sha256": "3cfabe1646739f7448993ee5573703567558b83305071f43835313d4d8a34d55",
+   "blob_sha1": "a66ba999ca5116b1c30dc613dea4b18ea7b8987e",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-upgradeC-sheet-dec20.jpg",
+   "bytes": 182509,
+   "sha256": "fae048ef1865a5eddc3b8c8ffb7173a5979b6fe01f9ac49137cc3abd6ae94330",
+   "blob_sha1": "1fcf82a9697486b08afb60d88393b6c561853b3e",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-upgradeB2-kevin-selfcollision-dec20.mp4",
+   "bytes": 2453531,
+   "sha256": "0413798184fa3acdb3478ba81e121161d85ccaaf2403a48857c941bd15c469b3",
+   "blob_sha1": "fa6c2dd2513b07642f886d1df70b550d8ff48ae7",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-upgradeB2-kevin-selfcollision-sheet-dec20.jpg",
+   "bytes": 64106,
+   "sha256": "2017b26127f7b57b12040c9be72a33198ba61be09fab07b23812b83d52f53b98",
+   "blob_sha1": "633841053623e364b732de06eb3ec59057a6d588",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-upgradeC2-western-heart-dec20.mp4",
+   "bytes": 5374301,
+   "sha256": "fec7433beb2b0021da83f8d48793e1bbbb1a3da6ba7eeeae846579661922205c",
+   "blob_sha1": "0ad2495a18e813d368d8a13b2e6ee8125c3b4324",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-upgradeA2-mountains-birds-terrain-dec20.mp4",
+   "bytes": 1600778,
+   "sha256": "7a37868d745793ba8aa00319b1e95ac1bc52fac0d2427a1ea08ebd8387d3491a",
+   "blob_sha1": "99cb3d4b2266586a74132664fbac64cc28e9e8f0",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-upgradeA2-mountains-birds-terrain-dec20-sheet.jpg",
+   "bytes": 246807,
+   "sha256": "b7cf7979f913b9ae1ebd8910778373231371a1ba5a03ffc165a212dec82022c3",
+   "blob_sha1": "83956b9c2c6960c120d817274662da71e3d5b5aa",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-upgradeC2-sheet-dec20.jpg",
+   "bytes": 397582,
+   "sha256": "1667b18be6a3ba253a4da21ca8a1ced19af2c7bde4d22d02f90d0d87fe2ec854",
+   "blob_sha1": "34985a999ce86cd85e76a8338d2f6b0f8d73a4b0",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-upgradeD2-leonida-live-dec20.mp4",
+   "bytes": 4507572,
+   "sha256": "69204d700bb77403d7b903cdda26003fd4c8d5c18547b57b87c3a924ebefa910",
+   "blob_sha1": "8e565b6a7b8327f46345e0f41dd63567f293d87c",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-upgradeD2-leonida-live-sheet-dec20.jpg",
+   "bytes": 100552,
+   "sha256": "7c9f1300c3f76cd07ad50965948e4aeddb2b067825e8fb984e3c7c1513bc8e78",
+   "blob_sha1": "43aa40a2bc222bdc7fc1450d5fee14c20842b8c0",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-western-heart-upgradeD-clean-dec20.mp4",
+   "bytes": 2517415,
+   "sha256": "cb5bf6a3e049dbedc3fc082d68fc4e41c822a582c80c11636ca5bda2d2c2d138",
+   "blob_sha1": "e8832dd2a5097eb506189f6f361cf8115247f766",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-western-heart-upgradeD-dec20.mp4",
+   "bytes": 4714620,
+   "sha256": "01c84420e8fe5b433df7eaee92a2acc2ac4e5ad26ff83e06b6d4fb192ae1d9e6",
+   "blob_sha1": "088d99fb59aa5d4b96172fc11aefdb0da91e571f",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-western-heart-upgradeD-sheet-dec20.jpg",
+   "bytes": 444876,
+   "sha256": "67f8e27d4ddeec9cef1ea2212ab218205601908d89c5caf8f5a8d73a78e54abd",
+   "blob_sha1": "f6172570a386a3fa1df9f007cc06850cc5498e44",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-kevin-trap-clavicle-closeup-dec20.mp4",
+   "bytes": 1359402,
+   "sha256": "e23e2e5a01a1995fea1edecfc32f00de310c427ce69035dabedfbdfaa0f4dba0",
+   "blob_sha1": "aa2e8f28876dbacff00905dd56ae20e66d3e2e06",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-kevin-trap-clavicle-sheet-dec20.jpg",
+   "bytes": 140778,
+   "sha256": "2aebd8f81e1df1b39748e66d1024535aa375285e3a2015c85cb568c782ab9750",
+   "blob_sha1": "bd228a312730869a9d939983969fa0f88e3efe24",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-mountain-depth-dec20.mp4",
+   "bytes": 9672960,
+   "sha256": "8db172a67a472ef1a80a38c210ee5019cdb60b72f11934aecc50e138534b175b",
+   "blob_sha1": "8ea8a5380962369b89cb15ac2ea96f9e4e900a0a",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-mountain-depth-clean-dec20.mp4",
+   "bytes": 11536855,
+   "sha256": "2e7f3ba75a85177ff0b44d15b516014d2758ba184a2dfb95ccc1ba921ce9960b",
+   "blob_sha1": "2ed12fe8c7aa5a00d7c24b73ee07125f84138b66",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-mountain-depth-sheet-dec20.jpg",
+   "bytes": 122476,
+   "sha256": "4b38349730c57048e5cb9322c9892b0238b63c2b5ec1e9f66e1a06ca06faa403",
+   "blob_sha1": "3049c3e45db81f130782d9d2ae6d0ed64d6bc87e",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-leonida-upgrade-dec20b.mp4",
+   "bytes": 5939022,
+   "sha256": "92e5d9ca8d829a7e826eb4afe221ae8e5ad063db7f7a72534a2f1ab19d706596",
+   "blob_sha1": "6ccf9a23b2d23f7624cd686a219fb3732e93b578",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-leonida-upgrade-dec20b-sheet.jpg",
+   "bytes": 113116,
+   "sha256": "d691f0b28fc2e10f5aa3550c09bdf5e1825cd4818df637a7199310bc84715935",
+   "blob_sha1": "f06dad6aab2242b34123cf3b2c099190d800b10e",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-leonida-upgrade-dec20b-report.md",
+   "bytes": 5563,
+   "sha256": "460736b6c15f082bf717804a29508eb17da2a014624f7062b62f229f91e83245",
+   "blob_sha1": "37f29cdd9dd6b33ddc203a92d1e048ac9deba22a",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-leonida-living-clean-dec20.mp4",
+   "bytes": 4625480,
+   "sha256": "e3e8204a1698cbd4a2ab893ed714538230a0705008fe787c9308ade949b63d40",
+   "blob_sha1": "01337c45aa17579af452c8701fe70c72524fa9f8",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-leonida-living-dec20.mp4",
+   "bytes": 8020732,
+   "sha256": "b15c71d90a702cf6b83a1a7b550cc73729fcb7249441d1114c05af5a2ec196b6",
+   "blob_sha1": "09a2ce157ad786ffad41965631929ff2e7451003",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-leonida-living-dec20-sheet.jpg",
+   "bytes": 119552,
+   "sha256": "62c4382265e9464a5645ece335bc3e67c9009b3a363f16eafe931980fc1d5bfb",
+   "blob_sha1": "dead5f2faffad5c7cc599bad06988395d68cd45c",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-env-quality-clean-dec20.mp4",
+   "bytes": 9681831,
+   "sha256": "7ee82e3d892aa7ce367a19a07691532a9d9e7fb75f3cd6bbee5b98652e9cc919",
+   "blob_sha1": "7c794635f5fe8c892f064cb433d5d822f69fa260",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-env-quality-dec20.mp4",
+   "bytes": 10237860,
+   "sha256": "bd5d646c66c66de8667d36a21c856f1aaa5f84fe30aef54e9d2a308e2fbe62b6",
+   "blob_sha1": "6d1b0f3d331815c223d7988211751a7e1bd8a037",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-env-quality-sheet-dec20.jpg",
+   "bytes": 342142,
+   "sha256": "c78ef96f37c52c7209ab23d48b019e5734bd75514e4f2f23f57922fc54dfea33",
+   "blob_sha1": "d381a9a33c482f582313e505fd37c127a4bb4a17",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-kevin-turn-chain-dec20.mp4",
+   "bytes": 1473348,
+   "sha256": "165dbc7515355ee0898cb48ad42ca6f843ee09e93cc4586cc6da0fe6057182cd",
+   "blob_sha1": "a197618e515b8641c77daad71f5156115f7b55f0",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-kevin-clean-turn-dec20.mp4",
+   "bytes": 1225704,
+   "sha256": "5615ea3eb456e20ed2b9b162394e0465d4d99baacd702e81dae98cd9a03af011",
+   "blob_sha1": "921e11428a0dec4f7728efad63fee1c36bbcef5b",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-kevin-fullanim-dec20.mp4",
+   "bytes": 3615229,
+   "sha256": "1d7912f2229c04a5083f85e869b8dc5c662a9c1ad006bfe737242f3aef7028a7",
+   "blob_sha1": "fce9ef25d845b06e782cf101ce3953a7d5a0b6d2",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-kevin-fullanim-contact-dec20.jpg",
+   "bytes": 70551,
+   "sha256": "4bf1a8465fdd42dd6df5b55e1082550b308395c3d8617969d39ab6a2af2e3e43",
+   "blob_sha1": "11db847a814c57337758d70007e7fec78c235787",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-kevin-mars-native24-dec20.mp4",
+   "bytes": 2597067,
+   "sha256": "5bc8a1c28d93eb65a1cd90f3f64d926d72720d5bb9056ecd556cb0fb143e0d39",
+   "blob_sha1": "f183bff7f01767a4a7309a4faa5e2ddc03d9e0d0",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-kevin-mars-native24-sidebyside-dec20.mp4",
+   "bytes": 1835685,
+   "sha256": "15d66f2ce136ea08fd9ad92c2e59c593a2142a4befc7cf42ab4b4428edc790c7",
+   "blob_sha1": "e17d9846f0faec06cb0864cf9f53d8d675c8b86c",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-kevin-mars-native24-contact-dec20.jpg",
+   "bytes": 192363,
+   "sha256": "c795955ab8a618f4491ffae757e49627eb9d50d5f6806c4268cc15122acc1149",
+   "blob_sha1": "c4d6353b9ebe812b26cae627956004f3c1c59298",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-kevin-walk-hip-closeup-dec20.mp4",
+   "bytes": 2639638,
+   "sha256": "dd883d76345acd1cad1152103d1d6e94a8f4ed8dc18e13017ed2c10b40407997",
+   "blob_sha1": "06409ae31f8c51595382fe93cd8192fea13deff4",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-kevin-knee-anatomical-dec20.mp4",
+   "bytes": 3570761,
+   "sha256": "eef367f8fb49adb4ba774f4d852135e3f77f4467e33b5d6c9ac951539f868e10",
+   "blob_sha1": "d9621d1c0d8d8a741dd3e9a4a8d3a45304358ab4",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-kevin-mars-nextcut-native24-dec20.mp4",
+   "bytes": 3194684,
+   "sha256": "659cbba012f78353a6a690320433725ef98bf8fb95be021621badad0b337398a",
+   "blob_sha1": "e51bab4d03f5a5c1564eb996abfd8ed1f08c6391",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-kevin-mars-nextcut-sidebyside-dec20.mp4",
+   "bytes": 2173567,
+   "sha256": "b2bed5dc5118b93f8c1b7d009483d6d3e0cf960dc03c336f439c8438787f1fac",
+   "blob_sha1": "6604f493aa8329f350bf322f8bb3f6b69dc8ba19",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-kevin-armfinger-dec20.mp4",
+   "bytes": 2954514,
+   "sha256": "e40ea9865ff9a7ca55d314242e149eb75cf9baa6c1ac9dd555d0fcce542cb102",
+   "blob_sha1": "488f41ed58089db2eaa2abff3f364a73746ed719",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-kevin-armfinger-sidebyside-dec20.mp4",
+   "bytes": 2329279,
+   "sha256": "9222290f4234e85de52e08c6380f0014aa0bc62b6f068a292aaccda6fe1874a2",
+   "blob_sha1": "98a6bc98b2e9149c9fa87eba4d9da120ff5635b6",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-seeded-planets-contact-dec20.jpg",
+   "bytes": 252826,
+   "sha256": "ad31d9b59fcbcf17dc0dfd71053110e2fcffb6f12811f5d4d52bbf674779c743",
+   "blob_sha1": "59053888b8557f1039eeec80470769299500c722",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-splat-world-contact-dec20.jpg",
+   "bytes": 169132,
+   "sha256": "334c1f1c95158a05176df161aee211d277f465380229add070f7a12aea120067",
+   "blob_sha1": "93bad9d03613dcf740371d40db9b0b8081e88e4c",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-static-live3d-cards-dec20.mp4",
+   "bytes": 10386209,
+   "sha256": "8c33464e4341b9778b3086eab2cc57f59b5297a442304a1d202df2cbf7ad6f9d",
+   "blob_sha1": "ba4d2e723ac73cc72933e28e9a06a36db53216ad",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-static-live3d-clean-dec20.mp4",
+   "bytes": 10581412,
+   "sha256": "3140115b70b15742ab8b5860a92fcdc56428bc6790b9326a98dc2e5686c6b787",
+   "blob_sha1": "a6fa1556dff3c7c7b161c08a07bf878568163138",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-hair-live3d-cards-dec20.mp4",
+   "bytes": 8298941,
+   "sha256": "c4fcf0831e833cb4203187a909e7702caa83daa216ec954b4d330759ebc5c152",
+   "blob_sha1": "5c8d892bb46a82a664b11936de47b57c2c7d46d4",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-hair-live3d-clean-dec20.mp4",
+   "bytes": 8395001,
+   "sha256": "373a5b4124f1eed39fa3e24b5cb772ee436195a71d22c98e96f1ec7e7966b2d7",
+   "blob_sha1": "451180dddd3f8487026182d419721d2536be96de",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-live3d-terrain-sidebyside-dec20.mp4",
+   "bytes": 4605938,
+   "sha256": "5d35dcbfa0bd18d307fe0c93b1aa2c14f4774d4af54a509920e323fa121f6f7c",
+   "blob_sha1": "a2237ed118d8987accfc11e155f84f26ccc24dc2",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-static-hair-live3d-contact-dec20.jpg",
+   "bytes": 371400,
+   "sha256": "8f1dccce446c42b3f153c55d0cbe9001015afbb120078a53e248fc36debcdc5f",
+   "blob_sha1": "0e7f324278152147ebf23abfd3b8ee7f7679e286",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-world-v2-clean-dec20.mp4",
+   "bytes": 12156859,
+   "sha256": "a50b399669258f1782d587033e6bac1e1a1436a79ea4fce08bfc5bfba0402b01",
+   "blob_sha1": "13a977634b7e77e20600533234bc243c149da6e7",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-world-v2-cards-dec20.mp4",
+   "bytes": 8363205,
+   "sha256": "661d3a5dfdaf1ed9d4a1864ae2f1e3e070abbf3622e3b8bc50d48900621792de",
+   "blob_sha1": "7519504c539451e6edf3ec7426988836cba55f0c",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-world-v2-sidebyside-dec20.mp4",
+   "bytes": 3077701,
+   "sha256": "038cb5b560393bd1f7b652ab9400dbc8f4c173f409afa07e5b2d248ae1f6651c",
+   "blob_sha1": "08484fc5a38ec1db41c1bf037558d5c54b38d6e6",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-kevin-mars-wave3-clean-dec21.mp4",
+   "bytes": 10579956,
+   "sha256": "e74ea3749cf327aa9629f5d073876be637ebf1a1bcbfb76baefac81aef22a0fc",
+   "blob_sha1": "bca7c9b767fa5fcc6bb7a578d0d6d3bd1afbfcfd",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-kevin-mars-wave3-sidebyside-dec21.mp4",
+   "bytes": 6596459,
+   "sha256": "3ae303abf5a46e0a76f732fa098965b8964ef8aa0ec1158b1c2a4b08222ab6be",
+   "blob_sha1": "6b41daf1b6ead8d470353a6d2ceb593e01c72798",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-kevin-mars-wave3-contact-dec21.jpg",
+   "bytes": 229260,
+   "sha256": "c538ad35ded2a93e48f58959e27966644cbb6517ffa2fccf7c69cdf81f336af3",
+   "blob_sha1": "d0fdd0b913ff73c42f007bfde3e288eea7603cc7",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-world-v3-clean-dec21.mp4",
+   "bytes": 13080268,
+   "sha256": "de4adcc7b06315997eeab7f3cab6750a3b7638c93e31331ccbef87c131e814b1",
+   "blob_sha1": "6fba909d18bc50eb0fa5ba050c983041e7ec0e5c",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-world-v3-cards-dec21.mp4",
+   "bytes": 9060488,
+   "sha256": "01e404cde7cb36ad3aec9242b56c0dbb4a56a24164ca70d1bbe04e5aa3f24205",
+   "blob_sha1": "40a7be3da2c7d755dc569bdc32b31f63c98e05a2",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-world-v2-clean-dec21.mp4",
+   "bytes": 19452394,
+   "sha256": "a37631eecb7bb0b61f5f92ccc0302c5cd41ea24eb7d8a1c9c5c9b6d1b7ebf04d",
+   "blob_sha1": "98bd3d4c4080d30644733e0fc50181c413329f53",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-godot-realtime-dec21.mp4",
+   "bytes": 1324029,
+   "sha256": "422e8666a1cd5f4f79f49051316382b3e51102b96a96cdaea2e31ff292e50520",
+   "blob_sha1": "b95130ce95b5af87d7407671bcf019c9a87f718f",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-godot-realtime-shot-dec21.png",
+   "bytes": 500372,
+   "sha256": "fe2d5e8a144e41c2110ec60f0298619d7f79391117deef64852ada1adb03a803",
+   "blob_sha1": "2bb635f8211694aa037280d12902f75997b074aa",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-world-v3-sidebyside-dec21.mp4",
+   "bytes": 10599960,
+   "sha256": "4a78b7ffc1c9091fb78048269b7f020c0abb753d02539f51297e8ecd961fe18f",
+   "blob_sha1": "8e4c4d72a6f8e6840bb2a32a4997c19e0d7d277e",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-world-v3-contact-dec21.jpg",
+   "bytes": 644504,
+   "sha256": "23d248f1f16c1a0938b33e2c0a73a16b9658328823f81e3c491b436af74d4bd0",
+   "blob_sha1": "11de0df8008ad13495213d1d1e2d92f7b5dfe7c4",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-world-v2-cards-dec21.mp4",
+   "bytes": 24260659,
+   "sha256": "9162327a773fadfb3d52bad1f2dff46aad53973d86dea3700d41b1908f6f2a49",
+   "blob_sha1": "43b8948df097d763eaae3cdc5541f425b579e642",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-world-v2-sidebyside-dec21.mp4",
+   "bytes": 18674592,
+   "sha256": "79bbab6ffd15410d739baf4c1f103110203fa935cb89ba856b8e2d500d2ded7d",
+   "blob_sha1": "200cdf5e70cf9d63fad8971714d032fe87523f8b",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-world-v2-contact-dec21.jpg",
+   "bytes": 661142,
+   "sha256": "4880421e22413b0da48823f28590d4ea6d959cf83a36cddd471b3d033d4c165b",
+   "blob_sha1": "907b3afa47a689198b91e097fc92bf3cfb401662",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-world-v4-clean-dec21.mp4",
+   "bytes": 21131162,
+   "sha256": "fc0656727ffe0ae03b786bdebfe712059dbb753dde5a1fae8c6238379d1c1fa3",
+   "blob_sha1": "37f2e6ba46e36677d9417ddaa5c47a09a28aeeb0",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-world-v4-cards-dec21.mp4",
+   "bytes": 15841766,
+   "sha256": "77443d5f4140000027d2241341ce24bd223c7a75525903030095ccccb89809e2",
+   "blob_sha1": "fc5d0e275ab3a003dd7260d78b543e5b0ebe037a",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-world-v4-sidebyside-dec21.mp4",
+   "bytes": 11012915,
+   "sha256": "8ae388a6648df21a7da8754290c145b1d4926fbff6f21c7fb18d62a204be8ee8",
+   "blob_sha1": "dfbf5b353cf010393a7de713f86fa8f84cb66d5e",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-godot-physics-dec21.mp4",
+   "bytes": 4363489,
+   "sha256": "d419a51f6c09f3bdf9dfc287fa3561c58896cbce462758fa4b1ec0ebe7fa63d1",
+   "blob_sha1": "baa6679f63aed66406088718e96379911a1d7443",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-godot-physics-shot-dec21.png",
+   "bytes": 559838,
+   "sha256": "652e167e952e0cdca77b65968f0119e69ae4661afdea89ee9d79c516689007c3",
+   "blob_sha1": "0f42908140a38cefba88dde89ae50139eec3a9fc",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-godot-world-dec21-luph.png",
+   "bytes": 1344734,
+   "sha256": "88bb949db4bd044cf2b007b5dc91810366a07030d3c1a9cd69c12f3114b0b437",
+   "blob_sha1": "1f1bf9acadfd19da66b239b843503db9effff307",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-godot-world-dec21-proof.mp4",
+   "bytes": 2956386,
+   "sha256": "84fe02bbf12a0629a0ec4d3df4f2cb03ac763bdf0226b129c1fa03ea565325f2",
+   "blob_sha1": "d2d0a6346674aea38ec2283b71733d9cba990c4d",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-planet-colors-dec21-contact.jpg",
+   "bytes": 475481,
+   "sha256": "37195062c60a79e0c3ee76847df722431375406cdf306b57a6b42e02222ca23a",
+   "blob_sha1": "fa5cfc08e05e17e9bfb560b4cfd42490a4fb7224",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-planet-colors-dec21-proof.mp4",
+   "bytes": 948768,
+   "sha256": "4bbf8b0a7df76a388789059a7a595ccec41e474084a08797167aeb457c2d7bc5",
+   "blob_sha1": "c5e722228aaec7895771389073212f7928c1adc0",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-godot-kevin-mars-dec21.mp4",
+   "bytes": 7133134,
+   "sha256": "a57326731dc1ddf28f2c2e62365e8e7b47bc678c5e1b0caeb8ffda7926303ec4",
+   "blob_sha1": "00843a36f03ad6239b240b2174c67c2749f61fbe",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-godot-world-v2-dec21-proof.mp4",
+   "bytes": 3222700,
+   "sha256": "3b515513538860a25105966ff235a8a0eb4ff68186a2cc94f8445598929734ab",
+   "blob_sha1": "5e98802d5ea744a246224d2f441c87dc7a12368f",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-ep02-cut-dec21-cards.mp4",
+   "bytes": 18355033,
+   "sha256": "5c6f9a45e5fd3bac922662905b9d59e85031155bbf2566fb8147f3d4bb6b4b59",
+   "blob_sha1": "664f7b66b721e1f880cbbbaddb7371a7311e9938",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-ep02-chunk6-contact-dec21.jpg",
+   "bytes": 107751,
+   "sha256": "9262d423a7723c431445cf337d40663a3fac1eea6eda7c0a43e283930f41a351",
+   "blob_sha1": "236e84f8a9471cdc47390bfd993a7160b0e6f472",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-ep02-chunk2-contact-dec21.jpg",
+   "bytes": 172456,
+   "sha256": "d2361b75328f3206317d618f88ea25e6b1e8d85038e6b5b5b68dd49f7c19f9bd",
+   "blob_sha1": "292a75509e3ff3db4c491181f6bb8b7e8ef61f75",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-ep02-chunk3-contact-dec21.jpg",
+   "bytes": 227049,
+   "sha256": "76b5db1ea4e180fdc805399283705816c0957d10c577a26de344ca6c1fc1d3e6",
+   "blob_sha1": "24fe37357ca8e00261056d9b27879e49f92104a3",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-ep02-chunk5-contact-dec21.jpg",
+   "bytes": 223448,
+   "sha256": "37de90734f2c32d3acef030d092c4f6143afd082fc31d496ff19f2e9dd905cc5",
+   "blob_sha1": "c7c72118881edb6cfd52579d3c20da558cb39b1f",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-ep02-chunk4-contact-dec21.jpg",
+   "bytes": 215279,
+   "sha256": "1c4b7537f127fbf64eae351e04ac27b0f91e8348c1ea237eefb959ee180d567e",
+   "blob_sha1": "fb7d36990edf56c9de072d25948d32bc49e346a4",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-ep02-chunk2-3d-dec22.mp4",
+   "bytes": 22206731,
+   "sha256": "a9190c050fa1a9cee91d479bf345133253a93aee84d06caba570aaca652f5439",
+   "blob_sha1": "c5787354776d99c77ea1174c585393581cce41ff",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-ep02-chunk1-3d-dec22.mp4",
+   "bytes": 25956359,
+   "sha256": "62f938de36a0e445455b27e5c8ce7d645e33944e50e70bda9e71269cff48d8b7",
+   "blob_sha1": "1d890e52545576fd9d50aced783fd342f5bba245",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-ep02-chunk3-3d-dec22.mp4",
+   "bytes": 26226968,
+   "sha256": "bfc730c83d3092c97fa76b54cf3f1f731ee995917b935ef578de0ca1374adc8c",
+   "blob_sha1": "ecacd049cfea52d1f1b242f1eeebf1e029977166",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-ep02-chunk4-3d-dec22.mp4",
+   "bytes": 23003008,
+   "sha256": "20e7b8c62e8c4981bc01b0824aef78039fec9e30dfa19bfa85daf57d1313c5e2",
+   "blob_sha1": "c623187c8f81d34e8526767805e216f6bcd9f0eb",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-ep02-chunk5-3d-dec22.mp4",
+   "bytes": 28145899,
+   "sha256": "830042c26c1cf96c207d001260fda9c2d6822a9390564d235db6fd079e559510",
+   "blob_sha1": "532e771ac989d4c64dc65ac07ace248d1d1a6579",
+   "repo_paths_other_name": []
+  },
+  {
+   "name": "god-molecule-ep02-chunk6-3d-dec22.mp4",
+   "bytes": 8647157,
+   "sha256": "0c2ce6ba13abb0db1da43eb99ed336cb902c738ba98c38086105d3592cd2fde5",
+   "blob_sha1": "120c53a546d14a2c94a128fcf39c2e6d395e6535",
+   "repo_paths_other_name": []
+  }
+ ],
+ "already_in_repo_other_name": [
+  {
+   "name": "god-molecule-dive-dec19.mp4",
+   "bytes": 6258975,
+   "sha256": "6f7998c7f038af205c2ddaf6fe1e6391c0dae2b7fce154f827a34394e39b39b7",
+   "blob_sha1": "5d0fa0e3257992fd4ee95408fbdf8240a968f2fb",
+   "repo_paths_other_name": [
+    "world/god_molecule_nested/renders/god_molecule_dive.mp4"
+   ]
+  },
+  {
+   "name": "god-molecule-kevin-talking-dec19.mp4",
+   "bytes": 482862,
+   "sha256": "5acc4750276c35c40ae4fb8a97b28f9ce37b21c30a727cf03553827d297be13e",
+   "blob_sha1": "870f8434fd357b9edf57ed6f1f3dd002317e64bb",
+   "repo_paths_other_name": [
+    "assets/characters/kevin/face_rig/renders/kevin_line01_talking.mp4"
+   ]
+  },
+  {
+   "name": "god-molecule-kevin-kokoro-voice-dec19.mp4",
+   "bytes": 311186,
+   "sha256": "91a7746f6717ea307eb804c8564838a92637759ae7af58bfd12f4fd6c40643c7",
+   "blob_sha1": "84227bb387ec4750d8830f78b2844dc6062a8b52",
+   "repo_paths_other_name": [
+    "assets/characters/kevin/face_rig/renders/kevin_line01_kokoro_talking.mp4"
+   ]
+  },
+  {
+   "name": "god-molecule-wave4c-kevin-talking-fresh-rhubarb.mp4",
+   "bytes": 605776,
+   "sha256": "8bb08c4117c5c584558a36b3b769c2989fb4a20992765dcf68a8dfa2e8f18122",
+   "blob_sha1": "e53c2d5601db25f2ad3dab04d46c4853d7509955",
+   "repo_paths_other_name": [
+    "assets/characters/kevin/face_rig/renders/kevin_line01_kokoro_fresh_rhubarb_talking.mp4"
+   ]
+  },
+  {
+   "name": "god-molecule-wave4b-contact.png",
+   "bytes": 633510,
+   "sha256": "7fdeef70225c3c887ae721fb73c49b79d39cd846a341c94ba9446515c2fa9e49",
+   "blob_sha1": "1c9915acef2f4a6670d19febdaf20614bfc10492",
+   "repo_paths_other_name": [
+    "world/godot_streaming/proof/contact.png"
+   ]
+  },
+  {
+   "name": "god-molecule-interior-head-dec19.png",
+   "bytes": 406835,
+   "sha256": "ca45f7123115f9fcd4620e3cd36dcf8084766c23c1c9ea2b1a3fefd6f99f86af",
+   "blob_sha1": "8f7ae2046ef08bcbf12399bd434c503761040523",
+   "repo_paths_other_name": [
+    "face/gnm/proof/interior_head_kevin_scale.png"
+   ]
+  },
+  {
+   "name": "god-molecule-duet-dive-cycles.mp4",
+   "bytes": 4940425,
+   "sha256": "896632799f6d564290b939ec79cfadfb4d539802bcc1037d4b187de727841ed1",
+   "blob_sha1": "232aa8b91aeebf14cb27419a9274433a556aaa1b",
+   "repo_paths_other_name": [
+    "world/god_molecule_nested/renders/god_molecule_dive_cycles.mp4"
+   ]
+  },
+  {
+   "name": "god-molecule-duet-mars-line01-talk.mp4",
+   "bytes": 333070,
+   "sha256": "69a42b0303877937798568e7778fe5661478818cb5791370b4e0e3ac591ae299",
+   "blob_sha1": "a96c1ee3eb465f7a3e5c09e8497356a82b29186c",
+   "repo_paths_other_name": [
+    "tools/character/mars-dec2026/rebuild_dec18/round3/mars/mars_line01_talk.mp4"
+   ]
+  },
+  {
+   "name": "god-molecule-duet-kevin-line01-talk.mp4",
+   "bytes": 605776,
+   "sha256": "8bb08c4117c5c584558a36b3b769c2989fb4a20992765dcf68a8dfa2e8f18122",
+   "blob_sha1": "e53c2d5601db25f2ad3dab04d46c4853d7509955",
+   "repo_paths_other_name": [
+    "assets/characters/kevin/face_rig/renders/kevin_line01_kokoro_fresh_rhubarb_talking.mp4"
+   ]
+  },
+  {
+   "name": "god-molecule-kevin-clean-turn-contact-dec20.jpg",
+   "bytes": 81520,
+   "sha256": "aff63adfa5931668662327a0ff5db48ea203489907b53b419ef02b8c50cfc151",
+   "blob_sha1": "763615dad9bddcdbe1438a11bf9fa67823d5f4b7",
+   "repo_paths_other_name": [
+    "episode1-dec20/kevin-clean-turn/clean-contact.jpg"
+   ]
+  },
+  {
+   "name": "god-molecule-kevin-walk-hip-contact-dec20.jpg",
+   "bytes": 185401,
+   "sha256": "538bc940e4c77f453409fec9157a70e739b27d3c2ded093e8c55543e8296f2e5",
+   "blob_sha1": "a4dc4e3bd9a57fbcd1c242c15d8e87bb8dfde6a1",
+   "repo_paths_other_name": [
+    "episode1-dec20/kevin-walk-hip/hip-closeup-contact.jpg"
+   ]
+  },
+  {
+   "name": "god-molecule-kevin-knee-anatomical-contact-dec20.jpg",
+   "bytes": 309292,
+   "sha256": "7d8ea94e9a262f3cf4201433602611d893dbb30e53b29faa1b80d67748a414c6",
+   "blob_sha1": "4f74c5e27c5a0a369d2ecc931898a939eb3ae818",
+   "repo_paths_other_name": [
+    "episode1-dec20/kevin-knee/knee-contact.jpg"
+   ]
+  },
+  {
+   "name": "god-molecule-kevin-mars-nextcut-contact-dec20.jpg",
+   "bytes": 227678,
+   "sha256": "d18bab357be9097753f030eb1dca4e13fd79bfea5c6a7f9e857bf67b5bd78692",
+   "blob_sha1": "673d4bcc56dba44d9b94ed371bd3c2e379b7e97d",
+   "repo_paths_other_name": [
+    "episode1-dec20/kevin-mars-nextcut-native24/contact.jpg"
+   ]
+  },
+  {
+   "name": "god-molecule-kevin-mars-nextcut-closeups-dec20.jpg",
+   "bytes": 134460,
+   "sha256": "34469e65e5cc9658e144cb6c15e3ea4277712134b6214ea804ce7c4bfd19c26c",
+   "blob_sha1": "1b645633449535f25b1c151a25121a222929b7dc",
+   "repo_paths_other_name": [
+    "episode1-dec20/kevin-mars-nextcut-native24/closeups.jpg"
+   ]
+  },
+  {
+   "name": "god-molecule-kevin-armfinger-contact-dec20.jpg",
+   "bytes": 217727,
+   "sha256": "bc5e10429ae362d0b66f8e4dcb0213239daf7d7eddf7a247f8600030fabb8b03",
+   "blob_sha1": "6ce289b91515179924dd9064fd01b03e85ea3b8c",
+   "repo_paths_other_name": [
+    "episode1-dec20/kevin-armfinger/contact.jpg"
+   ]
+  },
+  {
+   "name": "god-molecule-ep02-storyboard-dec20.png",
+   "bytes": 298664,
+   "sha256": "564620f30792840380b05e2b169bd948e81bead78e02d4cca2cd529106617736",
+   "blob_sha1": "a88f56bc65fbb46a95704e9134c7c85cc710262a",
+   "repo_paths_other_name": [
+    "docs/episodes/ep02-the-customer-is-always-right/EP02_STORYBOARD.png"
+   ]
+  },
+  {
+   "name": "god-molecule-ep03-storyboard-dec20.png",
+   "bytes": 262555,
+   "sha256": "7997a258762d4eee479af7a0050e00b9ff253669ba0d23bab04f1c422f7ac1c5",
+   "blob_sha1": "092c7c67dd6fb024d6d79156ea1cdd0f1d8bb127",
+   "repo_paths_other_name": [
+    "docs/episodes/ep03-the-ninth-life/EP03_STORYBOARD.png"
+   ]
+  },
+  {
+   "name": "god-molecule-ep02-script-dec20.md",
+   "bytes": 20572,
+   "sha256": "7feecb1c527909afe2cd87261b6a49369eea3f3c2412d2908a366162e8016d73",
+   "blob_sha1": "6f4c55383e25556d6cd8fd3f11c35a5d359e4f2f",
+   "repo_paths_other_name": [
+    "docs/episodes/ep02-the-customer-is-always-right/EP02_SCRIPT_THE_CUSTOMER_IS_ALWAYS_RIGHT.md"
+   ]
+  },
+  {
+   "name": "god-molecule-ep03-script-dec20.md",
+   "bytes": 21466,
+   "sha256": "cba1f032945ef9e77d5b348e6671743c9a005b226c48f81613d2618a308d54ea",
+   "blob_sha1": "ba9b5ea0e60239b6af3d0d585123836cc7daa1eb",
+   "repo_paths_other_name": [
+    "docs/episodes/ep03-the-ninth-life/EP03_SCRIPT_THE_NINTH_LIFE.md"
+   ]
+  },
+  {
+   "name": "god-molecule-world-v2-contact-dec20.jpg",
+   "bytes": 639324,
+   "sha256": "9b2b0f7681d110752fd49d5deae08d12ceb01b40eafe1ff048bf3630860eab4c",
+   "blob_sha1": "9ef683fe79885a1357516c91a1c2438bc420ce82",
+   "repo_paths_other_name": [
+    "episode1-dec20/world-v2/contact.jpg"
+   ]
+  },
+  {
+   "name": "god-molecule-godot-realtime-contact-dec21.jpg",
+   "bytes": 61903,
+   "sha256": "76bbb3e8c34e60ed8207ae45b4f19eee5e487168229b6a29c781a74c81965588",
+   "blob_sha1": "e68e4b1996dd30be47eda4b42b350ab76b08dac7",
+   "repo_paths_other_name": [
+    "episode1-dec20/godot-realtime/contact.jpg"
+   ]
+  },
+  {
+   "name": "god-molecule-world-v4-contact-dec21.jpg",
+   "bytes": 658592,
+   "sha256": "23e3a8240d8e35a9f56b71883ad899afb7ee36c0b0c910e2d79965c66d70c02d",
+   "blob_sha1": "6b11cdab15d4a5d4c70f503ea922482c198d21ef",
+   "repo_paths_other_name": [
+    "episode1-dec20/world-v4/contact.jpg"
+   ]
+  },
+  {
+   "name": "god-molecule-godot-physics-contact-dec21.jpg",
+   "bytes": 317052,
+   "sha256": "4ec84af0d862a2f4fd3c4c490aff036d5a3fbc525cbd60a494874d6b7b9a6cf6",
+   "blob_sha1": "57caad8d654653c5c203b62e19055e4ae6afa05a",
+   "repo_paths_other_name": [
+    "episode1-dec20/godot-physics/contact.jpg"
+   ]
+  },
+  {
+   "name": "god-molecule-godot-physics-sidebyside-dec21.jpg",
+   "bytes": 109036,
+   "sha256": "e130af44e3376851214d52f96c398d7754e482b1f228b9ac7a5afb89f07b1f49",
+   "blob_sha1": "01aca69adc64975b5c07c3f48063cc9979ba2af7",
+   "repo_paths_other_name": [
+    "episode1-dec20/godot-physics/sidebyside.jpg"
+   ]
+  },
+  {
+   "name": "god-molecule-godot-world-dec21-contact.jpg",
+   "bytes": 349029,
+   "sha256": "72c789dcc5b42a8874d9daf62ff69fff0aac3a793e37b6fc8eaa387ab1086355",
+   "blob_sha1": "af32fae235f06dd47f8513c1587b103778ff3c96",
+   "repo_paths_other_name": [
+    "episode1-dec20/godot-world/contact.jpg"
+   ]
+  },
+  {
+   "name": "god-molecule-godot-world-dec21-sidebyside.jpg",
+   "bytes": 206653,
+   "sha256": "b58060237386813bbfa63a814dddb93c12fa57c8173390d3544f138d6f87561a",
+   "blob_sha1": "5f541c187ef76b78113a5c64a7dbdaf103d0b23c",
+   "repo_paths_other_name": [
+    "episode1-dec20/godot-world/sidebyside.jpg"
+   ]
+  },
+  {
+   "name": "god-molecule-godot-world-dec21-proof-frames.jpg",
+   "bytes": 244243,
+   "sha256": "9abc5f45fc3f66ba006110d2f90927873da5b35730a0797ad0e6a9c06070baa2",
+   "blob_sha1": "9fa225ab1b1f4dd59c57277cf8d5f4375b93a3c3",
+   "repo_paths_other_name": [
+    "episode1-dec20/godot-world/proof_frames.jpg"
+   ]
+  },
+  {
+   "name": "god-molecule-godot-world-v2-dec21-contact.jpg",
+   "bytes": 1205778,
+   "sha256": "e525d8a45efbf9b4550200ef5bca865d15a2697ee452129a703757235b5ecced",
+   "blob_sha1": "e1c444b764b6ef65f60183fdcae2e2a784c21ca8",
+   "repo_paths_other_name": [
+    "episode1-dec20/godot-world-v2/contact.jpg"
+   ]
+  },
+  {
+   "name": "god-molecule-godot-world-v2-dec21-sidebyside.jpg",
+   "bytes": 699992,
+   "sha256": "45ac4ac7f33e4325dc0092c95ab6358247b2792f950d439ff11599711ad6b2b3",
+   "blob_sha1": "16b093fc0033f80aa96e654b8bdd067fd6283e78",
+   "repo_paths_other_name": [
+    "episode1-dec20/godot-world-v2/sidebyside.jpg"
+   ]
+  },
+  {
+   "name": "god-molecule-godot-world-v2-dec21-proof-frames.jpg",
+   "bytes": 275502,
+   "sha256": "e10f37912e6d8c4af6c2d6de2fa8cb8cf9979a232857f6883c28c315d90b09b9",
+   "blob_sha1": "2763d20545f9c6c97cd3cec713ca5c788f5964fb",
+   "repo_paths_other_name": [
+    "episode1-dec20/godot-world-v2/proof_frames.jpg"
+   ]
+  },
+  {
+   "name": "god-molecule-ep02-cut-dec21-contact.jpg",
+   "bytes": 297588,
+   "sha256": "b3c1f3350b92152b430574fd333abd55a7b85899431156b22bdc06c52bafe8ac",
+   "blob_sha1": "5925f8f2be2637a4f6f912493adabcce165d5033",
+   "repo_paths_other_name": [
+    "episode1-dec20/ep02-cut/contact.jpg"
+   ]
+  },
+  {
+   "name": "god-molecule-planet-color-presets-dec21-contact.jpg",
+   "bytes": 712298,
+   "sha256": "719f93e4db8d8ff4cfe2a8a7be5ef13d07d2b1418520ff7ced0028ed3c28c224",
+   "blob_sha1": "4ce7c06d762069c95112fbbe39043789b60b9138",
+   "repo_paths_other_name": [
+    "episode1-dec20/planet-color-presets/contact.jpg"
+   ]
+  },
+  {
+   "name": "god-molecule-ep02-full-contact-dec21.jpg",
+   "bytes": 157579,
+   "sha256": "eef4ba1e7908e34302365f18c745ea64a08a7b9515b47cacf0bf09ceb7a1e8e9",
+   "blob_sha1": "d8b79178c1c71b29eed0557402ab2bfc8e314c3f",
+   "repo_paths_other_name": [
+    "episode1-dec20/ep02-chunks/contact-full.jpg"
+   ]
+  },
+  {
+   "name": "god-molecule-ep02-recording-sheet-dec22.md",
+   "bytes": 1841,
+   "sha256": "babc0a8b7150b7edbed030678ff8f5df13e7fc79e7fd0a95b6f8d5260ef09a91",
+   "blob_sha1": "b5f3b76fd434e300b3a692befdac9877f03975ae",
+   "repo_paths_other_name": [
+    "episode1-dec20/ep02-voice-dec22/RECORDING_SHEET_EP02.md",
+    "production/timeline-preservation-dec23/local-only-files/proactivity/god-molecule-ep02-recording/mars-chunk1-recording-sheet.md"
+   ]
+  }
+ ]
+}

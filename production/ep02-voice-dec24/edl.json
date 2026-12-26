@@ -1,0 +1,150 @@
+[
+ {
+  "id": "M2-01",
+  "place": 3.0,
+  "tempo": 1.0,
+  "src": [
+   [
+    3.0,
+    4.54
+   ]
+  ],
+  "spoken": "Oh, hey."
+ },
+ {
+  "id": "M2-02",
+  "place": 5.6,
+  "tempo": 1.22,
+  "src": [
+   [
+    5.93,
+    11.48
+   ],
+   [
+    12.34,
+    13.31
+   ],
+   [
+    14.04,
+    16.92
+   ]
+  ],
+  "spoken": "They say the customer is always right. But who's the customer of existence? I am, and I would like to speak to the manager of reality."
+ },
+ {
+  "id": "M2-03",
+  "place": 13.9,
+  "tempo": 1.18,
+  "src": [
+   [
+    18.09,
+    18.91
+   ],
+   [
+    21.26,
+    22.97
+   ],
+   [
+    23.7,
+    25.79
+   ],
+   [
+    26.31,
+    33.1
+   ]
+  ],
+  "spoken": "...I will wait. I'm very good at waiting. I invented waiting. Before me, everything just happened immediately and nobody appreciated it at all."
+ },
+ {
+  "id": "M2-04",
+  "place": 31.1,
+  "tempo": 1.0,
+  "src": [
+   [
+    45.37,
+    46.43
+   ]
+  ],
+  "spoken": "This is a desert, Kevin."
+ },
+ {
+  "id": "M2-05",
+  "place": 34.7,
+  "tempo": 1.38,
+  "src": [
+   [
+    47.25,
+    49.35
+   ],
+   [
+    52.75,
+    56.91
+   ],
+   [
+    57.43,
+    58.14
+   ],
+   [
+    58.76,
+    61.14
+   ]
+  ],
+  "spoken": "There is no food part. There is sand, and the idea of sand, and under that, more sand, but the sand is shy."
+ },
+ {
+  "id": "M2-06",
+  "place": 45.2,
+  "tempo": 1.05,
+  "src": [
+   [
+    63.74,
+    67.21
+   ],
+   [
+    67.59,
+    68.55
+   ]
+  ],
+  "spoken": "Hunger is the body remembering it was once empty. I'll fix this."
+ },
+ {
+  "id": "M2-07",
+  "place": 51.7,
+  "tempo": 1.03,
+  "src": [
+   [
+    68.55,
+    69.09
+   ],
+   [
+    70.0,
+    72.01
+   ]
+  ],
+  "spoken": "Soup is the only honest food."
+ },
+ {
+  "id": "M2-08",
+  "place": 54.6,
+  "tempo": 1.0,
+  "src": [
+   [
+    72.42,
+    76.19
+   ]
+  ],
+  "spoken": "I do not know what that means either. I just felt it was true when I said it."
+ },
+ {
+  "id": "M2-09",
+  "place": 61.6,
+  "tempo": 1.0,
+  "src": [
+   [
+    79.16,
+    85.37
+   ]
+  ],
+  "spoken": "No. Soup must come to you. That is the law of soup. We'll do this properly. We'll do this like a customer."
+ }
+]
