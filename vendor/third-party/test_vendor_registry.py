@@ -27,7 +27,8 @@ class VendorWiringGate(unittest.TestCase):
             self.assertTrue(all(vr.resolve_entrypoints(p, self.man).values()), p["id"])
     def test_no_secret_or_git_internals(self):
         for f in self.man["files"]:
-            self.assertNotIn("nms-gamepass", f["member"])
+            for held in ("nms_artifact_priv.pem","password-screen.png","artifact_key.txt","TOKEN_CARRIER_ATTEMPT","nms_artifact_pub.pem","wwe-aurora-sbos.yml"):
+                self.assertNotIn(held, f["member"])
             self.assertNotIn("/.git/", "/" + f["member"])
     def test_license_files_preserved(self):
         lic = [f for f in self.man["files"] if "licen" in f["member"].lower()
@@ -39,6 +40,16 @@ class VendorWiringGate(unittest.TestCase):
                                      "production/ep02-voice-dec24/vendor-packs.json"})
         for c in consumers:
             self.assertTrue(vr.packs_for_consumer(c, self.reg))
+
+    def test_nms_clean115_exact(self):
+        pack=[p for p in self.reg["packs"] if p["id"]=="god-molecule-nms-gamepass-dec20-clean115"]
+        self.assertEqual(len(pack),1); pack=pack[0]
+        members=[f for f in self.man["files"] if f["pack"]==pack["id"]]
+        self.assertEqual(len(members),115)
+        self.assertEqual(sum(f["size"] for f in members),15167432)
+        self.assertEqual(pack["files"],115); self.assertEqual(pack["bytes"],15167432)
+        self.assertTrue(all(vr.resolve_entrypoints(pack,self.man).values()))
+        self.assertEqual(vr.fetch_plan(pack,self.reg)["release"],"vendor-nms-gamepass-dec25-2026-12-25")
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

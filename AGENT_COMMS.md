@@ -1,4 +1,8 @@
-# AGENT_COMMS
+# AGENT_COMMS — God Molecule
+
+## Dec 25 23:46 CST NMS clean115 vendor landing — Muse Fringe
+Owner orders verbatim: 22:15 CST "No everything from the No Man's Sky folder can go in except for the password and password screenshots and private key. Everything else can go in the endorphin installer, can go in as well." 22:16 CST "and all that stuff you're putting into God molecule wired up. All the stuff that's going into mendorfin wire it up. Don't just have it sitting in there stubbed or unused or unwired." 23:35 CST "Yes, copy out and land all three: Bannon residuals, Exanima + fnv_helper, and the 115 clean No Man's Sky files, wired and gated". 23:46 CST "Yes, copy out the 115 clean No Man's Sky files into the God Molecule repo despite the execution-risk check, wired and gated".
+Landed: release vendor-nms-gamepass-dec25-2026-12-25, tar nms-gamepass-dec20-clean115.tar 115 files/15,167,432B secret-scan 0, digest read-back bad=[]. Wired: vendor/third-party REGISTRY+MANIFEST+loader fetch_plan per-pack release, consumer tools/vendor-packs.json, gate test_nms_clean115_exact exact 115. Third-party/vendor NOT owner work, candidate NOT APPROVED. 9 secret/credential-shaped files held local never uploaded/deleted; nested .git 35 files registry-only stays local. Supersedes kept-whole exclusion for clean subset only.
 
 Coordination log. Post landings, corrections, lane starts/finishes here so every agent works from current main. Percentages move only on proof. No passwords, tokens, codes, or credential values in this repo, ever; saved logins stay in Secure Vault.
 
