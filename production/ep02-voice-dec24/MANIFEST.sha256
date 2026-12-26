@@ -1,0 +1,17 @@
+ecb2898d70ef5a4cb6868ce8e33c583e46bf07b71e5e76ac023427679037d3d7  ./production/ep02-voice-dec24/README.md
+a3a94bee28d98475bfc56b60512cfd2dbb6b5b974ef5bec36218d340bf4f3dc1  ./production/ep02-voice-dec24/build_voice.py
+396f060bb818b5fd33018b7bacbe2fdcbf4b4ce13da316923cd068c67136d354  ./production/ep02-voice-dec24/build_voice2.py
+14a74b0a6e8118d9527c1bf39fbd1716dda15ee87e5c57e33247a9ccd1e41a20  ./production/ep02-voice-dec24/transcript.json
+31901fd29b28c0db1af8e47a3103e8eca3c993a69a0d3c51d449b243c7980813  ./production/ep02-voice-dec24/transcript2.json
+d691d6a0ab362f82ffdc566beeec3bbd306d38907933c50f5e91e3e23caef0e0  ./production/ep02-voice-dec24/edl.json
+959e94e5b7fa8cd7901277359aa20a865d8afef88649a3c501d63c7cf6970f96  ./production/ep02-voice-dec24/edl2.json
+70b84f230b45a852da166eed3d7fe8203c903ea5968d96c07558db9b9655483d  ./production/ep02-voice-dec24/ep02-chunk1-voiced.ass
+62bfdf7d861774358a87485749efa81f443083b2c0129739f523f96d4df2e0ee  ./production/ep02-voice-dec24/mars_chunk1_raw.wav
+304e975455964b3273f8b3742250e9d9c501e184bd9accac635125a67bea0b14  ./production/ep02-voice-dec24/mars_chunks2-3_raw.wav
+4234273413fda758189a5e4498e5ca4cef0e9b8b8735a474a3561ae679489564  ./production/ep02-voice-dec24/chunk1_godvoice2_stem.wav
+3cfddcdfcfe50bca4332461432ea48df8dda73f480225102aaafb86669d16af4  ./production/ep02-voice-dec24/chunk2_godvoice2_stem.wav
+7327804b2309f11f742945ebb63349eba0da5a04441bba9111d23ac30c0b0a55  ./production/ep02-voice-dec24/chunk3_godvoice2_stem.wav
+f0131f9503f9024e026a2d947999df31d5901a4135a857c1fd063ceb35b8a7c1  ./production/ep02-voice-dec24/god-molecule-ep02-chunk1-voiced-dec24.mp4
+095072fe4ffe0e7bc64441d93bb77ab8eb2c81ba4f93add569f8168962001d88  ./production/ep02-voice-dec24/god-molecule-ep02-chunk2-voiced-dec24.mp4
+812b513e57ffe688ae30330f1516436fbc63dfeeafab1399d31d75f43991e9d0  ./production/ep02-voice-dec24/god-molecule-ep02-chunk3-voiced-dec24.mp4
+35c3396c9c1072dc1f213cb29bcb8d3dd2806d52927a9a4036d163a8404afd60  ./production/ep02-voice-dec24/MANIFEST.sha256

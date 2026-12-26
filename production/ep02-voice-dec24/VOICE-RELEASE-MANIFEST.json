@@ -1,0 +1,142 @@
+{
+ "signed": "Muse Fringe",
+ "release_tag": "ep02-voice-dec24-2026-12-25",
+ "release_url": "https://github.com/mhvnsnt/God-Molecule-Show-Studio/releases/tag/ep02-voice-dec24-2026-12-25",
+ "count": 22,
+ "total_bytes": 371346840,
+ "note": "15 staged stems/raw/aligned WAVs plus 7 additional unique mix/dry WAVs found in same ep02-voice-dec24/out dir; duplicate copies (chunk stems in pack+out) uploaded once. Candidate NOT APPROVED pending owner verdict.",
+ "assets": [
+  {
+   "name": "chunk1_godvoice2_stem.wav",
+   "bytes": 13824078,
+   "sha256": "4234273413fda758189a5e4498e5ca4cef0e9b8b8735a474a3561ae679489564",
+   "local_path": "~/workspace/god-molecule-ep02-voice-dec24/pack/production/ep02-voice-dec24/chunk1_godvoice2_stem.wav"
+  },
+  {
+   "name": "chunk2_godvoice2_stem.wav",
+   "bytes": 13824078,
+   "sha256": "3cfddcdfcfe50bca4332461432ea48df8dda73f480225102aaafb86669d16af4",
+   "local_path": "~/workspace/god-molecule-ep02-voice-dec24/pack/production/ep02-voice-dec24/chunk2_godvoice2_stem.wav"
+  },
+  {
+   "name": "chunk3_godvoice2_stem.wav",
+   "bytes": 13824078,
+   "sha256": "7327804b2309f11f742945ebb63349eba0da5a04441bba9111d23ac30c0b0a55",
+   "local_path": "~/workspace/god-molecule-ep02-voice-dec24/pack/production/ep02-voice-dec24/chunk3_godvoice2_stem.wav"
+  },
+  {
+   "name": "mars_chunk1_raw.wav",
+   "bytes": 15748992,
+   "sha256": "62bfdf7d861774358a87485749efa81f443083b2c0129739f523f96d4df2e0ee",
+   "local_path": "~/workspace/god-molecule-ep02-voice-dec24/pack/production/ep02-voice-dec24/mars_chunk1_raw.wav"
+  },
+  {
+   "name": "mars_chunks2-3_raw.wav",
+   "bytes": 25740288,
+   "sha256": "304e975455964b3273f8b3742250e9d9c501e184bd9accac635125a67bea0b14",
+   "local_path": "~/workspace/god-molecule-ep02-voice-dec24/pack/production/ep02-voice-dec24/mars_chunks2-3_raw.wav"
+  },
+  {
+   "name": "chunk1_mix_master.wav",
+   "bytes": 13824078,
+   "sha256": "85b87541347f423f64959e6ab5eb6400e389442d01406a6207277b2c312695ed",
+   "local_path": "~/workspace/god-molecule-ep02-voice-dec24/out/chunk1_mix_master.wav"
+  },
+  {
+   "name": "chunk2_dry_placed.wav",
+   "bytes": 13824078,
+   "sha256": "19942beb8cb7d6d573c9972236f91563d9b0359e26a2f86a2e22bd66eea8b0ce",
+   "local_path": "~/workspace/god-molecule-ep02-voice-dec24/out/chunk2_dry_placed.wav"
+  },
+  {
+   "name": "chunk2_mix_master.wav",
+   "bytes": 13824078,
+   "sha256": "62bc02b185087d9a38bc7c53b1765ef7c3f819cfd9bc33ea1bdb735df5c67291",
+   "local_path": "~/workspace/god-molecule-ep02-voice-dec24/out/chunk2_mix_master.wav"
+  },
+  {
+   "name": "chunk3_dry_placed.wav",
+   "bytes": 13824078,
+   "sha256": "a17fd5332e6d8686792d647529e12fa58f0179823ab0f99b074bb58a41dcd04f",
+   "local_path": "~/workspace/god-molecule-ep02-voice-dec24/out/chunk3_dry_placed.wav"
+  },
+  {
+   "name": "chunk3_mix_master.wav",
+   "bytes": 13824078,
+   "sha256": "a1db4628ce15e09f8f7152b1691e536cbb69b386d54b70b6a2e1ef587664fb8d",
+   "local_path": "~/workspace/god-molecule-ep02-voice-dec24/out/chunk3_mix_master.wav"
+  },
+  {
+   "name": "mars_dry_16k.wav",
+   "bytes": 2304078,
+   "sha256": "94b0772cff31ed84b56d9f1e739013b827749dd591b840ca1995a2bdc31be748",
+   "local_path": "~/workspace/god-molecule-ep02-voice-dec24/out/mars_dry_16k.wav"
+  },
+  {
+   "name": "mars_dry_placed.wav",
+   "bytes": 13824078,
+   "sha256": "821d517435e034b03b4380ca192e771591538bf88e2a3d3069b04e93e134959f",
+   "local_path": "~/workspace/god-molecule-ep02-voice-dec24/out/mars_dry_placed.wav"
+  },
+  {
+   "name": "chunk1_dry_aligned.wav",
+   "bytes": 13824078,
+   "sha256": "f80c668b7e3c07c914bc4d977ee8a587130893b29fa0cd3f56d9a8c7ba0a5193",
+   "local_path": "~/workspace/god-molecule-ep02-voice-align-dec24/out/chunk1_dry_aligned.wav"
+  },
+  {
+   "name": "chunk1_godvoice2_aligned.wav",
+   "bytes": 13824078,
+   "sha256": "5e2dfb9d94b834992a3bbc5b244f55a372dbf62dce9d050c3696ce16729d27c9",
+   "local_path": "~/workspace/god-molecule-ep02-voice-align-dec24/out/chunk1_godvoice2_aligned.wav"
+  },
+  {
+   "name": "chunk1_mix_aligned.wav",
+   "bytes": 13824078,
+   "sha256": "fbf284d5fa24f0510312abd88f81c579d540f31c1059219a06b785453425fbac",
+   "local_path": "~/workspace/god-molecule-ep02-voice-align-dec24/out/chunk1_mix_aligned.wav"
+  },
+  {
+   "name": "chunk2_dry_aligned.wav",
+   "bytes": 13824078,
+   "sha256": "0897e9033625795fe1a062ceab446957181a47a2817be711a01dcbb8a8ddef8e",
+   "local_path": "~/workspace/god-molecule-ep02-voice-align-dec24/out/chunk2_dry_aligned.wav"
+  },
+  {
+   "name": "chunk2_godvoice2_aligned.wav",
+   "bytes": 13824078,
+   "sha256": "a23ed77e0e63ca586e9806ab05c7c3cb9af61e37a0f7a05c0986bc0c62972db7",
+   "local_path": "~/workspace/god-molecule-ep02-voice-align-dec24/out/chunk2_godvoice2_aligned.wav"
+  },
+  {
+   "name": "chunk2_mix_aligned.wav",
+   "bytes": 13824078,
+   "sha256": "349b4e094cc85db70f6c62037d33a84cb5b5726948a923f1b032afbaef1f7696",
+   "local_path": "~/workspace/god-molecule-ep02-voice-align-dec24/out/chunk2_mix_aligned.wav"
+  },
+  {
+   "name": "chunk3_dry_aligned.wav",
+   "bytes": 13824078,
+   "sha256": "4ec97b69c13438d784c4afa6e0601530aec56640c5ec686a96645ad22bf2b8c4",
+   "local_path": "~/workspace/god-molecule-ep02-voice-align-dec24/out/chunk3_dry_aligned.wav"
+  },
+  {
+   "name": "chunk3_godvoice2_aligned.wav",
+   "bytes": 13824078,
+   "sha256": "3556521739104ed164ba9139a7de490f515adb0604d313138ca691f56bb0f557",
+   "local_path": "~/workspace/god-molecule-ep02-voice-align-dec24/out/chunk3_godvoice2_aligned.wav"
+  },
+  {
+   "name": "chunk3_mix_aligned.wav",
+   "bytes": 13824078,
+   "sha256": "9bdd196f8c275f60ce90ae8c13b141ef73b7bc278094e73a0cff719876d95358",
+   "local_path": "~/workspace/god-molecule-ep02-voice-align-dec24/out/chunk3_mix_aligned.wav"
+  },
+  {
+   "name": "full_audio.wav",
+   "bytes": 78720078,
+   "sha256": "9b535cb7f72ea667d36d507e38089b5b9b7fcd9f752245dcee7c7f6a59cb5d4a",
+   "local_path": "~/workspace/god-molecule-ep02-voice-align-dec24/out/full_audio.wav"
+  }
+ ]
+}
