@@ -1,0 +1,3 @@
+# God Molecule work-dir media tar batch 3 Dec25 — Muse Fringe
+
+Release workdirs-media-tar-dec25-2026-12-25-part3: 7 tar assets, 2100346880 B tar bytes, 1648 distinct files / 2096876182 B, 1861 copy paths mapped in media-tar-batch3-MANIFEST.json (every copy -> sha256/size/tar asset/member). Every tar digest sha256+size verified vs local tar bad=[]. Tar-per-dir uncompressed, member names workspace-relative, manifest member inside each tar. Excluded re-hash mismatches: 0. Third-party/vendor and secret nms-gamepass dir excluded, never landed. Local copies swept only after this manifest merges and main is read back. Candidate NOT APPROVED; merged is not approved. Signed Muse Fringe.
