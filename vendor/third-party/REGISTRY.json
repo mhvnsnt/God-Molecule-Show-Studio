@@ -355,6 +355,81 @@
     "bytes": 204696,
     "disposition": "registry-only, stays local"
    }
+  },
+  {
+   "id": "god-molecule-ep02-voice-dec24-pylibs",
+   "files": 2096,
+   "bytes": 366950158,
+   "tar_asset": "god-molecule-ep02-voice-dec24-pylibs.tar",
+   "tar_bytes": 370728960,
+   "tar_sha256": "a891ff7d1c477d0695eef8f7a6d335e365c1755bf1f083c7f2f3919aa9bcadbc",
+   "release": "vendor-residuals-dec25-2026-12-25",
+   "source": "PyPI wheels unpacked local (faster-whisper dependency tree)",
+   "license": "MIT/BSD/Apache-2.0 per package (LICENSE/NOTICE files preserved in tar; ctranslate2 MIT, onnxruntime MIT, numpy BSD, PyAV BSD, tokenizers Apache-2.0)",
+   "consumer": "production/ep02-voice-dec24/vendor-packs.json",
+   "entrypoints": [
+    "god-molecule-ep02-voice-dec24/pylibs/ctranslate2/__init__.py",
+    "god-molecule-ep02-voice-dec24/pylibs/faster_whisper/__init__.py"
+   ],
+   "runtime": "python3.12 linux x86_64 libs; pinned route + hash verify, transcription consumer ep02-voice; not claimed run in this lane",
+   "consumer_area": "voice: faster-whisper transcription python libs (ctranslate2/onnxruntime/numpy/PyAV/tokenizers)"
+  },
+  {
+   "id": "god-molecule-wave4d-turbo-int8",
+   "files": 5,
+   "bytes": 817887676,
+   "tar_asset": "god-molecule-wave4d-turbo-int8.tar",
+   "tar_bytes": 817899520,
+   "tar_sha256": "7243c30b340d9c4a247728275e202c89e2d54dabe45f31b128c957209baf98c7",
+   "release": "vendor-residuals-dec25-2026-12-25",
+   "source": "Systran faster-whisper-large-v3-turbo (OpenAI Whisper large-v3-turbo converted, int8)",
+   "license": "MIT (OpenAI Whisper; Systran conversion)",
+   "consumer": "production/ep02-voice-dec24/vendor-packs.json",
+   "entrypoints": [
+    "god-molecule-wave4d/work/models/turbo-int8/model.bin",
+    "god-molecule-wave4d/work/models/turbo-int8/config.json"
+   ],
+   "runtime": "CTranslate2 model weights; loaded by faster-whisper consumer with pylibs pack; hash verify only in this lane",
+   "consumer_area": "voice: Whisper large-v3-turbo int8 CTranslate2 model for transcription"
+  },
+  {
+   "id": "god-molecule-gta-nms-dec20-residual",
+   "files": 58,
+   "bytes": 27787960,
+   "tar_asset": "god-molecule-gta-nms-dec20-residual.tar",
+   "tar_bytes": 3840000,
+   "tar_sha256": "7f8efb7b571b6be54274faa0d80aaedd4276c6577a8980d8cbaa9cd32f6b8525",
+   "release": "vendor-residuals-dec25-2026-12-25",
+   "source": "local venv + Microsoft .NET SDK 8.0.428 remainder",
+   "license": "MIT (.NET SDK + ThirdPartyNotices preserved in earlier gta-nms pack; python PSF)",
+   "consumer": "tools/vendor-packs.json",
+   "entrypoints": [
+    "god-molecule-gta-nms-dec20/hgpak-venv/bin/python3.12"
+   ],
+   "runtime": "linux x86_64 runtimes for HGPAKTool/MBINCompiler tools consumer; pinned route + hash verify, never claimed running",
+   "consumer_area": "tools: HGPAK/MBIN toolchain runtimes (hgpak python venv + dotnet sdk remainder)"
+  },
+  {
+   "id": "god-molecule-wave4c-chatterbox-tokenizer",
+   "files": 4,
+   "bytes": 16000,
+   "tar_asset": "god-molecule-wave4c-chatterbox-tokenizer.tar",
+   "tar_bytes": 30720,
+   "tar_sha256": "3828544276a24b8851e02b036d1685c003087aa33f9c11b74d23e568cb9426fb",
+   "release": "vendor-residuals-dec25-2026-12-25",
+   "source": "Resemble AI Chatterbox (github resemble-ai/chatterbox)",
+   "license": "MIT (Resemble AI Chatterbox)",
+   "consumer": "production/ep02-voice-dec24/vendor-packs.json",
+   "entrypoints": [
+    "god-molecule-wave4c/work/chatterbox-src/src/chatterbox/models/tokenizers/tokenizer.py"
+   ],
+   "runtime": "python source for ep02-voice Chatterbox consumer; hash verify only in this lane",
+   "consumer_area": "voice: Chatterbox tokenizer source remainder"
   }
+ ],
+ "releases": [
+  "vendor-nms-gamepass-dec25-2026-12-25",
+  "vendor-residuals-dec25-2026-12-25",
+  "vendor-thirdparty-dec25-2026-12-25"
  ]
 }
