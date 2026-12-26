@@ -1,0 +1,392 @@
+{
+ "Peanut": {
+  "verts": 106164,
+  "keys": [
+   "Basis",
+   "blink_L",
+   "blink_R",
+   "jaw_open",
+   "mouth_AA",
+   "mouth_OH",
+   "mouth_OO",
+   "mouth_EE",
+   "mouth_MM",
+   "mouth_FV",
+   "smile",
+   "frown",
+   "brow_raise",
+   "brow_furrow",
+   "squint",
+   "cheek_raise",
+   "nose_wrinkle",
+   "brow_inner_raise",
+   "brow_outer_raise",
+   "brow_lower",
+   "cheek_puff",
+   "cheek_suck",
+   "upper_lip_raise",
+   "lower_lip_depress",
+   "chin_raise",
+   "jawline",
+   "jaw_thrust",
+   "jaw_side_L",
+   "jaw_side_R",
+   "dimpler",
+   "lip_tighten",
+   "upper_lid_raise",
+   "nostril_flare_L",
+   "nostril_flare_R",
+   "nostril_flare",
+   "coll_jaw_open",
+   "coll_mouth_AA",
+   "coll_mouth_OH",
+   "coll_mouth_OO",
+   "coll_mouth_EE",
+   "coll_mouth_MM",
+   "coll_mouth_FV",
+   "coll_smile",
+   "coll_upper_lip_raise",
+   "coll_lower_lip_depress",
+   "coll_lip_tighten",
+   "coll_dimpler",
+   "coll_cheek_puff",
+   "coll_cheek_suck",
+   "coll_frown",
+   "coll_jaw_open_x_mouth_AA",
+   "coll_jaw_open_x_mouth_OH",
+   "coll_mouth_AA_x_upper_lip_raise",
+   "coll_mouth_EE_x_smile",
+   "coll_mouth_MM_x_cheek_puff",
+   "coll_jaw_open_x_smile",
+   "coll_mouth_OO_x_cheek_suck",
+   "coll_mouth_FV_x_lower_lip_depress",
+   "coll_jaw_open_x_mouth_OO",
+   "coll_jaw_open_x_mouth_EE",
+   "coll_jaw_open_x_mouth_MM",
+   "coll_jaw_open_x_mouth_FV",
+   "coll_mouth_AA_x_smile",
+   "coll_mouth_OH_x_upper_lip_raise",
+   "coll_jaw_open_x_upper_lip_raise",
+   "coll_mouth_AA_x_cheek_suck",
+   "coll_mouth_OO_x_smile",
+   "coll_jaw_open_x_cheek_suck",
+   "coll_mouth_EE_x_dimpler",
+   "coll_jaw_open_x_mouth_OO_b",
+   "coll_jaw_open_x_mouth_AA_b",
+   "coll_jaw_open_x_mouth_OH_b",
+   "coll_jaw_open_x_smile_b"
+  ],
+  "groups": [
+   "head",
+   "jaw"
+  ],
+  "matrix_world": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "parent": "PeanutRig"
+ },
+ "GNM_Gums": {
+  "verts": 1404,
+  "keys": [
+   "Basis",
+   "jaw_open",
+   "mouth_AA",
+   "mouth_OH",
+   "mouth_OO"
+  ],
+  "groups": [
+   "head",
+   "jaw"
+  ],
+  "matrix_world": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "parent": "PeanutRig"
+ },
+ "GNM_Teeth": {
+  "verts": 1868,
+  "keys": [
+   "Basis",
+   "jaw_open",
+   "mouth_AA",
+   "mouth_OH",
+   "mouth_OO"
+  ],
+  "groups": [
+   "head",
+   "jaw"
+  ],
+  "matrix_world": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "parent": "PeanutRig"
+ },
+ "GNM_Tongue": {
+  "verts": 933,
+  "keys": [
+   "Basis",
+   "jaw_open",
+   "mouth_AA",
+   "mouth_OH",
+   "mouth_OO",
+   "tongue_out"
+  ],
+  "groups": [
+   "head",
+   "jaw"
+  ],
+  "matrix_world": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "parent": "PeanutRig"
+ },
+ "GNM_MouthSock": {
+  "verts": 337,
+  "keys": [
+   "Basis",
+   "jaw_open",
+   "mouth_AA",
+   "mouth_OH",
+   "mouth_OO"
+  ],
+  "groups": [
+   "head",
+   "jaw"
+  ],
+  "matrix_world": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "parent": "PeanutRig"
+ },
+ "GNM_Eye_L": {
+  "verts": 771,
+  "keys": [],
+  "groups": [
+   "eye_L"
+  ],
+  "matrix_world": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "parent": "PeanutRig"
+ },
+ "GNM_Eye_R": {
+  "verts": 771,
+  "keys": [],
+  "groups": [
+   "eye_R"
+  ],
+  "matrix_world": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "parent": "PeanutRig"
+ },
+ "props": {
+  "blink": 0.0,
+  "tongue_out": 0.0,
+  "blink_L": 0.0,
+  "blink_R": 0.0,
+  "jaw_open": 0.0,
+  "mouth_AA": 0.0,
+  "mouth_OH": 0.0,
+  "mouth_OO": 0.0,
+  "mouth_EE": 0.0,
+  "mouth_MM": 0.0,
+  "mouth_FV": 0.0,
+  "smile": 0.0,
+  "frown": 0.0,
+  "brow_raise": 0.0,
+  "brow_furrow": 0.0,
+  "squint": 0.0,
+  "cheek_raise": 0.0,
+  "nose_wrinkle": 0.0,
+  "brow_inner_raise": 0.0,
+  "brow_outer_raise": 0.0,
+  "brow_lower": 0.0,
+  "cheek_puff": 0.0,
+  "cheek_suck": 0.0,
+  "upper_lip_raise": 0.0,
+  "lower_lip_depress": 0.0,
+  "chin_raise": 0.0,
+  "jawline": 0.0,
+  "jaw_thrust": 0.0,
+  "jaw_side_L": 0.0,
+  "jaw_side_R": 0.0,
+  "dimpler": 0.0,
+  "lip_tighten": 0.0,
+  "upper_lid_raise": 0.0,
+  "nostril_flare_L": 0.0,
+  "nostril_flare_R": 0.0,
+  "nostril_flare": 0.0
+ },
+ "objects": [
+  "GNM_Eye_L",
+  "GNM_Eye_R",
+  "GNM_Gums",
+  "GNM_MouthSock",
+  "GNM_Teeth",
+  "GNM_Tongue",
+  "Peanut",
+  "PeanutRig"
+ ]
+}

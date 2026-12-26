@@ -1,0 +1,4 @@
+file '/home/hatch/workspace/god-molecule-nms/render_fly/seg0.mp4'
+file '/home/hatch/workspace/god-molecule-nms/render_fly/seg1.mp4'
+file '/home/hatch/workspace/god-molecule-nms/render_fly/seg2.mp4'
+file '/home/hatch/workspace/god-molecule-nms/render_fly/seg3.mp4'

@@ -1,0 +1,4 @@
+file '/home/hatch/workspace/god-molecule-wave4c/work/ab_seg0.mp4'
+file '/home/hatch/workspace/god-molecule-wave4c/work/ab_seg1.mp4'
+file '/home/hatch/workspace/god-molecule-wave4c/work/ab_seg2.mp4'
+file '/home/hatch/workspace/god-molecule-wave4c/work/ab_seg3.mp4'

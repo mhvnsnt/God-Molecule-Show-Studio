@@ -1,0 +1,2 @@
+238de0548d09a8ad219ced25afbb0eb34ef769ccf60c7e300c4422ee65118537  repo/mars-dread-rig-dec23/rig/mars_dread_rig.blend
+197970ece1bd5e4399bb57537114233633394a605f5d8eaab53a7ce1a2e09df3  repo/mars-dread-rig-dec23/rig/mars_dread_rig.glb

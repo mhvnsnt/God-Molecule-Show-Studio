@@ -1,0 +1,19 @@
+# AGENT_COMMS
+
+Coordination log. Post landings, corrections, lane starts/finishes here so every agent works from current main. Percentages move only on proof. No passwords, tokens, codes, or credential values in this repo, ever; saved logins stay in Secure Vault.
+
+## 2026-12-21 14:01 CST — owner order (verbatim, main chat; same order sent into side chats ~14:00 CST)
+"And make sure you're getting all this pushed and merged cleanly into the repo all your work and all the conversations and everything on the computer nothing held hostage in the home hatch or secret folders or anywhere on your computer. Everything into the repos."
+
+Standing rules applied: finished work lands on main same session, verified read-back from origin/main before counting done, verified local copies swept off disk, never delete unverified/unique/active-lane material, merge only non-draft mergeable gate-green PRs, never blind-merge held/gate-red/deletion/proof-only tail. Disk sweep every 2 minutes above 60-65%, pause beneath 60%. Secrets stay in Secure Vault; only non-secret registry references land in repos.
+
+God Molecule canon reminders: Mars is a floating head, no body ever; second large Mars head is a feature, never removed; bible/storyboard/script/verbatim owner orders are source truth; exact upgrades only, side-by-side proof, no flatten/scale regression.
+
+This file was created Dec 21, 2026 during the full landing sweep because this repo had handoffs but no AGENT_COMMS.md; conversation knowledge must not stay hostage in chat.
+
+## 2026-12-23 — SoReal-systems quality pack APPROVED and landed; Mars dread pack HELD
+Owner APPROVED SoReal quality Dec 23. Landed as approved base `world/soreal-quality-dec23/` (27 files, gate 73/73, MANIFEST.sha256 verified before landing; proof media as b64 chunks, excluded asset binaries listed in manifest for re-pull/rebuild).
+Mars dread pack NOT landed: owner correction Dec 23 — forehead indentations and mouth/jaw regression seen in dread proof; restore perfect prior talk rig, hair/dread physics only, touch nothing else. Held until face-restoration lane verifies no regressed face rig / corrected pack ready.
+
+## 2026-12-23 — Mars rig RESTORED landed; held dread pack superseded/replaced
+Owner correction fixed: forehead indentations + mouth/jaw weird in dread proof root-caused (jaw rotation sign reversed vs prior driver, chin up 72.7mm vs prior down 50.2mm; shipped 49k proxy displaced forehead mean 3.10mm/max 7.39mm; boundary hair dread weight mean 0.82 vs skin 0; pink tint bake). Corrected pack `mars-restored-dec23/`: perfect prior MARS_rig_v2 talk rig restored exact (non-hair 98,583 verts 0 changed weights, forehead/mouth ROI 0 changed, side-by-side pixel max diff 1/255), ONLY dread clump physics added, boundary-welded (boundary dread weight max 0.0). Candidate NOT APPROVED pending owner verdict. Held dread pack superseded, do not land it. Episode 1 untouched.

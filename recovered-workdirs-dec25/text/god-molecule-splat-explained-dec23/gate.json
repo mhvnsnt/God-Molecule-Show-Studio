@@ -1,0 +1,13 @@
+{
+ "fps": 24,
+ "frames": 1296,
+ "seconds": 54.0,
+ "levels": 9,
+ "splats_generated_total": 1884732,
+ "drawn_min": 26738,
+ "drawn_max": 136829,
+ "camera_moves_every_frame": true,
+ "held_frames": 0,
+ "labels": "name plus scale plus plain explanation, no em dashes",
+ "honest": "Fresh splat scenes built for this explained cut. Held renderer code was not run: execution risk check stopped it, exact yes needed."
+}

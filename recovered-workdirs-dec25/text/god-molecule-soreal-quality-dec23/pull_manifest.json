@@ -1,0 +1,66 @@
+[
+ {
+  "slug": "kloofendal_48d_partly_cloudy_puresky",
+  "kind": "hdri_2k",
+  "file": "assets/sky_hdri_2k.hdr",
+  "bytes": 5451493,
+  "md5": "2eba3a4d7eeb23cbfbeca364c97e7980",
+  "license": "CC0-1.0 Poly Haven"
+ },
+ {
+  "slug": "fern_02",
+  "kind": "model_gltf_1k",
+  "dir": "assets/fern_02",
+  "files": [
+   "fern_02_1k.gltf",
+   "textures/fern_02_arm_1k.jpg",
+   "textures/fern_02_diff_1k.jpg",
+   "textures/fern_02_nor_gl_1k.jpg",
+   "fern_02.bin"
+  ],
+  "bytes": 1146361,
+  "license": "CC0-1.0 Poly Haven"
+ },
+ {
+  "slug": "grass_medium_01",
+  "kind": "model_gltf_1k",
+  "dir": "assets/grass_medium_01",
+  "files": [
+   "grass_medium_01_1k.gltf",
+   "textures/grass_medium_01_nor_gl_1k.jpg",
+   "textures/grass_medium_01_diff_1k.jpg",
+   "textures/grass_medium_01_arm_1k.jpg",
+   "grass_medium_01.bin"
+  ],
+  "bytes": 3065099,
+  "license": "CC0-1.0 Poly Haven"
+ },
+ {
+  "slug": "rock_moss_set_01",
+  "kind": "model_gltf_1k",
+  "dir": "assets/rock_moss_set_01",
+  "files": [
+   "rock_moss_set_01_1k.gltf",
+   "textures/rock_moss_set_01_nor_gl_1k.jpg",
+   "rock_moss_set_01.bin",
+   "textures/rock_moss_set_01_rough_1k.jpg",
+   "textures/rock_moss_set_01_diff_1k.jpg"
+  ],
+  "bytes": 1937065,
+  "license": "CC0-1.0 Poly Haven"
+ },
+ {
+  "slug": "dead_tree_trunk_02",
+  "kind": "model_gltf_1k",
+  "dir": "assets/dead_tree_trunk_02",
+  "files": [
+   "dead_tree_trunk_02_1k.gltf",
+   "textures/dead_tree_trunk_02_diff_1k.jpg",
+   "textures/dead_tree_trunk_02_arm_1k.jpg",
+   "textures/dead_tree_trunk_02_nor_gl_1k.jpg",
+   "dead_tree_trunk_02.bin"
+  ],
+  "bytes": 4906925,
+  "license": "CC0-1.0 Poly Haven"
+ }
+]

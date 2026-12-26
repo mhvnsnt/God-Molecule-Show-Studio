@@ -1,0 +1,79 @@
+{
+ "skull_base_clip_mm": 1460.0,
+ "brain_centre_mm": [
+  -0.7252003352115821,
+  -79.39937821594114,
+  1547.3317706159744
+ ],
+ "brain_size_mm": [
+  140.84667447443616,
+  180.51175789190182,
+  166.36121963102187
+ ],
+ "characters": {
+  "mars": {
+   "scale": 1.55,
+   "inside_skull_bbox_frac": {
+    "cerebrum": 1.0,
+    "cerebellum": 1.0,
+    "brainstem": 0.9728244639550857,
+    "deep_organs": 1.0,
+    "arteries": 0.9997735040975168
+   },
+   "min_z_m_excl_jugular": -0.13519375026226044,
+   "counts": {
+    "deep_organs_verts": 35545,
+    "cerebellum_verts": 6819,
+    "brainstem_verts": 16743,
+    "cerebrum_verts": 65043,
+    "ventricles_csf_verts": 12202,
+    "cranial_nerves_verts": 4186,
+    "skull_verts": 27709,
+    "arteries_verts": 97132
+   }
+  },
+  "peanut": {
+   "scale": 1.3,
+   "inside_skull_bbox_frac": {
+    "cerebrum": 1.0,
+    "cerebellum": 1.0,
+    "brainstem": 0.9728244639550857,
+    "deep_organs": 1.0,
+    "arteries": 0.9997735040975168
+   },
+   "min_z_m_excl_jugular": -0.1133882999420166,
+   "counts": {
+    "deep_organs_verts": 35545,
+    "cerebellum_verts": 6819,
+    "brainstem_verts": 16743,
+    "cerebrum_verts": 65043,
+    "ventricles_csf_verts": 12202,
+    "cranial_nerves_verts": 4186,
+    "skull_verts": 27709,
+    "arteries_verts": 97132
+   }
+  },
+  "kevin": {
+   "scale": 1.0,
+   "inside_skull_bbox_frac": {
+    "cerebrum": 1.0,
+    "cerebellum": 1.0,
+    "brainstem": 0.9728244639550857,
+    "deep_organs": 1.0,
+    "arteries": 0.9997735040975168
+   },
+   "min_z_m_excl_jugular": -0.08722177147865295,
+   "counts": {
+    "deep_organs_verts": 35545,
+    "cerebellum_verts": 6819,
+    "brainstem_verts": 16743,
+    "cerebrum_verts": 65043,
+    "ventricles_csf_verts": 12202,
+    "cranial_nerves_verts": 4186,
+    "skull_verts": 27709,
+    "arteries_verts": 97132,
+    "jugular_veins_kevin_verts": 311
+   }
+  }
+ }
+}

@@ -1,0 +1,63 @@
+{
+	"beetles": 20,
+	"birds": 18,
+	"butterflies": 30,
+	"dragonflies": 24,
+	"draw_calls": 752,
+	"extra_prop_total": 180,
+	"extra_props": {
+		"fern_02": 70,
+		"grass_medium_01": 90,
+		"rock_moss_set_01": 20
+	},
+	"fft_executed": false,
+	"fft_note": "VM has no Vulkan ICD, FFT compute did not execute",
+	"fog": "exponential_sky_affect0_sun_scatter0.55",
+	"grade": "filmic_exposure1.12_saturation1.22_contrast1.06_glow0.35",
+	"grazers": 12,
+	"gta_nms_files": 0,
+	"kevin": "static_v6_approved_dec_glb_unchanged_scale2.3",
+	"laneE_upgrade": true,
+	"leaves": 36,
+	"leaves_landed": 0,
+	"lod_visible": {
+		"beetles": 18,
+		"birds": 18,
+		"butterflies": 28,
+		"dragonflies": 21,
+		"grazers": 12,
+		"motes": 90,
+		"npcs": 4
+	},
+	"mars": "floating_head_dec_glb_unchanged_double_head_feature",
+	"mists": 16,
+	"mode": "movie",
+	"motes": 90,
+	"npc_background": 4,
+	"planet_color_active_mode": "regular",
+	"planet_color_default_mode": "regular",
+	"planet_colors_on": false,
+	"precip_amount": 700,
+	"primitives": 4310619,
+	"prop_min_clearance_m": 7.42046928405762,
+	"prop_total": 263,
+	"prop_tris": 703006,
+	"props": {
+		"dead_tree_trunk_02": 8,
+		"fern_02": 90,
+		"grass_medium_01": 120,
+		"rock_moss_set_01": 45
+	},
+	"quality_wave_dec23": "soreal_v15_v17_systems_hdri_sky_cc0+scanned_props+grime_macro+grade+leaves+cloud_dim",
+	"renderer": "gl_compatibility (llvmpipe, no Vulkan ICD)",
+	"shafts": 8,
+	"sky": "polyhaven_cc0_kloofendal_48d_partly_cloudy_puresky_2k_hdri_tinted_per_planet_reflection_source_sky",
+	"tree_total": 544,
+	"tree_tris": 1071102,
+	"trees": {
+		"far": 340,
+		"mid": 170,
+		"near": 34
+	},
+	"volumetric_note": "Compatibility renderer: no volumetric fog; shafts+mist+exp fog carry volume"
+}

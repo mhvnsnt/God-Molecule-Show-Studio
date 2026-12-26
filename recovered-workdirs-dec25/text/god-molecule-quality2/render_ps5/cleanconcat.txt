@@ -1,0 +1,4 @@
+file '/home/hatch/workspace/god-molecule-quality2/render_ps5/clean0.mp4'
+file '/home/hatch/workspace/god-molecule-quality2/render_ps5/clean1.mp4'
+file '/home/hatch/workspace/god-molecule-quality2/render_ps5/clean2.mp4'
+file '/home/hatch/workspace/god-molecule-quality2/render_ps5/clean3.mp4'

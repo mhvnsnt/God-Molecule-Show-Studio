@@ -1,0 +1,52 @@
+[
+ {
+  "slug": "aerial_grass_rock",
+  "map": "Diffuse",
+  "file": "aerial_grass_rock_diff_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/aerial_grass_rock/aerial_grass_rock_diff_2k.jpg",
+  "bytes": 2624635,
+  "api_md5": "024018554c0002620127749d1f585f3d",
+  "sha256": "1a2ddfa4652adbe00447b940c40019d46f4b88245bc1b341cdf622c2110b7bc5",
+  "license": "CC0 1.0 Poly Haven"
+ },
+ {
+  "slug": "aerial_grass_rock",
+  "map": "nor_gl",
+  "file": "aerial_grass_rock_nor_gl_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/aerial_grass_rock/aerial_grass_rock_nor_gl_2k.jpg",
+  "bytes": 3799025,
+  "api_md5": "0c5423ce365169df7c242933b5137696",
+  "sha256": "c6aa14b042ce243f93a6ca807f46a085711c23ad316b104578e92df7770ee285",
+  "license": "CC0 1.0 Poly Haven"
+ },
+ {
+  "slug": "aerial_grass_rock",
+  "map": "Rough",
+  "file": "aerial_grass_rock_rough_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/aerial_grass_rock/aerial_grass_rock_rough_2k.jpg",
+  "bytes": 1495844,
+  "api_md5": "8d181000237d420a73f99dfc260dab17",
+  "sha256": "fc0fff40e3378f2f54d225db6e3e566a8563bb2c143eef0f09b543c9d4698776",
+  "license": "CC0 1.0 Poly Haven"
+ },
+ {
+  "slug": "aerial_grass_rock",
+  "map": "AO",
+  "file": "aerial_grass_rock_ao_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/aerial_grass_rock/aerial_grass_rock_ao_2k.jpg",
+  "bytes": 2162395,
+  "api_md5": "9af2f43497a01ddd406f7b36d718fca4",
+  "sha256": "2eb11d2282c78126dff97697ae87a35ac5c1e2b7a3aa0b1c67473a0ae0621d03",
+  "license": "CC0 1.0 Poly Haven"
+ },
+ {
+  "slug": "industrial_sunset_puresky",
+  "map": "hdri",
+  "file": "industrial_sunset_puresky_2k.hdr",
+  "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/industrial_sunset_puresky_2k.hdr",
+  "bytes": 4344656,
+  "api_md5": "54457ed6fc7e0dcd7fcdcd0603892a7d",
+  "sha256": "799e6fa9a58dfbec1426d62486aa87fa097a85cf16bb121c79f9ee1125a54288",
+  "license": "CC0 1.0 Poly Haven"
+ }
+]

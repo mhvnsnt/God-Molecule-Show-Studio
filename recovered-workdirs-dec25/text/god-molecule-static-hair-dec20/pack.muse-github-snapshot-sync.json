@@ -1,0 +1,18 @@
+[
+ {
+  "owner": "mhvnsnt",
+  "repo": "God-Molecule-Show-Studio",
+  "branch": "static-hair-live3d-dec20",
+  "source_dir": "/home/hatch/workspace/god-molecule-static-hair-dec20/pack",
+  "commit_sha": "dadbb241fd1bf6d46dfa528cbf4a3fc7b4e3aa7e",
+  "paths": [
+   "episode1-dec20/static-hair-live3d/REPORT.md",
+   "episode1-dec20/static-hair-live3d/render_cuts.py",
+   "episode1-dec20/static-hair-live3d/assemble.py",
+   "episode1-dec20/static-hair-live3d/terrain_live.c",
+   "episode1-dec20/static-hair-live3d/static-gate.json",
+   "episode1-dec20/static-hair-live3d/hair-gate.json",
+   "episode1-dec20/static-hair-live3d/MANIFEST.sha256"
+  ]
+ }
+]

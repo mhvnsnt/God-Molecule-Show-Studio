@@ -1,0 +1,538 @@
+{
+ "Peanut": {
+  "verts": 106186,
+  "bbox_mm": [
+   639.6,
+   811.9,
+   980.9
+  ],
+  "wmean": [
+   0.0,
+   0.9243,
+   0.0,
+   0.0,
+   0.0757
+  ],
+  "wmax_jaw": 1.0,
+  "jaw_w_gt01": 10662,
+  "jaw_w_mid": 4148,
+  "morph_blink_L_mm": {
+   "max": 61.17,
+   "mean_gt1": 2873
+  },
+  "morph_blink_R_mm": {
+   "max": 57.25,
+   "mean_gt1": 2322
+  },
+  "morph_jaw_open_mm": {
+   "max": 50.4,
+   "mean_gt1": 17617
+  },
+  "morph_mouth_AA_mm": {
+   "max": 46.54,
+   "mean_gt1": 17580
+  },
+  "morph_mouth_OH_mm": {
+   "max": 25.44,
+   "mean_gt1": 15456
+  },
+  "morph_mouth_OO_mm": {
+   "max": 71.8,
+   "mean_gt1": 12571
+  },
+  "morph_mouth_EE_mm": {
+   "max": 26.31,
+   "mean_gt1": 16010
+  },
+  "morph_mouth_MM_mm": {
+   "max": 5.37,
+   "mean_gt1": 4827
+  },
+  "morph_mouth_FV_mm": {
+   "max": 20.07,
+   "mean_gt1": 6653
+  },
+  "morph_smile_mm": {
+   "max": 52.18,
+   "mean_gt1": 18749
+  },
+  "morph_frown_mm": {
+   "max": 15.09,
+   "mean_gt1": 15071
+  },
+  "morph_brow_raise_mm": {
+   "max": 20.43,
+   "mean_gt1": 4359
+  },
+  "morph_brow_furrow_mm": {
+   "max": 21.02,
+   "mean_gt1": 4434
+  },
+  "morph_squint_mm": {
+   "max": 12.8,
+   "mean_gt1": 2794
+  },
+  "morph_cheek_raise_mm": {
+   "max": 19.88,
+   "mean_gt1": 12475
+  },
+  "morph_nose_wrinkle_mm": {
+   "max": 29.77,
+   "mean_gt1": 14594
+  },
+  "morph_brow_inner_raise_mm": {
+   "max": 22.45,
+   "mean_gt1": 15358
+  },
+  "morph_brow_outer_raise_mm": {
+   "max": 18.65,
+   "mean_gt1": 23056
+  },
+  "morph_brow_lower_mm": {
+   "max": 24.6,
+   "mean_gt1": 32083
+  },
+  "morph_cheek_puff_mm": {
+   "max": 38.31,
+   "mean_gt1": 21956
+  },
+  "morph_cheek_suck_mm": {
+   "max": 15.32,
+   "mean_gt1": 10337
+  },
+  "morph_upper_lip_raise_mm": {
+   "max": 27.97,
+   "mean_gt1": 16150
+  },
+  "morph_lower_lip_depress_mm": {
+   "max": 30.16,
+   "mean_gt1": 14393
+  },
+  "morph_chin_raise_mm": {
+   "max": 28.8,
+   "mean_gt1": 20025
+  },
+  "morph_jawline_mm": {
+   "max": 64.83,
+   "mean_gt1": 16174
+  },
+  "morph_jaw_thrust_mm": {
+   "max": 22.71,
+   "mean_gt1": 20463
+  },
+  "morph_jaw_side_L_mm": {
+   "max": 29.74,
+   "mean_gt1": 24730
+  },
+  "morph_jaw_side_R_mm": {
+   "max": 29.73,
+   "mean_gt1": 24766
+  },
+  "morph_dimpler_mm": {
+   "max": 21.1,
+   "mean_gt1": 22437
+  },
+  "morph_lip_tighten_mm": {
+   "max": 15.84,
+   "mean_gt1": 9873
+  },
+  "morph_upper_lid_raise_mm": {
+   "max": 9.58,
+   "mean_gt1": 1213
+  },
+  "morph_nostril_flare_L_mm": {
+   "max": 13.92,
+   "mean_gt1": 2247
+  },
+  "morph_nostril_flare_R_mm": {
+   "max": 13.47,
+   "mean_gt1": 3507
+  },
+  "morph_nostril_flare_mm": {
+   "max": 13.92,
+   "mean_gt1": 5754
+  },
+  "morph_coll_jaw_open_mm": {
+   "max": 10.47,
+   "mean_gt1": 50
+  },
+  "morph_coll_mouth_AA_mm": {
+   "max": 5.97,
+   "mean_gt1": 42
+  },
+  "morph_coll_mouth_OH_mm": {
+   "max": 2.89,
+   "mean_gt1": 12
+  },
+  "morph_coll_mouth_OO_mm": {
+   "max": 3.72,
+   "mean_gt1": 33
+  },
+  "morph_coll_mouth_EE_mm": {
+   "max": 2.78,
+   "mean_gt1": 16
+  },
+  "morph_coll_mouth_MM_mm": {
+   "max": 4.62,
+   "mean_gt1": 49
+  },
+  "morph_coll_mouth_FV_mm": {
+   "max": 0.01,
+   "mean_gt1": 0
+  },
+  "morph_coll_smile_mm": {
+   "max": 4.37,
+   "mean_gt1": 38
+  },
+  "morph_coll_upper_lip_raise_mm": {
+   "max": 4.11,
+   "mean_gt1": 26
+  },
+  "morph_coll_lower_lip_depress_mm": {
+   "max": 4.07,
+   "mean_gt1": 22
+  },
+  "morph_coll_lip_tighten_mm": {
+   "max": 3.42,
+   "mean_gt1": 26
+  },
+  "morph_coll_dimpler_mm": {
+   "max": 2.67,
+   "mean_gt1": 40
+  },
+  "morph_coll_cheek_puff_mm": {
+   "max": 0.0,
+   "mean_gt1": 0
+  },
+  "morph_coll_cheek_suck_mm": {
+   "max": 7.02,
+   "mean_gt1": 55
+  },
+  "morph_coll_frown_mm": {
+   "max": 3.69,
+   "mean_gt1": 20
+  },
+  "morph_coll_jaw_open_x_mouth_AA_mm": {
+   "max": 9.09,
+   "mean_gt1": 55
+  },
+  "morph_coll_jaw_open_x_mouth_OH_mm": {
+   "max": 8.72,
+   "mean_gt1": 35
+  },
+  "morph_coll_mouth_AA_x_upper_lip_raise_mm": {
+   "max": 6.25,
+   "mean_gt1": 6
+  },
+  "morph_coll_mouth_EE_x_smile_mm": {
+   "max": 5.26,
+   "mean_gt1": 51
+  },
+  "morph_coll_mouth_MM_x_cheek_puff_mm": {
+   "max": 3.59,
+   "mean_gt1": 2
+  },
+  "morph_coll_jaw_open_x_smile_mm": {
+   "max": 7.23,
+   "mean_gt1": 49
+  },
+  "morph_coll_mouth_OO_x_cheek_suck_mm": {
+   "max": 6.12,
+   "mean_gt1": 12
+  },
+  "morph_coll_mouth_FV_x_lower_lip_depress_mm": {
+   "max": 0.0,
+   "mean_gt1": 0
+  },
+  "morph_coll_jaw_open_x_mouth_OO_mm": {
+   "max": 6.96,
+   "mean_gt1": 51
+  },
+  "morph_coll_jaw_open_x_mouth_EE_mm": {
+   "max": 5.2,
+   "mean_gt1": 51
+  },
+  "morph_coll_jaw_open_x_mouth_MM_mm": {
+   "max": 2.58,
+   "mean_gt1": 28
+  },
+  "morph_coll_jaw_open_x_mouth_FV_mm": {
+   "max": 0.0,
+   "mean_gt1": 0
+  },
+  "morph_coll_mouth_AA_x_smile_mm": {
+   "max": 6.58,
+   "mean_gt1": 61
+  },
+  "morph_coll_mouth_OH_x_upper_lip_raise_mm": {
+   "max": 0.73,
+   "mean_gt1": 0
+  },
+  "morph_coll_jaw_open_x_upper_lip_raise_mm": {
+   "max": 7.1,
+   "mean_gt1": 14
+  },
+  "morph_coll_mouth_AA_x_cheek_suck_mm": {
+   "max": 9.1,
+   "mean_gt1": 34
+  },
+  "morph_coll_mouth_OO_x_smile_mm": {
+   "max": 21.28,
+   "mean_gt1": 552
+  },
+  "morph_coll_jaw_open_x_cheek_suck_mm": {
+   "max": 8.19,
+   "mean_gt1": 51
+  },
+  "morph_coll_mouth_EE_x_dimpler_mm": {
+   "max": 1.62,
+   "mean_gt1": 16
+  },
+  "morph_coll_jaw_open_x_mouth_OO_b_mm": {
+   "max": 2.59,
+   "mean_gt1": 21
+  },
+  "morph_coll_jaw_open_x_mouth_AA_b_mm": {
+   "max": 4.35,
+   "mean_gt1": 6
+  },
+  "morph_coll_jaw_open_x_mouth_OH_b_mm": {
+   "max": 1.52,
+   "mean_gt1": 4
+  },
+  "morph_coll_jaw_open_x_smile_b_mm": {
+   "max": 1.09,
+   "mean_gt1": 2
+  }
+ },
+ "GNM_Gums": {
+  "verts": 1404,
+  "bbox_mm": [
+   182.1,
+   166.6,
+   102.3
+  ],
+  "wmean": [
+   0.0,
+   0.5,
+   0.0,
+   0.0,
+   0.5
+  ],
+  "wmax_jaw": 1.0,
+  "jaw_w_gt01": 702,
+  "jaw_w_mid": 0,
+  "morph_jaw_open_mm": {
+   "max": 25.77,
+   "mean_gt1": 702
+  },
+  "morph_mouth_AA_mm": {
+   "max": 18.42,
+   "mean_gt1": 702
+  },
+  "morph_mouth_OH_mm": {
+   "max": 11.92,
+   "mean_gt1": 702
+  },
+  "morph_mouth_OO_mm": {
+   "max": 3.9,
+   "mean_gt1": 702
+  },
+  "upper_z>-0.26": {
+   "n": 694,
+   "jaw_open": {
+    "max_mm": 0.0,
+    "jaw_w_max": 0.0
+   },
+   "mouth_AA": {
+    "max_mm": 0.0,
+    "jaw_w_max": 0.0
+   },
+   "mouth_OH": {
+    "max_mm": 0.0,
+    "jaw_w_max": 0.0
+   },
+   "mouth_OO": {
+    "max_mm": 0.0,
+    "jaw_w_max": 0.0
+   }
+  },
+  "upper_z>-0.27": {
+   "n": 702,
+   "jaw_open": {
+    "max_mm": 0.0,
+    "jaw_w_max": 0.0
+   },
+   "mouth_AA": {
+    "max_mm": 0.0,
+    "jaw_w_max": 0.0
+   },
+   "mouth_OH": {
+    "max_mm": 0.0,
+    "jaw_w_max": 0.0
+   },
+   "mouth_OO": {
+    "max_mm": 0.0,
+    "jaw_w_max": 0.0
+   }
+  }
+ },
+ "GNM_Teeth": {
+  "verts": 1868,
+  "bbox_mm": [
+   179.4,
+   163.7,
+   56.2
+  ],
+  "wmean": [
+   0.0,
+   0.5,
+   0.0,
+   0.0,
+   0.5
+  ],
+  "wmax_jaw": 1.0,
+  "jaw_w_gt01": 934,
+  "jaw_w_mid": 0,
+  "morph_jaw_open_mm": {
+   "max": 22.43,
+   "mean_gt1": 934
+  },
+  "morph_mouth_AA_mm": {
+   "max": 14.62,
+   "mean_gt1": 934
+  },
+  "morph_mouth_OH_mm": {
+   "max": 8.63,
+   "mean_gt1": 934
+  },
+  "morph_mouth_OO_mm": {
+   "max": 2.83,
+   "mean_gt1": 934
+  },
+  "upper_z>-0.26": {
+   "n": 638,
+   "jaw_open": {
+    "max_mm": 0.0,
+    "jaw_w_max": 0.0
+   },
+   "mouth_AA": {
+    "max_mm": 0.0,
+    "jaw_w_max": 0.0
+   },
+   "mouth_OH": {
+    "max_mm": 0.0,
+    "jaw_w_max": 0.0
+   },
+   "mouth_OO": {
+    "max_mm": 0.0,
+    "jaw_w_max": 0.0
+   }
+  },
+  "upper_z>-0.27": {
+   "n": 1037,
+   "jaw_open": {
+    "max_mm": 19.35,
+    "jaw_w_max": 1.0
+   },
+   "mouth_AA": {
+    "max_mm": 11.11,
+    "jaw_w_max": 1.0
+   },
+   "mouth_OH": {
+    "max_mm": 6.32,
+    "jaw_w_max": 1.0
+   },
+   "mouth_OO": {
+    "max_mm": 2.07,
+    "jaw_w_max": 1.0
+   }
+  }
+ },
+ "GNM_Tongue": {
+  "verts": 933,
+  "bbox_mm": [
+   51.0,
+   90.5,
+   25.3
+  ],
+  "wmean": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "wmax_jaw": 1.0,
+  "jaw_w_gt01": 933,
+  "jaw_w_mid": 0,
+  "morph_jaw_open_mm": {
+   "max": 21.29,
+   "mean_gt1": 933
+  },
+  "morph_mouth_AA_mm": {
+   "max": 16.87,
+   "mean_gt1": 933
+  },
+  "morph_mouth_OH_mm": {
+   "max": 10.92,
+   "mean_gt1": 931
+  },
+  "morph_mouth_OO_mm": {
+   "max": 3.57,
+   "mean_gt1": 682
+  },
+  "morph_tongue_out_mm": {
+   "max": 81.74,
+   "mean_gt1": 603
+  }
+ },
+ "GNM_MouthSock": {
+  "verts": 1848,
+  "bbox_mm": [
+   236.0,
+   303.0,
+   112.0
+  ],
+  "wmean": [
+   0.0,
+   0.5913,
+   0.0,
+   0.0,
+   0.4087
+  ],
+  "wmax_jaw": 1.0,
+  "jaw_w_gt01": 984,
+  "jaw_w_mid": 236,
+  "morph_jaw_open_mm": {
+   "max": 0.0,
+   "mean_gt1": 0
+  },
+  "morph_mouth_AA_mm": {
+   "max": 0.0,
+   "mean_gt1": 0
+  },
+  "morph_mouth_OH_mm": {
+   "max": 0.0,
+   "mean_gt1": 0
+  },
+  "morph_mouth_OO_mm": {
+   "max": 0.0,
+   "mean_gt1": 0
+  }
+ }
+}
+ROI verts 13369 edges 37092 jawW in ROI: min/max/mean 0.0 1.0 0.20785904640121577
+edge |dWjaw| p50/p95/p99/max [0.    0.062 0.115 0.279] edges dW>0.25: 2  >0.5: 0
+grad per mm p95/max [0.016 0.097]
+z -0.22..-0.24 n=1870 jawW mean 0.000 p95 0.000 max 0.000
+z -0.24..-0.26 n=1443 jawW mean 0.001 p95 0.000 max 0.275
+z -0.26..-0.28 n=1885 jawW mean 0.138 p95 0.481 max 0.618
+z -0.28..-0.3 n=759 jawW mean 0.561 p95 0.859 max 0.925
+z -0.3..-0.34 n=1171 jawW mean 0.899 p95 1.000 max 1.000
+corner verts 6570 tris 11132
+rest aspect p50/p95/max [   1.38    4.14 1215.26] sliver>4 frac 0.0533 edge stretch p95/max [1. 1.] compress p5/min [1. 1.]
+talk aspect p50/p95/max [  1.47   4.71 171.98] sliver>4 frac 0.0667 edge stretch p95/max [1.836 8.855] compress p5/min [0.548 0.028]
+OO aspect p50/p95/max [  1.64   7.49 234.04] sliver>4 frac 0.1369 edge stretch p95/max [ 2.498 16.722] compress p5/min [0.662 0.104]
+EEsmile aspect p50/p95/max [ 1.48  5.66 90.14] sliver>4 frac 0.0807 edge stretch p95/max [1.847 9.32 ] compress p5/min [0.727 0.144]
+MM aspect p50/p95/max [   1.39    4.24 1053.52] sliver>4 frac 0.054 edge stretch p95/max [1.075 2.036] compress p5/min [0.975 0.5  ]

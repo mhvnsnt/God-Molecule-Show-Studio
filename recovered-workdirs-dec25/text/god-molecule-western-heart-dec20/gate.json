@@ -1,0 +1,12 @@
+{
+ "cloth": {
+  "max_pen": 0.0068807546238603,
+  "max_stretch": 1.1971620878446454,
+  "frames": 288
+ },
+ "scene": {
+  "min_spacing_px": 160,
+  "max_rope_deflect_px": 5.746481917026468,
+  "ring_clamp_events": 0
+ }
+}

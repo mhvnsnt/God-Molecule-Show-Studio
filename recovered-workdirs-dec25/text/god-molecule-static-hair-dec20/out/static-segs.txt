@@ -1,0 +1,4 @@
+file 'static-seg0.mp4'
+file 'static-seg72.mp4'
+file 'static-seg144.mp4'
+file 'static-seg216.mp4'
