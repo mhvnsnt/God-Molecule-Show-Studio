@@ -16,5 +16,10 @@
   "god-molecule-marine-dec23",
   "god-molecule-pulls",
   "god-molecule-soreal-quality-dec23"
+ ],
+ "releases": [
+  "vendor-nms-gamepass-dec25-2026-12-25",
+  "vendor-residuals-dec25-2026-12-25",
+  "vendor-thirdparty-dec25-2026-12-25"
  ]
 }

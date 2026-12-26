@@ -7,8 +7,14 @@
  "note": "Wired vendor packs for this consumer area. Resolve via vendor_registry.packs_for_consumer(); entrypoints/license/source in REGISTRY.json; hash verify via verify_extracted(). Third-party/vendor, NOT owner work.",
  "packs": [
   "god-molecule-gta-nms-dec20",
+  "god-molecule-gta-nms-dec20-residual",
+  "god-molecule-nms-gamepass-dec20-clean115",
   "god-molecule-nms-pull-dec23",
-  "god-molecule-pull-registry-dec21",
-  "god-molecule-nms-gamepass-dec20-clean115"
+  "god-molecule-pull-registry-dec21"
+ ],
+ "releases": [
+  "vendor-nms-gamepass-dec25-2026-12-25",
+  "vendor-residuals-dec25-2026-12-25",
+  "vendor-thirdparty-dec25-2026-12-25"
  ]
 }
