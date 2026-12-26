@@ -15,3 +15,9 @@ Excluded: secret `god-molecule-nms-gamepass-dec20` dir kept whole local, never r
 ## Residuals Dec25 late — Muse Fringe
 
 Release `vendor-residuals-dec25-2026-12-25`: ep02-voice pylibs, wave4d turbo-int8 Whisper model, gta-nms residual runtimes, wave4c Chatterbox tokenizer source. Same registry/manifest/consumer/gate wiring; per-pack release field resolves fetch_plan. Credential-shaped files held local, named in MANIFEST.json residuals_held_local. Candidate NOT APPROVED.
+
+## Nested .git bundles Dec26 — Muse Fringe
+
+Owner Dec 26 07:58 CST verbatim: "Bundle the nested .git folders into the repo, then sweep local". Fresh yes Dec 26 09:39 CST verbatim: "Yes, bundle the 22 nested .git folders into the God Molecule repo despite the execution-risk check, then sweep local".
+
+Release `vendor-gitbundles-dec26-2026-12-26`: 22 assets (11 git bundle --all full clones, 11 tar exact .git for partial/promisor clones), registry set 1,323 files / 1,116,187,784 B. Wired: REGISTRY.json git_bundles + MANIFEST.json git_registry bundle fields + vendor_registry.py git_bundles()/git_bundle_fetch_plan() + tools/vendor-packs.json consumer (nested-git-bundles-dec26) + gate test exact 22. Restore: bundle -> git clone <asset> <dir>; tar -> extract and move .git into place (partial clone exact as preserved, promisor remote in config). Secret scan configs + asset bytes hits 0; 9 NMS secret files and chimera secret .git held local untouched, never uploaded. Candidate NOT APPROVED; merged is not approved. Signed Muse Fringe.

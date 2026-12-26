@@ -59,5 +59,22 @@ class VendorWiringGate(unittest.TestCase):
         self.assertTrue(all(vr.resolve_entrypoints(pack,self.man).values()))
         self.assertEqual(vr.fetch_plan(pack,self.reg)["release"],"vendor-nms-gamepass-dec25-2026-12-25")
 
+    def test_nested_git_bundles_exact22(self):
+        bundles = vr.git_bundles(self.reg)
+        self.assertEqual(len(bundles), 22)
+        self.assertEqual(sum(b["internal_files"] for b in bundles), 1323)
+        self.assertEqual(sum(b["internal_bytes"] for b in bundles), 1116187784)
+        self.assertEqual(sum(1 for b in bundles if b["kind"] == "bundle"), 11)
+        self.assertEqual(sum(1 for b in bundles if b["kind"] == "tar"), 11)
+        cfg = vr.load_consumer_config("tools/vendor-packs.json", ROOT)
+        self.assertIn("nested-git-bundles-dec26", cfg["packs"])
+        man = {g["git_dir"]: g for g in self.man["git_registry"]}
+        for b in bundles:
+            self.assertEqual(b["release"], "vendor-gitbundles-dec26-2026-12-26")
+            self.assertEqual(len(b["asset_sha256"]), 64)
+            self.assertEqual(man[b["git_dir"]]["bundle_sha256"], b["asset_sha256"])
+            self.assertEqual(vr.git_bundle_fetch_plan(b, self.reg)["asset"], b["asset"])
+            self.assertNotIn("nms-gamepass", b["git_dir"])
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
