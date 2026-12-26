@@ -1,0 +1,437 @@
+{
+ "episode": "God Molecule Episode 2 THE CUSTOMER IS ALWAYS RIGHT",
+ "runtime_s": 410.010667,
+ "picture_master": "masters-2026-12-24 release asset god-molecule-ep02-full-3d-v3-jitterfix-dec23-clean.mp4",
+ "finished_aligned": [
+  "masters-2026-12-24 release asset god-molecule-ep02-full-voiced-aligned-dec26.mp4",
+  "masters-2026-12-24 release asset god-molecule-ep02-chunk1-voiced-aligned-dec26.mp4"
+ ],
+ "voice_chain": "god-voice-2 default main, bed/Kevin/SFX sidechain-ducked, loudnorm -16 LUFS",
+ "placement": "sample-exact at burned-subtitle slot, no adelay/amix; sand M2-05 exact 36.0 Dec26 rebuild",
+ "recordings": [
+  "workspace/user/files/god_molecule_episode_2_lines_1_4_0vzs.wav (chunk1)",
+  "workspace/user/files/god_molecule_lines_2_5_8lwl.wav (chunks2-3)"
+ ],
+ "missing": [
+  "waiter W2-02",
+  "waiter W2-03",
+  "waiter W2-04",
+  "Mars M2-21..M2-30 chunks 4-6"
+ ],
+ "lines": [
+  {
+   "chunk": 1,
+   "id": "M2-01",
+   "subtitle_start": 3.0,
+   "place": 3.0,
+   "offset_vs_subtitle": 0.0,
+   "tempo": 1.0,
+   "dur": 1.7,
+   "end": 4.7,
+   "src": [
+    [
+     3.0,
+     4.54
+    ]
+   ],
+   "full_episode_place": 3.0
+  },
+  {
+   "chunk": 1,
+   "id": "M2-02",
+   "subtitle_start": 5.6,
+   "place": 5.6,
+   "offset_vs_subtitle": 0.0,
+   "tempo": 1.38,
+   "dur": 7.48,
+   "end": 13.08,
+   "src": [
+    [
+     5.93,
+     11.48
+    ],
+    [
+     12.34,
+     13.31
+    ],
+    [
+     14.04,
+     16.92
+    ]
+   ],
+   "full_episode_place": 5.6
+  },
+  {
+   "chunk": 1,
+   "id": "M2-03",
+   "subtitle_start": 13.1,
+   "place": 13.1,
+   "offset_vs_subtitle": 0.0,
+   "tempo": 1.18,
+   "dur": 10.78,
+   "end": 23.88,
+   "src": [
+    [
+     18.09,
+     18.91
+    ],
+    [
+     21.26,
+     22.97
+    ],
+    [
+     23.7,
+     25.79
+    ],
+    [
+     26.31,
+     33.1
+    ]
+   ],
+   "full_episode_place": 13.1
+  },
+  {
+   "chunk": 1,
+   "id": "M2-04",
+   "subtitle_start": 31.1,
+   "place": 31.1,
+   "offset_vs_subtitle": 0.0,
+   "tempo": 1.0,
+   "dur": 1.22,
+   "end": 32.32,
+   "src": [
+    [
+     45.37,
+     46.43
+    ]
+   ],
+   "full_episode_place": 31.1
+  },
+  {
+   "chunk": 1,
+   "id": "M2-05",
+   "subtitle_start": 36.0,
+   "place": 36.0,
+   "offset_vs_subtitle": 0.0,
+   "tempo": 1.38,
+   "dur": 7.73,
+   "end": 43.73,
+   "src": [
+    [
+     47.25,
+     49.35
+    ],
+    [
+     52.75,
+     56.91
+    ],
+    [
+     57.43,
+     58.14
+    ],
+    [
+     58.76,
+     61.14
+    ]
+   ],
+   "full_episode_place": 36.0
+  },
+  {
+   "chunk": 1,
+   "id": "M2-06",
+   "subtitle_start": 45.2,
+   "place": 45.2,
+   "offset_vs_subtitle": 0.0,
+   "tempo": 1.09,
+   "dur": 4.57,
+   "end": 49.77,
+   "src": [
+    [
+     63.74,
+     67.21
+    ],
+    [
+     67.59,
+     68.55
+    ]
+   ],
+   "full_episode_place": 45.2
+  },
+  {
+   "chunk": 1,
+   "id": "M2-07",
+   "subtitle_start": 51.7,
+   "place": 51.7,
+   "offset_vs_subtitle": 0.0,
+   "tempo": 1.15,
+   "dur": 2.7,
+   "end": 54.4,
+   "src": [
+    [
+     68.55,
+     69.09
+    ],
+    [
+     70.0,
+     72.01
+    ]
+   ],
+   "full_episode_place": 51.7
+  },
+  {
+   "chunk": 1,
+   "id": "M2-08",
+   "subtitle_start": 54.4,
+   "place": 54.4,
+   "offset_vs_subtitle": 0.0,
+   "tempo": 1.0,
+   "dur": 3.93,
+   "end": 58.33,
+   "src": [
+    [
+     72.42,
+     76.19
+    ]
+   ],
+   "full_episode_place": 54.4
+  },
+  {
+   "chunk": 1,
+   "id": "M2-09",
+   "subtitle_start": 61.6,
+   "place": 61.6,
+   "offset_vs_subtitle": 0.0,
+   "tempo": 1.0,
+   "dur": 6.37,
+   "end": 67.97,
+   "src": [
+    [
+     79.16,
+     85.37
+    ]
+   ],
+   "full_episode_place": 61.6
+  },
+  {
+   "chunk": 2,
+   "id": "M2-10",
+   "subtitle_start": 4.6,
+   "place": 4.6,
+   "offset_vs_subtitle": 0.0,
+   "tempo": 1.51,
+   "dur": 4.99,
+   "end": 9.59,
+   "src": [
+    [
+     4.0,
+     7.08
+    ],
+    [
+     7.69,
+     11.6
+    ]
+   ],
+   "full_episode_place": 76.6
+  },
+  {
+   "chunk": 2,
+   "id": "M2-11",
+   "subtitle_start": 18.3,
+   "place": 18.3,
+   "offset_vs_subtitle": 0.0,
+   "tempo": 1.1,
+   "dur": 4.87,
+   "end": 23.17,
+   "src": [
+    [
+     21.02,
+     26.22
+    ]
+   ],
+   "full_episode_place": 90.3
+  },
+  {
+   "chunk": 2,
+   "id": "M2-12",
+   "subtitle_start": 26.5,
+   "place": 26.5,
+   "offset_vs_subtitle": 0.0,
+   "tempo": 1.0,
+   "dur": 3.03,
+   "end": 29.53,
+   "src": [
+    [
+     29.13,
+     32.01
+    ]
+   ],
+   "full_episode_place": 98.5
+  },
+  {
+   "chunk": 2,
+   "id": "M2-13",
+   "subtitle_start": 35.9,
+   "place": 35.9,
+   "offset_vs_subtitle": 0.0,
+   "tempo": 1.0,
+   "dur": 4.27,
+   "end": 40.17,
+   "src": [
+    [
+     37.31,
+     37.63
+    ],
+    [
+     39.01,
+     42.42
+    ]
+   ],
+   "full_episode_place": 107.9
+  },
+  {
+   "chunk": 2,
+   "id": "M2-14",
+   "subtitle_start": 49.5,
+   "place": 49.5,
+   "offset_vs_subtitle": 0.0,
+   "tempo": 1.0,
+   "dur": 2.31,
+   "end": 51.81,
+   "src": [
+    [
+     53.39,
+     55.54
+    ]
+   ],
+   "full_episode_place": 121.5
+  },
+  {
+   "chunk": 2,
+   "id": "M2-15",
+   "subtitle_start": 58.5,
+   "place": 58.5,
+   "offset_vs_subtitle": 0.0,
+   "tempo": 1.0,
+   "dur": 3.02,
+   "end": 61.52,
+   "src": [
+    [
+     60.44,
+     63.31
+    ]
+   ],
+   "full_episode_place": 130.5
+  },
+  {
+   "chunk": 2,
+   "id": "W2-01",
+   "subtitle_start": 62.4,
+   "place": 62.4,
+   "offset_vs_subtitle": 0.0,
+   "tempo": 1.0,
+   "dur": 1.81,
+   "end": 64.21,
+   "src": [
+    [
+     66.95,
+     68.6
+    ]
+   ],
+   "full_episode_place": 134.4
+  },
+  {
+   "chunk": 2,
+   "id": "M2-16",
+   "subtitle_start": 67.5,
+   "place": 67.5,
+   "offset_vs_subtitle": 0.0,
+   "tempo": 1.0,
+   "dur": 1.33,
+   "end": 68.83,
+   "src": [
+    [
+     70.77,
+     71.94
+    ]
+   ],
+   "full_episode_place": 139.5
+  },
+  {
+   "chunk": 3,
+   "id": "M2-17",
+   "subtitle_start": 9.1,
+   "place": 9.1,
+   "offset_vs_subtitle": 0.0,
+   "tempo": 1.0,
+   "dur": 2.55,
+   "end": 11.65,
+   "src": [
+    [
+     84.46,
+     86.85
+    ]
+   ],
+   "full_episode_place": 153.1
+  },
+  {
+   "chunk": 3,
+   "id": "M2-18",
+   "subtitle_start": 31.5,
+   "place": 31.5,
+   "offset_vs_subtitle": 0.0,
+   "tempo": 1.0,
+   "dur": 6.59,
+   "end": 38.09,
+   "src": [
+    [
+     103.47,
+     109.91
+    ]
+   ],
+   "full_episode_place": 175.5
+  },
+  {
+   "chunk": 3,
+   "id": "M2-19",
+   "subtitle_start": 51.1,
+   "place": 51.1,
+   "offset_vs_subtitle": 0.0,
+   "tempo": 1.0,
+   "dur": 4.27,
+   "end": 55.37,
+   "src": [
+    [
+     122.51,
+     124.99
+    ],
+    [
+     125.42,
+     126.68
+    ]
+   ],
+   "full_episode_place": 195.1
+  },
+  {
+   "chunk": 3,
+   "id": "M2-20",
+   "subtitle_start": 61.9,
+   "place": 61.9,
+   "offset_vs_subtitle": 0.0,
+   "tempo": 1.05,
+   "dur": 8.75,
+   "end": 70.65,
+   "src": [
+    [
+     133.73,
+     136.93
+    ],
+    [
+     137.49,
+     142.92
+    ]
+   ],
+   "full_episode_place": 205.9
+  }
+ ],
+ "signed": "Muse Fringe"
+}
