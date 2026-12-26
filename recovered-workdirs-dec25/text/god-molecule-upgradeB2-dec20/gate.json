@@ -1,0 +1,84 @@
+{
+ "frames": 314,
+ "subsample": "every 3rd arm vert, sleeve-root |y|<0.21 excluded",
+ "before": {
+  "max_pen_mm": 6.93,
+  "vert_frames_pen_gt2mm": 83071,
+  "vert_frames_pen_gt5mm": 683,
+  "frames_with_pen_gt2mm": 264,
+  "worst_frames": [
+   [
+    823,
+    25,
+    1.04
+   ],
+   [
+    817,
+    95,
+    3.96
+   ],
+   [
+    801,
+    98,
+    4.08
+   ],
+   [
+    794,
+    97,
+    4.04
+   ],
+   [
+    787,
+    96,
+    4.0
+   ]
+  ]
+ },
+ "after": {
+  "max_pen_mm": 0,
+  "vert_frames_pen_gt2mm": 0,
+  "vert_frames_pen_gt5mm": 0,
+  "frames_with_pen_gt2mm": 0,
+  "worst_frames": []
+ },
+ "stretch_raise_before": {
+  "p99": 1.922,
+  "p999": 4.379,
+  "frac_gt2": 0.00765,
+  "frac_gt3": 0.0022
+ },
+ "stretch_raise_after": {
+  "p99": 1.769,
+  "p999": 2.566,
+  "frac_gt2": 0.00472,
+  "frac_gt3": 0.00039
+ },
+ "stretch_down_before": {
+  "p99": 2.279,
+  "p999": 13.435,
+  "frac_gt2": 0.01861,
+  "frac_gt3": 0.00508
+ },
+ "stretch_down_after": {
+  "p99": 2.353,
+  "p999": 4.006,
+  "frac_gt2": 0.01926,
+  "frac_gt3": 0.00347
+ },
+ "delta_max_rad": [
+  0.24999999999999997,
+  0.24999999999999997
+ ],
+ "delta_mean_rad": [
+  0.060191082802547334,
+  0.05971337579617808
+ ],
+ "weight_grad_band_before": {
+  "mean": 0.0359,
+  "p99": 0.685
+ },
+ "weight_grad_band_after": {
+  "mean": 0.0321,
+  "p99": 0.412
+ }
+}

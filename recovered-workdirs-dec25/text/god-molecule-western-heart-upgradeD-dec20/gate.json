@@ -1,0 +1,135 @@
+{
+ "cloth": {
+  "max_pen": 0.0,
+  "max_pen_leg": 0.0,
+  "max_pen_surface": 0.0,
+  "max_pen_surface_leg": 0.0,
+  "max_stretch": 0.14624650231027375,
+  "frames": 288,
+  "surface_samples": 682,
+  "capsules_body": 14,
+  "capsules_leg": 6
+ },
+ "scene": {
+  "min_spacing_m": 1.4748379629629633,
+  "max_rope_deflect_m": 0.07316835835948589,
+  "ring_clamp_events": 0,
+  "min_facing_dot_cape": 0.5299192642332048,
+  "min_facing_dot_pantera": 0.4694715627858908,
+  "max_rope_vertical_m": 0.025608925425820054,
+  "max_mat_depress_m": 0.07897979164123535,
+  "rope_params": {
+   "mu_kg_m": 0.55,
+   "tension_N": 850.0,
+   "wave_speed_m_s": 39.31,
+   "gamma_per_s": 1.8,
+   "turnbuckle_k_N_m": 4200.0,
+   "nodes_per_level": 33,
+   "sag_front_m": 0.0411,
+   "sag_side_m": 0.0168
+  },
+  "shoulder_travel_m_max": 0.0,
+  "clavicle_travel_m_max": 0.0,
+  "crowd_instances": 0,
+  "frames": 288
+ },
+ "cape_tris": 134506,
+ "pantera_tris": 16683,
+ "crowd_sources": {
+  "Pantera": {
+   "path": "~/workspace/god-molecule-ep1/cameo/pantera/classic_V6_warpfix.glb",
+   "lod_tris_upper": 1725,
+   "pose_variants": 8,
+   "clips_used": [
+    "intro_a",
+    "intro_b",
+    "neutral",
+    "t3_block"
+   ],
+   "arm_nodes": [
+    "LeftArm",
+    "RightArm"
+   ],
+   "bind_height_m": 1.742
+  },
+  "Adri": {
+   "path": "~/workspace/3d-show-ep1/models/Adri-served.glb",
+   "lod_tris_upper": 2995,
+   "pose_variants": 8,
+   "clips_used": [
+    "AUTHORED_idle_60",
+    "AdriIdle"
+   ],
+   "arm_nodes": [
+    "DEF-upper_arm.L",
+    "DEF-upper_arm.R",
+    "shoulder.L",
+    "shoulder.R",
+    "DEF-shoulder.L",
+    "DEF-shoulder.R"
+   ],
+   "bind_height_m": 1.762
+  },
+  "Pond": {
+   "path": "~/workspace/3d-show-casting/pond-bikini/work/pond-bikini.glb",
+   "lod_tris_upper": 1800,
+   "pose_variants": 8,
+   "clips_used": "authored arm/lean joint rotations (labelled)",
+   "arm_nodes": [
+    "upper_arm.L",
+    "upper_arm.R",
+    "shoulder.L",
+    "shoulder.R"
+   ],
+   "bind_height_m": 4.228
+  },
+  "Tobi": {
+   "path": "~/workspace/3d-show-casting/tobi-fix/tobi-hero.glb",
+   "lod_tris_upper": 2226,
+   "pose_variants": 8,
+   "clips_used": "authored arm/lean joint rotations (labelled)",
+   "arm_nodes": [
+    "upper_arm.L",
+    "upper_arm.R",
+    "shoulder.L",
+    "shoulder.R"
+   ],
+   "bind_height_m": 9.029
+  },
+  "Kiriko": {
+   "path": "~/workspace/3d-show-casting/ryusan-megami-fix/kiriko-tattooed.glb",
+   "lod_tris_upper": 3951,
+   "pose_variants": 8,
+   "clips_used": [
+    "KirikoIdle"
+   ],
+   "arm_nodes": [],
+   "bind_height_m": 1.848
+  },
+  "Daree": {
+   "path": "~/workspace/3d-show-casting/daree-fix/work/Daree-fixed.glb",
+   "lod_tris_upper": 7270,
+   "pose_variants": 8,
+   "clips_used": "authored arm/lean joint rotations (labelled)",
+   "arm_nodes": [
+    "DEF-upper_arm.L",
+    "DEF-upper_arm.R",
+    "upper_arm.L",
+    "upper_arm.R",
+    "shoulder.L",
+    "shoulder.R",
+    "DEF-shoulder.L",
+    "DEF-shoulder.R"
+   ],
+   "bind_height_m": 1.48
+  }
+ },
+ "crowd_instances_by_source": {
+  "Pantera": 17,
+  "Adri": 17,
+  "Pond": 17,
+  "Tobi": 16,
+  "Kiriko": 16,
+  "Daree": 16
+ }
+}

@@ -1,0 +1,7 @@
+file '/home/hatch/workspace/god-molecule-world-v2-dec20/out/sbs_20261.mp4'
+file '/home/hatch/workspace/god-molecule-world-v2-dec20/out/sbs_20262.mp4'
+file '/home/hatch/workspace/god-molecule-world-v2-dec20/out/sbs_20263.mp4'
+file '/home/hatch/workspace/god-molecule-world-v2-dec20/out/sbs_20264.mp4'
+file '/home/hatch/workspace/god-molecule-world-v2-dec20/out/sbs_20265.mp4'
+file '/home/hatch/workspace/god-molecule-world-v2-dec20/out/sbs_20266.mp4'
+file '/home/hatch/workspace/god-molecule-world-v2-dec20/out/sbs_splat.mp4'

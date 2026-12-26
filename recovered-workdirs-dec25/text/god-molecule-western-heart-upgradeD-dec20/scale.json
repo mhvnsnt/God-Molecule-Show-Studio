@@ -1,0 +1,103 @@
+{
+ "render_scale_cape": 1.0,
+ "render_scale_pantera": 1.0,
+ "note": "tris_of default scale=1.0 both, identical call in lane B, C2, D; no creative scale change",
+ "cape_idle": {
+  "height_m": 1.72,
+  "bbox_y": [
+   -0.0,
+   1.723
+  ],
+  "CapeJones_Body": {
+   "extents_m": [
+    0.876,
+    1.723,
+    0.392
+   ],
+   "y_range": [
+    -0.0,
+    1.723
+   ]
+  },
+  "CapeJones_Cape": {
+   "extents_m": [
+    0.97,
+    1.272,
+    0.402
+   ],
+   "y_range": [
+    0.281,
+    1.554
+   ]
+  },
+  "CapeJones_Eyes": {
+   "extents_m": [
+    0.127,
+    0.047,
+    0.048
+   ],
+   "y_range": [
+    1.582,
+    1.63
+   ]
+  },
+  "CapeJones_MouthCavity": {
+   "extents_m": [
+    0.064,
+    0.03,
+    0.04
+   ],
+   "y_range": [
+    1.516,
+    1.546
+   ]
+  },
+  "CapeJones_TeethLower": {
+   "extents_m": [
+    0.032,
+    0.008,
+    0.011
+   ],
+   "y_range": [
+    1.523,
+    1.531
+   ]
+  },
+  "CapeJones_TeethUpper": {
+   "extents_m": [
+    0.036,
+    0.009,
+    0.013
+   ],
+   "y_range": [
+    1.528,
+    1.537
+   ]
+  },
+  "CapeJones_Tongue": {
+   "extents_m": [
+    0.041,
+    0.012,
+    0.029
+   ],
+   "y_range": [
+    1.519,
+    1.531
+   ]
+  }
+ },
+ "pantera_neutral": {
+  "height_m": 1.619,
+  "bbox_y": [
+   0.004,
+   1.638
+  ]
+ },
+ "pantera_intro": {
+  "height_m": 1.725,
+  "bbox_y": [
+   -0.016,
+   1.726
+  ]
+ }
+}

@@ -1,0 +1,562 @@
+[
+ {
+  "local_path": "~/workspace/your_files/god-molecule-ep1-coherent-v2-dec20.mp4",
+  "bytes": 20428788,
+  "sha256": "162148c71123d9a4be6581e4f16120f6f22c1eeacc5005d4bd1d9db79b16e5fc",
+  "ffprobe": {
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_type": "video",
+     "width": 854,
+     "height": 480,
+     "r_frame_rate": "24/1"
+    },
+    {
+     "codec_name": "aac",
+     "codec_type": "audio",
+     "sample_rate": "48000",
+     "channels": 2,
+     "r_frame_rate": "0/0"
+    }
+   ],
+   "format": {
+    "duration": "254.000000",
+    "size": "20428788",
+    "bit_rate": "643426"
+   }
+  }
+ },
+ {
+  "local_path": "~/workspace/your_files/god-molecule-ep1-gap-complete-dec19.mp4",
+  "bytes": 20877035,
+  "sha256": "5129a9578f1f6a0c893e9da76b6c129c1181d5264ab7d0e61c4423a522c07375",
+  "ffprobe": {
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_type": "video",
+     "width": 854,
+     "height": 480,
+     "r_frame_rate": "15/1"
+    },
+    {
+     "codec_name": "aac",
+     "codec_type": "audio",
+     "sample_rate": "48000",
+     "channels": 2,
+     "r_frame_rate": "0/0"
+    }
+   ],
+   "format": {
+    "duration": "209.541000",
+    "size": "20877035",
+    "bit_rate": "797057"
+   }
+  }
+ },
+ {
+  "local_path": "~/workspace/your_files/god-molecule-ep1-quality-wave-dec20.mp4",
+  "bytes": 30304398,
+  "sha256": "8ae64920e72c08b3a834689c6b794183bb9cbd42808aa23b76cabae771993ecf",
+  "ffprobe": {
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_type": "video",
+     "width": 1280,
+     "height": 720,
+     "r_frame_rate": "24/1"
+    },
+    {
+     "codec_name": "aac",
+     "codec_type": "audio",
+     "sample_rate": "48000",
+     "channels": 2,
+     "r_frame_rate": "0/0"
+    }
+   ],
+   "format": {
+    "duration": "209.541667",
+    "size": "30304398",
+    "bit_rate": "1156978"
+   }
+  }
+ },
+ {
+  "local_path": "~/workspace/your_files/god-molecule-ep1-character-fix-wave-dec20.mp4",
+  "bytes": 27551364,
+  "sha256": "ea21667450a8627e3b1c69861b2ec123acb3079e5ffdbff1ca8513f8baa41dc4",
+  "ffprobe": {
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_type": "video",
+     "width": 1280,
+     "height": 720,
+     "r_frame_rate": "24/1"
+    },
+    {
+     "codec_name": "aac",
+     "codec_type": "audio",
+     "sample_rate": "48000",
+     "channels": 2,
+     "r_frame_rate": "0/0"
+    }
+   ],
+   "format": {
+    "duration": "45.526667",
+    "size": "27551364",
+    "bit_rate": "4841358"
+   }
+  }
+ },
+ {
+  "local_path": "~/workspace/your_files/god-molecule-ep02-full-3d-v2-dec22-clean.mp4",
+  "bytes": 138632328,
+  "sha256": "259a7551efc41e6b6ed2b862c32306fa7537e93364e0e8fb96fecf8875de2e8b",
+  "ffprobe": {
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_type": "video",
+     "width": 854,
+     "height": 480,
+     "r_frame_rate": "24/1"
+    },
+    {
+     "codec_name": "aac",
+     "codec_type": "audio",
+     "sample_rate": "96000",
+     "channels": 1,
+     "r_frame_rate": "0/0"
+    }
+   ],
+   "format": {
+    "duration": "410.010667",
+    "size": "138632328",
+    "bit_rate": "2704950"
+   }
+  }
+ },
+ {
+  "local_path": "~/workspace/your_files/god-molecule-ep02-full-3d-dec22-clean.mp4",
+  "bytes": 134181731,
+  "sha256": "3b39b5c43c087552ddc34b2300f7abd9167fb77be70526580f37b5a53cc3be78",
+  "ffprobe": {
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_type": "video",
+     "width": 854,
+     "height": 480,
+     "r_frame_rate": "24/1"
+    },
+    {
+     "codec_name": "aac",
+     "codec_type": "audio",
+     "sample_rate": "96000",
+     "channels": 1,
+     "r_frame_rate": "0/0"
+    }
+   ],
+   "format": {
+    "duration": "410.010667",
+    "size": "134181731",
+    "bit_rate": "2618112"
+   }
+  }
+ },
+ {
+  "local_path": "~/workspace/your_files/god-molecule-ep02-full-dec21-clean.mp4",
+  "bytes": 113879355,
+  "sha256": "3bd3a4ef94a78636e226c84076d96df09f811f22d77224b952ed6d70e1fd6b01",
+  "ffprobe": {
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_type": "video",
+     "width": 854,
+     "height": 480,
+     "r_frame_rate": "24/1"
+    },
+    {
+     "codec_name": "aac",
+     "codec_type": "audio",
+     "sample_rate": "96000",
+     "channels": 1,
+     "r_frame_rate": "0/0"
+    }
+   ],
+   "format": {
+    "duration": "410.010667",
+    "size": "113879355",
+    "bit_rate": "2221978"
+   }
+  }
+ },
+ {
+  "local_path": "~/workspace/your_files/god-molecule-ep02-full-dec21-cards.mp4",
+  "bytes": 105872061,
+  "sha256": "752af68c73d9fb657d9f3e22a9081f27384847fbfc143d925c79e75c768f6ff6",
+  "ffprobe": {
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_type": "video",
+     "width": 854,
+     "height": 480,
+     "r_frame_rate": "24/1"
+    },
+    {
+     "codec_name": "aac",
+     "codec_type": "audio",
+     "sample_rate": "96000",
+     "channels": 1,
+     "r_frame_rate": "0/0"
+    }
+   ],
+   "format": {
+    "duration": "417.000000",
+    "size": "105872061",
+    "bit_rate": "2031118"
+   }
+  }
+ },
+ {
+  "local_path": "~/workspace/your_files/god-molecule-ep02-cut-dec21-clean.mp4",
+  "bytes": 20479626,
+  "sha256": "68820a8a960b93458654eadeba18c675bd97c8acd09997f11179ec5a830f235c",
+  "ffprobe": {
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_type": "video",
+     "width": 854,
+     "height": 480,
+     "r_frame_rate": "24/1"
+    },
+    {
+     "codec_name": "aac",
+     "codec_type": "audio",
+     "sample_rate": "96000",
+     "channels": 1,
+     "r_frame_rate": "0/0"
+    }
+   ],
+   "format": {
+    "duration": "72.000000",
+    "size": "20479626",
+    "bit_rate": "2275514"
+   }
+  }
+ },
+ {
+  "local_path": "~/workspace/your_files/god-molecule-ep02-chunk1-3d-v2-dec22.mp4",
+  "bytes": 25361905,
+  "sha256": "26d92bb0c23a2f2dff4e87c40e46afa7d4ff642db3fb946860717ebf443ca0f9",
+  "ffprobe": {
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_type": "video",
+     "width": 854,
+     "height": 480,
+     "r_frame_rate": "24/1"
+    },
+    {
+     "codec_name": "aac",
+     "codec_type": "audio",
+     "sample_rate": "96000",
+     "channels": 1,
+     "r_frame_rate": "0/0"
+    }
+   ],
+   "format": {
+    "duration": "72.000000",
+    "size": "25361905",
+    "bit_rate": "2817989"
+   }
+  }
+ },
+ {
+  "local_path": "~/workspace/your_files/god-molecule-ep02-chunk2-3d-v2-dec22.mp4",
+  "bytes": 23100242,
+  "sha256": "ebb47c6eef1f03629494436cebd1959c88b6e4ee0ce7d388403aeb194df2f249",
+  "ffprobe": {
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_type": "video",
+     "width": 854,
+     "height": 480,
+     "r_frame_rate": "24/1"
+    },
+    {
+     "codec_name": "aac",
+     "codec_type": "audio",
+     "sample_rate": "96000",
+     "channels": 1,
+     "r_frame_rate": "0/0"
+    }
+   ],
+   "format": {
+    "duration": "72.000000",
+    "size": "23100242",
+    "bit_rate": "2566693"
+   }
+  }
+ },
+ {
+  "local_path": "~/workspace/your_files/god-molecule-ep02-chunk3-3d-v2-dec22.mp4",
+  "bytes": 28308933,
+  "sha256": "dc9ef7a8a15bfd051dd043a5484e41c26ccdebd25699bc167d469b379bd0a3a2",
+  "ffprobe": {
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_type": "video",
+     "width": 854,
+     "height": 480,
+     "r_frame_rate": "24/1"
+    },
+    {
+     "codec_name": "aac",
+     "codec_type": "audio",
+     "sample_rate": "96000",
+     "channels": 1,
+     "r_frame_rate": "0/0"
+    }
+   ],
+   "format": {
+    "duration": "72.000000",
+    "size": "28308933",
+    "bit_rate": "3145437"
+   }
+  }
+ },
+ {
+  "local_path": "~/workspace/your_files/god-molecule-ep02-chunk4-3d-v2-dec22.mp4",
+  "bytes": 23117939,
+  "sha256": "edfbb1ba1505cb10904d83102394449b12ca2cc6f1ff6d2537afb64338f83f50",
+  "ffprobe": {
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_type": "video",
+     "width": 854,
+     "height": 480,
+     "r_frame_rate": "24/1"
+    },
+    {
+     "codec_name": "aac",
+     "codec_type": "audio",
+     "sample_rate": "96000",
+     "channels": 1,
+     "r_frame_rate": "0/0"
+    }
+   ],
+   "format": {
+    "duration": "72.000000",
+    "size": "23117939",
+    "bit_rate": "2568659"
+   }
+  }
+ },
+ {
+  "local_path": "~/workspace/your_files/god-molecule-ep02-chunk5-3d-v2-dec22.mp4",
+  "bytes": 30062966,
+  "sha256": "b0f6b67b37dd428fa1a4cb08a8e9d67123767cd39e10fbb814274e0aa325a652",
+  "ffprobe": {
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_type": "video",
+     "width": 854,
+     "height": 480,
+     "r_frame_rate": "24/1"
+    },
+    {
+     "codec_name": "aac",
+     "codec_type": "audio",
+     "sample_rate": "96000",
+     "channels": 1,
+     "r_frame_rate": "0/0"
+    }
+   ],
+   "format": {
+    "duration": "72.000000",
+    "size": "30062966",
+    "bit_rate": "3340329"
+   }
+  }
+ },
+ {
+  "local_path": "~/workspace/your_files/god-molecule-ep02-chunk6-3d-v2-dec22.mp4",
+  "bytes": 8684452,
+  "sha256": "5a8b4d17e694ac62f67728e4e1968a17d5645f7b5bd845f0dd08978a3eb9b24c",
+  "ffprobe": {
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_type": "video",
+     "width": 854,
+     "height": 480,
+     "r_frame_rate": "24/1"
+    },
+    {
+     "codec_name": "aac",
+     "codec_type": "audio",
+     "sample_rate": "96000",
+     "channels": 1,
+     "r_frame_rate": "0/0"
+    }
+   ],
+   "format": {
+    "duration": "50.000000",
+    "size": "8684452",
+    "bit_rate": "1389512"
+   }
+  }
+ },
+ {
+  "local_path": "~/workspace/your_files/god-molecule-ep02-chunk2-dec21.mp4",
+  "bytes": 20460927,
+  "sha256": "1ec3ebe107644db62037dd087509ba09f666be52c1aaa3ef5b830f76fc05a47a",
+  "ffprobe": {
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_type": "video",
+     "width": 854,
+     "height": 480,
+     "r_frame_rate": "24/1"
+    },
+    {
+     "codec_name": "aac",
+     "codec_type": "audio",
+     "sample_rate": "96000",
+     "channels": 1,
+     "r_frame_rate": "0/0"
+    }
+   ],
+   "format": {
+    "duration": "72.000000",
+    "size": "20460927",
+    "bit_rate": "2273436"
+   }
+  }
+ },
+ {
+  "local_path": "~/workspace/your_files/god-molecule-ep02-chunk3-dec21.mp4",
+  "bytes": 23651154,
+  "sha256": "6f8a2990a2d9ab41b1394df6395c4635e976e63b90815d76e8439c0c8bc49435",
+  "ffprobe": {
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_type": "video",
+     "width": 854,
+     "height": 480,
+     "r_frame_rate": "24/1"
+    },
+    {
+     "codec_name": "aac",
+     "codec_type": "audio",
+     "sample_rate": "96000",
+     "channels": 1,
+     "r_frame_rate": "0/0"
+    }
+   ],
+   "format": {
+    "duration": "72.000000",
+    "size": "23651154",
+    "bit_rate": "2627906"
+   }
+  }
+ },
+ {
+  "local_path": "~/workspace/your_files/god-molecule-ep02-chunk4-dec21.mp4",
+  "bytes": 22320363,
+  "sha256": "6bd804e2e7e688f09ed43acfeb3be97cc6618a67f03419ebbed4f5fc8ce54428",
+  "ffprobe": {
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_type": "video",
+     "width": 854,
+     "height": 480,
+     "r_frame_rate": "24/1"
+    },
+    {
+     "codec_name": "aac",
+     "codec_type": "audio",
+     "sample_rate": "96000",
+     "channels": 1,
+     "r_frame_rate": "0/0"
+    }
+   ],
+   "format": {
+    "duration": "72.000000",
+    "size": "22320363",
+    "bit_rate": "2480040"
+   }
+  }
+ },
+ {
+  "local_path": "~/workspace/your_files/god-molecule-ep02-chunk5-dec21.mp4",
+  "bytes": 29368387,
+  "sha256": "e474dd3ede9b2e7e98ba9b704567273ebccba80f09c2b5d671c5b13429653978",
+  "ffprobe": {
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_type": "video",
+     "width": 854,
+     "height": 480,
+     "r_frame_rate": "24/1"
+    },
+    {
+     "codec_name": "aac",
+     "codec_type": "audio",
+     "sample_rate": "96000",
+     "channels": 1,
+     "r_frame_rate": "0/0"
+    }
+   ],
+   "format": {
+    "duration": "72.000000",
+    "size": "29368387",
+    "bit_rate": "3263154"
+   }
+  }
+ },
+ {
+  "local_path": "~/workspace/your_files/god-molecule-ep02-chunk6-dec21.mp4",
+  "bytes": 8130353,
+  "sha256": "2d7809011013c433750bab6832cb61f8d7620586f99f61af5e201538ddbfe007",
+  "ffprobe": {
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_type": "video",
+     "width": 854,
+     "height": 480,
+     "r_frame_rate": "24/1"
+    },
+    {
+     "codec_name": "aac",
+     "codec_type": "audio",
+     "sample_rate": "96000",
+     "channels": 1,
+     "r_frame_rate": "0/0"
+    }
+   ],
+   "format": {
+    "duration": "50.000000",
+    "size": "8130353",
+    "bit_rate": "1300856"
+   }
+  }
+ }
+]

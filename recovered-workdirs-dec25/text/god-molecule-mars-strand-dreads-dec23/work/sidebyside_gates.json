@@ -1,0 +1,17 @@
+{
+ "rest forehead": {
+  "face_roi_maxdiff": 157,
+  "face_roi_changed_px": 4460,
+  "full_changed_px": 34539
+ },
+ "swing+gust f73": {
+  "face_roi_maxdiff": 194,
+  "face_roi_changed_px": 16657,
+  "full_changed_px": 31035
+ },
+ "talk f145": {
+  "face_roi_maxdiff": 17,
+  "face_roi_changed_px": 31,
+  "full_changed_px": 29963
+ }
+}

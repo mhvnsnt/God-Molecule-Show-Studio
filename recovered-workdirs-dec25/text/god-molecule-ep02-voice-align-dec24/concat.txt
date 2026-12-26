@@ -1,0 +1,6 @@
+file '/home/hatch/workspace/your_files/god-molecule-ep02-chunk1-voiced-aligned-dec24.mp4'
+file '/home/hatch/workspace/your_files/god-molecule-ep02-chunk2-voiced-aligned-dec24.mp4'
+file '/home/hatch/workspace/your_files/god-molecule-ep02-chunk3-voiced-aligned-dec24.mp4'
+file '/home/hatch/workspace/your_files/god-molecule-ep02-chunk4-3d-v2-dec22.mp4'
+file '/home/hatch/workspace/your_files/god-molecule-ep02-chunk5-3d-v3-jitterfix-dec23.mp4'
+file '/home/hatch/workspace/your_files/god-molecule-ep02-chunk6-3d-v3-jitterfix-dec23.mp4'

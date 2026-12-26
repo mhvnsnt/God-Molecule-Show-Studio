@@ -1,0 +1,22 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Sub,DejaVu Sans,29,&H00FFFFFF,&H00000000,&H64000000,-1,1,2,1,2,40,40,24
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:00.90,0:00:05.50,Sub,Layers ... the atomic scale,
+Dialogue: 0,0:00:05.60,0:00:08.70,Sub,billions of neurons, thoughts created
+Dialogue: 0,0:00:08.70,0:00:13.00,Sub,from billions of sparks and electrical synapses,
+Dialogue: 0,0:00:13.30,0:00:17.40,Sub,the latter molecules, cells,
+Dialogue: 0,0:00:17.80,0:00:22.60,Sub,into your brain, to your neurons, your synapses,
+Dialogue: 0,0:00:22.80,0:00:25.90,Sub,your senses, your world.
+Dialogue: 0,0:00:25.90,0:00:29.70,Sub,Your systemic brain neurologically
+Dialogue: 0,0:00:29.70,0:00:33.60,Sub,combines consensus,
+Dialogue: 0,0:00:33.60,0:00:37.50,Sub,all of this stuff, into your thoughts
+Dialogue: 0,0:00:37.50,0:00:39.70,Sub,and into your world,
+Dialogue: 0,0:00:39.70,0:00:43.40,Sub,and it becomes real.

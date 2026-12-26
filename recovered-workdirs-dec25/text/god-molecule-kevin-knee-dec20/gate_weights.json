@@ -1,0 +1,40 @@
+{
+ "changed_verts": 97287,
+ "outside_bands_identical_to_v5": true,
+ "weight_sums": [
+  0.9999998211860657,
+  1.000000238418579
+ ],
+ "knee_flex_60deg": {
+  "v5": {
+   "mean_disp_mm": 141.5,
+   "p95_disp_mm": 207.5
+  },
+  "v6": {
+   "mean_disp_mm": 15.1,
+   "p95_disp_mm": 57.0
+  }
+ },
+ "ankle_plantar_40deg": {
+  "v5": {
+   "mean_disp_mm": 54.5,
+   "p95_disp_mm": 153.3
+  },
+  "v6": {
+   "mean_disp_mm": 5.8,
+   "p95_disp_mm": 36.2
+  }
+ },
+ "leg_band_stretch_hip30_knee60": {
+  "v5": {
+   "stretch_p99": 2.902,
+   "stretch_p999": 97.545,
+   "frac_gt2": 0.01256
+  },
+  "v6": {
+   "stretch_p99": 2.831,
+   "stretch_p999": 8.159,
+   "frac_gt2": 0.02495
+  }
+ }
+}

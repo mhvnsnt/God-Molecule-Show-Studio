@@ -1,0 +1,163 @@
+{
+ "Peanut": {
+  "verts": 106164,
+  "tris": 192447,
+  "keys": [
+   "blink_L",
+   "blink_R",
+   "jaw_open",
+   "mouth_AA",
+   "mouth_OH",
+   "mouth_OO",
+   "mouth_EE",
+   "mouth_MM",
+   "mouth_FV",
+   "smile",
+   "frown",
+   "brow_raise",
+   "brow_furrow",
+   "squint",
+   "cheek_raise",
+   "nose_wrinkle",
+   "brow_inner_raise",
+   "brow_outer_raise",
+   "brow_lower",
+   "cheek_puff",
+   "cheek_suck",
+   "upper_lip_raise",
+   "lower_lip_depress",
+   "chin_raise",
+   "jawline",
+   "jaw_thrust",
+   "jaw_side_L",
+   "jaw_side_R",
+   "dimpler",
+   "lip_tighten",
+   "upper_lid_raise",
+   "nostril_flare_L",
+   "nostril_flare_R",
+   "nostril_flare"
+  ],
+  "bbox_min": [
+   -0.319854736328125,
+   -0.405914306640625,
+   -0.490447998046875
+  ],
+  "bbox_max": [
+   0.319793701171875,
+   0.405975341796875,
+   0.490447998046875
+  ]
+ },
+ "GNM_MouthSock": {
+  "verts": 406,
+  "tris": 752,
+  "keys": [
+   "jaw_open",
+   "mouth_AA",
+   "mouth_OH",
+   "mouth_OO"
+  ],
+  "bbox_min": [
+   -0.10656771808862686,
+   -0.37024492025375366,
+   -0.30967915058135986
+  ],
+  "bbox_max": [
+   0.10473375022411346,
+   -0.1897033154964447,
+   -0.20489373803138733
+  ]
+ },
+ "GNM_Teeth": {
+  "verts": 1868,
+  "tris": 3280,
+  "keys": [
+   "jaw_open",
+   "mouth_AA",
+   "mouth_OH",
+   "mouth_OO"
+  ],
+  "bbox_min": [
+   -0.0918201208114624,
+   -0.36593520641326904,
+   -0.29440203309059143
+  ],
+  "bbox_max": [
+   0.08754708617925644,
+   -0.20225411653518677,
+   -0.23823899030685425
+  ]
+ },
+ "GNM_Gums": {
+  "verts": 1404,
+  "tris": 2376,
+  "keys": [
+   "jaw_open",
+   "mouth_AA",
+   "mouth_OH",
+   "mouth_OO"
+  ],
+  "bbox_min": [
+   -0.11040537804365158,
+   -0.3622799217700958,
+   -0.3126809895038605
+  ],
+  "bbox_max": [
+   0.10632608085870743,
+   -0.19569352269172668,
+   -0.210407555103302
+  ]
+ },
+ "GNM_Tongue": {
+  "verts": 933,
+  "tris": 1824,
+  "keys": [
+   "jaw_open",
+   "mouth_AA",
+   "mouth_OH",
+   "mouth_OO",
+   "tongue_out"
+  ],
+  "bbox_min": [
+   -0.035586342215538025,
+   -0.26804977655410767,
+   -0.3312038481235504
+  ],
+  "bbox_max": [
+   0.0352744460105896,
+   -0.16157081723213196,
+   -0.29607367515563965
+  ]
+ },
+ "GNM_Eye_L": {
+  "verts": 771,
+  "tris": 1512,
+  "keys": [],
+  "bbox_min": [
+   0.0789952278137207,
+   -0.21960000693798065,
+   -0.032079197466373444
+  ],
+  "bbox_max": [
+   0.17619523406028748,
+   -0.11708222329616547,
+   0.06511955708265305
+  ]
+ },
+ "GNM_Eye_R": {
+  "verts": 771,
+  "tris": 1512,
+  "keys": [],
+  "bbox_min": [
+   -0.193671315908432,
+   -0.21960000693798065,
+   -0.03366595134139061
+  ],
+  "bbox_max": [
+   -0.08907131105661392,
+   -0.10927817970514297,
+   0.0709327906370163
+  ]
+ }
+}

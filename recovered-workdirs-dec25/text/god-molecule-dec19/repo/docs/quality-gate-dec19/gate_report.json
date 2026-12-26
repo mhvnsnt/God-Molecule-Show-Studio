@@ -1,0 +1,355 @@
+{
+  "thresholds": {
+    "ship_triangles": 100000,
+    "ship_shaded_parts": 80,
+    "ship_texture_px": 2048,
+    "ground_texture_px": 2048,
+    "ground_texel_px_per_m": 64,
+    "ground_scatter_instances": 300,
+    "ground_detail_octaves": 3,
+    "city_buildings_drawn": 1200,
+    "city_windows_drawn": 4000,
+    "city_cars": 25,
+    "city_pedestrians": 25,
+    "city_street_texel_px_per_m": 128,
+    "planet_texture_px": 1024,
+    "blockiness_flat_frac_max": 0.42,
+    "blockiness_run_len_max": 3.2,
+    "edge_density_min": 0.045
+  },
+  "versions": {
+    "old": {
+      "facts": {
+        "ship_triangles": 0,
+        "ship_shaded_parts": 11,
+        "ship_texture_px": 0,
+        "ground_texture_px": 1024,
+        "ground_texel_px_per_m": 16,
+        "ground_scatter_instances": 0,
+        "ground_detail_octaves": 1,
+        "city_buildings_drawn": 2400,
+        "city_windows_drawn": 2500,
+        "city_cars": 0,
+        "city_pedestrians": 0,
+        "city_street_texel_px_per_m": 0,
+        "planet_texture_px": 1024,
+        "sampling": "nearest neighbour"
+      },
+      "image_metrics": {
+        "surface_ground": {
+          "flat_frac": 0.6687,
+          "mean_run_len": 2.937,
+          "laplacian_var": 0.029259,
+          "edge_density": 0.0511,
+          "unique_colors": 33744
+        },
+        "city_street_foreground": {
+          "flat_frac": 0.7269,
+          "mean_run_len": 3.533,
+          "laplacian_var": 0.083588,
+          "edge_density": 0.0849,
+          "unique_colors": 10641
+        },
+        "orbital_ship_planet (info)": {
+          "flat_frac": 0.7364,
+          "mean_run_len": 3.757,
+          "laplacian_var": 0.010491,
+          "edge_density": 0.0165,
+          "unique_colors": 48877
+        },
+        "city_full (info)": {
+          "flat_frac": 0.6073,
+          "mean_run_len": 2.529,
+          "laplacian_var": 0.041889,
+          "edge_density": 0.0933,
+          "unique_colors": 50444
+        }
+      },
+      "checks": [
+        {
+          "check": "ship_triangles",
+          "value": 0,
+          "threshold": 100000,
+          "result": "FAIL"
+        },
+        {
+          "check": "ship_shaded_parts",
+          "value": 11,
+          "threshold": 80,
+          "result": "FAIL"
+        },
+        {
+          "check": "ship_texture_px",
+          "value": 0,
+          "threshold": 2048,
+          "result": "FAIL"
+        },
+        {
+          "check": "ground_texture_px",
+          "value": 1024,
+          "threshold": 2048,
+          "result": "FAIL"
+        },
+        {
+          "check": "ground_texel_px_per_m",
+          "value": 16,
+          "threshold": 64,
+          "result": "FAIL"
+        },
+        {
+          "check": "ground_scatter_instances",
+          "value": 0,
+          "threshold": 300,
+          "result": "FAIL"
+        },
+        {
+          "check": "ground_detail_octaves",
+          "value": 1,
+          "threshold": 3,
+          "result": "FAIL"
+        },
+        {
+          "check": "city_buildings_drawn",
+          "value": 2400,
+          "threshold": 1200,
+          "result": "PASS"
+        },
+        {
+          "check": "city_windows_drawn",
+          "value": 2500,
+          "threshold": 4000,
+          "result": "FAIL"
+        },
+        {
+          "check": "city_cars",
+          "value": 0,
+          "threshold": 25,
+          "result": "FAIL"
+        },
+        {
+          "check": "city_pedestrians",
+          "value": 0,
+          "threshold": 25,
+          "result": "FAIL"
+        },
+        {
+          "check": "city_street_texel_px_per_m",
+          "value": 0,
+          "threshold": 128,
+          "result": "FAIL"
+        },
+        {
+          "check": "planet_texture_px",
+          "value": 1024,
+          "threshold": 1024,
+          "result": "PASS"
+        },
+        {
+          "check": "surface_ground.flat_frac",
+          "value": 0.6687,
+          "threshold": 0.42,
+          "result": "FAIL"
+        },
+        {
+          "check": "surface_ground.mean_run_len",
+          "value": 2.937,
+          "threshold": 3.2,
+          "result": "PASS"
+        },
+        {
+          "check": "surface_ground.edge_density",
+          "value": 0.0511,
+          "threshold": 0.045,
+          "result": "PASS"
+        },
+        {
+          "check": "city_street_foreground.flat_frac",
+          "value": 0.7269,
+          "threshold": 0.42,
+          "result": "FAIL"
+        },
+        {
+          "check": "city_street_foreground.mean_run_len",
+          "value": 3.533,
+          "threshold": 3.2,
+          "result": "FAIL"
+        },
+        {
+          "check": "city_street_foreground.edge_density",
+          "value": 0.0849,
+          "threshold": 0.045,
+          "result": "PASS"
+        }
+      ],
+      "passed": 5,
+      "failed": 14
+    },
+    "new": {
+      "facts": {
+        "ship_triangles": 455912,
+        "ship_shaded_parts": 113,
+        "ship_texture_px": 4096,
+        "ground_texture_px": 2048,
+        "ground_texel_px_per_m": 87,
+        "ground_scatter_instances": 560,
+        "ground_detail_octaves": 3,
+        "city_buildings_drawn": 1945,
+        "city_windows_drawn": 11000,
+        "city_cars": 40,
+        "city_pedestrians": 38,
+        "city_street_texel_px_per_m": 225,
+        "planet_texture_px": 1024,
+        "sampling": "bilinear everywhere"
+      },
+      "image_metrics": {
+        "surface_ground": {
+          "flat_frac": 0.411,
+          "mean_run_len": 1.7,
+          "laplacian_var": 0.028698,
+          "edge_density": 0.0568,
+          "unique_colors": 21365
+        },
+        "city_street_foreground": {
+          "flat_frac": 0.3671,
+          "mean_run_len": 1.577,
+          "laplacian_var": 0.035857,
+          "edge_density": 0.0928,
+          "unique_colors": 8959
+        },
+        "orbital_ship_planet (info)": {
+          "flat_frac": 0.788,
+          "mean_run_len": 4.708,
+          "laplacian_var": 0.011184,
+          "edge_density": 0.0294,
+          "unique_colors": 45149
+        },
+        "city_full (info)": {
+          "flat_frac": 0.6648,
+          "mean_run_len": 2.988,
+          "laplacian_var": 0.02287,
+          "edge_density": 0.0924,
+          "unique_colors": 39416
+        }
+      },
+      "checks": [
+        {
+          "check": "ship_triangles",
+          "value": 455912,
+          "threshold": 100000,
+          "result": "PASS"
+        },
+        {
+          "check": "ship_shaded_parts",
+          "value": 113,
+          "threshold": 80,
+          "result": "PASS"
+        },
+        {
+          "check": "ship_texture_px",
+          "value": 4096,
+          "threshold": 2048,
+          "result": "PASS"
+        },
+        {
+          "check": "ground_texture_px",
+          "value": 2048,
+          "threshold": 2048,
+          "result": "PASS"
+        },
+        {
+          "check": "ground_texel_px_per_m",
+          "value": 87,
+          "threshold": 64,
+          "result": "PASS"
+        },
+        {
+          "check": "ground_scatter_instances",
+          "value": 560,
+          "threshold": 300,
+          "result": "PASS"
+        },
+        {
+          "check": "ground_detail_octaves",
+          "value": 3,
+          "threshold": 3,
+          "result": "PASS"
+        },
+        {
+          "check": "city_buildings_drawn",
+          "value": 1945,
+          "threshold": 1200,
+          "result": "PASS"
+        },
+        {
+          "check": "city_windows_drawn",
+          "value": 11000,
+          "threshold": 4000,
+          "result": "PASS"
+        },
+        {
+          "check": "city_cars",
+          "value": 40,
+          "threshold": 25,
+          "result": "PASS"
+        },
+        {
+          "check": "city_pedestrians",
+          "value": 38,
+          "threshold": 25,
+          "result": "PASS"
+        },
+        {
+          "check": "city_street_texel_px_per_m",
+          "value": 225,
+          "threshold": 128,
+          "result": "PASS"
+        },
+        {
+          "check": "planet_texture_px",
+          "value": 1024,
+          "threshold": 1024,
+          "result": "PASS"
+        },
+        {
+          "check": "surface_ground.flat_frac",
+          "value": 0.411,
+          "threshold": 0.42,
+          "result": "PASS"
+        },
+        {
+          "check": "surface_ground.mean_run_len",
+          "value": 1.7,
+          "threshold": 3.2,
+          "result": "PASS"
+        },
+        {
+          "check": "surface_ground.edge_density",
+          "value": 0.0568,
+          "threshold": 0.045,
+          "result": "PASS"
+        },
+        {
+          "check": "city_street_foreground.flat_frac",
+          "value": 0.3671,
+          "threshold": 0.42,
+          "result": "PASS"
+        },
+        {
+          "check": "city_street_foreground.mean_run_len",
+          "value": 1.577,
+          "threshold": 3.2,
+          "result": "PASS"
+        },
+        {
+          "check": "city_street_foreground.edge_density",
+          "value": 0.0928,
+          "threshold": 0.045,
+          "result": "PASS"
+        }
+      ],
+      "passed": 19,
+      "failed": 0
+    }
+  },
+  "em_dash_in_show_text": false
+}
