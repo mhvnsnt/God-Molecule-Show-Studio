@@ -294,6 +294,67 @@
     "god-molecule-wave4d/work/rhubarb/Rhubarb-Lip-Sync-1.14.0-Linux/tests/resources/sine-triangle-int16-ffmpeg.wav"
    ],
    "runtime": "lip-sync test fixtures for voice pipeline; binary not in this pack, not claimed run"
+  },
+  {
+   "id": "god-molecule-nms-gamepass-dec20-clean115",
+   "files": 115,
+   "bytes": 15167432,
+   "release": "vendor-nms-gamepass-dec25-2026-12-25",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar",
+   "tar_bytes": 15380480,
+   "tar_sha256": "55a39e433c5566711d4476eb7f340454cb0cbc9ffda546cd76844eb50885a013",
+   "source": "god-molecule-nms-gamepass-dec20 local folder Dec20 (No Man's Sky Game Pass route/install attempt records + run outputs + workflow/scratch, clean subset)",
+   "license": "third-party/vendor reference material, NOT owner work; no license file in clean subset, attribution/source recorded here; candidate NOT APPROVED",
+   "consumer": "tools/vendor-packs.json",
+   "consumer_area": "tools: NMS GamePass route/install reference + run-output records for God world/tool pipeline",
+   "entrypoints": [
+    "god-molecule-nms-gamepass-dec20/GAMEPASS_NMS_ROUTE_DEC20.md",
+    "god-molecule-nms-gamepass-dec20/INSTALL_ATTEMPT_DEC20.md"
+   ],
+   "runtime": "reference/tooling records resolved via vendor_registry loader + fetch_plan; workflow/script members NOT executed in this lane, pinned hash-verify route only; 9 secret/credential-shaped files held local never uploaded, nested .git registry-only",
+   "held_local": [
+    {
+     "path": "TOKEN_CARRIER_ATTEMPT_DEC20.md",
+     "reason": "secret/credential-shaped, never upload/delete"
+    },
+    {
+     "path": "artifact_key.txt",
+     "reason": "secret/credential-shaped, never upload/delete"
+    },
+    {
+     "path": "nms_artifact_priv.pem",
+     "reason": "secret/credential-shaped, never upload/delete"
+    },
+    {
+     "path": "nms_artifact_pub.pem",
+     "reason": "secret/credential-shaped, never upload/delete"
+    },
+    {
+     "path": "run-50719494634/screens/password-screen.png",
+     "reason": "secret/credential-shaped, never upload/delete"
+    },
+    {
+     "path": "run-50723309406/screens/password-screen.png",
+     "reason": "secret/credential-shaped, never upload/delete"
+    },
+    {
+     "path": "run-50728354493/screens/password-screen.png",
+     "reason": "secret/credential-shaped, never upload/delete"
+    },
+    {
+     "path": "run-50733360377/screens/password-screen.png",
+     "reason": "secret/credential-shaped, never upload/delete"
+    },
+    {
+     "path": "scratch/chimera/.github/workflows/wwe-aurora-sbos.yml",
+     "reason": "secret/credential-shaped, never upload/delete"
+    }
+   ],
+   "nested_git": {
+    "files": 35,
+    "bytes": 204696,
+    "disposition": "registry-only, stays local"
+   }
   }
  ]
 }

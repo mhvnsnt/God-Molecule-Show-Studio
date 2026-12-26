@@ -40,10 +40,10 @@ def resolve_entrypoints(pack, manifest=None):
 
 def fetch_plan(pack, registry=None):
     reg = registry or load_registry()
-    return {"release": reg["release"], "asset": pack["tar_asset"],
+    return {"release": pack.get("release", reg["release"]), "asset": pack["tar_asset"],
             "tar_sha256": pack["tar_sha256"], "tar_bytes": pack["tar_bytes"],
             "command": "gh release download %s --repo %s --pattern %s" % (
-                reg["release"], reg["repo"], pack["tar_asset"])}
+                pack.get("release", reg["release"]), reg["repo"], pack["tar_asset"])}
 
 def verify_extracted(root, manifest=None, limit=None):
     """Hash-check extracted vendor files under root (workspace-relative members)."""

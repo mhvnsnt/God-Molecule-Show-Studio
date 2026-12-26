@@ -8,6 +8,7 @@
  "packs": [
   "god-molecule-gta-nms-dec20",
   "god-molecule-nms-pull-dec23",
-  "god-molecule-pull-registry-dec21"
+  "god-molecule-pull-registry-dec21",
+  "god-molecule-nms-gamepass-dec20-clean115"
  ]
 }

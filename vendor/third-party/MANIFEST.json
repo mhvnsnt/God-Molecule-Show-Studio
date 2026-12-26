@@ -6,9 +6,9 @@
  "third_party_vendor": true,
  "owner_call_2026_12_25_2214_cst": "Upload other people's stuff into my repos too",
  "owner_wiring_2026_12_25_2216_cst": "and all that stuff you're putting into God molecule wired up. All the stuff that's going into mendorfin wire it up. Don't just have it sitting in there stubbed or unused or unwired.",
- "note": "Third-party/vendor material, NOT owner work. Attribution/license files preserved inside tars and summarized per pack in REGISTRY.json. Secret god-molecule-nms-gamepass-dec20 dir excluded whole, never read/uploaded. Nested .git internals not uploaded; git_registry note only.",
- "files_count": 9996,
- "bytes": 1296432033,
+ "note": "Third-party/vendor material, NOT owner work. Attribution/license files preserved inside tars and summarized per pack in REGISTRY.json. NMS GamePass clean115 landed Dec25 owner yes 23:46 CST; 9 secret/credential-shaped files held local never uploaded/deleted (names/reasons in REGISTRY pack held_local). Nested .git internals not uploaded; git_registry note only.",
+ "files_count": 10111,
+ "bytes": 1311599465,
  "tars": [
   {
    "asset": "god-molecule-dec19.tar",
@@ -145,6 +145,15 @@
    "bytes": 23131032,
    "tar_size": 23152640,
    "tar_sha256": "80af86a2b5ccad5cf95ca5d7beba3d370101ff61b8275ea639c900a63863f754"
+  },
+  {
+   "asset": "nms-gamepass-dec20-clean115.tar",
+   "dir": "god-molecule-nms-gamepass-dec20",
+   "files": 115,
+   "bytes": 15167432,
+   "tar_size": 15380480,
+   "tar_sha256": "55a39e433c5566711d4476eb7f340454cb0cbc9ffda546cd76844eb50885a013",
+   "release": "vendor-nms-gamepass-dec25-2026-12-25"
   }
  ],
  "files": [
@@ -70119,6 +70128,811 @@
    "size": 72652,
    "pack": "god-molecule-wave4d",
    "tar_asset": "god-molecule-wave4d.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/GAMEPASS_NMS_ROUTE_DEC20.md",
+   "sha256": "6cfe040bbc3a90bf5e8164ce1e8b30b57ad29df12e8bf0667e454bce83ee8d4a",
+   "size": 2944,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/INSTALL_ATTEMPT_DEC20.md",
+   "sha256": "d10c5ab150bb1b75c04564602edd45e8b5112995dcd62c0b6b54bc6357516ebe",
+   "size": 1926,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50719494634/screens/after-apps-only.png",
+   "sha256": "b0caf9efcf03e7c7c0343d738c74838c704e0adbbf3f78387fe8499758dcc9e3",
+   "size": 183287,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50719494634/screens/after-email.png",
+   "sha256": "78740251e25b1f2e67f8f622c13e761f2a4947d2de96ae6c44cf5d618ac334a8",
+   "size": 174200,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50719494634/screens/after-letsgo.png",
+   "sha256": "5829b2cb5953dbaa02783e2053950f9dd305d3e93e3f04026cf6bed9dcf85322",
+   "size": 542194,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50719494634/screens/after-signin.png",
+   "sha256": "cf34382d30860afb5a24b44d0aeace5a9cea8f075712c363e74185c04630c3a8",
+   "size": 177150,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50719494634/screens/after-yes.png",
+   "sha256": "b0caf9efcf03e7c7c0343d738c74838c704e0adbbf3f78387fe8499758dcc9e3",
+   "size": 183287,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50719494634/screens/app-open.png",
+   "sha256": "abb1aee39c0105b45dae183d9eb1ce6049a3b0d15d622aa082314bed008f0331",
+   "size": 221304,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50719494634/screens/email-typed.png",
+   "sha256": "9fc59fa62b61e853d99f8ff3dd2cc2cf78bc3641a3857c7fee3a0953c239cf43",
+   "size": 166788,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50719494634/screens/security-front.png",
+   "sha256": "f8e6828b89bff81824bb1c04acc83fe392f746e2ed401aff107cfd1d2cb81bbf",
+   "size": 174736,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50719494634/wwe-sealed-backup-fresh/nms-report.txt",
+   "sha256": "1973bcb3c196e1fb69429dd73cb403a26b3390434f1de277998d39c87ef8e5b9",
+   "size": 14,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50723309406/screens/after-apps-only.png",
+   "sha256": "31b2cdea1a34f1310683235d31f0f267b326d58f70801b9324a05c3215f144cd",
+   "size": 196776,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50723309406/screens/after-email.png",
+   "sha256": "0ac3b77680c0d71a1dd2f7cafc51c121e1a0e6532d784084c8a7219c93ff2fe1",
+   "size": 188451,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50723309406/screens/after-letsgo.png",
+   "sha256": "7edddaa6500fc205803e5456715afdae1c9bbd19814951e78677e89f434ebfa4",
+   "size": 545570,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50723309406/screens/after-signin.png",
+   "sha256": "fb9eb481c4146614ccee529b82620b7a603fd6921d8ac11d155ba977507249f3",
+   "size": 191127,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50723309406/screens/after-yes.png",
+   "sha256": "31b2cdea1a34f1310683235d31f0f267b326d58f70801b9324a05c3215f144cd",
+   "size": 196776,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50723309406/screens/app-open.png",
+   "sha256": "bbee73fb60cf99a4f035cf22892f86ab50a48c8d70d0ba7354bd9e378bca448e",
+   "size": 221830,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50723309406/screens/email-typed.png",
+   "sha256": "30912bc3d5ca956286153c269ece2d04b0c1e7a1e51faf8be385ca54c827d385",
+   "size": 181187,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50723309406/screens/nms-after-confirm.png",
+   "sha256": "fd5a2daa86ad5fef87285d6b75bf8ad3da68d6876864a6b47c0258389a815bee",
+   "size": 226046,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50723309406/screens/nms-install-dialog.png",
+   "sha256": "b04125be2818e27e647270a5db43214677b346f22e499ebca3f423ee23cd1b1f",
+   "size": 251327,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50723309406/screens/nms-installing.png",
+   "sha256": "fd5a2daa86ad5fef87285d6b75bf8ad3da68d6876864a6b47c0258389a815bee",
+   "size": 226046,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50723309406/screens/nms-pdp.png",
+   "sha256": "5fb478f7138f29d0ccb644610010ce0f53115a1f11a21cd0d7bd8d71c9fe5c23",
+   "size": 389581,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50723309406/screens/security-front.png",
+   "sha256": "ae810face8cdd09f7fc536299fef9e209ddc4fe911226ce6505295c95867282c",
+   "size": 189144,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50723309406/wwe-sealed-backup-fresh/nms-report.txt",
+   "sha256": "1973bcb3c196e1fb69429dd73cb403a26b3390434f1de277998d39c87ef8e5b9",
+   "size": 14,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50728354493/screens/after-apps-only.png",
+   "sha256": "80e178f8122591a997efff2093d8a9900a79349442cebfc4715eb8d3fe77024f",
+   "size": 183588,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50728354493/screens/after-email.png",
+   "sha256": "e1086434627ab1b1ddb02cb7f4a4073495ddf652cfc6e74e45b19078aeb73064",
+   "size": 174552,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50728354493/screens/after-letsgo.png",
+   "sha256": "b3705465a5db70e4091514a418937e935f50268601c1441da72139142cd328e5",
+   "size": 553890,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50728354493/screens/after-signin.png",
+   "sha256": "2814661ab691197e8ddeb0b2c527d271eacb6473d9c72ac7d95212d15fc151bc",
+   "size": 177403,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50728354493/screens/after-yes.png",
+   "sha256": "80e178f8122591a997efff2093d8a9900a79349442cebfc4715eb8d3fe77024f",
+   "size": 183588,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50728354493/screens/app-open.png",
+   "sha256": "ce9ee52ba63ae2ce95907116fc715133f794350337baa6653f31c514286c67af",
+   "size": 221648,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50728354493/screens/email-typed.png",
+   "sha256": "b71edf58ced1c55aa235398c6f52ee0f32e06345781f77456cae88c03718a04c",
+   "size": 167003,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50728354493/screens/nms-after-confirm.png",
+   "sha256": "6cb5bc4501d6452a92232845d739ea40b4b5f6338f4e0032c37ec3689d4daa33",
+   "size": 379619,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50728354493/screens/nms-home.png",
+   "sha256": "ebcfeb16f616b303496340d061c88a9866ec57b45ff5045e1fe37ca678673756",
+   "size": 811811,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50728354493/screens/nms-install-dialog.png",
+   "sha256": "6cb5bc4501d6452a92232845d739ea40b4b5f6338f4e0032c37ec3689d4daa33",
+   "size": 379619,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50728354493/screens/nms-installing.png",
+   "sha256": "be88e7540bc14e3510e60e4c528ba59bf41caad6c3e017f889b59e0699137bfe",
+   "size": 379120,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50728354493/screens/nms-pdp.png",
+   "sha256": "1a32edc12c07d04ae790d15e7181ae82bcf98d7569ff495cf83fadcf8cdc2be3",
+   "size": 381206,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50728354493/screens/nms-search-open.png",
+   "sha256": "876412154214e9376a8fb2731f2809ba67422e8b72b2e34dd3139404f5aa061c",
+   "size": 587818,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50728354493/screens/nms-search-results.png",
+   "sha256": "59efe827ff70193e6331fee5288580ccd6763131a1190eacdbe147444abb5b36",
+   "size": 667107,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50728354493/screens/security-front.png",
+   "sha256": "40b732257fe532fdd73e8b0268f49919869915d092d2e05f1bbba2c5d2833bcf",
+   "size": 175011,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50728354493/wwe-sealed-backup-fresh/nms-report.txt",
+   "sha256": "1973bcb3c196e1fb69429dd73cb403a26b3390434f1de277998d39c87ef8e5b9",
+   "size": 14,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50733360377/screens/after-apps-only.png",
+   "sha256": "3ae5c1f6402e475a9920989fa60139d905a0a29caffca747855db219648c341b",
+   "size": 182380,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50733360377/screens/after-email.png",
+   "sha256": "cf1e11728e6289c9c292eb77243fb9a9ff2b2b7bd622a95fd28efeb4ff789f13",
+   "size": 173809,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50733360377/screens/after-letsgo.png",
+   "sha256": "258d30d238ed3fd24a02fc9b79c249bac9077a610fbb7a2603eb727c13c53ee0",
+   "size": 517145,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50733360377/screens/after-signin.png",
+   "sha256": "26a26adb04fbe7a15f3a72c403d51a97d0172112a375551f368dfd9f50bac57a",
+   "size": 176716,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50733360377/screens/after-yes.png",
+   "sha256": "3ae5c1f6402e475a9920989fa60139d905a0a29caffca747855db219648c341b",
+   "size": 182380,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50733360377/screens/app-open.png",
+   "sha256": "636b05da092e1bd56846a72b53e9fc55822ca9c42c5767a07d9f1e8bae8bfb5f",
+   "size": 221320,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50733360377/screens/email-typed.png",
+   "sha256": "bde2769a8e3daa9e2446b539d2c38e8fa416adbc82d5578c3814f5c19b8dea03",
+   "size": 166868,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50733360377/screens/nms-gamepass-tab.png",
+   "sha256": "6c8c78bc7185bc744b267c61246f0b6263d5dcd875103b7f0d43acf13cd66dd8",
+   "size": 583426,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50733360377/screens/nms-install-dialog.png",
+   "sha256": "f30896402ae40c464c776a1afe4bfbefa1e8cdf34231006560dfb95aa1b49deb",
+   "size": 343980,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50733360377/screens/nms-installing.png",
+   "sha256": "37939c1798ddc23dee44dc48f32c76e442d4a270a28466cd11d0fd9664f48d07",
+   "size": 343633,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50733360377/screens/nms-pdp.png",
+   "sha256": "bf50ecee51a9632558913dfe93f7200e5f2f0d159e394a5be2973ae6bf18c48b",
+   "size": 381213,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50733360377/screens/nms-search-results.png",
+   "sha256": "da854abeea4b2ab7cb8575321b283827123e8cf13c253813aba2e305ee3859b5",
+   "size": 604717,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50733360377/screens/nms-subscribe.png",
+   "sha256": "37939c1798ddc23dee44dc48f32c76e442d4a270a28466cd11d0fd9664f48d07",
+   "size": 343633,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50733360377/screens/security-front.png",
+   "sha256": "ef1dd9988d1b7be28a27753f2e7433ec19cbf52613f6f04eb3458e211128b64b",
+   "size": 174811,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/run-50733360377/wwe-sealed-backup-fresh/nms-report.txt",
+   "sha256": "1973bcb3c196e1fb69429dd73cb403a26b3390434f1de277998d39c87ef8e5b9",
+   "size": 14,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/.github/workflows/lucia-v9.yml",
+   "sha256": "51b81d78d2283c1f510c048a4f1c94cd7b5ab2494cadbbd47adb2835857124dd",
+   "size": 4071,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/.github/workflows/nms-install.yml",
+   "sha256": "332d778ca8bcb3da817147a45505c03176cedb82a885c852c99e65a5fb642909",
+   "size": 7564,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/.github/workflows/probe.yml",
+   "sha256": "c3ee3fe70c1b80bca12a4e188b1127c6f98254add978da962fa1c01fb5fd2042",
+   "size": 5234,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/.github/workflows/wwe-14391-pair-semantics.yml",
+   "sha256": "cc2162603b6fb817b7f0907f25a5afc34485dc2db4a7bfe144ccbc3041f87b5a",
+   "size": 1629,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/.github/workflows/wwe-aurora-dig.yml",
+   "sha256": "088e6c7f6ccbfa994ded44dc59e49a40658610b47e3a79b97e265eef1434fa3b",
+   "size": 1134,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/.github/workflows/wwe-aurora-forge.yml",
+   "sha256": "c77cded618f00af48b916a3bf38dccb15c9dceb245390be2bdf1b7b83d86c55a",
+   "size": 1646,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/.github/workflows/wwe-candidate-rank.yml",
+   "sha256": "51df4b50e3be277d04089021a5ace6879a05d8bdf03708007fe382589774fabc",
+   "size": 1454,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/.github/workflows/wwe-chunk-header-codec.yml",
+   "sha256": "06c6253d00f90a32e2b03749f420d2699becdb3b6c4523dab834a1442dcb316f",
+   "size": 1978,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/.github/workflows/wwe-chunk-map.yml",
+   "sha256": "ad4ecf39bbbb3f04305c378b41722f25667b974f5592c1eafa32824429d3b7c0",
+   "size": 1430,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/.github/workflows/wwe-codec-census-v3.yml",
+   "sha256": "a4dcf51b053582a235c929d3c184c10459ecb0480bb7b850d3c7debeeabd2b4f",
+   "size": 1323,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/.github/workflows/wwe-codec-id-v2.yml",
+   "sha256": "8ed4e8e9231c1a07700d36a1d35832637fe60b94271b736e39f594016697b202",
+   "size": 1528,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/.github/workflows/wwe-contents.yml",
+   "sha256": "9ce9a9a351a174a6f6208c1700f8fe58a96d3c5b1911399f8e750121d03c1e84",
+   "size": 1119,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/.github/workflows/wwe-decode.yml",
+   "sha256": "e90c9243d4c47617d2e0e062fbebfdabb776c7e5f2db3caa6c9c064ea51ebc6b",
+   "size": 1965,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/.github/workflows/wwe-entry-parser-v2.yml",
+   "sha256": "3d74b9941d25e205c8d6505daf4a011a377d3a3d71568df40095a89a4d71334f",
+   "size": 1414,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/.github/workflows/wwe-entry2727-deep.yml",
+   "sha256": "b59a977cefafa0ca1806af98e9e01cb19556551ba08c7dd9fced6e127bd78727",
+   "size": 1210,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/.github/workflows/wwe-fresh-pull.yml",
+   "sha256": "556f8cf8e2fbd3a4d259337e888299dd4eaaa66558610aff6f86635309aa676c",
+   "size": 5059,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/.github/workflows/wwe-inspect.yml",
+   "sha256": "c70d5ea6b157fb2cfb5765950e91838451267d678f62a2b0003bb20202e4952a",
+   "size": 1286,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/.github/workflows/wwe-mutated-singletons.yml",
+   "sha256": "0ee0ceccd02eb12ab9df4ee4775ffcfe92d7be54a26f66abf7b42cbfcc52e513",
+   "size": 1244,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/.github/workflows/wwe-per-type-codec.yml",
+   "sha256": "73af8b13f63858f00508f2079dfbecd9b5f20ea5bc31d5ea1cf922daea2fc83c",
+   "size": 2276,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/.github/workflows/wwe-plain-strings.yml",
+   "sha256": "37ea7c61fd8514471020864b47c47f08b89f8ad56d08813c3fb6121c6fbf77b5",
+   "size": 1212,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/.github/workflows/wwe-readonly-v2.yml",
+   "sha256": "30eedab3b3bc3231c9abcd2d8be0210a12b759e6d6c1ed87e4ee68041e98d511",
+   "size": 4993,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/.github/workflows/wwe-readonly.yml",
+   "sha256": "df5d51c7b58c2299608f4083106cb6e769c3fd6fb8e2186ef3f8d10bf1107342",
+   "size": 5024,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/.github/workflows/wwe-sbos-header-14391.yml",
+   "sha256": "d5aae418b4497b2b841018aa01a93afa5d78cdc47246d208771aa62c0dc238de",
+   "size": 1712,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/.github/workflows/wwe-sbos-subchunk.yml",
+   "sha256": "fecd225b8b876ce681382cafee3f13fd9a885860645a9379898c44c81826e1dd",
+   "size": 2201,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/.github/workflows/wwe-small-type-deep.yml",
+   "sha256": "90fecd6ed0710e21e4b9034ca184810183d86b60bfdda8461414b790d4f4d381",
+   "size": 2490,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/.github/workflows/wwe-template-diff.yml",
+   "sha256": "05e93ef2bd15802daf48fba3de8119493ef6663ac3064df2ce3adb266194fc70",
+   "size": 1203,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/.github/workflows/wwe-top-entry-print.yml",
+   "sha256": "74ad9db48d1b3884952e7bd5a45dfa1cff7fe4794c037712a0a4644f260573e8",
+   "size": 1605,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/AGENT-PING.md",
+   "sha256": "73357ccd3b094fac9671ffc2dbc6297d4b7fe6789cb708b37214a02260ccac62",
+   "size": 995,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/docs/agent-ping/land_local.py",
+   "sha256": "eada79f178ca632dac9a762110a43adb33b42fbf4a0d74879db18e48a6c95b59",
+   "size": 2759,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/docs/agent-ping/land_ping.py",
+   "sha256": "e4f1fec426c89d4ca0ad2798b8d4bb787fdc72af34c791f59869f52b2ab90d3b",
+   "size": 3846,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/docs/cape-ep01-search-20261220.md",
+   "sha256": "2e679dd29bd9fd088ddd3b17238941135a52c20eeda5ddab3506229cce9ed180",
+   "size": 864,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/patch_broker_for_wwe.py",
+   "sha256": "9eee8b08194fd7544e850f883e7d297d0e1f8fefc1939ae16f028bb9024ddf96",
+   "size": 2000,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/windows_wwe_fresh_pull.py",
+   "sha256": "bf3dbd707dbbf1153180e5026120be307d9d2e7570e832b5d329ca31e9f43540",
+   "size": 11231,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/windows_wwe_readonly.py",
+   "sha256": "57ad143b9c6442f5df9ecf98d2de700e0877e966f2f19c1d8214fa2caeca51ff",
+   "size": 5778,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/windows_wwe_readonly_v2.py",
+   "sha256": "32c3b33845297d7a52c0f1b4811371552f82d72f05de86752923c33c32a7632d",
+   "size": 10707,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/wwe_14391_pair_semantics.py",
+   "sha256": "65d4af587d220d73528ca951e604045f0fdc34f7417caa900b643d08cd479e5a",
+   "size": 34914,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/wwe_aurora_dig.py",
+   "sha256": "1ea695125f203628bf72e55ecbdca2dd75efa98d2709e07422f39b36a960c51f",
+   "size": 12003,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/wwe_aurora_forge_test.py",
+   "sha256": "3561124841ac2ed2c3c6a7319b3eecf333f3ea725c72d1d3609c0944b4dda871",
+   "size": 9405,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/wwe_aurora_sbos.py",
+   "sha256": "96f5db4e5e93351bc751eaa2152575becaa1d68a0b792edefb9c48c966c11a34",
+   "size": 3057,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/wwe_candidate_rank.py",
+   "sha256": "e832da4ad17a1101a04af049fb115548e571e720dca636e065ce8b33fd30e88b",
+   "size": 10124,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/wwe_chunk_header_codec.py",
+   "sha256": "4bedad1eb2300566f3ec50e4f7e1a9056d9ed960b61c9a7c401090b07147993b",
+   "size": 33199,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/wwe_chunk_map.py",
+   "sha256": "3cd95956a6ad62f0794d36c85480e20ef557f247bc027260ed42f9ee3a20bfa7",
+   "size": 23643,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/wwe_codec_census_v3.py",
+   "sha256": "fb0fa60c6e5c919e0d5583beade0a69a1225ef4c241ff943ea2b1909f0d62648",
+   "size": 12413,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/wwe_codec_id_v2.py",
+   "sha256": "4a48272cbb963bc030a5bde0190034eda7edd69b28b797fed72910a1ee023645",
+   "size": 15077,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/wwe_contents_index.py",
+   "sha256": "0d21d3b4475113bbb6bf2cb162e1fcf000e888a0da30d6ea783d1c03d54b319f",
+   "size": 6196,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/wwe_decode_carve.py",
+   "sha256": "4316fb085d235c12f249d1e89608a32b41b2d2f666c38b56599d68b4bfb89be9",
+   "size": 12873,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/wwe_entry2727_deep.py",
+   "sha256": "51716607c51bc361b890dc1d9c4fcf6c4a8e7f84c0582f56d74764dae740da2b",
+   "size": 10093,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/wwe_entry_parser_v2.py",
+   "sha256": "7c5012905848a640c2955699e787fa9c23d337c6ba3b6c4a85a3b6e935906cfa",
+   "size": 18038,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/wwe_inspect_blobs.py",
+   "sha256": "7eb3a879fdcb4a6b22295367abdd783ef7aa77d0790bce0947703150514d0618",
+   "size": 6813,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/wwe_mutated_singletons.py",
+   "sha256": "77236f2df101d126172f91be10f20d3bfd69e0880e2299df8f1f786ddf039d4b",
+   "size": 9357,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/wwe_per_type_codec.py",
+   "sha256": "ce9dcb9fb9cf6b4e172f9e101d5aec7b926249ee7e2cb48157f7bd72dfc5cb93",
+   "size": 31803,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/wwe_plain_strings.py",
+   "sha256": "72603ded80e884e2fe0285b9a2197a9cb1eab7f3819ccdfabe96efd0468e8c9b",
+   "size": 8039,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/wwe_sbos_header_14391.py",
+   "sha256": "568c43cdf4f10700c70453a67445d9f543c61a848b7c0367c5f36c35e493eda2",
+   "size": 32308,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/wwe_sbos_subchunk.py",
+   "sha256": "7d1469d3eae7379e58a586fe81e802a07c9fba6f73cb5787e61bb558fe013c84",
+   "size": 42324,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/wwe_small_type_deep.py",
+   "sha256": "f7637377ec9bcceb9efe6e710c63aadfd77fdacff9b541f71d84691aa5998569",
+   "size": 34712,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/wwe_template_diff.py",
+   "sha256": "df993b85007443d5b98a3418cf203b29868050b5525ad3379a6c837271a52b67",
+   "size": 10738,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/scratch/chimera/wwe_top_entry_print.py",
+   "sha256": "a0b1cab214ceb5726355211275a6f6c99287ca0db64cb63751b2e831f0ce7a29",
+   "size": 11764,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/workflow/carrier.py",
+   "sha256": "4e81526febdec4fcd8441478d9da19a61f5fe147ceb526c78fef80153263d69e",
+   "size": 5813,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/workflow/nms-install.yml",
+   "sha256": "332d778ca8bcb3da817147a45505c03176cedb82a885c852c99e65a5fb642909",
+   "size": 7564,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
+  },
+  {
+   "member": "god-molecule-nms-gamepass-dec20/workflow/windows_wwe_fresh_pull.py.orig",
+   "sha256": "bf3dbd707dbbf1153180e5026120be307d9d2e7570e832b5d329ca31e9f43540",
+   "size": 11231,
+   "pack": "god-molecule-nms-gamepass-dec20-clean115",
+   "tar_asset": "nms-gamepass-dec20-clean115.tar"
   }
  ],
  "git_registry": [
@@ -70363,10 +71177,26 @@
    "internal_files": 29,
    "internal_bytes": 1500120,
    "note": "internals NOT uploaded; registry note only"
+  },
+  {
+   "git_dir": "god-molecule-nms-gamepass-dec20/scratch/chimera/.git",
+   "internal_files": 35,
+   "internal_bytes": 204696,
+   "note": "internals NOT uploaded; registry note only, stays local"
   }
  ],
  "excluded": {
-  "secret_dir": "god-molecule-nms-gamepass-dec20 kept whole local, never read/uploaded",
+  "held_local_nms": [
+   "TOKEN_CARRIER_ATTEMPT_DEC20.md",
+   "artifact_key.txt",
+   "nms_artifact_priv.pem",
+   "nms_artifact_pub.pem",
+   "run-50719494634/screens/password-screen.png",
+   "run-50723309406/screens/password-screen.png",
+   "run-50728354493/screens/password-screen.png",
+   "run-50733360377/screens/password-screen.png",
+   "scratch/chimera/.github/workflows/wwe-aurora-sbos.yml"
+  ],
   "missing_ledger_files": [
    "god-molecule-leonida-upgrade-dec20b/pulls/pull_manifest.json",
    "god-molecule-leonida-living-dec20/pulls/pull_manifest.json"
