@@ -1,0 +1,14 @@
+{
+ "signed": "Muse Fringe",
+ "consumer": "production/ep02-voice-dec24/vendor-packs.json",
+ "registry": "vendor/third-party/REGISTRY.json",
+ "loader": "vendor/third-party/vendor_registry.py",
+ "release": "vendor-thirdparty-dec25-2026-12-25",
+ "note": "Wired vendor packs for this consumer area. Resolve via vendor_registry.packs_for_consumer(); entrypoints/license/source in REGISTRY.json; hash verify via verify_extracted(). Third-party/vendor, NOT owner work.",
+ "packs": [
+  "god-molecule-dec19",
+  "god-molecule-ep02-voice-dec24",
+  "god-molecule-wave4c",
+  "god-molecule-wave4d"
+ ]
+}

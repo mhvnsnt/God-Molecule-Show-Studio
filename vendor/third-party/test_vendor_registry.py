@@ -1,0 +1,44 @@
+#!/usr/bin/env python3
+"""Gate: vendor third-party wiring resolves. Signed Muse Fringe.
+Run: python3 -m unittest vendor/third-party/test_vendor_registry.py
+(or python3 vendor/third-party/test_vendor_registry.py from repo root)"""
+import json, os, sys, unittest
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(os.path.dirname(HERE))
+sys.path.insert(0, HERE)
+import vendor_registry as vr
+
+class VendorWiringGate(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.reg = vr.load_registry(); cls.man = vr.load_manifest()
+    def test_counts_exact(self):
+        self.assertEqual(sum(p["files"] for p in self.reg["packs"]), self.man["files_count"])
+        self.assertEqual(sum(p["bytes"] for p in self.reg["packs"]), self.man["bytes"])
+        self.assertEqual(len(self.man["files"]), self.man["files_count"])
+        self.assertEqual(sum(f["size"] for f in self.man["files"]), self.man["bytes"])
+    def test_every_pack_wired(self):
+        for p in self.reg["packs"]:
+            for k in ("id","source","license","consumer","tar_asset","tar_sha256","entrypoints","runtime"):
+                self.assertTrue(p.get(k), (p.get("id"), k))
+            self.assertEqual(len(p["tar_sha256"]), 64)
+            cfg = vr.load_consumer_config(p["consumer"], ROOT)
+            self.assertIn(p["id"], cfg["packs"], p["id"])
+            self.assertTrue(all(vr.resolve_entrypoints(p, self.man).values()), p["id"])
+    def test_no_secret_or_git_internals(self):
+        for f in self.man["files"]:
+            self.assertNotIn("nms-gamepass", f["member"])
+            self.assertNotIn("/.git/", "/" + f["member"])
+    def test_license_files_preserved(self):
+        lic = [f for f in self.man["files"] if "licen" in f["member"].lower()
+               or "notice" in f["member"].lower()]
+        self.assertGreaterEqual(len(lic), 30)
+    def test_loader_enumerates_consumers(self):
+        consumers = {p["consumer"] for p in self.reg["packs"]}
+        self.assertEqual(consumers, {"world/vendor-packs.json", "tools/vendor-packs.json",
+                                     "production/ep02-voice-dec24/vendor-packs.json"})
+        for c in consumers:
+            self.assertTrue(vr.packs_for_consumer(c, self.reg))
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)

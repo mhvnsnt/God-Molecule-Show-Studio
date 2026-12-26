@@ -1,0 +1,299 @@
+{
+ "signed": "Muse Fringe",
+ "date": "2026-12-25",
+ "repo": "mhvnsnt/God-Molecule-Show-Studio",
+ "release": "vendor-thirdparty-dec25-2026-12-25",
+ "third_party_vendor": true,
+ "manifest": "vendor/third-party/MANIFEST.json",
+ "loader": "vendor/third-party/vendor_registry.py",
+ "gate": "vendor/third-party/test_vendor_registry.py",
+ "packs": [
+  {
+   "id": "god-molecule-dec19",
+   "files": 1,
+   "bytes": 834,
+   "tar_asset": "god-molecule-dec19.tar",
+   "tar_bytes": 10240,
+   "tar_sha256": "e8bef1e42298143bc797a7cf3887db0f4b8a3c3f8df811981272b91696a2bc66",
+   "source": "local script",
+   "license": "owner-authored script classified third-party in ledger (Kokoro model itself not in pack)",
+   "consumer": "production/ep02-voice-dec24/vendor-packs.json",
+   "consumer_area": "voice: Kokoro gen script",
+   "entrypoints": [
+    "god-molecule-dec19/work/voice/gen_kokoro.py"
+   ],
+   "runtime": "voice pipeline script; not claimed run in this lane"
+  },
+  {
+   "id": "god-molecule-ep02-3d-dec22",
+   "files": 139,
+   "bytes": 57341762,
+   "tar_asset": "god-molecule-ep02-3d-dec22.tar",
+   "tar_bytes": 57630720,
+   "tar_sha256": "14836d9fe6908965b67a46adc895f148ff971c6ce97bb3a2040cfd2e091391a9",
+   "source": "polyhaven.com CC0",
+   "license": "CC0 Poly Haven models/textures",
+   "consumer": "world/vendor-packs.json",
+   "consumer_area": "world/ep02 3D dressing: Poly Haven props",
+   "entrypoints": [
+    "god-molecule-ep02-3d-dec22/assets/polyhaven/desert-sandwich/hamburger_buns/hamburger_buns_1k.gltf"
+   ],
+   "runtime": "assets consumed via registry paths"
+  },
+  {
+   "id": "god-molecule-ep02-voice-dec24",
+   "files": 27,
+   "bytes": 1601085,
+   "tar_asset": "god-molecule-ep02-voice-dec24.tar",
+   "tar_bytes": 1658880,
+   "tar_sha256": "8d23af539027ee9dde77778f0e3f472fdbe123da16cfdabdc6d96c62677fd704",
+   "source": "PyPI pylibs local install subset",
+   "license": "MIT faster-whisper (dist-info LICENSE preserved), onnxruntime MIT, ctranslate2 MIT, huggingface_hub Apache-2.0 (whisper-named subset classified third-party in ledger)",
+   "consumer": "production/ep02-voice-dec24/vendor-packs.json",
+   "consumer_area": "voice: faster-whisper/onnxruntime pylibs subset",
+   "entrypoints": [
+    "god-molecule-ep02-voice-dec24/pylibs/faster_whisper-1.2.1.dist-info/LICENSE",
+    "god-molecule-ep02-voice-dec24/pylibs/faster_whisper/__init__.py"
+   ],
+   "runtime": "pinned route + hash verify; subset only, not claimed importable standalone"
+  },
+  {
+   "id": "god-molecule-flora-fauna-dec23",
+   "files": 100,
+   "bytes": 107573381,
+   "tar_asset": "god-molecule-flora-fauna-dec23.tar",
+   "tar_bytes": 107776000,
+   "tar_sha256": "1694c4779cbc011b22b125493d531fe11eae4e22af3c182446995ce1c872b8eb",
+   "source": "mint.gg CC0 free models; polyhaven.com CC0; Smithsonian Open Access CC0; Khronos glTF-Sample-Models; three.js examples",
+   "license": "CC0 Mint fauna + Poly Haven flora + Smithsonian CC0 crab/mantis/metadata; Khronos Fox CC-BY 4.0 PixelMannen (attribution in GLB metadata + here); three.js Mirada Parrot/Flamingo/Stork/Horse CC BY-NC-SA 3.0 ro.me (attribution here, noncommercial sharealike)",
+   "consumer": "world/vendor-packs.json",
+   "consumer_area": "world/flora-fauna-dec23 + animal-rig-registry",
+   "entrypoints": [
+    "god-molecule-flora-fauna-dec23/pulls/khronos_Fox.glb",
+    "god-molecule-flora-fauna-dec23/pulls/polyhaven_models.json",
+    "god-molecule-flora-fauna-dec23/pulls/smithsonian_metadata.jsonl"
+   ],
+   "runtime": "GLBs consumed by world/flora-fauna-dec23 rosters via registry paths"
+  },
+  {
+   "id": "god-molecule-godot-physics-dec21",
+   "files": 29,
+   "bytes": 198768,
+   "tar_asset": "god-molecule-godot-physics-dec21.tar",
+   "tar_bytes": 266240,
+   "tar_sha256": "10a684b184a5420165dd3c8184317f3deaa166e2b601874f5193a60bda9ec3b4",
+   "source": "Terrain3D Godot addon csharp/ subset copy",
+   "license": "MIT Terrain3D Tokisan Games (csharp subset)",
+   "consumer": "world/vendor-packs.json",
+   "consumer_area": "world: Terrain3D C# addon subset",
+   "entrypoints": [
+    "god-molecule-godot-physics-dec21/project/addons/terrain_3d/csharp/Terrain3D.cs"
+   ],
+   "runtime": "pinned route + hash verify; subset only"
+  },
+  {
+   "id": "god-molecule-godot-world-dec21",
+   "files": 29,
+   "bytes": 198768,
+   "tar_asset": "god-molecule-godot-world-dec21.tar",
+   "tar_bytes": 266240,
+   "tar_sha256": "1d9c639e366f1c48faa9001f586dafab8226b8e42e613c9418639aba57c524c1",
+   "source": "Terrain3D Godot addon csharp/ subset copy",
+   "license": "MIT Terrain3D Tokisan Games (csharp subset)",
+   "consumer": "world/vendor-packs.json",
+   "consumer_area": "world: Terrain3D C# addon subset",
+   "entrypoints": [
+    "god-molecule-godot-world-dec21/project/addons/terrain_3d/csharp/Terrain3D.cs"
+   ],
+   "runtime": "pinned route + hash verify; subset only"
+  },
+  {
+   "id": "god-molecule-godot-world-v2-dec21",
+   "files": 29,
+   "bytes": 198768,
+   "tar_asset": "god-molecule-godot-world-v2-dec21.tar",
+   "tar_bytes": 266240,
+   "tar_sha256": "cf99a08c0d2a44c9174c9d8308b342080c5121c3d47db57d8a1387a126783632",
+   "source": "Terrain3D Godot addon csharp/ subset copy",
+   "license": "MIT Terrain3D Tokisan Games (csharp subset)",
+   "consumer": "world/vendor-packs.json",
+   "consumer_area": "world: Terrain3D C# addon subset",
+   "entrypoints": [
+    "god-molecule-godot-world-v2-dec21/project/addons/terrain_3d/csharp/Terrain3D.cs"
+   ],
+   "runtime": "pinned route + hash verify; subset only"
+  },
+  {
+   "id": "god-molecule-gta-nms-dec20",
+   "files": 8295,
+   "bytes": 648050206,
+   "tar_asset": "god-molecule-gta-nms-dec20.tar",
+   "tar_bytes": 664504320,
+   "tar_sha256": "03953c1bdb7213da06c7859ec40741ec5891873bd52e00a2af77c8dbdcda5896",
+   "source": "dotnet SDK 8.0.428 local install; github HGPAKTool + MBINCompiler clones (see git_registry); hgpak-venv pip/zstandard/lz4",
+   "license": "MIT (.NET SDK 8.0.428 + ThirdPartyNotices, HGPAKTool MIT monkeyman192, pip MIT, zstandard BSD, lz4 BSD); MBINCompiler LGPL-3.0 (LICENSE.md preserved)",
+   "consumer": "tools/vendor-packs.json",
+   "consumer_area": "tool pipeline: NMS modding tools",
+   "entrypoints": [
+    "god-molecule-gta-nms-dec20/dotnet/dotnet",
+    "god-molecule-gta-nms-dec20/tools/HGPAKTool/README.md",
+    "god-molecule-gta-nms-dec20/tools/MBINCompiler/LICENSE.md"
+   ],
+   "runtime": "pinned route + hash verify; dotnet/MBIN binaries not claimed running on VM in this lane"
+  },
+  {
+   "id": "god-molecule-inventory-pull-dec21",
+   "files": 524,
+   "bytes": 110231232,
+   "tar_asset": "god-molecule-inventory-pull-dec21.tar",
+   "tar_bytes": 111288320,
+   "tar_sha256": "40b6be726642ddd06ec60e3692aeabdc7080a6ecd45db43d472fc0b4ef3babec",
+   "source": "GitHub clones (see git_registry)",
+   "license": "MIT Sky3D/Cory Petkovsek, cuberact-planet MIT, godot4-oceanfft MIT, supersplat MIT PlayCanvas (LICENSE files preserved; Sky3D thirdparty texture LICENSE.md preserved)",
+   "consumer": "world/vendor-packs.json",
+   "consumer_area": "world: Godot ocean/planet/sky addons + SuperSplat",
+   "entrypoints": [
+    "god-molecule-inventory-pull-dec21/pulls/Sky3D/LICENSE.txt",
+    "god-molecule-inventory-pull-dec21/pulls/godot4-oceanfft/LICENSE.txt",
+    "god-molecule-inventory-pull-dec21/pulls/supersplat/LICENSE"
+   ],
+   "runtime": "pinned route + hash verify; addons not claimed executed (FFT ocean previously labelled not executed)"
+  },
+  {
+   "id": "god-molecule-leonida-upgrade-dec20b",
+   "files": 7,
+   "bytes": 14458150,
+   "tar_asset": "god-molecule-leonida-upgrade-dec20b.tar",
+   "tar_bytes": 14479360,
+   "tar_sha256": "4149de7e9a981a76c34486918b61e8a5aa0ab2e34ec03d5b8a2f3cf65bd6bc28",
+   "source": "polyhaven.com CC0 (pull json manifests preserved)",
+   "license": "CC0 Poly Haven aerial_grass_rock + industrial_sunset_puresky",
+   "consumer": "world/vendor-packs.json",
+   "consumer_area": "world: Poly Haven ground/sky pulls",
+   "entrypoints": [
+    "god-molecule-leonida-upgrade-dec20b/pulls/aerial_grass_rock.json",
+    "god-molecule-leonida-upgrade-dec20b/pulls/industrial_sunset_puresky.json"
+   ],
+   "runtime": "textures consumed via registry paths"
+  },
+  {
+   "id": "god-molecule-marine-dec23",
+   "files": 41,
+   "bytes": 62682783,
+   "tar_asset": "god-molecule-marine-dec23.tar",
+   "tar_bytes": 62771200,
+   "tar_sha256": "9cb811323311d135f8634c2b81612aeb07581d253b9a4bec22879cbddefdcc59",
+   "source": "mint.gg CC0 free models",
+   "license": "CC0 Mint marine fauna (mint_probe.json cc0:true per slug preserved)",
+   "consumer": "world/vendor-packs.json",
+   "consumer_area": "world/marine-dec23",
+   "entrypoints": [
+    "god-molecule-marine-dec23/pulls/mint_probe.json",
+    "god-molecule-marine-dec23/pulls/mint_koi-fish.glb"
+   ],
+   "runtime": "GLBs consumed by world/marine-dec23 rosters via registry paths"
+  },
+  {
+   "id": "god-molecule-nms-pull-dec23",
+   "files": 12,
+   "bytes": 45022,
+   "tar_asset": "god-molecule-nms-pull-dec23.tar",
+   "tar_bytes": 71680,
+   "tar_sha256": "a2f5b32fc506e9e7f7fa57a53ba00ecd563395298a423ed9d0f078c74001f412",
+   "source": "local pull scripts + pack copy",
+   "license": "owner-authored pull scripts classified third-party in ledger (no third-party license file); labeled vendor area per ledger, not claimed third-party work",
+   "consumer": "tools/vendor-packs.json",
+   "consumer_area": "tool pipeline: NMS universe pull scripts",
+   "entrypoints": [
+    "god-molecule-nms-pull-dec23/universe_registry.json",
+    "god-molecule-nms-pull-dec23/pack/MANIFEST.sha256"
+   ],
+   "runtime": "scripts consumed via registry paths; not claimed run in this lane"
+  },
+  {
+   "id": "god-molecule-pull-registry-dec21",
+   "files": 4,
+   "bytes": 31416,
+   "tar_asset": "god-molecule-pull-registry-dec21.tar",
+   "tar_bytes": 51200,
+   "tar_sha256": "8a733a5107a3b665dbbfc28910fbb4d7257f056cfc56a4457f9feddec08200a0",
+   "source": "local registry builder scripts",
+   "license": "owner-authored registry scripts classified third-party in ledger; labeled vendor area per ledger",
+   "consumer": "tools/vendor-packs.json",
+   "consumer_area": "tool pipeline: pull registry builders",
+   "entrypoints": [
+    "god-molecule-pull-registry-dec21/build_registry.py",
+    "god-molecule-pull-registry-dec21/landing_combined_dec21.json"
+   ],
+   "runtime": "registry builder consumed via registry paths; not claimed run in this lane"
+  },
+  {
+   "id": "god-molecule-pulls",
+   "files": 651,
+   "bytes": 160357056,
+   "tar_asset": "god-molecule-pulls.tar",
+   "tar_bytes": 161720320,
+   "tar_sha256": "31590a75a83f79960a2f1da55c7055512915ceb96a5728077d584d14161a3c57",
+   "source": "Poly Haven API CC0; benedikt-bitterli/BlendSwap CC0 ship; NASA-3D-Resources; GitHub Godot addons (see git_registry + PULL_REGISTRY.md)",
+   "license": "CC0 Poly Haven textures + 4060.b Spaceship CC0 thecali (LICENSE.txt preserved) + NASA public domain shuttle parts; MIT ProtonScatter/TCA Weather/godot-boids (licenses/ preserved)",
+   "consumer": "world/vendor-packs.json",
+   "consumer_area": "world: textures/ship/Godot systems",
+   "entrypoints": [
+    "god-molecule-pulls/PULL_REGISTRY.md",
+    "god-molecule-pulls/ship/MANIFEST.md",
+    "god-molecule-pulls/licenses/CC0-PolyHaven-ambientCG.txt"
+   ],
+   "runtime": "assets consumed by world build via registry paths; Godot addons not claimed executed in this lane"
+  },
+  {
+   "id": "god-molecule-soreal-quality-dec23",
+   "files": 29,
+   "bytes": 198768,
+   "tar_asset": "god-molecule-soreal-quality-dec23.tar",
+   "tar_bytes": 266240,
+   "tar_sha256": "79b6922851ff2c63ae4370e75abbaf273fefab709c2100359d787583b1da3728",
+   "source": "Terrain3D Godot addon csharp/ subset copy",
+   "license": "MIT Terrain3D Tokisan Games (csharp subset; full addon license in upstream, see git_registry pull-registry Terrain3D)",
+   "consumer": "world/vendor-packs.json",
+   "consumer_area": "world: Terrain3D C# addon subset",
+   "entrypoints": [
+    "god-molecule-soreal-quality-dec23/project/addons/terrain_3d/csharp/Terrain3D.cs"
+   ],
+   "runtime": "pinned route + hash verify; subset only, not claimed compiled"
+  },
+  {
+   "id": "god-molecule-wave4c",
+   "files": 71,
+   "bytes": 110133002,
+   "tar_asset": "god-molecule-wave4c.tar",
+   "tar_bytes": 110284800,
+   "tar_sha256": "55e07768017b082a241b819f21134915ebd5c6c0af89023be846b13a486ff322",
+   "source": "github chatterbox-src clone (see git_registry); Rhubarb-Lip-Sync-1.14.0-Linux release test resources",
+   "license": "MIT Chatterbox Resemble AI (LICENSE preserved, incl nano safetensors weights); Rhubarb Lip Sync 1.14.0 MIT test wavs",
+   "consumer": "production/ep02-voice-dec24/vendor-packs.json",
+   "consumer_area": "voice: Chatterbox TTS + Rhubarb lip-sync test resources",
+   "entrypoints": [
+    "god-molecule-wave4c/work/chatterbox-src/LICENSE",
+    "god-molecule-wave4c/work/chatterbox-nano/t3_nano_v1.safetensors",
+    "god-molecule-wave4c/work/gen_chatterbox.py"
+   ],
+   "runtime": "voice pipeline consumer config; model not claimed run in this lane"
+  },
+  {
+   "id": "god-molecule-wave4d",
+   "files": 8,
+   "bytes": 23131032,
+   "tar_asset": "god-molecule-wave4d.tar",
+   "tar_bytes": 23152640,
+   "tar_sha256": "80af86a2b5ccad5cf95ca5d7beba3d370101ff61b8275ea639c900a63863f754",
+   "source": "Rhubarb-Lip-Sync-1.14.0-Linux release test resources",
+   "license": "Rhubarb Lip Sync 1.14.0 MIT test wavs (duplicate copy of wave4c set)",
+   "consumer": "production/ep02-voice-dec24/vendor-packs.json",
+   "consumer_area": "voice: Rhubarb lip-sync test resources",
+   "entrypoints": [
+    "god-molecule-wave4d/work/rhubarb/Rhubarb-Lip-Sync-1.14.0-Linux/tests/resources/sine-triangle-int16-ffmpeg.wav"
+   ],
+   "runtime": "lip-sync test fixtures for voice pipeline; binary not in this pack, not claimed run"
+  }
+ ]
+}
