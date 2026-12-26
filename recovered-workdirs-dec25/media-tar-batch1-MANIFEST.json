@@ -1,0 +1,3791 @@
+{
+ "signed": "Muse Fringe",
+ "batch": 1,
+ "release": "workdirs-media-tar-dec25-2026-12-25-part1",
+ "repo": "mhvnsnt/God-Molecule-Show-Studio",
+ "distinct": 467,
+ "bytes": 2277102870,
+ "copies": 479,
+ "excluded": [],
+ "tars": [
+  {
+   "asset": "god-molecule-wave4a-frames.bin.tar",
+   "dir": "god-molecule-wave4a",
+   "files": [
+    {
+     "member": "god-molecule-wave4a/work/mars_frames/frames.bin",
+     "sha256": "a3f2e236ddb37d4cae06685221ad6914c329269a831184f0c28f9b58e6e1dea6",
+     "size": 1696368384,
+     "copies": [
+      "god-molecule-wave4a/work/mars_frames/frames.bin"
+     ]
+    }
+   ],
+   "bytes": 1696368384,
+   "copies": 1,
+   "tar_size": 1696378880,
+   "tar_sha256": "bb01bc3ccff7145cd40e329e40495a966425ec8dbe461f652decbb51b78f5456"
+  },
+  {
+   "asset": "god-molecule-wave4a-part2.tar",
+   "dir": "god-molecule-wave4a",
+   "files": [
+    {
+     "member": "god-molecule-wave4a/work/mars_wave4a_dreads.blend",
+     "sha256": "58f3b80f305f54e02ebf6a971b9d6282a769281231e686d3908fcc45881a3ddc",
+     "size": 25163973,
+     "copies": [
+      "god-molecule-wave4a/work/mars_wave4a_dreads.blend"
+     ]
+    },
+    {
+     "member": "god-molecule-wave4a/work/mars_wave4a.blend",
+     "sha256": "16845bffa2b8d59c57e9e116e6a70321630873e2454d1ff31e4e059b76e8d27c",
+     "size": 25153872,
+     "copies": [
+      "god-molecule-wave4a/work/mars_wave4a.blend"
+     ]
+    },
+    {
+     "member": "god-molecule-wave4a/work/mars_in.blend",
+     "sha256": "7b591da553fcbc8b48af3e718401eef60c0f72e5b0ffa7ef827114cacd36e4cc",
+     "size": 25140553,
+     "copies": [
+      "god-molecule-wave4a/work/mars_in.blend"
+     ]
+    },
+    {
+     "member": "god-molecule-wave4a/work/mars_frames/cols.bin",
+     "sha256": "5cef48ecc8073844952dcd921bbcb064b1cc93c990083efe335d9c953e84789b",
+     "size": 8835252,
+     "copies": [
+      "god-molecule-wave4a/work/mars_frames/cols.bin"
+     ]
+    },
+    {
+     "member": "god-molecule-wave4a/work/mars_frames/tri.bin",
+     "sha256": "fff6a74fd33c54df6b94fd808b6a7cb8eed1a4c62c1a103c858d58b2e1f09819",
+     "size": 4413948,
+     "copies": [
+      "god-molecule-wave4a/work/mars_frames/tri.bin"
+     ]
+    },
+    {
+     "member": "god-molecule-wave4a/work/mars_ppm3/f0093.ppm",
+     "sha256": "422384010e1320a28d8467f269be7e0d0bf8512739cdea310524b443dc8dc8bf",
+     "size": 921615,
+     "copies": [
+      "god-molecule-wave4a/work/mars_ppm3/f0093.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-wave4a/work/mars_ppm3/f0094.ppm",
+     "sha256": "9994495dcb37def65023599f697a0a3fda28b8dac03758b2fc4bb13fbaa8a606",
+     "size": 921615,
+     "copies": [
+      "god-molecule-wave4a/work/mars_ppm3/f0094.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-wave4a/work/mars_ppm3/f0095.ppm",
+     "sha256": "7b467f3f2cc543e921ccedbebce283d6553a76d9319f1f08f8f265f64f3c2dac",
+     "size": 921615,
+     "copies": [
+      "god-molecule-wave4a/work/mars_ppm3/f0095.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-wave4a/work/mars_ppm3/f0096.ppm",
+     "sha256": "02e035f2d17e5e990d69578d64dfe18e44b7eff4eed3b80ef46a4436375a418f",
+     "size": 921615,
+     "copies": [
+      "god-molecule-wave4a/work/mars_ppm3/f0096.ppm"
+     ]
+    }
+   ],
+   "bytes": 92394058,
+   "copies": 9,
+   "tar_size": 92416000,
+   "tar_sha256": "2393a93d17ea7c7f6c0a69ca53148ad95aeccbcc2a31e1e15cfbb707ed52151c"
+  },
+  {
+   "asset": "god-molecule-dec19.tar",
+   "dir": "god-molecule-dec19",
+   "files": [
+    {
+     "member": "god-molecule-dec19/work/k_sk.bin",
+     "sha256": "4b732e15fe0201c51f36896be5b3b1202570b145f8a7a0b4437fc7e3baed4cf9",
+     "size": 55434132,
+     "copies": [
+      "god-molecule-dec19/work/k_sk.bin",
+      "god-molecule-wave4c/work/k_sk.bin"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/splats.bin",
+     "sha256": "e8ca6f9336b67433a0037477b8545a08a67f08ae89fa682409283d1f51aac211",
+     "size": 35644256,
+     "copies": [
+      "god-molecule-dec19/work/splats.bin"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/god_molecule_world.npz",
+     "sha256": "4b18602dcfedcba790ec0c38b769fd34420eabaa9e68a017d002241c8b94c08a",
+     "size": 19602197,
+     "copies": [
+      "god-molecule-dec19/work/god_molecule_world.npz"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/k_tex.bin",
+     "sha256": "3e1a8acdc1481ca3b8a29857c0cd89066cdeeca22d534b49905e7dc2ec24ab12",
+     "size": 12582912,
+     "copies": [
+      "god-molecule-dec19/work/k_tex.bin",
+      "god-molecule-wave4c/work/k_tex.bin"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_v3.mp4",
+     "sha256": "96c9a328656e19248b02a5433f65e52cc32d143ce3c8acf52edba6468ebbf777",
+     "size": 8096155,
+     "copies": [
+      "god-molecule-dec19/work/dive_v3.mp4"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/k_pos.bin",
+     "sha256": "753b19630af97a67184d00ed7244221cb192d61045bc5cd856c46f4f8a96d95d",
+     "size": 6159348,
+     "copies": [
+      "god-molecule-dec19/work/k_pos.bin",
+      "god-molecule-wave4c/work/k_pos.bin"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/repo/world/godot_streaming/proof/god-molecule-wave4b-nested-world-streaming-dec19.mp4",
+     "sha256": "6def90c7c7851cc8f6d3ffd08329203817967d5e1ed27dbf6eb7fbdefd267b04",
+     "size": 4702447,
+     "copies": [
+      "god-molecule-dec19/repo/world/godot_streaming/proof/god-molecule-wave4b-nested-world-streaming-dec19.mp4"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/k_uv.bin",
+     "sha256": "5564a2ba68c2890b0420f7a3c2d5a6c7666b4ded0b29d7c5c10dd5763827c996",
+     "size": 4106232,
+     "copies": [
+      "god-molecule-dec19/work/k_uv.bin",
+      "god-molecule-wave4c/work/k_uv.bin"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/k_w.bin",
+     "sha256": "5484208a1cd7fdd522815e9a2f301a6a7f615d919da52f0552a61b46ec93a41a",
+     "size": 4106232,
+     "copies": [
+      "god-molecule-dec19/work/k_w.bin",
+      "god-molecule-wave4c/work/k_w.bin"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/k_bi.bin",
+     "sha256": "6bda601e87087bea47f2f0f8f10b0e57a3a74f50b62ed0fadbf9cdfc984b2a2b",
+     "size": 4106232,
+     "copies": [
+      "god-molecule-dec19/work/k_bi.bin",
+      "god-molecule-wave4c/work/k_bi.bin"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_mesh.npz",
+     "sha256": "16b2998974f77ad8ab4979fde299d8ac281e5ed7c354a84455e220d418dcbb0b",
+     "size": 3587082,
+     "copies": [
+      "god-molecule-dec19/work/kevin_mesh.npz",
+      "god-molecule-wave4c/work/kevin_mesh.npz"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_color_small.png",
+     "sha256": "091cb65a460c84d8b31ff84abd8854f48e052480b497d044da5b9edb65486621",
+     "size": 3047243,
+     "copies": [
+      "god-molecule-dec19/work/kevin_color_small.png",
+      "god-molecule-wave4c/work/kevin_color_small.png"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/k_tri.bin",
+     "sha256": "b7aab268790a0578d620a8e72c72b61ec0c0a6f5d61ccddb698f45fd23d6ad09",
+     "size": 2053116,
+     "copies": [
+      "god-molecule-dec19/work/k_tri.bin",
+      "god-molecule-wave4c/work/k_tri.bin"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0001.ppm",
+     "sha256": "78e3b1394fc5843f84f7166595c836286a85489f5e6fc63dfa2f936af75575b4",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0001.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0002.ppm",
+     "sha256": "1a0661aef7c76c8bbd6f97b4e2b5963a9cd65fd51eef546114e464a6e1734080",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0002.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0003.ppm",
+     "sha256": "b5ecc4955d43225eeb2946aadca85cdacecae7becb899e71efe6cfada1cd4938",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0003.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0004.ppm",
+     "sha256": "ad5b2260fbe8250218ffa30bbe9436159f1020d2b30a4c7f383d165a2e186c33",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0004.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0005.ppm",
+     "sha256": "5e8919374de5c82306f324fdece72a1b99f4822fab45a9f769fbb851cc44a1d4",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0005.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0006.ppm",
+     "sha256": "5661246122e0b2490e856e8e38ad385fcff09f99b6b47dc82d98a479e40cf1af",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0006.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0007.ppm",
+     "sha256": "87ee6a2301936914f564b61295cacfbf45dd6b413f40ee47839da6971926d0ca",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0007.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0008.ppm",
+     "sha256": "2ee31e8107f696309135e2b62fa3520d1476b80da108206236b6acc1addf8fab",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0008.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0009.ppm",
+     "sha256": "aaa47c87ca5ad3006e74481e0830f9d5c4000d01471ab50b9b2bdc901c3bf067",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0009.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0010.ppm",
+     "sha256": "f6c14bd1de11051d267e7d5464d293fffe62870a42a3f07181b7b15d573e992d",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0010.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0011.ppm",
+     "sha256": "fcdaec65dc8f65361dfcfee0b6393e0523afa698574d9460288edc13eb2caf93",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0011.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0012.ppm",
+     "sha256": "1aff732fec359fda934ee1b4cd61ba8710324697360a45de6df4209a8155582e",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0012.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0013.ppm",
+     "sha256": "ea2857cc778eed1ba262215b8a884cbbb3e64dbf8bcf9005886d889296399e26",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0013.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0014.ppm",
+     "sha256": "f66f275d6c7b643b29bf74b709ddfb456ee2062819f03273b26da3fd79500867",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0014.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0015.ppm",
+     "sha256": "c21ed01aa100f1598167434ac310c11f394c7829a7dddd08feca3a053e73fbc9",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0015.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0016.ppm",
+     "sha256": "5b24ab4cbf063e14ff7a3df265594760739906333a1c02273c899136fc2e115c",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0016.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0017.ppm",
+     "sha256": "c48f9561085f93ce356c2b76862043b4469cb083e4497b61217019984217d34e",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0017.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0018.ppm",
+     "sha256": "b2ebaafc24ea9385636e6983c850e7b472fd17f815a8b275512aa2b0e9972c79",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0018.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0019.ppm",
+     "sha256": "0f2b2b795eef3079c751bc626584864eff2eb8c087dd5882f7b8f73101673394",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0019.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0020.ppm",
+     "sha256": "46adc042e31eef7807ee7a4fc288b62ab2e8dad5fe1b8bb345a4fb412e14b4f5",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0020.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0021.ppm",
+     "sha256": "6dce30fb9fea86434d20715f7c738a838d0b200877a26d9444df53887a56c8fd",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0021.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0022.ppm",
+     "sha256": "6d34c9d1663a59b193d34806b83d5271949db49e30e080135c4cf42ef89c76ac",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0022.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0023.ppm",
+     "sha256": "80d3233c29db0e43b2b6f37ef4dcc7202d5a38954d9cc0f1d458f0d71719ac13",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0023.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0024.ppm",
+     "sha256": "c6d2e6b4c23f4f0f5a1c7b25cb3d19f3a4fb4d04f29b8de16d166d2569e0aeeb",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0024.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0025.ppm",
+     "sha256": "5f1ce7bfbd736c485128acc3cb732d6b01f657ed266f574191f01b7e7f357009",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0025.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0026.ppm",
+     "sha256": "1cc13f68e47d3ad6555c67989f02f478006b12f32529ad6a1bc33c4abd678bf6",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0026.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0027.ppm",
+     "sha256": "bb97fa6fceffc08aedfa759aac9c3959672846e9f3be4e485ae6cb01d5135ede",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0027.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0028.ppm",
+     "sha256": "7703bffea1d4c9b33110ea81ff1973df7f57cdc67969c381f934a3d77c17b444",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0028.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0029.ppm",
+     "sha256": "b70abbf74d214ce08e2b32fa1f07c546fc85ac1aa1079c930cc8d30f7d7666b0",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0029.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0030.ppm",
+     "sha256": "54bdb7d3a8116d69218f269b1ca8448b7e94c865070535a4891b44d4ddf63895",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0030.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0031.ppm",
+     "sha256": "d16d7986e4720d9fddbe98b648f5fca7c115538022f5d6487a6961c12aa0797e",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0031.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0032.ppm",
+     "sha256": "9c55d64567db19a2572996e9c18b6f4b740c61fe435af533a73637bfa6ece1b7",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0032.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0033.ppm",
+     "sha256": "2a2c8d9a1ab4dbdfdec8a45966d15fdc6d8df082e1be6d87da91b3e478b21402",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0033.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0034.ppm",
+     "sha256": "874762c8cd89407d059e295777d498d064f0b5c66ae8cf321f9e313225604edd",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0034.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0035.ppm",
+     "sha256": "fc677407750f35656aed9e4c8f80c98b0ea525cacf52e4c802f010f32d2c8b80",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0035.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0036.ppm",
+     "sha256": "896b35fbda55b28b470cea7ba2888067b71fad951d14ebf550ce1b08e2bc274c",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0036.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0037.ppm",
+     "sha256": "f24dc4bdfa1d6e4fd57114788bd20cc69b09e0a5301ccebc081212c09ad82d00",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0037.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0038.ppm",
+     "sha256": "64c26869cf191b122cdf41634d00ad1220cbb59ccdfb86b0804b2af44b078853",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0038.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0039.ppm",
+     "sha256": "3a70a142da83909ffb87f67c3b56e0f69e7f58fcc1e1e683c0743116779d4801",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0039.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0040.ppm",
+     "sha256": "83b57ba08a8d1b8c341eb1bbfe5d1c62d3c897e59d04e65ef07e26a0bd0cb29f",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0040.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0041.ppm",
+     "sha256": "e3aae21b8f882bdfc9c8c166ccbc4ecf626c5dddfc08bb1c273f98e1309b471a",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0041.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0042.ppm",
+     "sha256": "de4d4cdf584e3f23e4468940a94567f41d81aef3f46c84c030aefabfed5612fa",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0042.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0043.ppm",
+     "sha256": "dc78c5b9bb7804ef08c8812dfa3c0662aa5f43ffda5df77d62c7681ceda8e53b",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0043.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0044.ppm",
+     "sha256": "59ead51da31fb7232e948b9d1744d973989e0de045b324c0c68af816cdd13adb",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0044.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0045.ppm",
+     "sha256": "9139f6fd8bc508e6bfb771e5791bf3d5521a25ebac556e4c8cda88efc4f33613",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0045.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0046.ppm",
+     "sha256": "a40e56f9a08f5e2b178b9525d193568e2cb257679c5635847549bf89d901669b",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0046.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0047.ppm",
+     "sha256": "a169130c74477c0b3e8ee3cf19faed06851fa649c31f33c3fcd12b0fcba07bc3",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0047.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0048.ppm",
+     "sha256": "cfa35e3ad645119321516cfd551e7ca24c2e1cc0f796976c0333654fab50b5ff",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0048.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0049.ppm",
+     "sha256": "f46736ee105b38851e765590765b3b8dc802ab1111565898d380880d6d6ead61",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0049.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0050.ppm",
+     "sha256": "4d91ced518d1cec61df15a1d6aaa28184b7c7555dcd3063454aa4f89e9f32576",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0050.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0051.ppm",
+     "sha256": "68c901b809e29824ab4165d318df1fe6a68c241134531d0511fac1e659f95ec3",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0051.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0052.ppm",
+     "sha256": "93de32d44560e5d36e45a063fcda9d26c2efe84a7e71f20d6b3c9a43f13d6bae",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0052.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0053.ppm",
+     "sha256": "ddbbd7ced38c68e56a1061c59c387880f46f1c08eba48614352e2c89534111c1",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0053.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0054.ppm",
+     "sha256": "ccef0dcb69280bc327344bf43a48d3cc99826fce99b34f716160bbf5e3e0f22f",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0054.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0055.ppm",
+     "sha256": "90818b2bae241416059db0ffa324cf3151e558ec12656eaa2ae7754c829ffc6c",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0055.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0056.ppm",
+     "sha256": "5ffb3660379d3b5abe2a9978998005e387f35b56771a99ad3d451f88d4404d43",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0056.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0057.ppm",
+     "sha256": "484a8da04f291e2ff833513c635c4faa0eacdcfc069429f723b20b2f7c1e5430",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0057.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0058.ppm",
+     "sha256": "1fe97e0e55e30341b3bbdeae9bd4a1d5033f94d2ad2b37b5b07e69b187dd1011",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0058.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0059.ppm",
+     "sha256": "46763e713070c66ab20caf771208935b355dd46fbcc64426d4344a894b9bcfe8",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0059.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0060.ppm",
+     "sha256": "a4c1534ea426217c7171f83a8668b0772a3e7e8f764ebaa3d0470adc0676ce5b",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0060.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0061.ppm",
+     "sha256": "5ea20ced1660fb6fa34782a9d35c2e8074becacfcf2a68d0bd6220a06f86ace0",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0061.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0062.ppm",
+     "sha256": "49a50fdf1c3c8aec574ea149dca3c72153c1f453ceea0e244a558436bbcd2765",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0062.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0063.ppm",
+     "sha256": "3f14ef228f290c3a2d83dc4db72599565fc0e5011c49d39d44af9855f1345337",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0063.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0064.ppm",
+     "sha256": "c3374c2f7bcae2df21c4ccce302d5476c8e1b024aa4792c582cc67e805f9087a",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0064.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0065.ppm",
+     "sha256": "4adca40cde91dc2ebfc75de1d9ce005dc847be3bdf685cb507d0ad9aef20a77b",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0065.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0066.ppm",
+     "sha256": "b05c78980dac8050a22bed8227b4063068e57783b571c19faee56ca85066ad07",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0066.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0067.ppm",
+     "sha256": "aa72734aa2999c162d7a375084d6dd612468b6484ca2a719f390f1a619b6e5f8",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0067.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0068.ppm",
+     "sha256": "f097dff5cda041f916614b53fdb9f68ebed622710903dcfa6f8486d23d9b8b33",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0068.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0069.ppm",
+     "sha256": "615901de6887b4f8b55f2a998e51cd87d35eaf427cff0d23546739d93b027bf4",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0069.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0070.ppm",
+     "sha256": "2e00851c12a4588245318936cc6cca54182dabd7aaf8a4b2481e96b2f30c224e",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0070.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0071.ppm",
+     "sha256": "bd804d7df519cd2ccb8331162e806627d377f5ca3cb660bc6fdb6b784968ccc3",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0071.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0072.ppm",
+     "sha256": "0d5e8586d274d2985a59861b210fcdb66f603e0ce99019b6df7242c29b73d6aa",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0072.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0073.ppm",
+     "sha256": "1b3a97b35fc148a88874afa87bb554915d0f290fff5bfbfcef3b8f3cf5c224fe",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0073.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0074.ppm",
+     "sha256": "3896b295b7720b6da2f84e121119338366a2740aac3166c4d3fca7a69c12faa5",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0074.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0075.ppm",
+     "sha256": "4b35c811ac002c32e7e3f8d34c1f0bc1b59d8b257e5f6da6656c9c43c1e75deb",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0075.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0076.ppm",
+     "sha256": "d8df49966fe6a8685551d898cd423cbf689bd68ff05887a9bda4a6131aad705b",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0076.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0077.ppm",
+     "sha256": "e986e977aa67dc3253b1643716668584b29035069d9af3a47bd5616e3cb6e30d",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0077.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0078.ppm",
+     "sha256": "b15c752707a4fb61f51c88ff05473653d3f791f73ae31e23e978ebd9b5a99d5f",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0078.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0079.ppm",
+     "sha256": "52a4883be27a50c5fda12eaabb714855e64cb4fd12e18dbb7dd223d31f7612de",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0079.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0080.ppm",
+     "sha256": "51829db6915bc0a2684ae188b50a03559cfa813008e44c6d8157e61c759e4869",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0080.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0081.ppm",
+     "sha256": "b30d21bd8d8a6a7fda26f4d2f292cc7af2981b77dc78578fa8ae291881008e48",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0081.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0082.ppm",
+     "sha256": "4058f1d8acd682b50eacaa66f44b90ce9ee0617cbebe797c79f9ec3678dedbc9",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0082.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0083.ppm",
+     "sha256": "bc0279fb5f999f043315ffb55d6de5d6ebaf672be279f283bcf1e9fe98974c2e",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0083.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0084.ppm",
+     "sha256": "a97ec76f15a03a8955edb60261c165feeeab73ac83f28df9edc564b0f989109a",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0084.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0085.ppm",
+     "sha256": "89afe8f5f7da6c28eb5242c554b1352aa8cbde83717b0d9d1e888a90591aba09",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0085.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0086.ppm",
+     "sha256": "9b0ce8dcbb58bd21baa5aad04c7bf698a60930a0d5178f4cc32f3c31486b46cc",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0086.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0087.ppm",
+     "sha256": "d3ca8fb6e0a666da4834e3f565d86a3daf8efe1d545844131484168580d9fa7c",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0087.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0088.ppm",
+     "sha256": "d7b1db8e0954c69b4dfa20bcc4596f5c896fac95f82902097c8c3b8cedde1b18",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0088.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0089.ppm",
+     "sha256": "823525aa15a223577222453dbb47ae3c92b7822a9f92d603a54ffa4159a0f675",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0089.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0090.ppm",
+     "sha256": "badf1b9b36a33c45d8462913b80fddbf4fa9beb5c331ebaa9bbffc4ec862ad9d",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0090.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0091.ppm",
+     "sha256": "2942a50124feab241820a6491b096942ac718f577f24e842de8869212786d70c",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0091.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0092.ppm",
+     "sha256": "0d7399726beca6c8eccaaa642b4d12d63cfe292c17645b14ee4d00c641eec44f",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0092.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0093.ppm",
+     "sha256": "9c37a7c1e3f0d04f48aef7471c6e3bce283476615a0bc6acab22ba238f77270a",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0093.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0094.ppm",
+     "sha256": "3dba8ffc50d48edbe4719fbaa04e0b62c9d7adb33190ffaaa1ee440a66d7a177",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0094.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0095.ppm",
+     "sha256": "cc1b94bbc90167907501fe8ec011a8088ead660094fe302435ae18a966c2bef0",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0095.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0096.ppm",
+     "sha256": "a4619993d38fdd1cabc696a45dd8b2d011107aac5541a719fb0328edc1b47195",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0096.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0097.ppm",
+     "sha256": "93e520343b05b51931cf40bd50f5036b9221a2677a178cb7289112415b2eaf04",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0097.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0098.ppm",
+     "sha256": "906fda5b51cc202666f5157d3ff1b0514d527864ae5747fd09323c28dbce1f2a",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0098.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0099.ppm",
+     "sha256": "2a06a396fc1bcd9a6576de0bc53fdc0022ca39b26091399e9721e4ee898cf71a",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0099.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0100.ppm",
+     "sha256": "a506f49648df5a9d36bf473e3db3f584f531203adc12ceba9e71f662e9a4d61a",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0100.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0101.ppm",
+     "sha256": "8033a00f43b15f86a46b572b1b0a0fdb2719462fe367fabbbb07f44bd8badc06",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0101.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0102.ppm",
+     "sha256": "7b4b057e3035f1ca4e7f1a18eb2c84da327ca0919a9b7c42e70b18d6367fa895",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0102.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0103.ppm",
+     "sha256": "76057494206f54a46de8085d0758e879522f031bf0f07ae03e0c43a16872e4d0",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0103.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0104.ppm",
+     "sha256": "526df0041eddd2eef977dc6badf43f0157d0824177381fdd7589b6022cab7a36",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0104.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0105.ppm",
+     "sha256": "60c7b6d71ab5b8f42fd4750509e1bd350d6c8c02b0825aa16ded55c87902411d",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0105.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0106.ppm",
+     "sha256": "b305138e9e006245ae5a0834b7c2f2f0b201735e092cd428988574774283cf58",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0106.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0107.ppm",
+     "sha256": "a12ff3e2a38bb9d25ac3417ab1195d037330aa5b0e9beaec8e192bc5ead9f2b9",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0107.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0108.ppm",
+     "sha256": "5edf6ea4e387d57fb2f04df41df4a0ef4cec2d9ac573f383bc91565dff233606",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0108.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0109.ppm",
+     "sha256": "15fa5ad4e7a94f6fe2fbd223dd2a667f85485a8714cf95f72f7d4a639d7dcca5",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0109.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0110.ppm",
+     "sha256": "f8e5a4a4e7c31e1781ee875364b37787daff7d7a341724bd0ccbad5ecdad3fc5",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0110.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0111.ppm",
+     "sha256": "001c984382effa5da2e9b859ee111ae166619498313144390b10c93a7379edf3",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0111.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0112.ppm",
+     "sha256": "3db4b57f05291abf0c9818b4917bceb663393f91aaec7b2fdc51793807038a1e",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0112.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0113.ppm",
+     "sha256": "f70d3ee2bc39e5577e4ee39abdbe20a7e22095c580bafa254067349da2d34c33",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0113.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0114.ppm",
+     "sha256": "fd5f67fed7b28bd9688b99c90317e3c7d75d21ad55e1335288871d4419863c8b",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0114.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0115.ppm",
+     "sha256": "ad50cd52ef2168451131e5323100bd36b3741a84c82071051483d9443bf7bc39",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0115.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0116.ppm",
+     "sha256": "993934892290f1c7d138c0271e3279b72f2255421d59ef2663d6d12360e654db",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0116.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0117.ppm",
+     "sha256": "a46a45229ba0fe6ba956d422227006ff3d6db9ea25ac6267833dbf66cc8eb4af",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0117.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0118.ppm",
+     "sha256": "9cee7206819336404d826cdcd7fae9de08b7306e21ccbf1aa5892a2a8463fe74",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0118.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0119.ppm",
+     "sha256": "f4f7f9185364936a15cfafbfb94d3980a752c7c8df275b72aa7967b091dd7411",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0119.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0120.ppm",
+     "sha256": "abae990b9ad86f3ddc6b6a29d0392febe3ad673baa4eb29eb718f639fb586806",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0120.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0121.ppm",
+     "sha256": "e6c09e86f7e69a8d19747ab43075fe432f974df9d9694d57450cf8a1bb32d4bb",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0121.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0122.ppm",
+     "sha256": "7a248fe143bddc620e650f28658c367f327fc3da7e2aea99c733697690900180",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0122.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0123.ppm",
+     "sha256": "b59dfa9e98ade69a7d63d6fc2821ee746157d8ac4c83c80b4f83947793ed837d",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0123.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0124.ppm",
+     "sha256": "017e3ed33fc39dc81799ba16552e0ed6761ecb68460f22d69aa0d1ad79286d7b",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0124.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0125.ppm",
+     "sha256": "a9be5883293f74bb63525d98c6012f7868b83262c7e3ff2d5d5f26278763d60e",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0125.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0126.ppm",
+     "sha256": "f727d777cd0a2c731b13c3fe85fba01018fe1c59a13df40613482cb4ae53de53",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0126.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0127.ppm",
+     "sha256": "7c2fe4188d1aae11f6b693f47b149f8117ab5ca6fb315c7f6b6b04d79d6605ef",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0127.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0128.ppm",
+     "sha256": "d9d5bcffb3b1f1b3abbae537e3a77bfefef291b54c215ec5b506178e6be5e3c0",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0128.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0129.ppm",
+     "sha256": "0c6b282f7d08f440a839042cf1bcd41384b81caeb357828cfad2b944565138d5",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0129.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0130.ppm",
+     "sha256": "d6ff9ed0c2b47c25841b5aebf145e38bb6481412bf2bb88740d9daf4870ee2b5",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0130.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0131.ppm",
+     "sha256": "5e295fd1e06b71d3f5cb7b5826601acc75b6b53a7ee1aa133ac082d8a53a3f09",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0131.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0132.ppm",
+     "sha256": "3a2eff149c3165ad0aff35f965e8b82bf6c0e45643fb26e656219ee031464367",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0132.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0133.ppm",
+     "sha256": "cebea9991eca2a3870b2e54f6065949fd932f719d1cdfeca8ee630a3d0f4951f",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0133.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0134.ppm",
+     "sha256": "0aff04843e8b733c1988deb94dbec38d80500c0d89e63716b54b22a1e7e4fc1a",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0134.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0135.ppm",
+     "sha256": "b5b9de1c00387ae499981a9faf5e7012c2cab83a7601f119d65a81905ff1b0b1",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0135.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0136.ppm",
+     "sha256": "84517d369f8fd1d48c33f6d1f843e4d32d76e212dd6b33859e7872ec88924a0e",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0136.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0137.ppm",
+     "sha256": "c999b3aa562f520c844ac89bd56051d59f014b02fdd3c8f93f8240d8f538e3b6",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0137.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0138.ppm",
+     "sha256": "3337f28bd9a6764c032f44eccd0b804c3eae4994a0d9ec26c8cb9cc446a526af",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0138.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0139.ppm",
+     "sha256": "b1d7a7286692d1e0c35a680f0fc534db6603e5a2a1c9b4f4b8da7d9ef9803823",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0139.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0140.ppm",
+     "sha256": "3f8b30dd98567ba162c9205e396c65a7ad972bc8f871dfc2d4b2b3a71981bc8e",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0140.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0141.ppm",
+     "sha256": "68ad9f22a504cc25b4ea876375c74565ea8c4d989f90294a3165ffb0ab70affd",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0141.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0142.ppm",
+     "sha256": "f791d451b1268b7705b9fb0cf530463097e0a8475893fa10f66ad35260badb4d",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0142.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0143.ppm",
+     "sha256": "47eb1a5aa2501ece6a3829957c8449e8495a999f6de1a9fb60f1276be9a8d44b",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0143.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0144.ppm",
+     "sha256": "7ca5cb7f92aaecdf6b043db942554c56fc54be1cce66f7fd584f5dd605b4466c",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0144.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0145.ppm",
+     "sha256": "8e167384212cfb452dc360177f4de482754858d12dab8579177b781cf55ecb63",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0145.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0146.ppm",
+     "sha256": "cf3dc2a5799d6401b7a8ad6eddacc171bed1682b9bc00d71fb3f97a2d89ce2cd",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0146.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0147.ppm",
+     "sha256": "1f8387cbef798f2dbd97bdd0b3d14afc863a7cc5503d6a2bc6180fb438793682",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0147.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0148.ppm",
+     "sha256": "b0dde0d52457ae9fe186ce47c1414a527bbec20ab00fc66fa44097f7a1951d5a",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0148.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0149.ppm",
+     "sha256": "c0605de35e13d4890d59fafba10a7de4172515ce9242c530b2a6b8c0cb2f7a89",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0149.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0150.ppm",
+     "sha256": "2404530c0a4cfb5fb2e41fc2c30a0cc3dfe53c88e5bb492068dd6a82e5736986",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0150.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames_out/f0151.ppm",
+     "sha256": "a6a7f2111cfe05944340d647620b96a71fed5a37b575e985fe1f625b72ee5e0d",
+     "size": 921615,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames_out/f0151.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0001.ppm",
+     "sha256": "dc4715a86f34b42b1a28119eed404916940b23e5a2caf79889a66daf246f33a7",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0001.ppm",
+      "god-molecule-dec19/work/dive_test/f0001.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0002.ppm",
+     "sha256": "4fe7f3311ee2e52c527f232139287e7f426f1a8067bfed72a6cf25943ddf995a",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0002.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0003.ppm",
+     "sha256": "e98bc59d03f47c3b2b4a315b6cc12f3afb00240d3868382398b5dcf6422d1f98",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0003.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0004.ppm",
+     "sha256": "5ec5bb42ef9f57e00cea80dbeb10359b3e9081394ebde639c5f2dc51e72cd45b",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0004.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0005.ppm",
+     "sha256": "6a41bedd286d7b134479d4fb9507b3ba17077de924f89b025de85a3ae2ef44ff",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0005.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0006.ppm",
+     "sha256": "442f442372512b47a6d4003ec559c540f88d5718d815abe6aed871564b071b0b",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0006.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0007.ppm",
+     "sha256": "c4551362c172139478d5f574fb306d62cc74dc9e5f9411345e530978ceb1f56f",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0007.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0008.ppm",
+     "sha256": "c307426eb8a3dcdb7713160d25a52ed1b466e86ba92f9e3ed44676e99f1d7e94",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0008.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0009.ppm",
+     "sha256": "1918b31b9c0e8a6b482981c7bac8d349afc9a552233505e3202d778b88935638",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0009.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0010.ppm",
+     "sha256": "b110e3cd3d02d56954134f7a2bdc8578023621ebe1f416f74d9679bd30c87004",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0010.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0011.ppm",
+     "sha256": "8b5e357ae5324ca2b84c24eb9866fd6986b603939e6aa6ea14632a7774db2d0c",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0011.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0012.ppm",
+     "sha256": "4edf8e2bf6d62da59fc819fabf7a4bc4384edc84c5e9c22733bf5f12eee9ea36",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0012.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0013.ppm",
+     "sha256": "9fd0c4e785d7d150fc3b213e733d41459a1c6b7dae8aec30e768dc03f6647c97",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0013.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0014.ppm",
+     "sha256": "4359d2b1e1fff03bbb5b6547b9e33b54921c649fb67c860ec595b885804ab39f",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0014.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0015.ppm",
+     "sha256": "500502a1df0192bb888d0d17e3ddae3cb342f56c002ef5bcd73728db957b6895",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0015.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0016.ppm",
+     "sha256": "95b92a027d08a85bf8cd5187d0eba9ca93e0b5b65e20b3d44f83edd127132c7a",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0016.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0017.ppm",
+     "sha256": "77687840de7aabf482f564a7d0d465d5c816de044750f58f098ca8d0fa8bfe38",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0017.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0018.ppm",
+     "sha256": "462a05f739aeb8449b5fe8267671e26fa103d3113ec5de630d489294f847461f",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0018.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0019.ppm",
+     "sha256": "f5f482a1d5ae71326d6aef816d57df6050b3e355efa822d51303d7193a3f3e35",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0019.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0020.ppm",
+     "sha256": "a52e71537feacc7fdbbe0269c0f3cfa0fe4e92cda61def589cfe19adf71a7d90",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0020.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0021.ppm",
+     "sha256": "ded8c76f9c642bac4219bcf203cc01e84c3d10654d68b73b460a303b0fbc738d",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0021.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0022.ppm",
+     "sha256": "4b9ea18d429da46e92a042a13f4de014119f81c302efcb1caa1417e95acd5a8a",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0022.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0023.ppm",
+     "sha256": "7b365285d20701d491eca03256d74edfe82de769da43c65bb4896b94fed6beb2",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0023.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0024.ppm",
+     "sha256": "633e14fce2d35f2a056eac56cdad665f0f2b5129bfffa872782604f270f05bbc",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0024.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0025.ppm",
+     "sha256": "2f67d11429f5fa6a844ef9cf5e140860216efac5b571e7bdef515cfcec471584",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0025.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0026.ppm",
+     "sha256": "8581491cace8d70d1fb521ebf7ad1cba6b735c95577818dfc4fd5ebac584bdf8",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0026.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0027.ppm",
+     "sha256": "865608f4eee018bf5eb96c72186009d3b9db196f69d32553980b62775e41c966",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0027.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0028.ppm",
+     "sha256": "3e0f5efe4db277a0fc67cf66199ca885e80019c8224be426894ff86d41f96a7d",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0028.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0029.ppm",
+     "sha256": "66593c981431a34e160e22cbdfb5df3382ad3866f208bdb45a823bcdfc02cad2",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0029.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0030.ppm",
+     "sha256": "b27868e354d293f83c7ebcabbf65f4ef8b12bc1826cd17d26421741eabcc4e17",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0030.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0031.ppm",
+     "sha256": "180ce7598fb359948389fac6bdd1421d7ab2ab3f068db902b05788ba4ad1037e",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0031.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0032.ppm",
+     "sha256": "0aec5b11b3f77eb7f3e6643fcb34420277626deef7e71d6fe152dc683334cd78",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0032.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0033.ppm",
+     "sha256": "d12734ec7a01025d648023d9763a1e61264b12222058fcf74454cab09567854d",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0033.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0034.ppm",
+     "sha256": "9f8cf436874f5bd7801cda4cd56995cb58e4f237561990c9a608e13fa50abe02",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0034.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0035.ppm",
+     "sha256": "ae88859c11bf5143fd54c653c1d0617863e1fae51715c1d3794375172d93d91f",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0035.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0036.ppm",
+     "sha256": "ef0d9637e2d0816800adc505942c3ab17c6f9d933302c6bb792d706774422617",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0036.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0037.ppm",
+     "sha256": "cade167a32c68da9fff5fed4f512dc01ee5911a7eba028d2439ab042d89db865",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0037.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0038.ppm",
+     "sha256": "4ed5d53ed401cad9d53b5e86fbb218eba60d6c9064889c1398ebaac978d0937f",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0038.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0039.ppm",
+     "sha256": "9ccdf3b88bea4e781db01b35238299f99f6a6c03f9ca5be046cb7ef270a02762",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0039.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0040.ppm",
+     "sha256": "ad6015bfe07eb56e5087709d55b6fbda9005cc824b8f9c235ed527c3d999906a",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0040.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0041.ppm",
+     "sha256": "99f210b7487e39be0d9718d2379d3af3d79a0b2957c7cc540c44be64f62e0b32",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0041.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0042.ppm",
+     "sha256": "81926f2f81359c011e3ec3e81a3a2e2a3ad1eeaa25b73cbc469aae2d357c33bd",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0042.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0043.ppm",
+     "sha256": "10570f945629b4f2dc125c6d7a3f58a05d0e8c89adba7eb6feef2f97fe761e29",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0043.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0044.ppm",
+     "sha256": "622d3dcd01c3c3f7b48c9b4e269de9730d0f87411c5a5dd748d1a831d324b383",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0044.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0045.ppm",
+     "sha256": "f6335bdef56ddc26bffca2722a06de51130f9e5afd60fdbd0dfc4ff8a0b7bf52",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0045.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0046.ppm",
+     "sha256": "5e02ef6ad10831de99d49ed8170e7edc3f0186f68482ef7a45c4f5cdb434ea80",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0046.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0047.ppm",
+     "sha256": "a1e621bfd502b47e0714fa029b537cf7ef095353d896e68f28ab618032bf6246",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0047.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0048.ppm",
+     "sha256": "3bcc2d3c0c9fb5797a8cdf7d88d7b629d9bf48860e5475329f082587132e5509",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0048.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0049.ppm",
+     "sha256": "70b2b6a975c959d7ca502c6633695999a7c77449b290f8b0b6a106fd26913aed",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0049.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0050.ppm",
+     "sha256": "f54fc1fcb32bb51f4dd1b594bb86aad61785e04cffb01f9f15d782d415a02e1c",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0050.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0051.ppm",
+     "sha256": "5e9dcbdf858ce4d07df1e65f8dfcf858a2410cb983bea3795d7d1a898ce1cf7f",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0051.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0052.ppm",
+     "sha256": "b40391bf833b17eb8b9c34a3a05a1345fc34cb49ea25d48bae5bc87700dfc197",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0052.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0053.ppm",
+     "sha256": "f7bad3396fe2f1c0a0a473363eb65189ee09c7724125fae6e938635949e30aba",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0053.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0054.ppm",
+     "sha256": "94fc509c5f6683e1d1132ed68f3732cadadde25fc4465ff863707c28ae1b41f7",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0054.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0055.ppm",
+     "sha256": "7dd0dc3622eaa7c5d86d3bddbffef713287c753812e3ce81151a488fd4ae3420",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0055.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0056.ppm",
+     "sha256": "4b7ab38e0da9dfbc43f7cfae2ba1f8fd062e4285fbd85807f5e534a121329f5f",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0056.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0057.ppm",
+     "sha256": "dc118e85a778fd102c3095caab9af30f0fe7e9734a1668823815de266b91639f",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0057.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0058.ppm",
+     "sha256": "edc9a3e0ffd4a6294c2bc3906c9f5b9206d4b7649e711935161d062acbc83320",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0058.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0059.ppm",
+     "sha256": "628e874f1d24ac4d7f90c70287a52fc724e54a8fed0cab3acf8995f402909d0b",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0059.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0060.ppm",
+     "sha256": "8eec54fdf52da384ff90c6d30a842108e5dacb2fa8f8b1ef7200cf5364f85695",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0060.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0061.ppm",
+     "sha256": "7e3f751434c8111f6a5842a7e786bc0a93ae817fa1f537de03c9de87145ee310",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0061.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0062.ppm",
+     "sha256": "c165ac57348b584b1091a6c2733c4a66d453a8d7971c04d8830f7647f703e27c",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0062.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0063.ppm",
+     "sha256": "2aad66d751254c8fdee6cfc94c0280b52d51feca8e86ffb2d76734d0747e9953",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0063.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0064.ppm",
+     "sha256": "7db2738e98eac666976eb8da88be229e5675dbf1eaa7c06b16eb01f9077fc8b5",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0064.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0065.ppm",
+     "sha256": "baa2b3d63aaa10628c597177045abdb5bf4358424948aca4022d7330f8d4d535",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0065.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0066.ppm",
+     "sha256": "a957edbcfdb7aaa3444df5101e25fe8d454d6634a0f0c04e8feb26a9799596da",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0066.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0067.ppm",
+     "sha256": "f98f444b43db7dc785f7427f30d567d9ea1b16c64b155700eb9a286ad484edb6",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0067.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0068.ppm",
+     "sha256": "f1da1f9060a2ac59476a20513775f35e54dad2ee90cdd5fdf4fde8d02964a4f5",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0068.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0069.ppm",
+     "sha256": "7aa9247576cb73021671c1a780fe3745a7c5e8fe4625b4f2448d0fb725586b17",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0069.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0070.ppm",
+     "sha256": "05cf215d6e8e8f2e3f96c4ab5ebb7adc5c746963f3f0876447f0e90691af743e",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0070.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0071.ppm",
+     "sha256": "4ce8432d7abb39224fa47b898a5e6347cfd5661c19784d4f808542536f94df8f",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0071.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0072.ppm",
+     "sha256": "b72c19c6e79dfd5d9de19fceae42a72ed512f77f11a0e5a60d2f05df902df069",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0072.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0073.ppm",
+     "sha256": "f1641428a52dc4b538bfab2e995215e46dbcf78326cb607d61bb8584f2193932",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0073.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0074.ppm",
+     "sha256": "0225d7c5a56003d9d874533e257fd1fd0bf373fc8f2402a53b6f92585bf6299e",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0074.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0075.ppm",
+     "sha256": "29baa2801800d60c4b27dd4ed9e6f664f0f31b3d7bb19b2e261ab575ae562126",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0075.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0076.ppm",
+     "sha256": "6b6382e9a999b105540418d14e8698e2bb67a4fdc5e7fc12b254ed42831c2fd5",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0076.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0077.ppm",
+     "sha256": "e3dd804d7ef9cdcd5cfaf2ea309e0ac48a19ce10d3d2b4e2bf740770e2888427",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0077.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0078.ppm",
+     "sha256": "84ba147bd6a28e7eae3b2e5cd0a8a9767fc63a030cbdfd949af79e0d1ca4e8fe",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0078.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0079.ppm",
+     "sha256": "38332cc6859a4c1d3f1d6c51d462a375958bbee1f361e5f61634ced323042e80",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0079.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0080.ppm",
+     "sha256": "faf213de54481cf93d651ed5e50e10b949a65ca09a7344866e00338cfaa90156",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0080.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0081.ppm",
+     "sha256": "cfb94192a7e2b0dafc8bb2794307cc42f01a8421be8d99d787f636e82b7d941a",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0081.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0082.ppm",
+     "sha256": "fc59ca4762595c1ed8b969ce8eff59b270a52c4c2e0600abda76ff84774de60a",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0082.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0083.ppm",
+     "sha256": "5b471712420ea99a2fb597cd65ee6c83ae7002e4439b3d49217b64efb5224210",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0083.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0084.ppm",
+     "sha256": "d44bfc3c07fbeb810956c1b0fcd36bf2d3cad45e2034c50e5bd949b7f5e7e894",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0084.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0085.ppm",
+     "sha256": "1ebe017e734d4be6120db48d1cc694c25338e06c0e57a00be4e8cb15bf16f42d",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0085.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0086.ppm",
+     "sha256": "60349844f44c946ed2db41e497a621b266ced9b9b45dcb151afefeca3c0c289b",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0086.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0087.ppm",
+     "sha256": "786c208cb17c8be0ac094ff401f0dbf8103e00d95a57246ca8afc10e5158dd75",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0087.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0088.ppm",
+     "sha256": "11bbd622a8e9d8f433da7ad15c23838ca83dcee8ca73a53609dea2cf024a07fc",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0088.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0089.ppm",
+     "sha256": "d234ab6a0aa7eabb169cb598a15a79352911a8ad03617a98a7d4ed5cbe05b74b",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0089.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0090.ppm",
+     "sha256": "3b16301abfece025459d0c3be5ea546967afbb5ca73c6897e4f7e1044b94f32d",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0090.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0091.ppm",
+     "sha256": "b2ed5370d0298df6b66c9624c491287229404a7eb7a5e5bb09066e6e1cf78897",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0091.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0092.ppm",
+     "sha256": "63532f181ed0d0a330ed655b808747246d6338ff861651a8b60a6c6ff848359e",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0092.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0093.ppm",
+     "sha256": "0402421078ab790a2257cbab63abc56be9c14593035f8ea8c30afa9b3ec30f90",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0093.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0094.ppm",
+     "sha256": "8bdd5af74ff3a703f38eea8fd863e5f85a09f9f2e4a5d338d19a0b113d867960",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0094.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0095.ppm",
+     "sha256": "e51f5625cafa620bc7f223f36f4b7e2d6f55c526d406e84ba2afa6e27a760997",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0095.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0096.ppm",
+     "sha256": "481271e0ca47a077d45f51c0e1eca9d8d82016f39d556c2f19c760cd2638d9ce",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0096.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0097.ppm",
+     "sha256": "4b42950ea007577b17b644d13e8e2b186a720233146806715d2bfa9c8d14d5de",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0097.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0098.ppm",
+     "sha256": "a48dbd3f3dcb31942cd37e985996382026c7ce2e7a4489dcb35b590f4d0a9d55",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0098.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0099.ppm",
+     "sha256": "4ae5196926cc7b233a6d2294addd7557456588667092012d6c075f1373a77c19",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0099.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0100.ppm",
+     "sha256": "7c682390501fc4cb09aa32547b392d1a41a945358e234862d2daa8fce8d027fb",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0100.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0101.ppm",
+     "sha256": "c4b8f3daffb14c4a4e1f13654b7e81e9b172ce892efc8fa5bbdee0b25a5bfd6f",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0101.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0102.ppm",
+     "sha256": "69c3bfccfb86d8fc8f1235df14133ec3a9f2f09864976ffa54fbfa04008d2dfe",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0102.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0103.ppm",
+     "sha256": "0c176ed691d4e8f107c19ec881b8a01efffc5c5086ad31f506e3f86e8bb1ca89",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0103.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0104.ppm",
+     "sha256": "4e59a8761ce8e92e02f6e6e81f0ba6d5fb005ba633ef6d8fcdec06b000ee88a1",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0104.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0105.ppm",
+     "sha256": "3669b0fe53476a6ab1dc089cd81c6932fdf373822745a676fcb9a2cb4e49eba3",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0105.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0106.ppm",
+     "sha256": "d169a42b145e36d7c35b35e937b5651d8f738d0e57c81747fd94139d8c91952c",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0106.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0107.ppm",
+     "sha256": "09dee25de72b2088474ca18cb84ae8c2d87193f446d218e97614cc8a864f57a3",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0107.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0108.ppm",
+     "sha256": "ef9cde6952f30d827ff4248a17872f21e6f1734f78c33350935d0edd9e7243b0",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0108.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0109.ppm",
+     "sha256": "5f7aa5c0396d7d46747db9e801b7f10671104217ebf233dcaff4d9f05283c695",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0109.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0110.ppm",
+     "sha256": "badd1775f56e06a2c6bb88754a0d75907e5ef05635d4e0b245f3600113eb387d",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0110.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0111.ppm",
+     "sha256": "768f1510694aa251c5992f5595cc12399a8fbf528cc6b872d4150878e335c525",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0111.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0112.ppm",
+     "sha256": "a80bf1054b6bcc8365f066e5c329105d53144c049bf6fe4b3cc3fa426121042e",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0112.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0113.ppm",
+     "sha256": "ee0e65d3460c1e1c2e232b2b2572b6c57860bf949d8e68645a222f5a2452fec2",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0113.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0114.ppm",
+     "sha256": "05f864f1d52a314b073e0b411b3f04e788295510a5ec8421e53bdb1d22f65124",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0114.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0115.ppm",
+     "sha256": "6e4f28740178ecc17450f8ebf030c7fda1c43b8de162076e72e4ec8d3d9f67a5",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0115.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0116.ppm",
+     "sha256": "2db90b1529b47ead8a04921fca9a7ed67a4027a09cdecdabdedfa07fc15bb411",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0116.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0117.ppm",
+     "sha256": "ac663d36229ea72437852704d62389555fde5fed925c9b86917aa0bdf2403b9e",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0117.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0118.ppm",
+     "sha256": "d575a1153fe54b397ce58517968277efdc05bef13cb84c110c29fa4ae3ee581d",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0118.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0119.ppm",
+     "sha256": "32868b59044b41f071c241b73cfbbcad8bd83b7c2010fb8bb2896162ec749f69",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0119.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0120.ppm",
+     "sha256": "1dabf85beb83e445137908454cfd54dd5c077c3d164a3bd051ef9f090c0d7eb6",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0120.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0121.ppm",
+     "sha256": "4245d8e48e92023084e60d213007dade3d3e6af24fd663e45412021b4f854d68",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0121.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0122.ppm",
+     "sha256": "f94627c3ed33e220106f639f77adf23dae29ed48ef37cd121541e065233a7e32",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0122.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0123.ppm",
+     "sha256": "e0a96ad1800904a2c0158df5f69d9576b6132d49c718d7c5cfc3b18c41946428",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0123.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0124.ppm",
+     "sha256": "95231c5c944694fb2fcf83f1080e5b4e7634a2c0ab4a478a0bfaa6aab344d420",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0124.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0125.ppm",
+     "sha256": "865fd415e7f357200432efabe7b31963d6c2962d541669a28ee04c9fc70d4902",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0125.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0126.ppm",
+     "sha256": "a3c0d12ef34e48935f326ff84c5bd177dc4a0d70b58f7608f6be7e3d6822efdb",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0126.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0127.ppm",
+     "sha256": "542037c949aecd7e61efa07f95c1a6548807d4c0b97ac82a9f29ae1c1cb380b2",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0127.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0128.ppm",
+     "sha256": "defe6b023d6e6acc56fddaa35aed7859b849ef76d242837cf59b6a87d6655272",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0128.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0129.ppm",
+     "sha256": "0b7769ee3a0c43b60f2715360f1f4c9466e02fb0a39f7186639c80e9b1d6d4ad",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0129.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0130.ppm",
+     "sha256": "b33571d01a479bec8c05605e98c850a836a6cfc7f6eeb2db5d7359935e97bd7e",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0130.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0131.ppm",
+     "sha256": "b3e4154bfb01915fc071638073038cfacb3fecd357922c2abd7ccc556312f79b",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0131.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0132.ppm",
+     "sha256": "fa62421bada181a68d66d4ca33890c601ab824017d69054ab7352ed4d0c53772",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0132.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0133.ppm",
+     "sha256": "38a60bfff46542b0d3e01131832048213e29650037e74c5af4f7c068f99918b2",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0133.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0134.ppm",
+     "sha256": "114647bc0cb7210ba5582beb90fb488f3ab73b12b765d7e21dc9c9ce2404e8d5",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0134.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0135.ppm",
+     "sha256": "a699934b361e93a954643ff84e2a24f8318c6bd88f76f3b9d49436cf74599626",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0135.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0136.ppm",
+     "sha256": "6b30471d2049f58efef27a25b1d37506726a921ed776ab0e15a4db11348f2752",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0136.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0137.ppm",
+     "sha256": "918a34bf136c06af920f48a2ba99d508af564a7650964285065d2a79affd7d63",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0137.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0138.ppm",
+     "sha256": "092c8f7b7a8d845beb379ca64aba5c9e1a325abd229b3ac7686a4cdfc4194873",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0138.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0139.ppm",
+     "sha256": "d957268c02493e21c8c9c6d4e0a33aec2377d29df2efc3a6586d521cb6140a72",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0139.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0140.ppm",
+     "sha256": "b2616393af0ae2c419cce0e6a8bb685977b5372697c3a69afddf690fdde9c823",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0140.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0141.ppm",
+     "sha256": "b3335ddab9b4e31191900885003b8dff82cb90fb5986bd96e7245397909b20fa",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0141.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0142.ppm",
+     "sha256": "3955126ede909efc19da4daa49e4690c525649bca590f44f23bf559a3a9e61f3",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0142.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0143.ppm",
+     "sha256": "97b7df497ab0610eda81cd93802f27f53ccf3a668d69f1c9179e60751faa5bfe",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0143.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0144.ppm",
+     "sha256": "bc956e26f4577da003a7f819d4a26e8b439fb613e9ed52cd6bcf0e71ba2aabad",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0144.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0145.ppm",
+     "sha256": "94039f3bad5eb472736f1e821e18e64486bcd630a9b0423210d24fa7123527f2",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0145.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0146.ppm",
+     "sha256": "77df1962d45f85aca69c35495e2cb06f428fbb89c1cbd42d773f05112fd4f956",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0146.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0147.ppm",
+     "sha256": "660a0fc9f1617963d1ba3ccf53d3b13cde48730324b17ff6d349a84ae8b9003d",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0147.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0148.ppm",
+     "sha256": "cbddbc5b11885e4075f7386befab0b0f9cf1ade3dd15b8a9413a47b175ce37bd",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0148.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0149.ppm",
+     "sha256": "9a2d1cbce940cbe488d61501e2f942fc1e5b8706919f3d28170a4f205c53ba59",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0149.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0150.ppm",
+     "sha256": "ce0fb1ebf0dbe558cdfc4d029a3283029896e94b04163b167395dae9b5b82320",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0150.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0151.ppm",
+     "sha256": "55fa7a142712df5abaff4d6202703262ef2892a3924e1f6d3c14748bcc39ce22",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0151.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0152.ppm",
+     "sha256": "ed38ec315525e51ad678126da56fdf6741884593e07f8b60502a696b33279694",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0152.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0153.ppm",
+     "sha256": "3b415016b1f9ed2244f3785f80c58fa4e0785f223c3f3e827d9fcaf0d4466b26",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0153.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0154.ppm",
+     "sha256": "2bcedbcd5dd06f72c293e894ce6fb5670c8576abfd764017c3227ab1330a0925",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0154.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0155.ppm",
+     "sha256": "d45de01bfd04268345dfe21a9c62115b4f425bda4f590770bfdce53c053da1cc",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0155.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0156.ppm",
+     "sha256": "659576c82c60ac2ff928092416591bdada0ce7d46df22ab731919b64d49b13a7",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0156.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0157.ppm",
+     "sha256": "0f96a66331cffcabf62b85eca2a22b35f78023ecf9ccee68e6409df75fef4a53",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0157.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0158.ppm",
+     "sha256": "abcbc6965fc57636975822e1f961bb8937455b8c964e015207d8afbf67524ea4",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0158.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0159.ppm",
+     "sha256": "3f7998ebbceab680668b450ab4239e4d9d18741f9114587fb14a49408255b79d",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0159.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0160.ppm",
+     "sha256": "a3f0eaeb580674a26f9690bded7e5224bb7b94f30363762125649233f101dbb0",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0160.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0161.ppm",
+     "sha256": "7d1b5cfd8274b471c876a596d121e564934eb99c6a5b90277c8b58b4443296e7",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0161.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0162.ppm",
+     "sha256": "b5c429955483c7d31a9d66d064e6979e4e5b60d648fd013c4f8ec53ac1df0ef2",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0162.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0163.ppm",
+     "sha256": "5761ce14f1ac98f3ffe7972a2bea577ee26656eb542dae0996e91cce1084f569",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0163.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0164.ppm",
+     "sha256": "e71462a61bbd52c2cbf05d8d692ded00251f4097d9636e29264c4f80b17457ab",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0164.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0165.ppm",
+     "sha256": "8c03f9989c5ae17c201653432d5e0d0ca2ee1268f3924e6c60d6338295af2e1e",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0165.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0166.ppm",
+     "sha256": "7966383f846bae8fdc215b3d448f89ff92e4f3d5c76d6d79d3888f7032354248",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0166.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0167.ppm",
+     "sha256": "3027e1506e6b4e2420fe1ef7241979b089c9debee9f7d5f00631f5ce38ec30af",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0167.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0168.ppm",
+     "sha256": "4e700d3d86b27623f7b90fff877ccf3311339ba820cc54b95cb64466095bb334",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0168.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0169.ppm",
+     "sha256": "56012a263dbfd23bf9eb0261d2a04f58266dde6550620ae00caa29b494391e73",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0169.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0170.ppm",
+     "sha256": "93e7f095a48e951c3704be97402f89ab396baa8ffad8c27f8565ba5e65e873ce",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0170.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0171.ppm",
+     "sha256": "0bbb2b91aae18d6c75d450fd56ac9e2df35ca571d1a355cb910654976ce209d5",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0171.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0172.ppm",
+     "sha256": "89d9cdbaff0f83810588cebfa50fb5d1a7e010fe2e841624c0d223d388dc40ba",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0172.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0173.ppm",
+     "sha256": "230a0e24319820e3ae338d2372a32f197a9d0fd8236decbefb898a5cb4077587",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0173.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0174.ppm",
+     "sha256": "7329d08803355b607ac34bdb65f8d4c66418acae576c158d74c29d2d6e761544",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0174.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0175.ppm",
+     "sha256": "d03e27006d8e7938033a2bca3cd42700b241652ea493d2d43e31dc575a5282eb",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0175.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0176.ppm",
+     "sha256": "877488ff52a409f99bf58dcc9203fed6402f2ffdaa40a89142165ef294f6c9de",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0176.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0177.ppm",
+     "sha256": "c38b2f20d21e58d999a8ac547191e5387b8bcd35d99bd110e28a922d673e3079",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0177.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0178.ppm",
+     "sha256": "6fceb3d1907e8ead48c1bf83f5adbca9c968abfa508f58691d12fcfc467c83e7",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0178.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0179.ppm",
+     "sha256": "3901653dc4573bbbfa200e0cb8d1bf8d7639e9d39e221a6d31ae447d2a6e1478",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0179.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0180.ppm",
+     "sha256": "db26029213c28fb9e0995f716b5401b92f4c6848d42407e6b9a44db66ff8ee7f",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0180.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0181.ppm",
+     "sha256": "7a892d34b3397cbba76987b4a1c20fc84c2b9105d04e61aa2d6ebb563d535db9",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0181.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0182.ppm",
+     "sha256": "d841be5eb117cbbfc626d89c5c11b228283b4be8468b5919e947dfa738c29b56",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0182.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0183.ppm",
+     "sha256": "d0f4cd1b2871afd27fb4d8d48ff42621ee7eabac94bf4fff08a9fd778eef4389",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0183.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0184.ppm",
+     "sha256": "a61681a06495a1ecba7b10a64409735bc42daf7a3c8660e5b2f57c376db7c3eb",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0184.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0185.ppm",
+     "sha256": "88e9f6116376f4cb023314a7e7b572357587ebf801b80d2e3fa64a8384c61538",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0185.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0186.ppm",
+     "sha256": "22da3af2eae52ef2f4f157e58cfc059c2aabc1ed4ab12e2c45d444753b30c0f4",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0186.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0187.ppm",
+     "sha256": "a4a031201f856960b0cce5f234ed826d223459d0e19718a2e43fa8fa8ecfbd80",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0187.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0188.ppm",
+     "sha256": "7597399e72e5e3a1f5fa16d79944cdf9d5fd7003c2f495401f9cfc91aa436f4d",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0188.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0189.ppm",
+     "sha256": "7a4863a409de47574683ab19c38c50e424b056f77dcbdab64aedbaf2487faa23",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0189.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0190.ppm",
+     "sha256": "777bfc91e2853b90f64bdda50eaddda01a53c531143aaa6c80950f35ac07d09c",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0190.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0191.ppm",
+     "sha256": "3d6df3f70bbf9ddd5da52632c28fede20f2eb03a1ef3501efb9ba0f165616570",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0191.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0192.ppm",
+     "sha256": "6de10fabb4bd3e09d8bee359c2fead1f5905b7cc6dd6854f7e7f1ff47051663f",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0192.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0193.ppm",
+     "sha256": "46cc2a82ab2a41091b7313850045d489b1652c82752bb0367bcedd029d41b92c",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0193.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0194.ppm",
+     "sha256": "caa2201f2a442c573e5a956f2c97e3102952aff46c4e6f84afd728572fa4b44e",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0194.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0195.ppm",
+     "sha256": "b764783ccf7ec3995097b5253942761ff8b9d1ef55527cd1cfec77a24e8a0d0e",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0195.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0196.ppm",
+     "sha256": "aa1ccba1bc34bfbb196d4b71d87080e2b8fa9c871732d6e9d11d0db0803ef9a5",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0196.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0197.ppm",
+     "sha256": "c663c7cf5d67118889d62820010428fed8f5f8aef7e6123bf8df019317e808c7",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0197.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0198.ppm",
+     "sha256": "6cca9f9a3cbe6e0188e3ef5ab2208f8c364026e31ca592d7e66eaf467d66d36d",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0198.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0199.ppm",
+     "sha256": "8120b0f0a35670511cf45ff7a5d9802277ff2b21e78432eb5df149df5f7101e4",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0199.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0200.ppm",
+     "sha256": "e886dfeb03c9639aa83f9f4c3956dc05555a67e29aefaed8423bdb7c38c38d0c",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0200.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0201.ppm",
+     "sha256": "58e5112e21f57e7bc87289c0aeb4ef6f894dc713f95d95cf514bc96d2c18a79c",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0201.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0202.ppm",
+     "sha256": "78954c8bfccf9e01885e2fa35b1acff503b98258025b8a61abd768938b21ff4c",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0202.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0203.ppm",
+     "sha256": "5e2613e353c11c7c047daffcde2adf1ce7f5395e48c4b99b43b9cc7697ab259b",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0203.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0204.ppm",
+     "sha256": "fe17f822a3289c8a93dbf1b51b7a68ddf2a389104a5bc5f22afb2b1ab079d2e4",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0204.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0205.ppm",
+     "sha256": "3d719ec7e2f6a78e5de52e1a9c4752265eca05ccf96a55ac12d4f534a46585b3",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0205.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0206.ppm",
+     "sha256": "0e11e9c1cd1b63569e3d6c87398f9300672b69a2e33a36e569700af7c85b799b",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0206.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0207.ppm",
+     "sha256": "63574b7a661e9f8467fff19fd236f07f0d7222baf229e35cbf92878d186cc562",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0207.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0208.ppm",
+     "sha256": "5f69b1e4b559000c3ba207235a722fec8e415d2b17e3853ac026497f2460c0d3",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0208.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0209.ppm",
+     "sha256": "846533ecf1877eb62023ef271164fcc42368331f5e6aacdc116b82e9fdd87b4f",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0209.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0210.ppm",
+     "sha256": "86239af605a0c8456d2192360e7ed57f84a0316df37ab3e5d38b4f42aa750fd3",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0210.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0211.ppm",
+     "sha256": "c28cfcd71abf719a607a7b369a7a13b329b78c0d2c056c4b0195087ea14cf340",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0211.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0212.ppm",
+     "sha256": "796007e8a784f4ae07b38a3d30afc9c941ccfe80183ee8d55598ee6b0b465c75",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0212.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0213.ppm",
+     "sha256": "dbcf389d05b1b3e20e57ddfd82d17d815c127d081d512663c6692cb7cc20bded",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0213.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0214.ppm",
+     "sha256": "c141dca6ca5097a27bb75f74d5976a1b7dbc33a7f7678fbbda7accf1aef10efc",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0214.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0215.ppm",
+     "sha256": "abba0f03130f761ab6123ea8fd22fb5c945507a3d2d6cac29490b9f23b3d2232",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0215.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0216.ppm",
+     "sha256": "b5f683ee30fb452f354ddd98bded519350980f638a83d273dfaefc162b5b2c8b",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0216.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0217.ppm",
+     "sha256": "b2ee231759f1ff23427e28f12ff70b054bc490b5f07848dd2f6d2d2f073f1c0e",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0217.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0218.ppm",
+     "sha256": "ccac2896317cb771cabbf545833ff992c88019bb4d2644ef33b04a4043ef1ea6",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0218.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0219.ppm",
+     "sha256": "b17cfa7e6dd4238ff39e6395f3859d9514b5eb84afdd835bd26b9c90e9accbc0",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0219.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0220.ppm",
+     "sha256": "458695db94733c81878b9601a52ea65407d525dfe868bfe62f49331d93f3c487",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0220.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0221.ppm",
+     "sha256": "d31feb514814732abbc11e664a74c2807c713a359f3796225e633027c0dea53e",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0221.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0222.ppm",
+     "sha256": "7bb166319738ea3530e5080ef7ca1f5e1fd69b5dc007575ce89906ddec428844",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0222.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0223.ppm",
+     "sha256": "961b024749dfb30da9c0e2a12800fb74621793aea9988df43cf26422fc75c3ba",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0223.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0224.ppm",
+     "sha256": "cbddf05d8f737db580d7a25e536993faa6e3b4e9faa6951c1d60d47d8ce37552",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0224.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0225.ppm",
+     "sha256": "e0887ac3d85d56440673dee2daad3bea3a098ddbc3b649c17fa3fe4175064432",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0225.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0226.ppm",
+     "sha256": "face02d65faf7863e3ed40c1481e9aa7338c435cb3fa592f255d95e897b21b7f",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0226.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0227.ppm",
+     "sha256": "870e4851180f9e37b5d03b6c778beb89d5f1e1ab3c5a1893a0b683797cbec507",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0227.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0228.ppm",
+     "sha256": "d3dd97633ef440099ab1732f506de8102a7a39519e02fdced32c5abe01f7f65b",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0228.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0229.ppm",
+     "sha256": "22515c063a56f994012caef304be1b4e35290bdbbde212eded6cdab9d2f321fa",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0229.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0230.ppm",
+     "sha256": "16e075604988741d83e2398ed67104ae7242348ad75e155154033f51dddac255",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0230.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0231.ppm",
+     "sha256": "9df2263721db6ecafd14952008622488f3215a3ab1d59de907af11adad729588",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0231.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0232.ppm",
+     "sha256": "ccb88ec0e4a55603333a6b2cbe095a8820efaa1436f53b7ac171b3854003dc26",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0232.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0233.ppm",
+     "sha256": "5e1cfc0b599d9ab6bcf8901575ce138742076dd91c0a742c1fed655b3799b3c1",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0233.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0234.ppm",
+     "sha256": "990ce9051c781710728c7f413c725f43c391a80331661e17d83cd544771bb1cb",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0234.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0235.ppm",
+     "sha256": "661fdee9032e3231c7cfeaf7ee82dbc7adf53fe74c2af8632ccdd986ab23329d",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0235.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0236.ppm",
+     "sha256": "7867fe532eedb0d7add112c10b31fdca6f98a7e544834366e6e83a7dcdb1a107",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0236.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0237.ppm",
+     "sha256": "a54db1b0dfb8608c152a6945a001dc106126c23ca481e102acbe2cf2dc05da5b",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0237.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0238.ppm",
+     "sha256": "4f821cb6b96b0bd0aed6b99b2324d8e7ba211566788857c2ba90adb661ea8081",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0238.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0239.ppm",
+     "sha256": "311cb9e83485d82a1818e212f9702bdd2e5312699cc0118652c33de2ed3dc52e",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0239.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0240.ppm",
+     "sha256": "357071c91de075450d6fdc57a6cdd6b8d8581f6d2f11895b1c2f212c641a6afa",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0240.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0241.ppm",
+     "sha256": "77dbc330e8915a7c3af3073490f6d65a59472e153b313d10c72eb09a3c687c02",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0241.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0242.ppm",
+     "sha256": "87469e4f141059c461015df2a18071e49eceb5e54569f9f37221f3b07c00a074",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0242.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0243.ppm",
+     "sha256": "7ef86a980a39db933c9910bfa15b7db27edc4ad77f4d66819a1e8cf9807c6ca6",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0243.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0244.ppm",
+     "sha256": "a4e73d14646b5d8c6668a1d6cd81fc612ae5f8b1b277e664974bd48be125ac30",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0244.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0245.ppm",
+     "sha256": "8f51b4f174b6d6ab828c2dedfeb91ddc4fbf3756d1d0f6066e2139f428874f9c",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0245.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0246.ppm",
+     "sha256": "5703d5ce53e554094adf2efd1b35590d8a286ff66c4928f33288c881bc10e564",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0246.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0247.ppm",
+     "sha256": "ac550387849e8e424199fa9b17aee9d5f24cfc5472679181962203e7ae24b84b",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0247.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0248.ppm",
+     "sha256": "48eb35170c90ee36043e920f92cb313db3e9e2acd723bfd260d6fc7e721073f9",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0248.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0249.ppm",
+     "sha256": "1ae9634c1a2a862d44a4c493f86beec2db8e6d15b640444dc7db2d5920fc4e34",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0249.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0250.ppm",
+     "sha256": "562c6dc08eb2e763dd20a5fbcc02d36c41734b35dede14b88c2a35b2e52b5353",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0250.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0251.ppm",
+     "sha256": "5074623fde9c910b74461a029702997591d0ba06ee70fb7344f8be3f2fc912df",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0251.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0252.ppm",
+     "sha256": "7c35dde2838264b5ce311c45295cbb7e6d0494be35bbe155b0dafc35c8a552d4",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0252.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0253.ppm",
+     "sha256": "61f98f02a02cbaa117facac4dc217d27252e467d204d6e1f5e3cdcd65c8c362b",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0253.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0254.ppm",
+     "sha256": "5beb6445c0d543e8cb067545deceb02a75280ffc70b55bbb3040378f5b05cf31",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0254.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0255.ppm",
+     "sha256": "18b2db18cee7c9c14828dd141342ce3b1f96647b3ff33b3ba679de7a550ed927",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0255.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0256.ppm",
+     "sha256": "73fb0a044b7e2abcea07a887e7cd951f7b24c0d744895e90c39c84227c09bfe7",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0256.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0257.ppm",
+     "sha256": "2686ff93466fa678c1a912be449350bde57780f6f6e8bc44ea51b3064b1f34df",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0257.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0258.ppm",
+     "sha256": "6b47b7014ca381fe3a705b60c81e5e9dedb9319d0388271afbd3d29f47051dfb",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0258.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0259.ppm",
+     "sha256": "6b5b6d002db96f85029585ad7b1ab49c69b6403f152cb5db9f54688d4b6025d0",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0259.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0260.ppm",
+     "sha256": "c0a4d31c599eca83ee64a8b837af8534fa7b724c8f2cc6a7a167218f2e8fa0ee",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0260.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0261.ppm",
+     "sha256": "258f1004403a76ad876a09f7151a0eb7f810c7633a0a3e597697d0758f43660a",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0261.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0262.ppm",
+     "sha256": "7744b64eb9c958dfd68fd5f62e5cc04c468d80018855cabad391b984a19f9269",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0262.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0263.ppm",
+     "sha256": "c48c1eff0ca51729a01dd929e1e0cf1401f343ad28583b5852186c8918574e6d",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0263.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_frames/f0264.ppm",
+     "sha256": "6585d4e349cbaaf0d6f5767f142115310393bdd5839cf501cd2fef27a44c2887",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_frames/f0264.ppm",
+      "god-molecule-dec19/work/dive_frames/f0265.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_test2/f0001.ppm",
+     "sha256": "e1d9080c476f2470bef73afeca1dee203f66560db7bada63b2338ff11544448a",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_test2/f0001.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_test2/f0002.ppm",
+     "sha256": "ec46fed70001e9c7b53c8fc6919b57030740f1237ef3b141f4a829591cb657c9",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_test2/f0002.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_test2/f0003.ppm",
+     "sha256": "b9c447df802cc2e5b7dcbfc46d496b38ec75bbcff48c2fd1607b8690c1aba8d9",
+     "size": 691215,
+     "copies": [
+      "god-molecule-dec19/work/dive_test2/f0003.ppm"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/k_bone.bin",
+     "sha256": "5f8d1941c6f4b5fa8a4ade6947a8c5a55bbd22eae40b34c2c243089030635351",
+     "size": 512192,
+     "copies": [
+      "god-molecule-dec19/work/k_bone.bin"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_color.png",
+     "sha256": "2f514b76fd8938e45a5d8eb20757063c1845f1200ba2c9010e5e64b5bc405eeb",
+     "size": 315258,
+     "copies": [
+      "god-molecule-dec19/work/kevin_color.png",
+      "god-molecule-wave4c/work/kevin_color.png"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames.npz",
+     "sha256": "62e02b7d7867b8e7dbebf86a0f2b9b9d829b2cbff3df44bbc4d7832826c53a3d",
+     "size": 246219,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames.npz"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_test/f0001.png",
+     "sha256": "ea5e47598684b8d8c8b9f266bffa4fe8c608979d361e22dc0d44e8a6833b42cb",
+     "size": 207054,
+     "copies": [
+      "god-molecule-dec19/work/dive_test/f0001.png"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_render",
+     "sha256": "b9fd5b95ec61c82ceb566d2ad66ceb19f63e53e46f7a28c4ba31746cd661d92c",
+     "size": 21312,
+     "copies": [
+      "god-molecule-dec19/work/kevin_render"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/splat_dive",
+     "sha256": "f73a9571c26e8b4561be5edff382a40c79240455e8bab3471f1291e41f754eed",
+     "size": 21096,
+     "copies": [
+      "god-molecule-dec19/work/splat_dive"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/splat_dive_v2",
+     "sha256": "5d7c6a9c11e9ebf366ffa989c91b7d54ad40b83ac894d773047602a31d508965",
+     "size": 21096,
+     "copies": [
+      "god-molecule-dec19/work/splat_dive_v2"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/splat_dive_v3",
+     "sha256": "ec5410f4d2b20650dd8c19668a5cd036696c222ccb7c7f95c3e7267936421ec6",
+     "size": 21096,
+     "copies": [
+      "god-molecule-dec19/work/splat_dive_v3"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive2.log",
+     "sha256": "b8459c0759a2f10124cd27647190fc067d64b715aedabeec61377bc6dff7aa4f",
+     "size": 5835,
+     "copies": [
+      "god-molecule-dec19/work/dive2.log"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/k_skv.bin",
+     "sha256": "a051527a3bc5ee141574d91c805ff24eb94ccdc9c5c02f07bc8cff7fa27a70eb",
+     "size": 5436,
+     "copies": [
+      "god-molecule-dec19/work/k_skv.bin"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/splat_dive_v2.c",
+     "sha256": "a6e6ee052091d337d6180acd99ef2916a80f206ff888eea15b470ca5028a38a1",
+     "size": 5419,
+     "copies": [
+      "god-molecule-dec19/work/splat_dive_v2.c"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_v2_31770.log",
+     "sha256": "f90c2d7bba117214f11c43a3af2875e406cb1b2149d8596406a0f2ecffb72545",
+     "size": 1584,
+     "copies": [
+      "god-molecule-dec19/work/dive_v2_31770.log"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_v2_19738.log",
+     "sha256": "7817e80fea54d3b77e0829b6cb93ab61138c7cde96d44ebbf27b77161cdaa8e7",
+     "size": 1552,
+     "copies": [
+      "god-molecule-dec19/work/dive_v2_19738.log"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_v2_26503.log",
+     "sha256": "35a8f8f05ba9502451b826eb388369ff3d88cd94fcf88cbe17b75eee113a384d",
+     "size": 1547,
+     "copies": [
+      "god-molecule-dec19/work/dive_v2_26503.log"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_v2_3069.log",
+     "sha256": "62eabad27f40e79535fc2a81a2e10dfcbacf8c590cb23ce8c4e70f7490815d28",
+     "size": 1532,
+     "copies": [
+      "god-molecule-dec19/work/dive_v2_3069.log"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_export2.log",
+     "sha256": "cec5f012d47dab37a122e50e32fbfc55605166795984c88ce923061cee7e08a6",
+     "size": 1059,
+     "copies": [
+      "god-molecule-dec19/work/kevin_export2.log"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_test.log",
+     "sha256": "dc03375cc50ce22d24be672699d5774ca06ad99240078873fa7c83118035e01e",
+     "size": 886,
+     "copies": [
+      "god-molecule-dec19/work/kevin_test.log"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_export.log",
+     "sha256": "284a71716c299a2e32ca2df24ddd5b42cfc42b3b014527f11209f68cbf8bfa7d",
+     "size": 821,
+     "copies": [
+      "god-molecule-dec19/work/kevin_export.log"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_export3.log",
+     "sha256": "497e422226934d09a5a0465fd31293ba5165bc462d4e986ca05047974d31100e",
+     "size": 768,
+     "copies": [
+      "god-molecule-dec19/work/kevin_export3.log"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_export4.log",
+     "sha256": "7da1f3b846aa7b61314211366ce052bd6f0f5032072f1ae808f82cb3ff0019dd",
+     "size": 766,
+     "copies": [
+      "god-molecule-dec19/work/kevin_export4.log"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_test2.log",
+     "sha256": "d0869f418f74a6e42aa1577b0e225c0c8aaa3979a7e8499460d76706281b19bb",
+     "size": 457,
+     "copies": [
+      "god-molecule-dec19/work/kevin_test2.log"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive.log",
+     "sha256": "1ab0bbe490fd5f86235ab3df965a3e0a7e4fe035ae232a8ac3be3d61d4eb70c1",
+     "size": 423,
+     "copies": [
+      "god-molecule-dec19/work/dive.log"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_frames.log",
+     "sha256": "d7894f42a36ef70dc9f40ecd59739a2fefda6b300dc6cccde49d97dbb5e7dc04",
+     "size": 410,
+     "copies": [
+      "god-molecule-dec19/work/kevin_frames.log"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_cycles.log",
+     "sha256": "af6d5ef3857b981f8bb7e1388af96f2fccdcb1e0e9d0c4bac1f3ffbec8f85951",
+     "size": 376,
+     "copies": [
+      "god-molecule-dec19/work/kevin_cycles.log"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/kevin_light.log",
+     "sha256": "93a03f3b8c770f69c28f93425ce33268b4d31e2bc7ca90fe7835ad295aced0cb",
+     "size": 375,
+     "copies": [
+      "god-molecule-dec19/work/kevin_light.log"
+     ]
+    },
+    {
+     "member": "god-molecule-dec19/work/dive_v2.done",
+     "sha256": "8221ac66be71558c921fb44cfb66f7997699aea754d917763882d6d9eddc836e",
+     "size": 5,
+     "copies": [
+      "god-molecule-dec19/work/dive_v2.done"
+     ]
+    }
+   ],
+   "bytes": 488340428,
+   "copies": 469,
+   "tar_size": 489379840,
+   "tar_sha256": "6f7e09d26ad27a4408fdb0ab17abcdb8954053902a9e060e615b7c8fbf5086ca"
+  }
+ ],
+ "note": "Tar-per-dir uncompressed; member names workspace-relative; every copy path mapped to sha256/size/tar asset/member. Candidate NOT APPROVED; merged is not approved."
+}
