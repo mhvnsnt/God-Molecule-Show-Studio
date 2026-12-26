@@ -1,0 +1,20 @@
+{
+ "signed": "Muse Fringe",
+ "consumer": "world/vendor-packs.json",
+ "registry": "vendor/third-party/REGISTRY.json",
+ "loader": "vendor/third-party/vendor_registry.py",
+ "release": "vendor-thirdparty-dec25-2026-12-25",
+ "note": "Wired vendor packs for this consumer area. Resolve via vendor_registry.packs_for_consumer(); entrypoints/license/source in REGISTRY.json; hash verify via verify_extracted(). Third-party/vendor, NOT owner work.",
+ "packs": [
+  "god-molecule-ep02-3d-dec22",
+  "god-molecule-flora-fauna-dec23",
+  "god-molecule-godot-physics-dec21",
+  "god-molecule-godot-world-dec21",
+  "god-molecule-godot-world-v2-dec21",
+  "god-molecule-inventory-pull-dec21",
+  "god-molecule-leonida-upgrade-dec20b",
+  "god-molecule-marine-dec23",
+  "god-molecule-pulls",
+  "god-molecule-soreal-quality-dec23"
+ ]
+}
