@@ -33,6 +33,14 @@ class VendorWiringGate(unittest.TestCase):
         lic = [f for f in self.man["files"] if "licen" in f["member"].lower()
                or "notice" in f["member"].lower()]
         self.assertGreaterEqual(len(lic), 30)
+    def test_residual_packs_wired(self):
+        ids={p["id"] for p in self.reg["packs"]}
+        for rid in ("god-molecule-ep02-voice-dec24-pylibs","god-molecule-wave4d-turbo-int8",
+                    "god-molecule-gta-nms-dec20-residual","god-molecule-wave4c-chatterbox-tokenizer"):
+            self.assertIn(rid, ids)
+            p=[x for x in self.reg["packs"] if x["id"]==rid][0]
+            self.assertEqual(p["release"], "vendor-residuals-dec25-2026-12-25")
+            self.assertEqual(vr.fetch_plan(p, self.reg)["release"], p["release"])
     def test_loader_enumerates_consumers(self):
         consumers = {p["consumer"] for p in self.reg["packs"]}
         self.assertEqual(consumers, {"world/vendor-packs.json", "tools/vendor-packs.json",

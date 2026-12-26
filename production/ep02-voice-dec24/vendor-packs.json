@@ -8,7 +8,14 @@
  "packs": [
   "god-molecule-dec19",
   "god-molecule-ep02-voice-dec24",
+  "god-molecule-ep02-voice-dec24-pylibs",
   "god-molecule-wave4c",
-  "god-molecule-wave4d"
+  "god-molecule-wave4c-chatterbox-tokenizer",
+  "god-molecule-wave4d",
+  "god-molecule-wave4d-turbo-int8"
+ ],
+ "releases": [
+  "vendor-residuals-dec25-2026-12-25",
+  "vendor-thirdparty-dec25-2026-12-25"
  ]
 }

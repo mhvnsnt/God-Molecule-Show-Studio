@@ -11,3 +11,7 @@ Wiring: `vendor_registry.py` is the loader/resolver (packs_for_consumer, resolve
 Fetch a pack: `gh release download vendor-thirdparty-dec25-2026-12-25 --repo mhvnsnt/God-Molecule-Show-Studio --pattern <tar_asset>` then verify tar sha256 against REGISTRY.json and extracted files with verify_extracted(). Binaries that cannot run on the VM are pinned route + hash verify only, labeled exact per pack runtime field, never claimed running.
 
 Excluded: secret `god-molecule-nms-gamepass-dec20` dir kept whole local, never read/uploaded. Nested `.git` internals not uploaded; repo URLs/HEADs in MANIFEST.json git_registry (secret dir excluded). Candidate NOT APPROVED; merged is not approved. Signed Muse Fringe.
+
+## Residuals Dec25 late — Muse Fringe
+
+Release `vendor-residuals-dec25-2026-12-25`: ep02-voice pylibs, wave4d turbo-int8 Whisper model, gta-nms residual runtimes, wave4c Chatterbox tokenizer source. Same registry/manifest/consumer/gate wiring; per-pack release field resolves fetch_plan. Credential-shaped files held local, named in MANIFEST.json residuals_held_local. Candidate NOT APPROVED.
