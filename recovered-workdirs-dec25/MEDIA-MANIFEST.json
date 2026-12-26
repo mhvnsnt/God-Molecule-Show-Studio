@@ -1,0 +1,3881 @@
+{
+ "signed": "Muse Fringe",
+ "release": "workdirs-media-dec25-2026-12-25",
+ "assets": 484,
+ "bytes": 440398336,
+ "verified": [
+  {
+   "asset": "00e1fcf051a1-f0065.ppm",
+   "size": 921615,
+   "sha256": "00e1fcf051a19d01ddd772dd60ed0446e554db48dd36cfa639c36878e4081a39",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0065.ppm"
+   ]
+  },
+  {
+   "asset": "025908826517-f0033.ppm",
+   "size": 921615,
+   "sha256": "0259088265176e61470e655955957a872076d64c82c25c560bc700a171dbd565",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0033.ppm"
+   ]
+  },
+  {
+   "asset": "0314a301c383-f0059.ppm",
+   "size": 921615,
+   "sha256": "0314a301c38370b3d69afee1dfa85b77066776d2d07a89896014f7bcbcc7f11f",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0059.ppm"
+   ]
+  },
+  {
+   "asset": "03572d976edf-f0048.ppm",
+   "size": 921615,
+   "sha256": "03572d976edf0edea06b427c37dd17e17f34a0af5b3b8b8ddfd322e86a364349",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0048.ppm"
+   ]
+  },
+  {
+   "asset": "0463b210d147-f0092.ppm",
+   "size": 921615,
+   "sha256": "0463b210d14713467a7cfaddd748557f09bd2c76d8cdcc4cde99deb0ed73f7ae",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0092.ppm"
+   ]
+  },
+  {
+   "asset": "04765c997a85-f0074.ppm",
+   "size": 921615,
+   "sha256": "04765c997a85e450dd08fe615dbfefc14e46606e8732abeeec91216b706326a8",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0074.ppm"
+   ]
+  },
+  {
+   "asset": "04deb7390ff0-f0091.ppm",
+   "size": 921615,
+   "sha256": "04deb7390ff0bdf9a6b704ab90db5a529533034a76695d39978b4207181756c0",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0091.ppm"
+   ]
+  },
+  {
+   "asset": "04fbec985691-f0084.ppm",
+   "size": 921615,
+   "sha256": "04fbec9856911885eb43b609c1aa2c5714e4bca903033005f21670690a055e6b",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0084.ppm"
+   ]
+  },
+  {
+   "asset": "057ce33f0057-f0063.ppm",
+   "size": 921615,
+   "sha256": "057ce33f0057f3bbd889910ebd9ae7bc5f1af9364a7a9608d129d337429692ac",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0063.ppm"
+   ]
+  },
+  {
+   "asset": "05ac8068904f-f0020.ppm",
+   "size": 921615,
+   "sha256": "05ac8068904f1db3e30409e17a105a200f797b79161836b21180e53bcbd2f683",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0020.ppm"
+   ]
+  },
+  {
+   "asset": "066bff429927-f0085.ppm",
+   "size": 921615,
+   "sha256": "066bff42992735fca1c8d30bb6a5d8034a9e9af8de5ef1a2f866383b2e183f14",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0085.ppm"
+   ]
+  },
+  {
+   "asset": "06d163af8189-f0021.ppm",
+   "size": 921615,
+   "sha256": "06d163af8189e78d72cc0cb4beab6703aa249c1627ed1628d8d4bf769e086426",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0021.ppm"
+   ]
+  },
+  {
+   "asset": "07141a595a03-f0009.ppm",
+   "size": 921615,
+   "sha256": "07141a595a030a08eff0a3c614217a37f7056ecafcb8e98848d96fab78834c28",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0009.ppm"
+   ]
+  },
+  {
+   "asset": "07ccfc191884-f0010.ppm",
+   "size": 921615,
+   "sha256": "07ccfc1918840b185395cdf8c29a34cf1c81f6a04443aba32f8bf653027f57f3",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0010.ppm"
+   ]
+  },
+  {
+   "asset": "07f3d9dd6a50-f0029.ppm",
+   "size": 921615,
+   "sha256": "07f3d9dd6a504e7dfa4e6e9266aaa68918e2b525be52ce4e77f894f3ff10a998",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0029.ppm"
+   ]
+  },
+  {
+   "asset": "07fcabb06a66-f0048.ppm",
+   "size": 921615,
+   "sha256": "07fcabb06a665d1c8e0bec05430d552041372597549e39712c60b46e55649458",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0048.ppm"
+   ]
+  },
+  {
+   "asset": "086242c6dc95-f0017.ppm",
+   "size": 921615,
+   "sha256": "086242c6dc95a7ea3e7f67211562ff9f85b8eb2e5fd4acf2a8f2322a4fcc2110",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0017.ppm"
+   ]
+  },
+  {
+   "asset": "08bc7e604fe5-f0021.ppm",
+   "size": 921615,
+   "sha256": "08bc7e604fe59fe6f5627b9169f5f2cf266b4d512b3f7e9cbfdd2a4b174b28cd",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0021.ppm"
+   ]
+  },
+  {
+   "asset": "0934563290e8-f0011.ppm",
+   "size": 921615,
+   "sha256": "0934563290e82f24c970929459231526339f61dc0c62236b044dfdb8dbe07c73",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0011.ppm"
+   ]
+  },
+  {
+   "asset": "09abd9af89f3-f0082.ppm",
+   "size": 921615,
+   "sha256": "09abd9af89f3a28c96a4921d523c8c1412f077a639df26d85ccbff7356019e21",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0082.ppm"
+   ]
+  },
+  {
+   "asset": "0b3e59699cf0-f0078.ppm",
+   "size": 921615,
+   "sha256": "0b3e59699cf0d1ed0c43d1b1cf5bf8142f4839aa55af21fcedcd073e5668a39f",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0078.ppm"
+   ]
+  },
+  {
+   "asset": "0b50cc4e5498-f0055.ppm",
+   "size": 921615,
+   "sha256": "0b50cc4e5498869d883ee708d2949d5e76fa9a56c29ff470f3ac01bb47976e55",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0055.ppm"
+   ]
+  },
+  {
+   "asset": "0c500e7c87c5-f0001.ppm",
+   "size": 921615,
+   "sha256": "0c500e7c87c5a40be29ef4e3413e4e23b6658eb2e1f145c519ecb578009e884b",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0001.ppm"
+   ]
+  },
+  {
+   "asset": "0c885de40ae1-f0077.ppm",
+   "size": 921615,
+   "sha256": "0c885de40ae17c753b6d25a670b5985b39844b7ae198492536ea6510f6a657e0",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0077.ppm"
+   ]
+  },
+  {
+   "asset": "0cc8b935f232-f0050.ppm",
+   "size": 921615,
+   "sha256": "0cc8b935f232dfaa06c2b693da5d75e795c4dd7868c0d1941800162f0c14d449",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0050.ppm"
+   ]
+  },
+  {
+   "asset": "0cd42cf89440-f0062.ppm",
+   "size": 921615,
+   "sha256": "0cd42cf8944036db7a11208dfc993e24365d7344cfdd94ec6c71a245ea89f1da",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0062.ppm"
+   ]
+  },
+  {
+   "asset": "0cd49a244615-f0012.ppm",
+   "size": 921615,
+   "sha256": "0cd49a2446154fecdf46236086b63150a9950aaa00bc1cf8299b88f3aab58c6b",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0012.ppm"
+   ]
+  },
+  {
+   "asset": "0cd6b8654ca2-f0072.ppm",
+   "size": 921615,
+   "sha256": "0cd6b8654ca2aebef2d143aac6656c21eb6f093ce71138a202ab745a58686299",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0072.ppm"
+   ]
+  },
+  {
+   "asset": "0d672d06c75d-f0082.ppm",
+   "size": 921615,
+   "sha256": "0d672d06c75d690305c9a611ee20e47ef717759420ddf67a035bacfc497cf2e3",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0082.ppm"
+   ]
+  },
+  {
+   "asset": "0d709f60eea7-f0061.ppm",
+   "size": 921615,
+   "sha256": "0d709f60eea7da79fc1d94c0b31be237bc1dc1381553f2ceabcc6bd9a1e61a14",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0061.ppm"
+   ]
+  },
+  {
+   "asset": "0de1bfee5d13-f0089.ppm",
+   "size": 921615,
+   "sha256": "0de1bfee5d13a3fafea2feb38340045a10ab1c5078f74f315897c93857173111",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0089.ppm"
+   ]
+  },
+  {
+   "asset": "0e4095267d7b-f0037.ppm",
+   "size": 921615,
+   "sha256": "0e4095267d7bb8ea0656526e75b23e886a268b2efcddeeeeefb03741607fa410",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0037.ppm"
+   ]
+  },
+  {
+   "asset": "0e52753e04ec-f0038.ppm",
+   "size": 921615,
+   "sha256": "0e52753e04ec5739961054fd56732552c6c5a35c3896ece8f94a044680577f21",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0038.ppm"
+   ]
+  },
+  {
+   "asset": "0f2bc2d36fd6-f0069.ppm",
+   "size": 921615,
+   "sha256": "0f2bc2d36fd643b3908694a7c37132cb65d25bcf28b47e846b855f9be4bf35df",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0069.ppm"
+   ]
+  },
+  {
+   "asset": "0fd4d67412bf-f0016.ppm",
+   "size": 921615,
+   "sha256": "0fd4d67412bfdbb065714aa881d08385a9048fbffeb2baf08aa3fb3bf3eaaeac",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0016.ppm"
+   ]
+  },
+  {
+   "asset": "101ffc46259c-f0015.ppm",
+   "size": 921615,
+   "sha256": "101ffc46259cc1ff93c842b200fc178b540cfb1b8ef8e81d473366246619e6c0",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0015.ppm"
+   ]
+  },
+  {
+   "asset": "1125aca448ea-f0053.ppm",
+   "size": 921615,
+   "sha256": "1125aca448ea4e43ae0d019aadcae2e89c41fc7022b8a81e8da3cca767df3a97",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0053.ppm"
+   ]
+  },
+  {
+   "asset": "1130a08ae783-f0046.ppm",
+   "size": 921615,
+   "sha256": "1130a08ae78385f0c2a16dafb514e4a240fb2c438c10f98c733a0a4c9f9d75a3",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0046.ppm"
+   ]
+  },
+  {
+   "asset": "1184738e9dc6-f0037.ppm",
+   "size": 921615,
+   "sha256": "1184738e9dc60fbe22a8acb5208d1f12e3ec1c56ee7f062dd8b25c35c01f3884",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0037.ppm"
+   ]
+  },
+  {
+   "asset": "118827a3b82c-f0029.ppm",
+   "size": 921615,
+   "sha256": "118827a3b82cbc07d3eea8a5d8f4056abb527c0d806bd761dbb77140266523ad",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0029.ppm"
+   ]
+  },
+  {
+   "asset": "11c7672600bf-f0035.ppm",
+   "size": 921615,
+   "sha256": "11c7672600bf50f0898d01d333184b0489a7948440ab443b7f6f78f47343afac",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0035.ppm"
+   ]
+  },
+  {
+   "asset": "13271a3b4edf-f0059.ppm",
+   "size": 921615,
+   "sha256": "13271a3b4edf50e7f912933284c6d9cb0ce05eaa74c9c33e12bf9c2712629e47",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0059.ppm"
+   ]
+  },
+  {
+   "asset": "134486520fd8-eyes_closed.png",
+   "size": 537685,
+   "sha256": "134486520fd82e537b8989bb90a26876567de58baad5a35d9c8e1965d33a7904",
+   "copies": [
+    "god-molecule-wave4a/work/mars_before/eyes_closed.png"
+   ]
+  },
+  {
+   "asset": "13d5feb873fc-f0091.ppm",
+   "size": 921615,
+   "sha256": "13d5feb873fc02b5e3fc2238a91e4910084cd2bdb1f5ef71b8abf9be261b2e76",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0091.ppm"
+   ]
+  },
+  {
+   "asset": "13eca0cc98c7-f0033.ppm",
+   "size": 921615,
+   "sha256": "13eca0cc98c73cbda9d19c03bc925c05a49eb3722fcf4f7dd066020c09b41697",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0033.ppm"
+   ]
+  },
+  {
+   "asset": "14669516b888-f0006.ppm",
+   "size": 921615,
+   "sha256": "14669516b88885772db831699802c723a060601ee7a4afa4ad93bed8937ea013",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0006.ppm"
+   ]
+  },
+  {
+   "asset": "147bc931ef02-f0070.ppm",
+   "size": 921615,
+   "sha256": "147bc931ef0272a94d99f88ad9b5c72d78b51850f547c6f2d441f28595db850f",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0070.ppm"
+   ]
+  },
+  {
+   "asset": "14c56707b0b3-f0013.ppm",
+   "size": 921615,
+   "sha256": "14c56707b0b3f292c5d6ab679459f62b26f9254c711a1222849c21e2511a1df1",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0013.ppm"
+   ]
+  },
+  {
+   "asset": "14e079d8101d-f0030.ppm",
+   "size": 921615,
+   "sha256": "14e079d8101d9d5a40596553af259a2e012198b749dbe9d2afc81332b68e90cb",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0030.ppm"
+   ]
+  },
+  {
+   "asset": "152c10d2d05d-f0008.ppm",
+   "size": 921615,
+   "sha256": "152c10d2d05d8323eceb38f5e0db0cfad0685dd02fd551ebac39bbe9268f4565",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0008.ppm"
+   ]
+  },
+  {
+   "asset": "155b4e034280-f0019.ppm",
+   "size": 921615,
+   "sha256": "155b4e034280fc51dd5a131f08609a81ce92ca7133f6d371e00fa6dc2828dc9d",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0019.ppm"
+   ]
+  },
+  {
+   "asset": "15c777300b89-f0008.ppm",
+   "size": 921615,
+   "sha256": "15c777300b89d88ac04b4974e6e31138528b636735a7f1139a5ecbdb2885a674",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0008.ppm"
+   ]
+  },
+  {
+   "asset": "1618a8b37354-f0024.ppm",
+   "size": 921615,
+   "sha256": "1618a8b3735436f263686b356e7bf62406a565a4a41448ec70816ef5b0264b71",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0024.ppm"
+   ]
+  },
+  {
+   "asset": "16c4809adb0d-f0051.ppm",
+   "size": 921615,
+   "sha256": "16c4809adb0d562b00a19f332d50a17e6df7500eada0985f87744d3b26b06a16",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0051.ppm"
+   ]
+  },
+  {
+   "asset": "16c7b5c2561e-f0067.ppm",
+   "size": 921615,
+   "sha256": "16c7b5c2561e33c1190f409701ed3bd81c6e392c0925ca4cd09e71db0342ba4f",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0067.ppm"
+   ]
+  },
+  {
+   "asset": "16edc1766b1a-f0001.ppm",
+   "size": 921615,
+   "sha256": "16edc1766b1a892a561a8fffa5a1b44eda9e9b9bc7c880709b34d3fcc2c82548",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0001.ppm"
+   ]
+  },
+  {
+   "asset": "175b77f4a55f-f0070.ppm",
+   "size": 921615,
+   "sha256": "175b77f4a55fe35061cde7b2538dd44fcc16b2d1a40dc0342ce47283859db2de",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0070.ppm"
+   ]
+  },
+  {
+   "asset": "17f8e0b364fb-f0027.ppm",
+   "size": 921615,
+   "sha256": "17f8e0b364fb531df8b83eba74a0eee107d6f33e73e14cde74ffe6d0b26a4c7f",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0027.ppm"
+   ]
+  },
+  {
+   "asset": "182470d69ad1-f0027.ppm",
+   "size": 921615,
+   "sha256": "182470d69ad1c8d29a54c994e068c1edc8cdd5e44423ce4751605937a0b6fb7e",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0027.ppm"
+   ]
+  },
+  {
+   "asset": "18bc45e318fe-f0094.ppm",
+   "size": 921615,
+   "sha256": "18bc45e318fec7d9a2e1fa16a4e42bfbe390f59d3a50aa2f3fd66f556d359d04",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0094.ppm"
+   ]
+  },
+  {
+   "asset": "18e61b1efa33-f0038.ppm",
+   "size": 921615,
+   "sha256": "18e61b1efa33569fc3c627b01bcbefb3ccaf12bcac90787481c2d146068ee1c9",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0038.ppm"
+   ]
+  },
+  {
+   "asset": "192d42804272-f0029.ppm",
+   "size": 921615,
+   "sha256": "192d42804272a23339b8be1e330ae9bfe5ce68a1e127169f3d5faba7f2a46af1",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0029.ppm"
+   ]
+  },
+  {
+   "asset": "19bf6c109ccc-f0018.ppm",
+   "size": 921615,
+   "sha256": "19bf6c109cccd6595f462ada59c22fbf97ab10025a3eec82e2d69d116870b364",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0018.ppm"
+   ]
+  },
+  {
+   "asset": "1b10b14467be-f0015.ppm",
+   "size": 921615,
+   "sha256": "1b10b14467be4ae49e8dcebc8082248a4406fa325535f0afbef4bdb929d7e812",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0015.ppm"
+   ]
+  },
+  {
+   "asset": "1ba5f710533b-f0030.ppm",
+   "size": 921615,
+   "sha256": "1ba5f710533b9ef2e85d8a0166fe1393aa4f8351d413204584641be7ea5e8970",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0030.ppm"
+   ]
+  },
+  {
+   "asset": "1bbcd1e0e06c-f0061.ppm",
+   "size": 921615,
+   "sha256": "1bbcd1e0e06c66cb1d7c0ae95e82cbb1fa6de0f49cd3be4838670dcd9bd0b3a9",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0061.ppm"
+   ]
+  },
+  {
+   "asset": "1c314a33296c-f0054.ppm",
+   "size": 921615,
+   "sha256": "1c314a33296c845b65f29418d7288d6930c83e6592521219b4b11ce083c640e5",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0054.ppm"
+   ]
+  },
+  {
+   "asset": "1c5966b10903-f0032.ppm",
+   "size": 921615,
+   "sha256": "1c5966b10903da009fd95dfb918099fe331d8b19655c4f32c5b6908fa1926479",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0032.ppm"
+   ]
+  },
+  {
+   "asset": "1d02ba6bfa2a-f0028.ppm",
+   "size": 921615,
+   "sha256": "1d02ba6bfa2a3d5256202081c76b90e1e85d5638520118dc6d1239edefd7f793",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0028.ppm"
+   ]
+  },
+  {
+   "asset": "1d75cffc1a29-f0002.ppm",
+   "size": 921615,
+   "sha256": "1d75cffc1a29fdb5ec698155d683ca3740eb663508e462fbf3121cc67b40f771",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0002.ppm"
+   ]
+  },
+  {
+   "asset": "1de151215056-f0088.ppm",
+   "size": 921615,
+   "sha256": "1de1512150560a206950de886adc186dc5db2b4d1e1fab9482e8cdcc0cb6ab10",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0088.ppm"
+   ]
+  },
+  {
+   "asset": "1e1d1ea107b8-f0003.ppm",
+   "size": 921615,
+   "sha256": "1e1d1ea107b8bcdfe7c17f715ae5784aa7a3fe75609f5406d66152a6e952bd48",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0003.ppm"
+   ]
+  },
+  {
+   "asset": "1e9926c22eef-f0034.ppm",
+   "size": 921615,
+   "sha256": "1e9926c22eefed65e59a5b763c6c525f9eb073fb680aaf3b70f58cfae6c26ef8",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0034.ppm"
+   ]
+  },
+  {
+   "asset": "2082b6bbccb3-f0046.ppm",
+   "size": 921615,
+   "sha256": "2082b6bbccb39091f9da2df8c1310da729496bd2d410b267816627271ba9857a",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0046.ppm"
+   ]
+  },
+  {
+   "asset": "21374180f2bc-f0090.ppm",
+   "size": 921615,
+   "sha256": "21374180f2bc2812003bd0a9a3e4b6235026dda9de8bed6f72948ce02e7752de",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0090.ppm"
+   ]
+  },
+  {
+   "asset": "22b5eb8d3f62-f0052.ppm",
+   "size": 921615,
+   "sha256": "22b5eb8d3f62cff25b1efc087838ce65cf67885277c21a03a50a2eee05ee7494",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0052.ppm"
+   ]
+  },
+  {
+   "asset": "234ad09e9886-f0040.ppm",
+   "size": 921615,
+   "sha256": "234ad09e9886ae800e862d4948b8c7efb762bb7d3d15de8dc26732a8661fc9f9",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0040.ppm"
+   ]
+  },
+  {
+   "asset": "23636effbdeb-f0039.ppm",
+   "size": 921615,
+   "sha256": "23636effbdebd5f9456cf62e9ab366a71f572b026e45ae5333b814a94021db77",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0039.ppm"
+   ]
+  },
+  {
+   "asset": "23a729994b85-f0016.ppm",
+   "size": 921615,
+   "sha256": "23a729994b852770de8b599def10a2abc0c48e3f61538bbb58ff1ad719427a8d",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0016.ppm"
+   ]
+  },
+  {
+   "asset": "248e3135ec06-f0083.ppm",
+   "size": 921615,
+   "sha256": "248e3135ec063d361fea55c40d182825adc01a630671b4f8fefcf7c4a452db5a",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0083.ppm"
+   ]
+  },
+  {
+   "asset": "248ed1760358-f0040.ppm",
+   "size": 921615,
+   "sha256": "248ed1760358de6b2dc623912025161c1616bcb36c0f4812075aa57b3bfbcb00",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0040.ppm"
+   ]
+  },
+  {
+   "asset": "24aa39c9c55b-f0008.ppm",
+   "size": 921615,
+   "sha256": "24aa39c9c55b06359c09413cf07d83b19731234b6bceec43dadaf66c0b2be608",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0008.ppm"
+   ]
+  },
+  {
+   "asset": "24ebe0a6ce14-f0023.ppm",
+   "size": 921615,
+   "sha256": "24ebe0a6ce14d8cae04f9342a4a774b1e8cfdcb08e3582994f999da0f2153db5",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0023.ppm"
+   ]
+  },
+  {
+   "asset": "255b05e5f189-f0026.ppm",
+   "size": 921615,
+   "sha256": "255b05e5f189d7fe5ac99da674ff050d721810a28a405642f5f84a5de559222c",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0026.ppm"
+   ]
+  },
+  {
+   "asset": "25e82ff6840b-f0026.ppm",
+   "size": 921615,
+   "sha256": "25e82ff6840b0e6e6d2ec90cbeeea1955b559bd003043ecce5b82515131db94c",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0026.ppm"
+   ]
+  },
+  {
+   "asset": "25e9d89a73a7-f0085.ppm",
+   "size": 921615,
+   "sha256": "25e9d89a73a75e2e32a5fe1ca3ae60a2ebe74eec2517fb56125bbd21ea984ed7",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0085.ppm"
+   ]
+  },
+  {
+   "asset": "266a528ad740-f0012.ppm",
+   "size": 921615,
+   "sha256": "266a528ad740234f1d74aa40d660de51a72717e2806f26c214e240b91fd06130",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0012.ppm"
+   ]
+  },
+  {
+   "asset": "26dcb7f56b00-f0006.ppm",
+   "size": 921615,
+   "sha256": "26dcb7f56b002f578d688e5832871796b85bda42556dace4ac08155e21e5df88",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0006.ppm"
+   ]
+  },
+  {
+   "asset": "2761f2cb0ce3-f0065.ppm",
+   "size": 921615,
+   "sha256": "2761f2cb0ce39df24d5aff53fbf2f37e454d7abe26f8da38f75aec8c04adcf6b",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0065.ppm"
+   ]
+  },
+  {
+   "asset": "281939810af2-f0063.ppm",
+   "size": 921615,
+   "sha256": "281939810af266e1af4fab6ae07f39d62852f147e7d8cbaecdea7155fcbc9731",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0063.ppm"
+   ]
+  },
+  {
+   "asset": "2844c314e6d7-f0063.ppm",
+   "size": 921615,
+   "sha256": "2844c314e6d737c9003fe6d2e8c24a3c48108fd0ed7207838ad942f4d8ac23ea",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0063.ppm"
+   ]
+  },
+  {
+   "asset": "297dc46fa207-f0037.ppm",
+   "size": 921615,
+   "sha256": "297dc46fa2071bb74efe21126222f83e029f0a42da84983ad432979f0c00d459",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0037.ppm"
+   ]
+  },
+  {
+   "asset": "2a22177742fc-f0028.ppm",
+   "size": 921615,
+   "sha256": "2a22177742fc192c0cb419432834c5f4421346890774505fae037835f34ebe7b",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0028.ppm"
+   ]
+  },
+  {
+   "asset": "2a3cfdff951d-f0007.ppm",
+   "size": 921615,
+   "sha256": "2a3cfdff951ddb352eca644562a5ac7a16ba0828f78265cc94727b29ad0dfc00",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0007.ppm"
+   ]
+  },
+  {
+   "asset": "2a5b389d814a-f0072.ppm",
+   "size": 921615,
+   "sha256": "2a5b389d814a4b1a84b0a777b6fe274a33dca80143c974c417406677b8d2fcd3",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0072.ppm"
+   ]
+  },
+  {
+   "asset": "2a6c5c42078b-f0042.ppm",
+   "size": 921615,
+   "sha256": "2a6c5c42078ba8180b29a7a24b85d62b96d4fb95f453ab80fef61d5267950445",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0042.ppm"
+   ]
+  },
+  {
+   "asset": "2a7bb5c0150d-f0088.ppm",
+   "size": 921615,
+   "sha256": "2a7bb5c0150da62b876f32f79b3197f649f8f7ab42d7348e63bb0927885cf353",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0088.ppm"
+   ]
+  },
+  {
+   "asset": "2acdafdd507d-f0037.ppm",
+   "size": 921615,
+   "sha256": "2acdafdd507d79c0ee3e5439c7ad5d97248d6047802b886fd0c3f9aef41687b5",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0037.ppm"
+   ]
+  },
+  {
+   "asset": "2acfeade941a-f0082.ppm",
+   "size": 921615,
+   "sha256": "2acfeade941a8bb37eeef02929b16acae5e5119120bea9fca3c0d44c27fb54ce",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0082.ppm"
+   ]
+  },
+  {
+   "asset": "2ae16d6c33d5-f0087.ppm",
+   "size": 921615,
+   "sha256": "2ae16d6c33d55f97aadb9e2c568119c738bc908bbe44588eac84765f0fe91ddf",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0087.ppm"
+   ]
+  },
+  {
+   "asset": "2b88db9f315a-f0043.ppm",
+   "size": 921615,
+   "sha256": "2b88db9f315af72426eee8550415b816c43789fead2832aac3c549261b8ef70d",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0043.ppm"
+   ]
+  },
+  {
+   "asset": "2bd0f01d7051-f0041.ppm",
+   "size": 921615,
+   "sha256": "2bd0f01d70518ea9cfcd98040a65d5a1bcb6befd076cec037eaa637eeaf3e724",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0041.ppm"
+   ]
+  },
+  {
+   "asset": "2bd4ec734245-f0020.ppm",
+   "size": 921615,
+   "sha256": "2bd4ec7342450933e41ac4175e424ab869ccc64c0689e6608e49d8911bbb3b22",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0020.ppm"
+   ]
+  },
+  {
+   "asset": "2c4cde35bcbb-f0035.ppm",
+   "size": 921615,
+   "sha256": "2c4cde35bcbbd5b5659be2a30ef5e0bc44668fcddca3a2a13a0add6c35827ec2",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0035.ppm"
+   ]
+  },
+  {
+   "asset": "2c69ae743d37-f0085.ppm",
+   "size": 921615,
+   "sha256": "2c69ae743d37cc0c02148f09e2f08c088b954decdc38e31507a1b9551a3c3525",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0085.ppm"
+   ]
+  },
+  {
+   "asset": "2ccc2606ba2c-f0003.ppm",
+   "size": 921615,
+   "sha256": "2ccc2606ba2c8423787d1978e1c1bec9eae65fcbd08460f8c5a230bc59c826af",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0003.ppm"
+   ]
+  },
+  {
+   "asset": "2ce6cc6c20b5-f0035.ppm",
+   "size": 921615,
+   "sha256": "2ce6cc6c20b5ecafdd11b0b2c195bb0608f0f53f2ac7083bc2dfbcf8f789782a",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0035.ppm"
+   ]
+  },
+  {
+   "asset": "2dcfed9f63b6-f0049.ppm",
+   "size": 921615,
+   "sha256": "2dcfed9f63b650bbfd9fb07de4e287addaedc3902a9edb15257e6d4fe5e404c6",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0049.ppm"
+   ]
+  },
+  {
+   "asset": "2ddd61e92b56-f0013.ppm",
+   "size": 921615,
+   "sha256": "2ddd61e92b560d23ebf30b410f12096287d2d94d85aaffb44fbd23d379ee2d62",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0013.ppm"
+   ]
+  },
+  {
+   "asset": "2e7e10e339f0-f0092.ppm",
+   "size": 921615,
+   "sha256": "2e7e10e339f0d548b71b2789f60a865b2687d49c62b13a71518a442ca5e88ea7",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0092.ppm"
+   ]
+  },
+  {
+   "asset": "2ec271fd1dc8-f0070.ppm",
+   "size": 921615,
+   "sha256": "2ec271fd1dc8022dcdf9fdf0b6076c5e1341655ef46b89c6236d6ab85a4b39ca",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0070.ppm"
+   ]
+  },
+  {
+   "asset": "2f76a053df70-f0065.ppm",
+   "size": 921615,
+   "sha256": "2f76a053df707a942b91f371e7cf26856bd14e85186a05275c14c7bd9f5bb9c6",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0065.ppm"
+   ]
+  },
+  {
+   "asset": "307ee2cb8acc-f0053.ppm",
+   "size": 921615,
+   "sha256": "307ee2cb8acc767d87ff3246e5041c85bc54aa4888504fb2265befdb8cd29073",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0053.ppm"
+   ]
+  },
+  {
+   "asset": "315a5e042b54-mouth_rest.png",
+   "size": 465647,
+   "sha256": "315a5e042b543a8632bd29184190136f7ed799e8f74ac2be89e55d446291b2ef",
+   "copies": [
+    "god-molecule-wave4a/work/mars_before/mouth_rest.png"
+   ]
+  },
+  {
+   "asset": "319723188d11-f0056.ppm",
+   "size": 921615,
+   "sha256": "319723188d118b3c9892fdd25237104dcddb828ed6db19b23b409f9347056e55",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0056.ppm"
+   ]
+  },
+  {
+   "asset": "31a3e11d012a-f0085.ppm",
+   "size": 921615,
+   "sha256": "31a3e11d012abf6a5ac7eaf5dc5f8ebf55f73ecfdd7c8aea7f0bee89a93e751e",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0085.ppm"
+   ]
+  },
+  {
+   "asset": "31ba264f888b-f0081.ppm",
+   "size": 921615,
+   "sha256": "31ba264f888b280dc53ef119ac0f9b78e407d6abcdc4f070fe7c0bbc1ae9bfe2",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0081.ppm"
+   ]
+  },
+  {
+   "asset": "31d4ea06f73e-f0018.ppm",
+   "size": 921615,
+   "sha256": "31d4ea06f73e6586502d4dc03bd6f7b0f36b9d4da19647776750748a29840e36",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0018.ppm"
+   ]
+  },
+  {
+   "asset": "322a0ba31755-f0054.ppm",
+   "size": 921615,
+   "sha256": "322a0ba31755ddc95d57eb06eebc430fe1b197125bb187e4b8f7afca772e57bf",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0054.ppm"
+   ]
+  },
+  {
+   "asset": "32783bba4b94-f0086.ppm",
+   "size": 921615,
+   "sha256": "32783bba4b94118279c070e99d7f16f5036eee54ebdbc39a0c35bbca59901a41",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0086.ppm"
+   ]
+  },
+  {
+   "asset": "3360da04811c-f0044.ppm",
+   "size": 921615,
+   "sha256": "3360da04811c1c15546eba4ce8ec14dab98cec17f3b623f01afb67996bc82d78",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0044.ppm"
+   ]
+  },
+  {
+   "asset": "3432491346c5-f0009.ppm",
+   "size": 921615,
+   "sha256": "3432491346c5810ed40f014d4943425554fb45bb3fda0991f0188a472688aa79",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0009.ppm"
+   ]
+  },
+  {
+   "asset": "362da15dbe17-f0091.ppm",
+   "size": 921615,
+   "sha256": "362da15dbe17669bfd713fc1aa16dc6fe4c9f3ac9569573c61154a55f021fa52",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0091.ppm"
+   ]
+  },
+  {
+   "asset": "3780f120df84-f0031.ppm",
+   "size": 921615,
+   "sha256": "3780f120df846204f78b3dfa8f9fb1e43f8a8c408c91aff776ab93a1d1aa5c38",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0031.ppm"
+   ]
+  },
+  {
+   "asset": "37a4329b2def-f0075.ppm",
+   "size": 921615,
+   "sha256": "37a4329b2deffebe9d5db1f08b4a7e023bbb5d13f7a6b802ce2ba41705263ee3",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0075.ppm"
+   ]
+  },
+  {
+   "asset": "37cc4c4d4fe6-f0047.ppm",
+   "size": 921615,
+   "sha256": "37cc4c4d4fe6aa79f8014d405c3115128ab5174ffd6385db2a74ea955ff248bc",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0047.ppm"
+   ]
+  },
+  {
+   "asset": "37fd3a196784-f0076.ppm",
+   "size": 921615,
+   "sha256": "37fd3a19678454927f19ddbd3e2ada06576ce5cab4dfcbb8c7c19accebdbc399",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0076.ppm"
+   ]
+  },
+  {
+   "asset": "38ab0fee067c-f0024.ppm",
+   "size": 921615,
+   "sha256": "38ab0fee067ce04a9a93ae744ab9e917e00b397d2b20dd567b8791a0ce0e7b51",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0024.ppm"
+   ]
+  },
+  {
+   "asset": "3963f23adb85-f0028.ppm",
+   "size": 921615,
+   "sha256": "3963f23adb8584eb1940cee5df3b6a18aef40deb490ffd9cb4ac5d10820e33ba",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0028.ppm"
+   ]
+  },
+  {
+   "asset": "3998ec297ab5-f0041.ppm",
+   "size": 921615,
+   "sha256": "3998ec297ab520cab18c11815a61278671afdfa672eb113bbb5dbb0d69d56904",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0041.ppm"
+   ]
+  },
+  {
+   "asset": "39d6aa2f6631-f0001.ppm",
+   "size": 921615,
+   "sha256": "39d6aa2f66315a028a54928845f4734cbaa14e70e75479df7a0957432e9a3cee",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0001.ppm"
+   ]
+  },
+  {
+   "asset": "39dee30dacae-f0050.ppm",
+   "size": 921615,
+   "sha256": "39dee30dacaeaf42dd798ee1484f60f470a0d32d33579931ee043169fcd92dc3",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0050.ppm"
+   ]
+  },
+  {
+   "asset": "3b0552f1dfc8-f0073.ppm",
+   "size": 921615,
+   "sha256": "3b0552f1dfc81ebe0a361a3704f5064fbdb9c5290dc99bcda85edc0f74bd9da7",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0073.ppm"
+   ]
+  },
+  {
+   "asset": "3b5e578de7f8-f0003.ppm",
+   "size": 921615,
+   "sha256": "3b5e578de7f80fe58f4fe443b976eaaf1efa2f48c8603a1af0149b70cc084a97",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0003.ppm"
+   ]
+  },
+  {
+   "asset": "3cad8632e021-f0076.ppm",
+   "size": 921615,
+   "sha256": "3cad8632e021b860fad7a8993bbf527b85ea37fbf8cc43076f157d2cb9a474e1",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0076.ppm"
+   ]
+  },
+  {
+   "asset": "3d5508f4fd7e-f0063.ppm",
+   "size": 921615,
+   "sha256": "3d5508f4fd7e6adc322865cd010f4b8a1d7cb49276549d743e0fbd879e061596",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0063.ppm"
+   ]
+  },
+  {
+   "asset": "3d959e782697-f0075.ppm",
+   "size": 921615,
+   "sha256": "3d959e782697e3ec3e3d9e85cb115109de748da363976be68783084bd8bacb83",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0075.ppm"
+   ]
+  },
+  {
+   "asset": "3db05aa7ff8d-f0051.ppm",
+   "size": 921615,
+   "sha256": "3db05aa7ff8dbc28a77bc2113e69ff0b3d8a4789d0b6c631f26f26a42bc1a656",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0051.ppm"
+   ]
+  },
+  {
+   "asset": "3ddd25ed0bd6-f0017.ppm",
+   "size": 921615,
+   "sha256": "3ddd25ed0bd6392cb9ce075c81e223fb2a6c8596a297d69fef5033a62832e161",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0017.ppm"
+   ]
+  },
+  {
+   "asset": "3e4e5a3850a9-f0034.ppm",
+   "size": 921615,
+   "sha256": "3e4e5a3850a9786ddc5b724d175906b428e38aac0f71f442115e80db9530cdc7",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0034.ppm"
+   ]
+  },
+  {
+   "asset": "3e8cbb718c39-f0030.ppm",
+   "size": 921615,
+   "sha256": "3e8cbb718c3983bf33a8983fb0643ecd1ca7d6ce41427ec498dc109d30d18d04",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0030.ppm"
+   ]
+  },
+  {
+   "asset": "3ec365c8fa4c-f0091.ppm",
+   "size": 921615,
+   "sha256": "3ec365c8fa4cff9a6ab658f3fc97829fbb63a9486701b96fd221a000c1ed254b",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0091.ppm"
+   ]
+  },
+  {
+   "asset": "3f4a39aec00b-f0019.ppm",
+   "size": 921615,
+   "sha256": "3f4a39aec00b7f615382d787d1aa1e2e32f85742b45c4cb34b95136a179e237d",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0019.ppm"
+   ]
+  },
+  {
+   "asset": "3fc0f0ebe5c9-f0043.ppm",
+   "size": 921615,
+   "sha256": "3fc0f0ebe5c9e5d4693a8390dbaeda35dccef73e70e8388b300264454aed85be",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0043.ppm"
+   ]
+  },
+  {
+   "asset": "41e924d8209c-f0090.ppm",
+   "size": 921615,
+   "sha256": "41e924d8209ca364a0553c70dd58116219e1ff9db4096117ace7f8776031c2a2",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0090.ppm"
+   ]
+  },
+  {
+   "asset": "42e962e8c549-f0073.ppm",
+   "size": 921615,
+   "sha256": "42e962e8c5492d8dcacf206485bca9a996f96a5daaef5c9b4c45db78a20e3c27",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0073.ppm"
+   ]
+  },
+  {
+   "asset": "44d0a599f9d0-f0053.ppm",
+   "size": 921615,
+   "sha256": "44d0a599f9d09ad60c2639f13a8badf52dddfd3885781222e2f05d92b3dd4dfd",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0053.ppm"
+   ]
+  },
+  {
+   "asset": "4509acc63ff1-f0091.ppm",
+   "size": 921615,
+   "sha256": "4509acc63ff19f117954fa3b24254343fc2f6c9e6245d916e5e331bb08981a58",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0091.ppm"
+   ]
+  },
+  {
+   "asset": "4513b05fdb5f-f0020.ppm",
+   "size": 921615,
+   "sha256": "4513b05fdb5ff76582d82b999b80c65460805e5f98e6b42c0dcd2eaabaf90a28",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0020.ppm"
+   ]
+  },
+  {
+   "asset": "46642c02a476-f0086.ppm",
+   "size": 921615,
+   "sha256": "46642c02a4764db94515d2c3e8de83647f5cd1c3f7e2331e160b5600d79b49b3",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0086.ppm"
+   ]
+  },
+  {
+   "asset": "46b8b22877a8-f0004.ppm",
+   "size": 921615,
+   "sha256": "46b8b22877a873a5cd53f683e2d1ed42506833b5d79e707e6dd047b04f223a47",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0004.ppm"
+   ]
+  },
+  {
+   "asset": "49aff1cad5cb-f0011.ppm",
+   "size": 921615,
+   "sha256": "49aff1cad5cb4199509b7720ff1d23f4e0a574096930c46607e94d136fde11b3",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0011.ppm"
+   ]
+  },
+  {
+   "asset": "4a4afe902519-f0035.ppm",
+   "size": 921615,
+   "sha256": "4a4afe90251911f2254dcdbc476335ffe46f56d00c783d7f2aa644db47ff13fe",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0035.ppm"
+   ]
+  },
+  {
+   "asset": "4ac0e2ff5467-f0062.ppm",
+   "size": 921615,
+   "sha256": "4ac0e2ff5467f40494699e6441aaf63d781a1704e0a64425a40a129e6e9dcb74",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0062.ppm"
+   ]
+  },
+  {
+   "asset": "4ac5dc92872b-f0002.ppm",
+   "size": 921615,
+   "sha256": "4ac5dc92872b230591b2ed67e60d7de78daaaf6ca073aaeb8e57e07208f4e17d",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0002.ppm"
+   ]
+  },
+  {
+   "asset": "4b37f9ce2c87-f0004.ppm",
+   "size": 921615,
+   "sha256": "4b37f9ce2c8779f522ce419bf57fb6e19ff38102fab3320a37cbc9678239e942",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0004.ppm"
+   ]
+  },
+  {
+   "asset": "4c452135061d-f0024.ppm",
+   "size": 921615,
+   "sha256": "4c452135061d0a6a59354241df1b5836428c531ab259d8a235479227e14d1f8d",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0024.ppm"
+   ]
+  },
+  {
+   "asset": "4ce2c8dd0981-f0001.ppm",
+   "size": 921615,
+   "sha256": "4ce2c8dd09819f61c20b579c11e293df1005757d0f695911e0a6bee689aa01b3",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0001.ppm"
+   ]
+  },
+  {
+   "asset": "4dbd341cc74e-f0095.ppm",
+   "size": 921615,
+   "sha256": "4dbd341cc74ee5a2ad0491bf484b69ab89e6a8124ab3543222c2a9c03d826d71",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0095.ppm"
+   ]
+  },
+  {
+   "asset": "4de09f611c9d-f0012.ppm",
+   "size": 921615,
+   "sha256": "4de09f611c9d62227ce39f514da17b70557d8673f633288d4019c28065c6fa5a",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0012.ppm"
+   ]
+  },
+  {
+   "asset": "4e152e1c3614-f0029.ppm",
+   "size": 921615,
+   "sha256": "4e152e1c3614ac3266474051561085f1bcc18926d3de7d95d88935e26d8eefa1",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0029.ppm"
+   ]
+  },
+  {
+   "asset": "4e8466025927-f0086.ppm",
+   "size": 921615,
+   "sha256": "4e84660259276a05a285460beaa49176fb9fc0143d66a3e0bdd7cd6c1647a3e8",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0086.ppm"
+   ]
+  },
+  {
+   "asset": "4e9a62d42ad9-f0055.ppm",
+   "size": 921615,
+   "sha256": "4e9a62d42ad9b749b48ff01322745b5988cdb08e942a5adbae84946a03ecf0e3",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0055.ppm"
+   ]
+  },
+  {
+   "asset": "4ea5d5463b35-f0003.ppm",
+   "size": 921615,
+   "sha256": "4ea5d5463b3574cf93e3ac2a6604d0f75cea83841b674e093ff0bf5fcd6e81b1",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0003.ppm"
+   ]
+  },
+  {
+   "asset": "4f2fadc20286-f0045.ppm",
+   "size": 921615,
+   "sha256": "4f2fadc202865cb494254a7a8a71d1dcd5446a66832b8129b3fcf7b5bc4d9307",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0045.ppm"
+   ]
+  },
+  {
+   "asset": "4ff9e896b84c-f0048.ppm",
+   "size": 921615,
+   "sha256": "4ff9e896b84c1b4936a95a6fd829ab43b61133771c3977d882b7b06cfb54abe1",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0048.ppm"
+   ]
+  },
+  {
+   "asset": "5060aefad5e3-f0081.ppm",
+   "size": 921615,
+   "sha256": "5060aefad5e3b7079c308677164e1b598193daefe349bcaeec8db497af775697",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0081.ppm"
+   ]
+  },
+  {
+   "asset": "50bbad7fe794-f0051.ppm",
+   "size": 921615,
+   "sha256": "50bbad7fe794e3d7d78cf08593ca4e91ddb2c209e104b987d9fd4bcde8ce7547",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0051.ppm"
+   ]
+  },
+  {
+   "asset": "511e624d7812-f0041.ppm",
+   "size": 921615,
+   "sha256": "511e624d78125e7edbbbc44a7ada7b0e3e337b4ed93541b9b6f532a5e8a138da",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0041.ppm"
+   ]
+  },
+  {
+   "asset": "5195a89d9766-f0009.ppm",
+   "size": 921615,
+   "sha256": "5195a89d9766d12c79e9d77a97174cfab9467f22d28bc77a9e5abf12f65df9bf",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0009.ppm"
+   ]
+  },
+  {
+   "asset": "53d34fd0f625-f0020.ppm",
+   "size": 921615,
+   "sha256": "53d34fd0f62512a441ee4ff09b9ece8e84ea5cae96363989c706a59b9db0c7c4",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0020.ppm"
+   ]
+  },
+  {
+   "asset": "549c01a80ca8-f0026.ppm",
+   "size": 921615,
+   "sha256": "549c01a80ca8d460c4b96c2f1fbf9b59b79dd62e98bb98585e218e20ed7a594e",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0026.ppm"
+   ]
+  },
+  {
+   "asset": "5597fa73f691-f0068.ppm",
+   "size": 921615,
+   "sha256": "5597fa73f6917e10551b106485d935158af326f35719170d8db3ea204123c855",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0068.ppm"
+   ]
+  },
+  {
+   "asset": "55d8ed73a93f-f0022.ppm",
+   "size": 921615,
+   "sha256": "55d8ed73a93fce61beae0a0a8f31c1b9055ec2c72e88403545b648694a74c2b4",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0022.ppm"
+   ]
+  },
+  {
+   "asset": "562374675dfc-f0018.ppm",
+   "size": 921615,
+   "sha256": "562374675dfca2e487a72e14c6a2c82da2b9101a57d3254606be7b7d471c2016",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0018.ppm"
+   ]
+  },
+  {
+   "asset": "563be7f95f7e-f0054.ppm",
+   "size": 921615,
+   "sha256": "563be7f95f7e1bf0ac09b9774ff6bb19d9548716a625da39bf3da55b4efe4086",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0054.ppm"
+   ]
+  },
+  {
+   "asset": "565577fe4fe6-f0064.ppm",
+   "size": 921615,
+   "sha256": "565577fe4fe6954327fc7b98a1ba718f901bc228ae845185721699620d9d5674",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0064.ppm"
+   ]
+  },
+  {
+   "asset": "56bb1bd38d67-f0023.ppm",
+   "size": 921615,
+   "sha256": "56bb1bd38d675b95a6f05a3de0bf1170f41960f61e9ec1fde04662236cee2c20",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0023.ppm"
+   ]
+  },
+  {
+   "asset": "56ea252ca87e-f0025.ppm",
+   "size": 921615,
+   "sha256": "56ea252ca87ee72b15b6390a78fdabb31ba797ff9f18d4e83d2fb2913932f238",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0025.ppm"
+   ]
+  },
+  {
+   "asset": "56eaebfcd539-f0053.ppm",
+   "size": 921615,
+   "sha256": "56eaebfcd539d2adbfca96d0cb00b3788f82784c2134cd426d8e702a426f740e",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0053.ppm"
+   ]
+  },
+  {
+   "asset": "572ad70fc6bc-f0022.ppm",
+   "size": 921615,
+   "sha256": "572ad70fc6bc1c77cba0b710236b922a331180d8189d3eaadc0d35ec9da8bba7",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0022.ppm"
+   ]
+  },
+  {
+   "asset": "57a2f21b34b4-f0014.ppm",
+   "size": 921615,
+   "sha256": "57a2f21b34b40acced4d0d2964ac5766728337816d92031036fec0f74fdedb9a",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0014.ppm"
+   ]
+  },
+  {
+   "asset": "57acf7d28d4f-f0041.ppm",
+   "size": 921615,
+   "sha256": "57acf7d28d4f3010396849162dd4da82c652d6b56482e33ea6d18ce38c075634",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0041.ppm"
+   ]
+  },
+  {
+   "asset": "58006a0fafce-f0081.ppm",
+   "size": 921615,
+   "sha256": "58006a0fafced881a09e1ce5b8e2d13e54d43568404b161767f8f34488a03783",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0081.ppm"
+   ]
+  },
+  {
+   "asset": "5802ac98ebc2-f0055.ppm",
+   "size": 921615,
+   "sha256": "5802ac98ebc24f607b3bf20d4e7f3ff0706b5f02cac7cebc7ccf9e75408e35bd",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0055.ppm"
+   ]
+  },
+  {
+   "asset": "5897968a7c36-f0033.ppm",
+   "size": 921615,
+   "sha256": "5897968a7c36c9a28f7cb4082b1e2f19ec4b04eeffb529bfd19e55a0f8522cf7",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0033.ppm"
+   ]
+  },
+  {
+   "asset": "58a0cd8b48a1-f0071.ppm",
+   "size": 921615,
+   "sha256": "58a0cd8b48a1abf2000dc1c9d3be748e4c0d1dcc47f61db89ff35170d93fbd81",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0071.ppm"
+   ]
+  },
+  {
+   "asset": "58e14c31aaa2-f0035.ppm",
+   "size": 921615,
+   "sha256": "58e14c31aaa2aa254a767ffebe08ca65c7c00c9d32b817979b250419279c21d6",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0035.ppm"
+   ]
+  },
+  {
+   "asset": "58fd0c22c8ed-raster",
+   "size": 20792,
+   "sha256": "58fd0c22c8ed87cc219f72dfa15a3a7ae29985324ffd2ccd8f78690b26b3c675",
+   "copies": [
+    "god-molecule-wave4a/work/raster"
+   ]
+  },
+  {
+   "asset": "59659ae31a8d-f0074.ppm",
+   "size": 921615,
+   "sha256": "59659ae31a8d86bf6e6637c92aeb53315c58f8146cc2b5ef80ea388fc6bbe8e6",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0074.ppm"
+   ]
+  },
+  {
+   "asset": "59aa803f17c9-f0080.ppm",
+   "size": 921615,
+   "sha256": "59aa803f17c9440707039aab17e4c832e837cc56701745c7aa03d7ff3edabda2",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0080.ppm"
+   ]
+  },
+  {
+   "asset": "5a08d7ac1d49-f0046.ppm",
+   "size": 921615,
+   "sha256": "5a08d7ac1d49146cfc4dd6d13aaa81f8e8f21bbc44711fda2f8a3d369d700f63",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0046.ppm"
+   ]
+  },
+  {
+   "asset": "5a154182f9df-f0023.ppm",
+   "size": 921615,
+   "sha256": "5a154182f9df04bc3389d14920c53443dca2d705c23627a051f5476141e80586",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0023.ppm"
+   ]
+  },
+  {
+   "asset": "5a4113643ff6-f0070.ppm",
+   "size": 921615,
+   "sha256": "5a4113643ff680b2605fe66f7128253aab49eb51a0f3132a6f9c2f23c399121d",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0070.ppm"
+   ]
+  },
+  {
+   "asset": "5be269fb39fc-f0058.ppm",
+   "size": 921615,
+   "sha256": "5be269fb39fc4e015849c996b6df2ceccf225ab8aef295d20c48e968ee9929ac",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0058.ppm"
+   ]
+  },
+  {
+   "asset": "5ca23c765ef7-f0010.ppm",
+   "size": 921615,
+   "sha256": "5ca23c765ef7a8ee7b13673fe60805c4913046ac0050108801efa6f77c0e3ebe",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0010.ppm"
+   ]
+  },
+  {
+   "asset": "5d5746f21d98-f0032.ppm",
+   "size": 921615,
+   "sha256": "5d5746f21d984ba5d26c06c63e1e5e91031f2e63935782286b1e6b9dd3f50e38",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0032.ppm"
+   ]
+  },
+  {
+   "asset": "5dbeea5a748e-f0014.ppm",
+   "size": 921615,
+   "sha256": "5dbeea5a748eb8037c73afd03fb04e31e9bd043b4122eb3ec054148d5626543e",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0014.ppm"
+   ]
+  },
+  {
+   "asset": "5efd73c5518e-f0044.ppm",
+   "size": 921615,
+   "sha256": "5efd73c5518efe39f89133dac5470127250f2adeaa63c5cca0507fddc13a19f3",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0044.ppm"
+   ]
+  },
+  {
+   "asset": "5efee82d765a-f0088.ppm",
+   "size": 921615,
+   "sha256": "5efee82d765a19407ae0a74e4e5bb7f3e1d2692e073a58d7e115f7c18cb6aa0e",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0088.ppm"
+   ]
+  },
+  {
+   "asset": "5f8749fc630e-f0066.ppm",
+   "size": 921615,
+   "sha256": "5f8749fc630eae353e6c9670bf41b0abcb1f515d369b770566747d02b175af7f",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0066.ppm"
+   ]
+  },
+  {
+   "asset": "5f966616af23-f0049.ppm",
+   "size": 921615,
+   "sha256": "5f966616af239f69483cc466a65744445e10978ae1323e0bf3b0925161248874",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0049.ppm"
+   ]
+  },
+  {
+   "asset": "5fabaced8ee3-f0074.ppm",
+   "size": 921615,
+   "sha256": "5fabaced8ee3b59c0e46bd6597475c571da667ab57e456f8e767a7cbc8a4c1af",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0074.ppm"
+   ]
+  },
+  {
+   "asset": "5faeb59ff0da-f0005.ppm",
+   "size": 921615,
+   "sha256": "5faeb59ff0dab9a53f74c50a717731cd836ebd84b507a09d1e4bc1d5bdc11e1b",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0005.ppm"
+   ]
+  },
+  {
+   "asset": "6028c120b400-f0040.ppm",
+   "size": 921615,
+   "sha256": "6028c120b4007a252788128562a1c8fc5a57f8918003e1a179c5a907ef187c0b",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0040.ppm"
+   ]
+  },
+  {
+   "asset": "604a9405f4b4-f0084.ppm",
+   "size": 921615,
+   "sha256": "604a9405f4b4ed7f4f4cda7e8fd444ac64fc7f5ed84574c7bbb5d4d701de87da",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0084.ppm"
+   ]
+  },
+  {
+   "asset": "60720dc233b4-f0084.ppm",
+   "size": 921615,
+   "sha256": "60720dc233b4f0a27c572a1ed0712c61d4398e71210e8f84967866c781bf5d6e",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0084.ppm"
+   ]
+  },
+  {
+   "asset": "6102def2ac36-f0096.ppm",
+   "size": 921615,
+   "sha256": "6102def2ac36e5e41a19a5af2287f52e43e2c253914836f821201bfe81842626",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0096.ppm"
+   ]
+  },
+  {
+   "asset": "6133738c6a6e-f0038.ppm",
+   "size": 921615,
+   "sha256": "6133738c6a6e743619312b53f180bcdbb50fa80c58106a8a94f3b9f7ad8601a6",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0038.ppm"
+   ]
+  },
+  {
+   "asset": "620b5a352057-f0067.ppm",
+   "size": 921615,
+   "sha256": "620b5a3520577029609adc468ab65099693a4e70b5b56413d308e362435d6229",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0067.ppm"
+   ]
+  },
+  {
+   "asset": "633e86bc5d53-f0007.ppm",
+   "size": 921615,
+   "sha256": "633e86bc5d53690bbbc01597e0b12cdbd8c0185c4d4e5ca41d23b27261a17b11",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0007.ppm"
+   ]
+  },
+  {
+   "asset": "6349c6975327-f0095.ppm",
+   "size": 921615,
+   "sha256": "6349c69753275361b8db111f379d37d4172018e6d7e1b80fc0f065f8925ad3f4",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0095.ppm"
+   ]
+  },
+  {
+   "asset": "63ce1cd985b8-f0010.ppm",
+   "size": 921615,
+   "sha256": "63ce1cd985b8f3d4d971b63a4b9ab6ccd8d654de1ace36708898a421b7b29e59",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0010.ppm"
+   ]
+  },
+  {
+   "asset": "65a734125227-front_rest.png",
+   "size": 217883,
+   "sha256": "65a73412522797359a5bc6082c73a99a84786f203ce762f09f7bf62ec9a7c21f",
+   "copies": [
+    "god-molecule-wave4a/work/mars_before/front_rest.png"
+   ]
+  },
+  {
+   "asset": "663fc0727630-f0094.ppm",
+   "size": 921615,
+   "sha256": "663fc0727630cf6aada0e277b546424030f6e43b78ea37ee0fe2907f794df4c5",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0094.ppm"
+   ]
+  },
+  {
+   "asset": "66561bbca387-f0080.ppm",
+   "size": 921615,
+   "sha256": "66561bbca38739bb911f7f80c3ba002b05c80c29627db3e4e13d13ed7ff24459",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0080.ppm"
+   ]
+  },
+  {
+   "asset": "668670297e93-f0047.ppm",
+   "size": 921615,
+   "sha256": "668670297e93d8bb7b308f48c5356e2e16cced45d7841240edde83a985a83b3d",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0047.ppm"
+   ]
+  },
+  {
+   "asset": "6689d7b46ba3-f0042.ppm",
+   "size": 921615,
+   "sha256": "6689d7b46ba3dbbfb54ac2559ab93fd399d512b3743dc4c19e244cdbc9b567b4",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0042.ppm"
+   ]
+  },
+  {
+   "asset": "66ad1e7fbfdf-f0077.ppm",
+   "size": 921615,
+   "sha256": "66ad1e7fbfdf3cb25a3d211c3d3404b422efb6e52efa311264d2f8f5646862ef",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0077.ppm"
+   ]
+  },
+  {
+   "asset": "66b54d6251ae-f0072.ppm",
+   "size": 921615,
+   "sha256": "66b54d6251ae5cad67e23edcaf59c27119dbf0daff4b34bee9b5da34173c7029",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0072.ppm"
+   ]
+  },
+  {
+   "asset": "6734d83728d5-f0039.ppm",
+   "size": 921615,
+   "sha256": "6734d83728d51cc0c7cf5be548953bb9e60bea714c606e70910d2d4e8073c910",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0039.ppm"
+   ]
+  },
+  {
+   "asset": "6753d68949f8-f0031.ppm",
+   "size": 921615,
+   "sha256": "6753d68949f8615522eecb1c85fa926c04598d81b9bac277df3a89c31325c3e8",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0031.ppm"
+   ]
+  },
+  {
+   "asset": "68487b975a75-f0061.ppm",
+   "size": 921615,
+   "sha256": "68487b975a759edde332dd771fd0dea77eb1afd91f7ffe8231984997195102e4",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0061.ppm"
+   ]
+  },
+  {
+   "asset": "688d1f563927-f0079.ppm",
+   "size": 921615,
+   "sha256": "688d1f5639273e3c3e722cbebc22c71bde1a939365f5b300342e4fbb9f9641fc",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0079.ppm"
+   ]
+  },
+  {
+   "asset": "690f3748e7f8-f0023.ppm",
+   "size": 921615,
+   "sha256": "690f3748e7f8d93fd97f11db8595c32ea51161e0f0dcf2b0e5c231873760a6d0",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0023.ppm"
+   ]
+  },
+  {
+   "asset": "69ec0516459d-f0002.ppm",
+   "size": 921615,
+   "sha256": "69ec0516459d40ad65072b4538b1d6eef03ac30731feb4c2352182e2d7dc882e",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0002.ppm"
+   ]
+  },
+  {
+   "asset": "6a23e97bf1c2-f0007.ppm",
+   "size": 921615,
+   "sha256": "6a23e97bf1c2403b0320893255a0bf399e32983d206fe10e41b8e7f97455abc9",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0007.ppm"
+   ]
+  },
+  {
+   "asset": "6ae6eb43f9c7-f0069.ppm",
+   "size": 921615,
+   "sha256": "6ae6eb43f9c756a2f7ba6d492f152e08480095ed6fd0f2bd9c3e25c26469f468",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0069.ppm"
+   ]
+  },
+  {
+   "asset": "6bb628fb441b-f0075.ppm",
+   "size": 921615,
+   "sha256": "6bb628fb441b16c5ea27e668ff85486da7e1c1d5a784c581bf224efd80c1d8b5",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0075.ppm"
+   ]
+  },
+  {
+   "asset": "6c327454e8e7-f0066.ppm",
+   "size": 921615,
+   "sha256": "6c327454e8e7a25c39273016c886f810f07f088c2a61d4e19f81015bf6fbb323",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0066.ppm"
+   ]
+  },
+  {
+   "asset": "6c78ebb5509e-f0028.ppm",
+   "size": 921615,
+   "sha256": "6c78ebb5509e1bf32ac94a60f8d3dd2391136c41ee659852a97ed3dba0993e7c",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0028.ppm"
+   ]
+  },
+  {
+   "asset": "6c92a6a65248-f0055.ppm",
+   "size": 921615,
+   "sha256": "6c92a6a65248a45517a7dec2c35b97f8f05c7d703a008c1072888b93d3b21b45",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0055.ppm"
+   ]
+  },
+  {
+   "asset": "6cfe8d9629eb-f0042.ppm",
+   "size": 921615,
+   "sha256": "6cfe8d9629eb17e4869b99de53cf08ca2832ec8f1c8e49c420f2d6ebcebd27ad",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0042.ppm"
+   ]
+  },
+  {
+   "asset": "6d7dd8db8cae-f0073.ppm",
+   "size": 921615,
+   "sha256": "6d7dd8db8cae912e63a305a71a291c5da45b97f0f3c201561a6b2cf76eb77368",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0073.ppm"
+   ]
+  },
+  {
+   "asset": "6fae933ce0c6-f0087.ppm",
+   "size": 921615,
+   "sha256": "6fae933ce0c660054460741f1bb673b1958983cd7f95e44cb0ea7f83a260c3f7",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0087.ppm"
+   ]
+  },
+  {
+   "asset": "6fc2155057ff-f0089.ppm",
+   "size": 921615,
+   "sha256": "6fc2155057ffcfd17c3843c3928e35f416686c47b5bd5a5c219fda3afc0e44dc",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0089.ppm"
+   ]
+  },
+  {
+   "asset": "6fe176f041bc-f0082.ppm",
+   "size": 921615,
+   "sha256": "6fe176f041bcc52018be5e18e5b7e26871e3c3c096b8744a64edb6c0c935ae94",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0082.ppm"
+   ]
+  },
+  {
+   "asset": "702ccbf5eac6-f0008.ppm",
+   "size": 921615,
+   "sha256": "702ccbf5eac64d0f4ab7e18b0650bdf8d776c1329291d7ee227012f956626778",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0008.ppm"
+   ]
+  },
+  {
+   "asset": "704cc7310d73-f0069.ppm",
+   "size": 921615,
+   "sha256": "704cc7310d731126b3b973e8684786a5e194f9075b0e5d22eb47d9fdab23be54",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0069.ppm"
+   ]
+  },
+  {
+   "asset": "706dffbb4a28-f0043.ppm",
+   "size": 921615,
+   "sha256": "706dffbb4a28f874005d973498227cbdeffcff99c2d118f7b2a543b2318bc339",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0043.ppm"
+   ]
+  },
+  {
+   "asset": "729e05a30175-f0014.ppm",
+   "size": 921615,
+   "sha256": "729e05a301752dc61f51e37019a071ed1283bee8581c3405c2c1fe9b7790962b",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0014.ppm"
+   ]
+  },
+  {
+   "asset": "72eef6adf8d6-f0083.ppm",
+   "size": 921615,
+   "sha256": "72eef6adf8d61b3da7889abe5fe755ffedf8cced80f01ade2348d734beae6197",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0083.ppm"
+   ]
+  },
+  {
+   "asset": "730670795cf4-f0042.ppm",
+   "size": 921615,
+   "sha256": "730670795cf4095f3f9331a666e13212657d426d2bbb8ac8823b974adadd3644",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0042.ppm"
+   ]
+  },
+  {
+   "asset": "730c07023609-f0095.ppm",
+   "size": 921615,
+   "sha256": "730c07023609113ce3a4f4436c8de7c2e842b36d7d9e61a5d7e266533642de55",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0095.ppm"
+   ]
+  },
+  {
+   "asset": "731c04d0ff83-f0021.ppm",
+   "size": 921615,
+   "sha256": "731c04d0ff838ad500f44826db51609e2486fd06de36320b91a2da132c237c5c",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0021.ppm"
+   ]
+  },
+  {
+   "asset": "733f003e60aa-f0068.ppm",
+   "size": 921615,
+   "sha256": "733f003e60aa19edd370a5d33150f046fa553735b8828ce72b09c00c0fb12582",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0068.ppm"
+   ]
+  },
+  {
+   "asset": "738ff1119414-f0019.ppm",
+   "size": 921615,
+   "sha256": "738ff1119414f1904e3f6aedae0387aa3d21c9c1d37b33e31511a411b5ba6041",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0019.ppm"
+   ]
+  },
+  {
+   "asset": "7470599c388a-f0026.ppm",
+   "size": 921615,
+   "sha256": "7470599c388a8f50e81cf4e0697b8d7625c8e372a77c1378cac66f3b78c482fe",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0026.ppm"
+   ]
+  },
+  {
+   "asset": "74829ead1926-f0045.ppm",
+   "size": 921615,
+   "sha256": "74829ead19266b7cb2af00ec08ac1229cef0069653b0c6f1428a6e7445771c65",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0045.ppm"
+   ]
+  },
+  {
+   "asset": "74898124ae62-f0004.ppm",
+   "size": 921615,
+   "sha256": "74898124ae62f36d4fa307eb7b12a56bcc4d9cb2ce4428279cb60a121010316e",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0004.ppm"
+   ]
+  },
+  {
+   "asset": "74bba9043a1a-f0082.ppm",
+   "size": 921615,
+   "sha256": "74bba9043a1a40c2ee39e26a6647286fbf31358d4e2ac07f7b2c773e705eac62",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0082.ppm"
+   ]
+  },
+  {
+   "asset": "74e22c025140-f0089.ppm",
+   "size": 921615,
+   "sha256": "74e22c025140181cd3101d1937f05558fb59d1c6c43458598560ab9ed9e6851c",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0089.ppm"
+   ]
+  },
+  {
+   "asset": "7607e50b29b8-f0085.ppm",
+   "size": 921615,
+   "sha256": "7607e50b29b8291592843b43c9405dd05c6f3d7416d2a3b60712b563d84beb7a",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0085.ppm"
+   ]
+  },
+  {
+   "asset": "76f0b865bc83-f0045.ppm",
+   "size": 921615,
+   "sha256": "76f0b865bc83e23aa1c08d0a5102b7c627fe08d2288cfc75322d0f567feb1b4b",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0045.ppm"
+   ]
+  },
+  {
+   "asset": "779b2c10ae9f-f0090.ppm",
+   "size": 921615,
+   "sha256": "779b2c10ae9fabca39f7a69781c854fae2b55b1a7808c8199063bc4e3105836a",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0090.ppm"
+   ]
+  },
+  {
+   "asset": "78301136dd62-f0040.ppm",
+   "size": 921615,
+   "sha256": "78301136dd62fb19605ab93704b383dcec514795364153f2826628c8280b55e8",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0040.ppm"
+   ]
+  },
+  {
+   "asset": "785b2193cf8e-f0029.ppm",
+   "size": 921615,
+   "sha256": "785b2193cf8e83fabe22ea9ddc7f14319f00ca35441058a172dff51f4dbd842e",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0029.ppm"
+   ]
+  },
+  {
+   "asset": "788fa06bb445-f0012.ppm",
+   "size": 921615,
+   "sha256": "788fa06bb445e2baadbaac59ae2994019cafa7cc5655a39a90b329f5c9a374f5",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0012.ppm"
+   ]
+  },
+  {
+   "asset": "79a75fdbb18d-f0075.ppm",
+   "size": 921615,
+   "sha256": "79a75fdbb18d624aecc36913f43e91195583cef6db8be75a902c2b5c97dbe247",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0075.ppm"
+   ]
+  },
+  {
+   "asset": "7a0920834b85-f0011.ppm",
+   "size": 921615,
+   "sha256": "7a0920834b85c3d3d0b5338c2ee74a647ab714e9270e4b36be8e601ca204a501",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0011.ppm"
+   ]
+  },
+  {
+   "asset": "7a14e0ea0812-f0036.ppm",
+   "size": 921615,
+   "sha256": "7a14e0ea08125c77352884cc56bf3a87b4eb646234d01fc0a120cab8b8aa00f4",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0036.ppm"
+   ]
+  },
+  {
+   "asset": "7a5dcee38c4f-f0088.ppm",
+   "size": 921615,
+   "sha256": "7a5dcee38c4f7e4612025de652209be9ad72dd1ae6cd92ec27ae7e0d831aaa1c",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0088.ppm"
+   ]
+  },
+  {
+   "asset": "7bf5e447ebc5-f0077.ppm",
+   "size": 921615,
+   "sha256": "7bf5e447ebc50cc4165664928f6522ff4b9b5e670f32d3dc3004331bd1d4747c",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0077.ppm"
+   ]
+  },
+  {
+   "asset": "7c049fc0744c-f0061.ppm",
+   "size": 921615,
+   "sha256": "7c049fc0744cd711ea492f53b42743e53f0b122160f106077204d4b848a5750f",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0061.ppm"
+   ]
+  },
+  {
+   "asset": "7cb39b1f59a5-f0066.ppm",
+   "size": 921615,
+   "sha256": "7cb39b1f59a5ba2ea1d5de712d5f1fcd57408eae9a06d50adafd1a456752cf27",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0066.ppm"
+   ]
+  },
+  {
+   "asset": "7ce7e4df611a-f0067.ppm",
+   "size": 921615,
+   "sha256": "7ce7e4df611a17d083702acacb4d6182fac17eea022a296a7b5395c32be9862f",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0067.ppm"
+   ]
+  },
+  {
+   "asset": "7d4436cb4d69-f0095.ppm",
+   "size": 921615,
+   "sha256": "7d4436cb4d69e724e9e458f97f7bc8b52c8c2b5ba54e742fd2fab91a747afde3",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0095.ppm"
+   ]
+  },
+  {
+   "asset": "7e4ed2cc5a43-f0067.ppm",
+   "size": 921615,
+   "sha256": "7e4ed2cc5a43b461ba88cd987a04f2ec54788d53c0b4746c2c9de600294f114e",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0067.ppm"
+   ]
+  },
+  {
+   "asset": "7efd3a8db256-f0069.ppm",
+   "size": 921615,
+   "sha256": "7efd3a8db256773a43fd01ca0d1b7820b2445172615e876ec793546da67998d6",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0069.ppm"
+   ]
+  },
+  {
+   "asset": "7f0a8aeb14c0-f0049.ppm",
+   "size": 921615,
+   "sha256": "7f0a8aeb14c095643018b9049d3117a8d697581380a44d45ec61dd4476a4f9c2",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0049.ppm"
+   ]
+  },
+  {
+   "asset": "7f1f38fc3264-f0050.ppm",
+   "size": 921615,
+   "sha256": "7f1f38fc32643b189efb091b057072c1b5e6c49819d100e18b5e1d9128d292ae",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0050.ppm"
+   ]
+  },
+  {
+   "asset": "7fa3de12df6d-f0093.ppm",
+   "size": 921615,
+   "sha256": "7fa3de12df6dd753d67d782624c870cc9eadb2d873327d33b77eb3e509843a7e",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0093.ppm"
+   ]
+  },
+  {
+   "asset": "803b429b773f-f0092.ppm",
+   "size": 921615,
+   "sha256": "803b429b773fbd0d81746a22e4db97dc0618a85cb031381db54532958814d702",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0092.ppm"
+   ]
+  },
+  {
+   "asset": "80a1b8365e6e-f0057.ppm",
+   "size": 921615,
+   "sha256": "80a1b8365e6e78ef391cad3b9dc2f0b5d8d5f53403ceacc20170022bd80464f9",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0057.ppm"
+   ]
+  },
+  {
+   "asset": "80f7b15bacc5-f0001.ppm",
+   "size": 921615,
+   "sha256": "80f7b15bacc5a850bedd6e57f91911930ba58e846df9238d9267c5b9b7898342",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0001.ppm"
+   ]
+  },
+  {
+   "asset": "81b448921375-f0060.ppm",
+   "size": 921615,
+   "sha256": "81b44892137594fb9fa1c6130ed08f1e89b0ae8c5bb050f8d8e12a18e1695fde",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0060.ppm"
+   ]
+  },
+  {
+   "asset": "8284b1d4d93d-f0007.ppm",
+   "size": 921615,
+   "sha256": "8284b1d4d93dba6e02067a1e830df5690f43c3a8d3c5520adebb0266774cbb74",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0007.ppm"
+   ]
+  },
+  {
+   "asset": "82d080fc3dbe-mouth_AA.png",
+   "size": 464394,
+   "sha256": "82d080fc3dbe8ec9350eb61372ef3a828deda48b8bebaa1a03b701a3de60277e",
+   "copies": [
+    "god-molecule-wave4a/work/mars_before/mouth_AA.png"
+   ]
+  },
+  {
+   "asset": "84825a92e0c6-f0057.ppm",
+   "size": 921615,
+   "sha256": "84825a92e0c65db08894aaf906d0dfbcaa5a51bb39dc4cbb6276c251d0f885f8",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0057.ppm"
+   ]
+  },
+  {
+   "asset": "84cfcfe45667-f0076.ppm",
+   "size": 921615,
+   "sha256": "84cfcfe456679b53b8bf0cd5cf447fdead2793e22c5900adf7efe2d2f76feab0",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0076.ppm"
+   ]
+  },
+  {
+   "asset": "84d5054ced0d-f0016.ppm",
+   "size": 921615,
+   "sha256": "84d5054ced0d4eed103e5f5bbad58fc2dbc3651553d311c586b67e19bebea95c",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0016.ppm"
+   ]
+  },
+  {
+   "asset": "855295d41c03-f0077.ppm",
+   "size": 921615,
+   "sha256": "855295d41c0398d60e6ac6080abf7e6c10a608c8d8930f554059e72654c8514d",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0077.ppm"
+   ]
+  },
+  {
+   "asset": "857556a17f22-f0096.ppm",
+   "size": 921615,
+   "sha256": "857556a17f228e46aeb139cca609758892fb2fa4b81fdaf96263528caa18c075",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0096.ppm"
+   ]
+  },
+  {
+   "asset": "85cc355aee9d-f0016.ppm",
+   "size": 921615,
+   "sha256": "85cc355aee9d38af891f09db3c5aac94ad8616bbf80355c1eb60111332e2c1e8",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0016.ppm"
+   ]
+  },
+  {
+   "asset": "85e70ff28af9-f0010.ppm",
+   "size": 921615,
+   "sha256": "85e70ff28af94c4f6c1f59e076af0e46a7313912a3333dbd0b506f99f4240910",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0010.ppm"
+   ]
+  },
+  {
+   "asset": "86d58e6cafd0-f0052.ppm",
+   "size": 921615,
+   "sha256": "86d58e6cafd0cddb83a068dc6bf42401643c6f10bc09fd250be65d1b1ead9ff4",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0052.ppm"
+   ]
+  },
+  {
+   "asset": "8739384bbba0-f0005.ppm",
+   "size": 921615,
+   "sha256": "8739384bbba08ba39824aa7c254ec6a824c43ed48306e2b22ab0c09218a72de8",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0005.ppm"
+   ]
+  },
+  {
+   "asset": "876254b9eb7f-f0041.ppm",
+   "size": 921615,
+   "sha256": "876254b9eb7f126f9c64f7b153f94181b0e1ec52f14b16b3d4b5b78f3375a6c6",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0041.ppm"
+   ]
+  },
+  {
+   "asset": "893eeaf2d5a9-f0072.ppm",
+   "size": 921615,
+   "sha256": "893eeaf2d5a9a9a6d8da691eefda128afd5da7a9cf39c725edc9e4c0a7cad3e5",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0072.ppm"
+   ]
+  },
+  {
+   "asset": "8b25df52be43-f0017.ppm",
+   "size": 921615,
+   "sha256": "8b25df52be43516ba41e711be908d020f250a1329d9925560258ee80a908929b",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0017.ppm"
+   ]
+  },
+  {
+   "asset": "8bb62b00573a-f0046.ppm",
+   "size": 921615,
+   "sha256": "8bb62b00573a4965ae461ed2d242ce3b752eacc2281db7bad226f65f9cb5506d",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0046.ppm"
+   ]
+  },
+  {
+   "asset": "8dca225f9cff-f0093.ppm",
+   "size": 921615,
+   "sha256": "8dca225f9cff9693fcd889fce15b0f7759de11000980dd448ccbfd7a0aa6e629",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0093.ppm"
+   ]
+  },
+  {
+   "asset": "8e467467b344-f0074.ppm",
+   "size": 921615,
+   "sha256": "8e467467b3445ff447e591d91836f25b64917552e8beaa2e28d088c1937f49b3",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0074.ppm"
+   ]
+  },
+  {
+   "asset": "8e9863f6db20-f0079.ppm",
+   "size": 921615,
+   "sha256": "8e9863f6db204a3a843cd6381af9fae8b254d9e8f0ccdc70c5e85aa54b1ea639",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0079.ppm"
+   ]
+  },
+  {
+   "asset": "8f379645b1a3-f0002.ppm",
+   "size": 921615,
+   "sha256": "8f379645b1a33a2b38107d4bdceece925d59aec4934b67c63d5dd592e7e268f1",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0002.ppm"
+   ]
+  },
+  {
+   "asset": "8f692bedc732-f0068.ppm",
+   "size": 921615,
+   "sha256": "8f692bedc732d7d4c1d08234143e872f2211d1b54fcf6cb9784c84a2633fe652",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0068.ppm"
+   ]
+  },
+  {
+   "asset": "8f87d2449281-f0080.ppm",
+   "size": 921615,
+   "sha256": "8f87d244928184f13876c85ca8b88d38aafc74c99d5f74fc7d3584e97908d381",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0080.ppm"
+   ]
+  },
+  {
+   "asset": "8fa898e0bd97-f0052.ppm",
+   "size": 921615,
+   "sha256": "8fa898e0bd979c3ea004238dead015b554d21bba0757a0a19db27a2719446fcc",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0052.ppm"
+   ]
+  },
+  {
+   "asset": "8fd6959c7b8f-f0030.ppm",
+   "size": 921615,
+   "sha256": "8fd6959c7b8feba09db8586ca300cbab33bd8c9b9b5d43e9f2c6acfa4c916e4e",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0030.ppm"
+   ]
+  },
+  {
+   "asset": "901b581f1547-f0044.ppm",
+   "size": 921615,
+   "sha256": "901b581f1547f8fa8aeef4fcbd91e15aeae6492153142f131e4e153fca76db34",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0044.ppm"
+   ]
+  },
+  {
+   "asset": "9046eb92d7c6-f0076.ppm",
+   "size": 921615,
+   "sha256": "9046eb92d7c6a256cd57b5f356b9c996cb387db9bd4b801d55ae13433f130b3d",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0076.ppm"
+   ]
+  },
+  {
+   "asset": "904d3373c99f-f0090.ppm",
+   "size": 921615,
+   "sha256": "904d3373c99fa446a749e94a1217589031e21ffa59793e9ae9eb1402eab189ae",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0090.ppm"
+   ]
+  },
+  {
+   "asset": "90bdf9e45ddc-f0015.ppm",
+   "size": 921615,
+   "sha256": "90bdf9e45ddc69d9dbd508f7f51dc80b541490e8e88315301d469cefff49cf10",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0015.ppm"
+   ]
+  },
+  {
+   "asset": "91ff0eefe3f0-f0056.ppm",
+   "size": 921615,
+   "sha256": "91ff0eefe3f0a8d459018a4c00bf5af7719138dc9b417c4ca53a0d2299350d72",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0056.ppm"
+   ]
+  },
+  {
+   "asset": "9291719f174e-f0027.ppm",
+   "size": 921615,
+   "sha256": "9291719f174e8e970909f2c6a14474ab71670247b310ad9b9efd4455015d25bf",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0027.ppm"
+   ]
+  },
+  {
+   "asset": "92fc325effc3-f0025.ppm",
+   "size": 921615,
+   "sha256": "92fc325effc3351152b29922ad3c56a67eace869121df7a1160c31a01d50b42a",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0025.ppm"
+   ]
+  },
+  {
+   "asset": "93cc195f1625-f0025.ppm",
+   "size": 921615,
+   "sha256": "93cc195f162549e06e9bd75cc9e48860aeaeb19229abaa1f5c70252ba816d211",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0025.ppm"
+   ]
+  },
+  {
+   "asset": "93fa5e4c60e4-f0004.ppm",
+   "size": 921615,
+   "sha256": "93fa5e4c60e4e59aebf74a41fd44b9ebc6d47bac0f074d808c055a07879cc232",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0004.ppm"
+   ]
+  },
+  {
+   "asset": "9707ec1e62ef-f0006.ppm",
+   "size": 921615,
+   "sha256": "9707ec1e62efbe5bf17cfb4b870a829756e6ca01d90b4335aa51e80d724d48c8",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0006.ppm"
+   ]
+  },
+  {
+   "asset": "974b3d0ec12e-f0071.ppm",
+   "size": 921615,
+   "sha256": "974b3d0ec12eaf0acaf33b09bd54d46a09cf3248baf00b99d0ffb8a8346a7bc7",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0071.ppm"
+   ]
+  },
+  {
+   "asset": "981581b89c92-f0087.ppm",
+   "size": 921615,
+   "sha256": "981581b89c92873cb1c9df93869a49b2813c37d51aab7703751b3f1ece856de2",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0087.ppm"
+   ]
+  },
+  {
+   "asset": "98ec962d6af8-f0047.ppm",
+   "size": 921615,
+   "sha256": "98ec962d6af8013359992b2abff59da382f803e8f324546590136e0f0c006778",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0047.ppm"
+   ]
+  },
+  {
+   "asset": "99344fd45ddc-f0064.ppm",
+   "size": 921615,
+   "sha256": "99344fd45ddc0665367791ac105306e1d90143c796d81c307786560caddac598",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0064.ppm"
+   ]
+  },
+  {
+   "asset": "9a6683491ca3-f0034.ppm",
+   "size": 921615,
+   "sha256": "9a6683491ca39e6e3aeff84013dd71a142611c597bb884f7693ff9bb5e74a7e3",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0034.ppm"
+   ]
+  },
+  {
+   "asset": "9c27333484de-f0093.ppm",
+   "size": 921615,
+   "sha256": "9c27333484defa748fbfc00e3010cecbf971a79db6671b82ae3a9b3d438b4bb8",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0093.ppm"
+   ]
+  },
+  {
+   "asset": "9cae19686115-f0031.ppm",
+   "size": 921615,
+   "sha256": "9cae19686115303da6cbb6defa16573b5eb9d1e25f916b2a1f9512e12c56645c",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0031.ppm"
+   ]
+  },
+  {
+   "asset": "9d057dfe22be-f0034.ppm",
+   "size": 921615,
+   "sha256": "9d057dfe22be633b7eaeba4ef32c93ac0dfe4a185e631cc5d68f8d7aa56cdcd7",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0034.ppm"
+   ]
+  },
+  {
+   "asset": "9d5e0ea1e231-f0002.ppm",
+   "size": 921615,
+   "sha256": "9d5e0ea1e23152749782767ab0c30415da9638acf3234ab7239b736f123fc037",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0002.ppm"
+   ]
+  },
+  {
+   "asset": "a14991b42e1e-f0088.ppm",
+   "size": 921615,
+   "sha256": "a14991b42e1eb381574e166ad3d699dd43a2d7e936c43b7eb52b3595738c0633",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0088.ppm"
+   ]
+  },
+  {
+   "asset": "a1b0c0f7cfb4-f0046.ppm",
+   "size": 921615,
+   "sha256": "a1b0c0f7cfb4bc98d1d018692c55af896222dc7704415af3461122fa330fc474",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0046.ppm"
+   ]
+  },
+  {
+   "asset": "a2429c54d7b0-f0025.ppm",
+   "size": 921615,
+   "sha256": "a2429c54d7b0ea2567444fd16af62fecf943e50f67ae5bf7766e48b64f76791c",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0025.ppm"
+   ]
+  },
+  {
+   "asset": "a2c0ed5ecd3b-f0059.ppm",
+   "size": 921615,
+   "sha256": "a2c0ed5ecd3bdcfcb5ae185e7d04c5a2531de21973cdeae307b6c0d4d0dd9f4a",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0059.ppm"
+   ]
+  },
+  {
+   "asset": "a2c39397daef-f0080.ppm",
+   "size": 921615,
+   "sha256": "a2c39397daefcbfe005f827b04c8932fbe6c75f203a1e63d14e49c912388ab1f",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0080.ppm"
+   ]
+  },
+  {
+   "asset": "a4220c511178-f0079.ppm",
+   "size": 921615,
+   "sha256": "a4220c51117806664094561b7f741f083ed8acfd32308c38875e740c7eb35e89",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0079.ppm"
+   ]
+  },
+  {
+   "asset": "a44e38f3ec32-f0022.ppm",
+   "size": 921615,
+   "sha256": "a44e38f3ec32861dd0ff41037f362ab516f5a0d1a028edc986d78e4fbca589ba",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0022.ppm"
+   ]
+  },
+  {
+   "asset": "a45ee873ab4b-f0038.ppm",
+   "size": 921615,
+   "sha256": "a45ee873ab4b629325798495b49a370e87069610f2f072b4ee58bffb3ecc245c",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0038.ppm"
+   ]
+  },
+  {
+   "asset": "a56b40cfd6ec-f0058.ppm",
+   "size": 921615,
+   "sha256": "a56b40cfd6ecfc9713d327e5e0bbe832c708c3fd352d3814937f60ff9f6ce213",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0058.ppm"
+   ]
+  },
+  {
+   "asset": "a5cce72f6424-f0083.ppm",
+   "size": 921615,
+   "sha256": "a5cce72f6424a98f4f47651b45dd4cbab9320ebdaaf81e41e03623ff9f5139dd",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0083.ppm"
+   ]
+  },
+  {
+   "asset": "a638257f00fd-f0080.ppm",
+   "size": 921615,
+   "sha256": "a638257f00fd73d26c88b172d2f400c31c5048a75484d80bc637f2b63770ba9f",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0080.ppm"
+   ]
+  },
+  {
+   "asset": "a6faf7ae6d31-export_kevin.log",
+   "size": 470,
+   "sha256": "a6faf7ae6d3162c783fb33fa29bb26a0cccefb72b1b9ca9bb29d0b947f63c75b",
+   "copies": [
+    "god-molecule-wave4a/work/export_kevin.log"
+   ]
+  },
+  {
+   "asset": "a8e95eb7df24-f0084.ppm",
+   "size": 921615,
+   "sha256": "a8e95eb7df2464ed13dd98424bffd11f879d19e6d3ceaa361189ed597f5f5e17",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0084.ppm"
+   ]
+  },
+  {
+   "asset": "a9b28893a0fd-f0048.ppm",
+   "size": 921615,
+   "sha256": "a9b28893a0fda13bd5aa7727bd7fde3148cabf460948b680edba8120b845fd5d",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0048.ppm"
+   ]
+  },
+  {
+   "asset": "a9c51d01e37c-f0054.ppm",
+   "size": 921615,
+   "sha256": "a9c51d01e37c3471b1218ff723977724fa97ce2597cb38d29eb6cb21a3c20315",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0054.ppm"
+   ]
+  },
+  {
+   "asset": "a9f7319ada5d-f0060.ppm",
+   "size": 921615,
+   "sha256": "a9f7319ada5de3e70d4d97566dede964952e6082733ad8213f75b42c59279bdb",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0060.ppm"
+   ]
+  },
+  {
+   "asset": "aa5c80a68e1f-f0071.ppm",
+   "size": 921615,
+   "sha256": "aa5c80a68e1f3afa194c3c922320156d06efd6261665fb690d80e9dd9b500ddd",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0071.ppm"
+   ]
+  },
+  {
+   "asset": "aa7495b9662c-f0032.ppm",
+   "size": 921615,
+   "sha256": "aa7495b9662caff27fc6e9e70f941dc3212f46f49a18751a84079f26f5d3614a",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0032.ppm"
+   ]
+  },
+  {
+   "asset": "ab489a0e2b89-f0072.ppm",
+   "size": 921615,
+   "sha256": "ab489a0e2b89a60cc958ca8bfc18a42e2363305e10ea422e37be301c55aecf64",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0072.ppm"
+   ]
+  },
+  {
+   "asset": "ab79c3e3de90-f0066.ppm",
+   "size": 921615,
+   "sha256": "ab79c3e3de90c27e03e7e3dcca7d48b2de414e0832355b217eaff918906ab8b0",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0066.ppm"
+   ]
+  },
+  {
+   "asset": "abc1d03941b0-f0059.ppm",
+   "size": 921615,
+   "sha256": "abc1d03941b067fa4bcdd0dcba1d2d5c1edff1395cebecd456e7909f212590f1",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0059.ppm"
+   ]
+  },
+  {
+   "asset": "abc727fdbb28-f0043.ppm",
+   "size": 921615,
+   "sha256": "abc727fdbb287f11113869e1753f1dcbb8d981c44e4b33d73d39ea5e08194113",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0043.ppm"
+   ]
+  },
+  {
+   "asset": "abee89336217-f0096.ppm",
+   "size": 921615,
+   "sha256": "abee89336217219a172957d4dcb7b50ffb4f18c54ef54ce5a7afec18c5842cef",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0096.ppm"
+   ]
+  },
+  {
+   "asset": "ace37ab9b19c-f0007.ppm",
+   "size": 921615,
+   "sha256": "ace37ab9b19c55830f4862714984380e6bb7bd1fc063c10c197d88f90d71793c",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0007.ppm"
+   ]
+  },
+  {
+   "asset": "ace4c2cfd4cc-f0071.ppm",
+   "size": 921615,
+   "sha256": "ace4c2cfd4cccc47c2db7d5e7f58f4d6b7cf97c2a31ce69bb23e25c2ad4c0a22",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0071.ppm"
+   ]
+  },
+  {
+   "asset": "ad1324745665-f0013.ppm",
+   "size": 921615,
+   "sha256": "ad132474566531dc1776da08ef4cee7789caf6f10f09db008c93aaa5436f2c17",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0013.ppm"
+   ]
+  },
+  {
+   "asset": "ad4c499d0abb-f0047.ppm",
+   "size": 921615,
+   "sha256": "ad4c499d0abb1da02e36446c95bfd11d2536c74feb9bdf83deb6f468db9644ec",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0047.ppm"
+   ]
+  },
+  {
+   "asset": "ad4fb89fc5d0-f0073.ppm",
+   "size": 921615,
+   "sha256": "ad4fb89fc5d046f60c5698883dcf9fa46a06f6dad6b286f6c6350db47b882a10",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0073.ppm"
+   ]
+  },
+  {
+   "asset": "ad90d42e8638-f0071.ppm",
+   "size": 921615,
+   "sha256": "ad90d42e86385fe7c797f75c84b0649466696a4ec0fa03efd82e021b85485012",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0071.ppm"
+   ]
+  },
+  {
+   "asset": "adb09c492a91-f0089.ppm",
+   "size": 921615,
+   "sha256": "adb09c492a91b5063f594ec7cb294b33587c5c00fd5033a25135e9d071528156",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0089.ppm"
+   ]
+  },
+  {
+   "asset": "adb29c1a662b-f0056.ppm",
+   "size": 921615,
+   "sha256": "adb29c1a662b83c261c91133f11d56f21c6feb271db279cc6ee07f441174f264",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0056.ppm"
+   ]
+  },
+  {
+   "asset": "ae89902b47a1-f0034.ppm",
+   "size": 921615,
+   "sha256": "ae89902b47a1a03127e56876f126098f0604909f04bacd6e7a1cd79084b1cdba",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0034.ppm"
+   ]
+  },
+  {
+   "asset": "aec51a736685-f0055.ppm",
+   "size": 921615,
+   "sha256": "aec51a736685e88c41d681c76586221dd950696a71413f3ff4e98fd53de39023",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0055.ppm"
+   ]
+  },
+  {
+   "asset": "af4c47c4212a-f0090.ppm",
+   "size": 921615,
+   "sha256": "af4c47c4212a3ee1bcdef3dc9e132edb7ebfe910ae2b8ee3e830b37b2465caeb",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0090.ppm"
+   ]
+  },
+  {
+   "asset": "af697c7f254e-f0078.ppm",
+   "size": 921615,
+   "sha256": "af697c7f254ee3173151233191acc01fdde82b079df86dd313a84cb96d9c0f66",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0078.ppm"
+   ]
+  },
+  {
+   "asset": "af97e45ba64b-f0064.ppm",
+   "size": 921615,
+   "sha256": "af97e45ba64b487d0c82a448872b28ab8dbb58468c9142ed429def4878b6391d",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0064.ppm"
+   ]
+  },
+  {
+   "asset": "afe32ee05475-f0010.ppm",
+   "size": 921615,
+   "sha256": "afe32ee0547502ac87c4be46bc5451ba75607b82390ca2f6e768d9c7c9dae0fd",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0010.ppm"
+   ]
+  },
+  {
+   "asset": "b0b3214d419b-f0008.ppm",
+   "size": 921615,
+   "sha256": "b0b3214d419bc9f559bd45bbc6e9d7bf709fc36fba0792c1e581ec566a408d62",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0008.ppm"
+   ]
+  },
+  {
+   "asset": "b0ea8a038301-f0018.ppm",
+   "size": 921615,
+   "sha256": "b0ea8a03830142225a42e2baf6be44a31c2192031530f724437e3a48f74403d3",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0018.ppm"
+   ]
+  },
+  {
+   "asset": "b1f743544ccc-f0043.ppm",
+   "size": 921615,
+   "sha256": "b1f743544ccce5fdc0f8ae8cd37959e21b7dfc83b98c24e476bc6b5138793215",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0043.ppm"
+   ]
+  },
+  {
+   "asset": "b263478fc628-f0025.ppm",
+   "size": 921615,
+   "sha256": "b263478fc628533635a17ed78c18100b240f1f01c96a158f810394f50a5b0bfb",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0025.ppm"
+   ]
+  },
+  {
+   "asset": "b360fa4cbc50-f0063.ppm",
+   "size": 921615,
+   "sha256": "b360fa4cbc5054393d46e525f7b40990df01c9e053cc71c7134e59a00847535f",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0063.ppm"
+   ]
+  },
+  {
+   "asset": "b36109076288-f0036.ppm",
+   "size": 921615,
+   "sha256": "b36109076288abea543c506453c77296ec8ecdeb9fd8a4fd4f0e828c77d3ab80",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0036.ppm"
+   ]
+  },
+  {
+   "asset": "b5b0a4343a53-f0069.ppm",
+   "size": 921615,
+   "sha256": "b5b0a4343a539063d97032ed6e22a93f24f638df3f5c46b19890c19fd881fee6",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0069.ppm"
+   ]
+  },
+  {
+   "asset": "b5c78b8c3351-f0005.ppm",
+   "size": 921615,
+   "sha256": "b5c78b8c33513ea87a649bde9a0ee45460cb6fbd61948d3704256495d97f4387",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0005.ppm"
+   ]
+  },
+  {
+   "asset": "b661080545f9-f0057.ppm",
+   "size": 921615,
+   "sha256": "b661080545f97362f71f5578813347d588cba39b688a1cab3f3faf93af748165",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0057.ppm"
+   ]
+  },
+  {
+   "asset": "b7081920e520-f0086.ppm",
+   "size": 921615,
+   "sha256": "b7081920e520a57c820c1868544435e6ca2893072f426b5c7acd58ebda07c4aa",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0086.ppm"
+   ]
+  },
+  {
+   "asset": "b7ba9a216352-f0081.ppm",
+   "size": 921615,
+   "sha256": "b7ba9a2163526cf5b971456656a3eee58a8935821da8e4a349e0724e7f2b4a17",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0081.ppm"
+   ]
+  },
+  {
+   "asset": "b91393a42105-f0062.ppm",
+   "size": 921615,
+   "sha256": "b91393a421058dfafe0893ef64a9b4013c361665a462f032c6e7f42f70bac702",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0062.ppm"
+   ]
+  },
+  {
+   "asset": "ba3c01d4bd1c-f0065.ppm",
+   "size": 921615,
+   "sha256": "ba3c01d4bd1cbb1e64b133a9f0231eebd517b82efcffd1ea756e026136ce1582",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0065.ppm"
+   ]
+  },
+  {
+   "asset": "ba66be04ab69-f0006.ppm",
+   "size": 921615,
+   "sha256": "ba66be04ab69b072b2792f19b158fd1facc6e7fd6266c8d6730872c007ee4cdb",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0006.ppm"
+   ]
+  },
+  {
+   "asset": "baa366a07ab4-f0084.ppm",
+   "size": 921615,
+   "sha256": "baa366a07ab491b314da7e3077dff94b5e27deff6b94e8834d589eafaf17c1b4",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0084.ppm"
+   ]
+  },
+  {
+   "asset": "baa7be4b9d51-f0057.ppm",
+   "size": 921615,
+   "sha256": "baa7be4b9d51e0fc63292f781efcf5ef3ce80a5a0e04f0fd75aa396bb5702fbb",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0057.ppm"
+   ]
+  },
+  {
+   "asset": "bb0f7cd60c28-f0052.ppm",
+   "size": 921615,
+   "sha256": "bb0f7cd60c2856974795e246a759831ac54ceb6005599a72066fd063dd240d6f",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0052.ppm"
+   ]
+  },
+  {
+   "asset": "bb6c64ff6af6-f0014.ppm",
+   "size": 921615,
+   "sha256": "bb6c64ff6af69b39e69361185f83ca89fd529819fb8d2b2a9a30c1445bbe50fa",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0014.ppm"
+   ]
+  },
+  {
+   "asset": "bc63e75df9a6-f0083.ppm",
+   "size": 921615,
+   "sha256": "bc63e75df9a6f0570f40776252d092a53a1307faf09bd894d366bb124d1c8bb6",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0083.ppm"
+   ]
+  },
+  {
+   "asset": "bc7b8b15a9da-f0060.ppm",
+   "size": 921615,
+   "sha256": "bc7b8b15a9da243a90cf4ca70d33228d79484a9201580a3d33d4e6a095f1367b",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0060.ppm"
+   ]
+  },
+  {
+   "asset": "bc93eff0f9dd-f0028.ppm",
+   "size": 921615,
+   "sha256": "bc93eff0f9dd397186ff11c865f4c728fd23ff77d22e0c0c4ce114b898feb3af",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0028.ppm"
+   ]
+  },
+  {
+   "asset": "bcfd69d7782f-f0018.ppm",
+   "size": 921615,
+   "sha256": "bcfd69d7782f69c55b55b654e536d264f79239a04ef890bbbc02dee898c5a005",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0018.ppm"
+   ]
+  },
+  {
+   "asset": "bd62581633f2-f0022.ppm",
+   "size": 921615,
+   "sha256": "bd62581633f2c9463753f2a7f46588f56043bb1e6df37255bbb03ba8f534cce0",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0022.ppm"
+   ]
+  },
+  {
+   "asset": "be2e535ce44a-f0056.ppm",
+   "size": 921615,
+   "sha256": "be2e535ce44a440a5f02c2c3a9b6535e96070a8f4d5b8a82118701803d83d6e5",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0056.ppm"
+   ]
+  },
+  {
+   "asset": "be463ab8a041-f0039.ppm",
+   "size": 921615,
+   "sha256": "be463ab8a04173ce24eabe7809eaeef0ccf0944228815c06b290200d07241f59",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0039.ppm"
+   ]
+  },
+  {
+   "asset": "bef48c1e9426-f0060.ppm",
+   "size": 921615,
+   "sha256": "bef48c1e94264f959ffd6ec53203c590f95985c460daf68428e1430100f55219",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0060.ppm"
+   ]
+  },
+  {
+   "asset": "bf86f25d9475-f0049.ppm",
+   "size": 921615,
+   "sha256": "bf86f25d9475fdd9262ee2930e08cfe2d91c01ca3bf69c42a2df0caae2c282d6",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0049.ppm"
+   ]
+  },
+  {
+   "asset": "c18d77218def-f0094.ppm",
+   "size": 921615,
+   "sha256": "c18d77218def4cc375a99ca76286f421b08efff7f5e9743cfa061c4005b3caf9",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0094.ppm"
+   ]
+  },
+  {
+   "asset": "c2373cf4ca67-f0079.ppm",
+   "size": 921615,
+   "sha256": "c2373cf4ca67c6a9329b437b0be9fba2853e67d0d2a37360e85134a3760b4871",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0079.ppm"
+   ]
+  },
+  {
+   "asset": "c2f88fc2de6a-f0027.ppm",
+   "size": 921615,
+   "sha256": "c2f88fc2de6af3395d48b08b2ffc0035806e1abd93384667ce116af8ae7fb8f5",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0027.ppm"
+   ]
+  },
+  {
+   "asset": "c3278c2c8e42-f0078.ppm",
+   "size": 921615,
+   "sha256": "c3278c2c8e42dd653a04dd3ac02a0aeb7113cd4ba1da0aec5f24bd93d5a9b08b",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0078.ppm"
+   ]
+  },
+  {
+   "asset": "c363805a17ca-f0019.ppm",
+   "size": 921615,
+   "sha256": "c363805a17ca8e09fd4fd75b4d27194d24091b2e81adb8a78c193fb3fff4555d",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0019.ppm"
+   ]
+  },
+  {
+   "asset": "c45001973070-f0016.ppm",
+   "size": 921615,
+   "sha256": "c45001973070bc0afd4ea4f7d9861093750a8ecb628a9fee1eba8122796e1607",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0016.ppm"
+   ]
+  },
+  {
+   "asset": "c4f7992db0ee-f0009.ppm",
+   "size": 921615,
+   "sha256": "c4f7992db0ee500b69cbdc12a3ba9e80927e31dabdd38c5d4f4b9553b0bda4af",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0009.ppm"
+   ]
+  },
+  {
+   "asset": "c542876568c2-f0061.ppm",
+   "size": 921615,
+   "sha256": "c542876568c2c058d051183f71a813d6f5673461645cf7d46dc54a513cb3bdbe",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0061.ppm"
+   ]
+  },
+  {
+   "asset": "c58b051eeb06-kevin_shirt_run.log",
+   "size": 1095,
+   "sha256": "c58b051eeb06f2fe4b01b7f751ae9d16527a115953c99a6e3aec9d97cb20e166",
+   "copies": [
+    "god-molecule-wave4a/work/kevin_shirt_run.log"
+   ]
+  },
+  {
+   "asset": "c5cdac51ad01-f0051.ppm",
+   "size": 921615,
+   "sha256": "c5cdac51ad01d3e413ce30a451944f3b47617583cd4c273bed08712f9da7adc9",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0051.ppm"
+   ]
+  },
+  {
+   "asset": "c5d259b96134-f0065.ppm",
+   "size": 921615,
+   "sha256": "c5d259b96134685116f4fb6e2309c4c4a7aab6aff1656fbc0047910b964c302b",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0065.ppm"
+   ]
+  },
+  {
+   "asset": "c5ea51ebeb47-f0050.ppm",
+   "size": 921615,
+   "sha256": "c5ea51ebeb478e6283dcf0ca6645f44537a1497c3ba34bd2fc2892b681b87454",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0050.ppm"
+   ]
+  },
+  {
+   "asset": "c65dd55e7351-f0074.ppm",
+   "size": 921615,
+   "sha256": "c65dd55e73515d463af60af2f02449b6050b91f05ed6a22d504ba2b1ca1b4453",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0074.ppm"
+   ]
+  },
+  {
+   "asset": "c773d347d92e-f0087.ppm",
+   "size": 921615,
+   "sha256": "c773d347d92ed459b5b652d11d87b2318a36412ecffc7f1ee44de8c023cce5ef",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0087.ppm"
+   ]
+  },
+  {
+   "asset": "c79181efadcf-f0051.ppm",
+   "size": 921615,
+   "sha256": "c79181efadcf080fd2ed80c1f5f0b17b2598011075e817737aee1542dab3c1fb",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0051.ppm"
+   ]
+  },
+  {
+   "asset": "c796729bed6d-f0050.ppm",
+   "size": 921615,
+   "sha256": "c796729bed6d712bc63b9f9735deef253211e8a2904e4b650f3a735fe3e1341c",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0050.ppm"
+   ]
+  },
+  {
+   "asset": "c79f53f24539-f0052.ppm",
+   "size": 921615,
+   "sha256": "c79f53f24539e8ed699a2ddb18708e8f230962c3be32a006dc4b366e8905587d",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0052.ppm"
+   ]
+  },
+  {
+   "asset": "cbc9797eadad-f0031.ppm",
+   "size": 921615,
+   "sha256": "cbc9797eadad6ad05ba434c9a6468e1cf067b190b4c6d68e5e086ab8ba659065",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0031.ppm"
+   ]
+  },
+  {
+   "asset": "cc0794f28e36-f0032.ppm",
+   "size": 921615,
+   "sha256": "cc0794f28e36288c186106cff535fc8ac1814efb7bbe0ea46b88876e2faeb9e4",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0032.ppm"
+   ]
+  },
+  {
+   "asset": "cc0cb43bb22b-f0004.ppm",
+   "size": 921615,
+   "sha256": "cc0cb43bb22b787e60e2f98900f49ca50151977bb1f2ed35e0b5e81efc3dce70",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0004.ppm"
+   ]
+  },
+  {
+   "asset": "cc1e20b92a8e-f0037.ppm",
+   "size": 921615,
+   "sha256": "cc1e20b92a8e9b9699b911645179693c6f4934d428bd6dfb45fb12943145b701",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0037.ppm"
+   ]
+  },
+  {
+   "asset": "cc6308a65f9b-f0024.ppm",
+   "size": 921615,
+   "sha256": "cc6308a65f9b1394bb81c1e729bebfbc22a2fef3daf819371e41f3f4e5c73a18",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0024.ppm"
+   ]
+  },
+  {
+   "asset": "ce1797570131-f0013.ppm",
+   "size": 921615,
+   "sha256": "ce17975701310250e87cb5ad77393d6072fc7aed1f7ec0370a9cdb7408d84f58",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0013.ppm"
+   ]
+  },
+  {
+   "asset": "ceca60f878f8-f0024.ppm",
+   "size": 921615,
+   "sha256": "ceca60f878f8f882ef0b06ed0ea45b677176c0cd5e7cfcd0b92289709a83fd0e",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0024.ppm"
+   ]
+  },
+  {
+   "asset": "d01936033dcd-f0064.ppm",
+   "size": 921615,
+   "sha256": "d01936033dcd3e79c61a5679a3f98151ff525062bf43cfb6606eecf61b961b6f",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0064.ppm"
+   ]
+  },
+  {
+   "asset": "d01c1dc81b28-f0089.ppm",
+   "size": 921615,
+   "sha256": "d01c1dc81b28526340326892f5997ba96a1e50f6c6a1659e1d15dd6c20b58a3d",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0089.ppm"
+   ]
+  },
+  {
+   "asset": "d01c441498e4-f0064.ppm",
+   "size": 921615,
+   "sha256": "d01c441498e4a86e1e104608fd1462a69fe099a70e06f3b6b45c74b3aab36430",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0064.ppm"
+   ]
+  },
+  {
+   "asset": "d07776399c9c-f0009.ppm",
+   "size": 921615,
+   "sha256": "d07776399c9cc0e0d86e652dcaff602223fc37ed0f4c1390614a894c4b2b9df6",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0009.ppm"
+   ]
+  },
+  {
+   "asset": "d11ea0c62b24-f0005.ppm",
+   "size": 921615,
+   "sha256": "d11ea0c62b24f78bf6d5ac277417d5c76f60a3f3b262a220ba5218da5ae670b2",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0005.ppm"
+   ]
+  },
+  {
+   "asset": "d190ff47147c-f0036.ppm",
+   "size": 921615,
+   "sha256": "d190ff47147c8ecfa7c2092c37bafae427f41cd771b9fc2546b504bd1a332ad9",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0036.ppm"
+   ]
+  },
+  {
+   "asset": "d1c81df385d9-f0031.ppm",
+   "size": 921615,
+   "sha256": "d1c81df385d9dd0583c43ca682b0e6470619623e53758d8f41dfb77cb6ca6704",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0031.ppm"
+   ]
+  },
+  {
+   "asset": "d35cc6ef28cc-f0021.ppm",
+   "size": 921615,
+   "sha256": "d35cc6ef28cc9ae83c56875434efeb2973cbd06725a1cf728a1eeeae7d2861da",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0021.ppm"
+   ]
+  },
+  {
+   "asset": "d404d5391b0f-f0003.ppm",
+   "size": 921615,
+   "sha256": "d404d5391b0fa5fa9a19b4609ec1301152e93121510fe653a11b0096ba8c0ba5",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0003.ppm"
+   ]
+  },
+  {
+   "asset": "d4219290cca8-f0038.ppm",
+   "size": 921615,
+   "sha256": "d4219290cca8f1cad170fea53c774059d9c082a2cc1f3682eafc94213ea9217d",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0038.ppm"
+   ]
+  },
+  {
+   "asset": "d49c4d9a6a75-f0092.ppm",
+   "size": 921615,
+   "sha256": "d49c4d9a6a755b0b5afc61709a6334234db27b771017ef310163ede882421304",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0092.ppm"
+   ]
+  },
+  {
+   "asset": "d49eb5b7cb62-f0017.ppm",
+   "size": 921615,
+   "sha256": "d49eb5b7cb6249437cae94fcf1bec2164fa3f18e87a24af155520d2e84c9dbbf",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0017.ppm"
+   ]
+  },
+  {
+   "asset": "d4abe9997a5f-f0019.ppm",
+   "size": 921615,
+   "sha256": "d4abe9997a5fe58e78eeab9b4e66475fb62fa3a2332a68ab83c532550929a564",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0019.ppm"
+   ]
+  },
+  {
+   "asset": "d568570edfaf-f0045.ppm",
+   "size": 921615,
+   "sha256": "d568570edfaf19efae99bfd57a0ef92cbdf33d2937f074e32fcadb4b0db17679",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0045.ppm"
+   ]
+  },
+  {
+   "asset": "d66bb5a9b7c1-f0060.ppm",
+   "size": 921615,
+   "sha256": "d66bb5a9b7c115211e08f41f439d8f2f46341d46981bd7285199ebd52c0ab260",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0060.ppm"
+   ]
+  },
+  {
+   "asset": "d710cbf1f9a9-f0096.ppm",
+   "size": 921615,
+   "sha256": "d710cbf1f9a92f323cb8e41374ae1dd17586453c67c8c00b65c57ce7702198c2",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0096.ppm"
+   ]
+  },
+  {
+   "asset": "d7627f0e1134-f0015.ppm",
+   "size": 921615,
+   "sha256": "d7627f0e1134018c25302f19c76bc11576c30e350b073cbd811ae6081ae7efab",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0015.ppm"
+   ]
+  },
+  {
+   "asset": "d78249c9613f-f0048.ppm",
+   "size": 921615,
+   "sha256": "d78249c9613f4d86f8f138a9dcd747eab3f33aaf9223eb3e084f4b6f6c122f64",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0048.ppm"
+   ]
+  },
+  {
+   "asset": "d7b1c44d25c5-f0022.ppm",
+   "size": 921615,
+   "sha256": "d7b1c44d25c5df3b3f15da53feb22f4b60da3e31975e4e268a1fce4d200fb0cc",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0022.ppm"
+   ]
+  },
+  {
+   "asset": "d7caf69becaf-f0036.ppm",
+   "size": 921615,
+   "sha256": "d7caf69becaf912d82565b2bf6da2d05a0f0baf3387ff2ce79ea08afdfafcac1",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0036.ppm"
+   ]
+  },
+  {
+   "asset": "d7d15e02da32-f0058.ppm",
+   "size": 921615,
+   "sha256": "d7d15e02da329ea3aa6169fc6a91237c798e6dc7791ccdaa809be056b29210e6",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0058.ppm"
+   ]
+  },
+  {
+   "asset": "d89e56badcb7-f0017.ppm",
+   "size": 921615,
+   "sha256": "d89e56badcb72d497b643002c3e192fb1c2c39a1d16a9483f6f73dd0ed92bbcb",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0017.ppm"
+   ]
+  },
+  {
+   "asset": "d92cf293239a-f0057.ppm",
+   "size": 921615,
+   "sha256": "d92cf293239aee8db9bafa470296a837589da60624676f333f60f7dbe9a33e70",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0057.ppm"
+   ]
+  },
+  {
+   "asset": "d9ade20faa53-f0079.ppm",
+   "size": 921615,
+   "sha256": "d9ade20faa53bf82a38cd3f9fbc3a15bca130257706487034b919c6177ea4f9e",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0079.ppm"
+   ]
+  },
+  {
+   "asset": "dc6c825626e9-f0062.ppm",
+   "size": 921615,
+   "sha256": "dc6c825626e93c23cc60bfbedd9a63dace283d09975d2a75a7b30fe55769f77a",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0062.ppm"
+   ]
+  },
+  {
+   "asset": "dcbf9cb4d02f-f0033.ppm",
+   "size": 921615,
+   "sha256": "dcbf9cb4d02fbbf8a085f6c9a00f8be66af444a586f006d1d37dae2200bae728",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0033.ppm"
+   ]
+  },
+  {
+   "asset": "dd5ac0fb360d-f0021.ppm",
+   "size": 921615,
+   "sha256": "dd5ac0fb360dd26adf8b88b4ea97c6932e8c470c7f52c1c834ecdb67c31dc74c",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0021.ppm"
+   ]
+  },
+  {
+   "asset": "ddd5e2ad7524-export_mars.log",
+   "size": 1630,
+   "sha256": "ddd5e2ad7524966ac217b5c378deed5c2a477d3d58dcb186583b5a8cc4588138",
+   "copies": [
+    "god-molecule-wave4a/work/export_mars.log"
+   ]
+  },
+  {
+   "asset": "df4b7a8d7e03-f0086.ppm",
+   "size": 921615,
+   "sha256": "df4b7a8d7e03eb75dd82591eeaf1858c9fa41fd0eed916b86753b2ec1499b13c",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0086.ppm"
+   ]
+  },
+  {
+   "asset": "e047957df635-f0030.ppm",
+   "size": 921615,
+   "sha256": "e047957df635b703cf37f6babcfefbb1860c7e0189918b914500d45a331e0720",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0030.ppm"
+   ]
+  },
+  {
+   "asset": "e05da4a6541f-f0092.ppm",
+   "size": 921615,
+   "sha256": "e05da4a6541f11fc83feca4cbf1be14b039423f0a1eebb0bac837cee7746bf28",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0092.ppm"
+   ]
+  },
+  {
+   "asset": "e13b464f2f5b-f0077.ppm",
+   "size": 921615,
+   "sha256": "e13b464f2f5ba3658ca390ed46b8df1f6d860d7ed52a48e2d4f0adc5024f91f4",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0077.ppm"
+   ]
+  },
+  {
+   "asset": "e271d511d9be-f0078.ppm",
+   "size": 921615,
+   "sha256": "e271d511d9beecd80329e32233e88fd4fa045c625afb6ef8e858f94ff6d27eb6",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0078.ppm"
+   ]
+  },
+  {
+   "asset": "e2a651dbaa00-f0026.ppm",
+   "size": 921615,
+   "sha256": "e2a651dbaa0080ebc5e9c03d15d8e85dd5992218967ecafbbee5895ff96ebb79",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0026.ppm"
+   ]
+  },
+  {
+   "asset": "e3e91f107154-f0039.ppm",
+   "size": 921615,
+   "sha256": "e3e91f107154dd17265743a5e94e9766f95e2435cbeccf8ac335fb682902a99e",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0039.ppm"
+   ]
+  },
+  {
+   "asset": "e3ea880f613f-f0044.ppm",
+   "size": 921615,
+   "sha256": "e3ea880f613f37fe55c41981166d0f60eac6d3ec24e8a55b7268930324db24e4",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0044.ppm"
+   ]
+  },
+  {
+   "asset": "e504012aa26a-f0087.ppm",
+   "size": 921615,
+   "sha256": "e504012aa26a20faa2f7d9d60f0bd90c5987e0e59524efbf86c9b5e89c275f21",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0087.ppm"
+   ]
+  },
+  {
+   "asset": "e50e25599aa5-f0023.ppm",
+   "size": 921615,
+   "sha256": "e50e25599aa5daf2c21e0440e51bc7464c5e2ad8b5e1ac0671312e904b24479e",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0023.ppm"
+   ]
+  },
+  {
+   "asset": "e79489269e6f-f0076.ppm",
+   "size": 921615,
+   "sha256": "e79489269e6f53db8905eaacfba3721e67b504a5064ab2479751b76786427abb",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0076.ppm"
+   ]
+  },
+  {
+   "asset": "e7b050610fac-f0058.ppm",
+   "size": 921615,
+   "sha256": "e7b050610fac323cbf09dcf461b1805c654a5aeb0bf5de5a863b30cac7adbe4f",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0058.ppm"
+   ]
+  },
+  {
+   "asset": "e7f31c711764-f0056.ppm",
+   "size": 921615,
+   "sha256": "e7f31c71176466b19044aff111773f0618c09e46a782613dfdb1ec45cc3f1ffb",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0056.ppm"
+   ]
+  },
+  {
+   "asset": "e882432de12c-f0068.ppm",
+   "size": 921615,
+   "sha256": "e882432de12c1fc3a26d2b7c7c29224b0051568b3baadd5a57d0a1b1312cf9cf",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0068.ppm"
+   ]
+  },
+  {
+   "asset": "e964c4715e7a-f0083.ppm",
+   "size": 921615,
+   "sha256": "e964c4715e7a8f0145cd0264ec66a108af4bcbff0c2d013a44d3db1a5c0beac3",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0083.ppm"
+   ]
+  },
+  {
+   "asset": "e9ad16bcd3ca-f0054.ppm",
+   "size": 921615,
+   "sha256": "e9ad16bcd3ca1c24bc6c3994dc51bb5a2c2fce972140b8b17d01102cf6e22193",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0054.ppm"
+   ]
+  },
+  {
+   "asset": "ea2a872f8101-f0011.ppm",
+   "size": 921615,
+   "sha256": "ea2a872f810154fd0111a0e005e155964ec4d731372f9704ee55c7bcd6e614b6",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0011.ppm"
+   ]
+  },
+  {
+   "asset": "eb1264e51c57-f0036.ppm",
+   "size": 921615,
+   "sha256": "eb1264e51c57a9aff6ecbaa52d5c227e32eda35dbf873fc69cc16a889d614df4",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0036.ppm"
+   ]
+  },
+  {
+   "asset": "eb339b61e3f8-f0013.ppm",
+   "size": 921615,
+   "sha256": "eb339b61e3f844a85309bf98b98eb5a802aac9acdf6093b62ecb5ff1bb3c2b96",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0013.ppm"
+   ]
+  },
+  {
+   "asset": "ebaf11fd3d9f-f0070.ppm",
+   "size": 921615,
+   "sha256": "ebaf11fd3d9f6a049d149fedf1019e51f5898d1e7ecf501417e73ae2938ec5c0",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0070.ppm"
+   ]
+  },
+  {
+   "asset": "ec90799a6fe3-f0039.ppm",
+   "size": 921615,
+   "sha256": "ec90799a6fe3d077b47f02774258607471f2f7f3c0d0579b52b24d2e5f1d7156",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0039.ppm"
+   ]
+  },
+  {
+   "asset": "ed3bb494a1b2-f0075.ppm",
+   "size": 921615,
+   "sha256": "ed3bb494a1b219a17d2b31cd553717e04561eeaf21aba5c4962d0249123fb949",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0075.ppm"
+   ]
+  },
+  {
+   "asset": "eeac404e5335-f0027.ppm",
+   "size": 921615,
+   "sha256": "eeac404e53357ad474cb45d1676889f5b30ed9e298200c74316c40bac78b011b",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0027.ppm"
+   ]
+  },
+  {
+   "asset": "eef0836ba77f-f0020.ppm",
+   "size": 921615,
+   "sha256": "eef0836ba77f1e89672c1b2bbe7888bf4b1b941455c2b9654b20fc6d950b79dc",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0020.ppm"
+   ]
+  },
+  {
+   "asset": "f00be9fa7c9d-f0058.ppm",
+   "size": 921615,
+   "sha256": "f00be9fa7c9d8e2a031e35d64bf837771c31edb055d3a47dd458ffa0ddc2db51",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0058.ppm"
+   ]
+  },
+  {
+   "asset": "f0177b48711f-f0040.ppm",
+   "size": 921615,
+   "sha256": "f0177b48711f7d31c0e47c9e2a026d6921975c7d3989f57dabb08539f1b7fd48",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0040.ppm"
+   ]
+  },
+  {
+   "asset": "f0a3707874fd-f0093.ppm",
+   "size": 921615,
+   "sha256": "f0a3707874fdea16b0a4da9ebec6aef0653fffd03b4fd14e59427c4d74dc3ef5",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0093.ppm"
+   ]
+  },
+  {
+   "asset": "f0c391d54130-f0014.ppm",
+   "size": 921615,
+   "sha256": "f0c391d54130dad35b125e3b306611d66bfde9b24f53ffbb4ae16e624dbf42d6",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0014.ppm"
+   ]
+  },
+  {
+   "asset": "f0d856793d09-f0011.ppm",
+   "size": 921615,
+   "sha256": "f0d856793d09f0cc91266add0338bf9d5f19ae56956a8009155f5ac16e8be3c8",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0011.ppm"
+   ]
+  },
+  {
+   "asset": "f16876a7ecb3-f0033.ppm",
+   "size": 921615,
+   "sha256": "f16876a7ecb333d838ac88c9d46a2db0475ad40a97f1504f67b1246c764d2367",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0033.ppm"
+   ]
+  },
+  {
+   "asset": "f275bbd19fc1-f0012.ppm",
+   "size": 921615,
+   "sha256": "f275bbd19fc17e850835ea5c664f52f31d17bad107fc2e2fbf5161b9bbb7f0cc",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0012.ppm"
+   ]
+  },
+  {
+   "asset": "f2f20bc60b8b-f0053.ppm",
+   "size": 921615,
+   "sha256": "f2f20bc60b8b851838515622ca1dc3501318edcbe92f01460b01a95cd3054f3c",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0053.ppm"
+   ]
+  },
+  {
+   "asset": "f3247d418d37-f0059.ppm",
+   "size": 921615,
+   "sha256": "f3247d418d37f2a1908a5ec4db63dc0de52133ba60e708b238cf4c2b2d1b8828",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0059.ppm"
+   ]
+  },
+  {
+   "asset": "f3a4687cbf7f-f0067.ppm",
+   "size": 921615,
+   "sha256": "f3a4687cbf7fc51513074afc32b761603068409f46e23f0670087b1be79618c3",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0067.ppm"
+   ]
+  },
+  {
+   "asset": "f4d944553496-f0047.ppm",
+   "size": 921615,
+   "sha256": "f4d944553496475547fe0907b5490411638f71e94d06d111cefdf0bfe351d396",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0047.ppm"
+   ]
+  },
+  {
+   "asset": "f608847574a0-f0042.ppm",
+   "size": 921615,
+   "sha256": "f608847574a075e567ebaa145bf5897d9d750c0883e1d2c6c7db0725e8593fa7",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0042.ppm"
+   ]
+  },
+  {
+   "asset": "f66f84a64236-f0062.ppm",
+   "size": 921615,
+   "sha256": "f66f84a64236fa251eb979c1fbeeaf2d2ac5f24585e8ff0f27ee17de08908bbc",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0062.ppm"
+   ]
+  },
+  {
+   "asset": "f6ceb38166f6-f0045.ppm",
+   "size": 921615,
+   "sha256": "f6ceb38166f6d9e4aef843fdf57eb317f48ba1ef7cc8130802e12898c506d8b6",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0045.ppm"
+   ]
+  },
+  {
+   "asset": "f730237a25a8-f0073.ppm",
+   "size": 921615,
+   "sha256": "f730237a25a88b5fa2b8c06717954e8eb0060f9555cc678eceba6087bd9783a3",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0073.ppm"
+   ]
+  },
+  {
+   "asset": "f83d264bd075-f0066.ppm",
+   "size": 921615,
+   "sha256": "f83d264bd075141d41cd991a45dc8ba6fbb648b38be6b996a98a366c6b5086cd",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0066.ppm"
+   ]
+  },
+  {
+   "asset": "f8a120ebed33-f0005.ppm",
+   "size": 921615,
+   "sha256": "f8a120ebed33f47c8624d695497cd6582cae08562d91e71bdb4a11a60079907b",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0005.ppm"
+   ]
+  },
+  {
+   "asset": "f8b989fd6f3b-f0044.ppm",
+   "size": 921615,
+   "sha256": "f8b989fd6f3bd4b9675b717c12b4b2a41d1b6f609092c90a294ce7a5d468556f",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm3/f0044.ppm"
+   ]
+  },
+  {
+   "asset": "f8c2db59d3f0-f0081.ppm",
+   "size": 921615,
+   "sha256": "f8c2db59d3f077859b49ba280f62a47a5e0ea0e95da10a4c6235743c0b118fdc",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0081.ppm"
+   ]
+  },
+  {
+   "asset": "fab74bb8b1ef-f0068.ppm",
+   "size": 921615,
+   "sha256": "fab74bb8b1ef985da4a42cc404f15cb06b50bae75d2099fa84090b51588c581b",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0068.ppm"
+   ]
+  },
+  {
+   "asset": "fb161d8fd8e1-f0006.ppm",
+   "size": 921615,
+   "sha256": "fb161d8fd8e132e2d01aa1668ea20d1f437dcf3a738bdeb4d62f445515d93b0e",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0006.ppm"
+   ]
+  },
+  {
+   "asset": "fb7cf902a34a-f0032.ppm",
+   "size": 921615,
+   "sha256": "fb7cf902a34a234e38f6b9a68836b0d592a94066a639dfeba152e77e0269b395",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0032.ppm"
+   ]
+  },
+  {
+   "asset": "fc05e64c84e0-f0015.ppm",
+   "size": 921615,
+   "sha256": "fc05e64c84e001a94ed44ea50e57f8729e2a52eddec51f3331890596a8143a89",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm2/f0015.ppm"
+   ]
+  },
+  {
+   "asset": "ff031597df15-f0049.ppm",
+   "size": 921615,
+   "sha256": "ff031597df15797dae15f9d776c33237800890e6618a719a6642657d9c37f4fd",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm/f0049.ppm"
+   ]
+  },
+  {
+   "asset": "ff366231f0ff-f0078.ppm",
+   "size": 921615,
+   "sha256": "ff366231f0ff128425e655305e8f38abef1d9aab142dfdadfbb9a4abe235ff59",
+   "copies": [
+    "god-molecule-wave4a/work/mars_ppm/f0078.ppm"
+   ]
+  },
+  {
+   "asset": "ff89c83f6f4b-f0094.ppm",
+   "size": 921615,
+   "sha256": "ff89c83f6f4b9ad6b637733a1fe2ee8b9fd7a40a12c3f295357f5b5260cfa551",
+   "copies": [
+    "god-molecule-wave4a/work/mars_mouth_ppm3/f0094.ppm"
+   ]
+  }
+ ],
+ "note": "Batch 1 biggest-dir-first (wave4a frames etc); upload stopped on GitHub API rate limit, queue resumable via god_media_upload_dec25.py in sweep folder. Candidate NOT APPROVED."
+}
