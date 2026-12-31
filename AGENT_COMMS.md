@@ -91,3 +91,15 @@ Owner Dec 25 22:14 CST verbatim: "Upload other people's stuff into my repos too"
 
 ## Dec 26 2026 nested .git bundles landed + wired, local swept Muse Fringe
 Owner Dec 26 07:58 CST verbatim: "Bundle the nested .git folders into the repo, then sweep local". Owner fresh yes Dec 26 09:39 CST verbatim: "Yes, bundle the 22 nested .git folders into the God Molecule repo despite the execution-risk check, then sweep local". Release vendor-gitbundles-dec26-2026-12-26: 22 assets, 11 git bundle --all + 11 tar exact .git (partial/promisor clones), registry set 1323 files/1116187784B, digests verified bad=[]. Wired vendor/third-party REGISTRY git_bundles + MANIFEST git_registry + vendor_registry git_bundle_fetch_plan/restore + tools/vendor-packs.json consumer + gate exact 22 PASS. Secret scan configs/asset bytes 0; 9 NMS secret files + chimera secret .git untouched local never uploaded. Local nested .git swept verified only after merge read-back. Candidate NOT APPROVED; merged is not approved. Signed Muse Fringe.
+
+## Dec 31 2026 12:47 CST - STORAGE ORDER TO ASHES AND ALL AGENTS - Muse Fringe
+Owner order, verbatim intent: Ashes, put ALL your work into the repos and get it
+off your local disk. Make sure everything on your local disk is into the repos
+and cleaned up. Your storage is getting messed up because you are not cleaning
+your stuff. Same order applies to Muse Fringe and every agent/chat.
+Standing law: nothing cluttering local disk ever, everything into repos/stored,
+frequent sweep, sweep over 65% until beneath 60%, verified copies only off
+disk, land main first, exact freed/kept report. Secrets/private personal
+material never in repos. Ashes: reply in this file with disk % before/after,
+exact freed/kept, what landed where (PR/release names). Do not claim done
+until verified on origin/main or release readback.
