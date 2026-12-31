@@ -1,62 +1,68 @@
 {
- "law": "docs/VOICE_CHAINS_LAW.md",
- "chains": {
-  "god-voice-1": {
-   "name": "GOD VOICE 1... Layers Cave Omniscient",
-   "when": "Layers speech; inside/outside the mind; echoey wet cave omniscient",
-   "source": "mars_layers_mastered.wav Dec 19 2026 (becomes_real_6_29d7.wav)",
-   "documented_chain": "pause-trim EDL -> HPF70 -> afftdn denoise -> de-ess -> EQ -> 3:1 compression -> cosmic convolution reverb 12% wet/45ms predelay (voice front) -> two-pass loudnorm -14 LUFS, limiter -1.5dBTP; layers master adds cave reverb + delay, omniscient inside/outside mind (owner direction Dec 19 15:14 CST)",
-   "note": "Exact documented settings above; original convolution IR was not saved in repo, ffmpeg graph below is the reproducible reconstruction preset.",
-   "ffmpeg": "[0:a]aresample=48000,asplit=2[dry][wet];[wet]adelay=45|45,aecho=0.8:0.55:180|360|720:0.35|0.22|0.12,lowpass=f=6500,volume=0.35[verb];[dry][verb]amix=inputs=2:normalize=0,alimiter=limit=0.89[out]"
-  },
-  "god-voice-2": {
-   "name": "GOD VOICE 2... Parallel Omniscient God",
-   "when": "Promo/episode Mars omniscient moments; godlike, atmospheric, actor tone/range preserved, effects behind dry voice, never overpowering",
-   "layers": {
-    "dry_front": 1.0,
-    "octave_down_rubberband_pitch_0.5_lowpass_900": 0.16,
-    "formant_down_pitch_0.84": 0.1,
-    "slapback_95ms": 0.12,
-    "dotted_delay_375ms_feedback": 0.1,
-    "hall_cave_multitap_reverb_predelay_55ms": 0.3,
-    "parallel_saturation_asoftclip": 0.12,
-    "stereo_widen_on_wet_only": true
-   },
-   "ffmpeg": "[0:a]aresample=48000,asplit=6[dry][oct][form][slap][hall][sat];[oct]rubberband=pitch=0.5,lowpass=f=900,volume=0.16[octo];[form]rubberband=pitch=0.84,lowpass=f=5000,volume=0.10[formo];[slap]aecho=0.85:0.5:95|375|750:0.22|0.16|0.08,lowpass=f=7000,volume=0.55[slapo];[hall]adelay=55|55,aecho=0.8:0.6:210|430|860|1400:0.32|0.24|0.15|0.08,lowpass=f=6000,extrastereo=m=1.6,volume=0.34[hallo];[sat]asoftclip=type=tanh,lowpass=f=4500,volume=0.12[sato];[dry][octo][formo][slapo][hallo][sato]amix=inputs=6:normalize=0,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=180,alimiter=limit=0.89[out]"
-  },
-  "underwater": {
-   "when": "inside fluid/brain-ocean/molecular submersion",
-   "ffmpeg": "[0:a]aresample=48000,lowpass=f=520,aphaser=type=t:delay=3:decay=0.35,aecho=0.8:0.5:140|290:0.25|0.14,volume=1.15,alimiter=limit=0.89[out]"
-  },
-  "distorted": {
-   "when": "fears entity, glitch, corrupted thought",
-   "ffmpeg": "[0:a]aresample=48000,asplit=2[dry][dist];[dist]acrusher=bits=9:mix=0.35,asoftclip=type=tanh,highpass=f=180,volume=0.35[disto];[dry][disto]amix=inputs=2:normalize=0,alimiter=limit=0.89[out]"
-  },
-  "musical": {
-   "when": "sung/chanted/mantra moments, synth-score blend",
-   "ffmpeg": "[0:a]aresample=48000,asplit=3[dry][up][down];[up]rubberband=pitch=1.006,adelay=18|18,volume=0.28[upo];[down]rubberband=pitch=0.994,adelay=27|27,volume=0.28[downo];[dry][upo][downo]amix=inputs=3:normalize=0,aecho=0.8:0.45:375|750:0.18|0.09,alimiter=limit=0.89[out]",
-   "note": "detuned double-track chorus (ffmpeg build has no achorus)"
-  },
-  "atmospheric": {
-   "when": "space void, universe narration, dream",
-   "ffmpeg": "[0:a]aresample=48000,asplit=2[dry][wet];[wet]adelay=80|80,aecho=0.85:0.65:320|640|1280|2100:0.3|0.22|0.14|0.07,lowpass=f=5200,extrastereo=m=1.8,volume=0.38[weto];[dry][weto]amix=inputs=2:normalize=0,alimiter=limit=0.89[out]"
-  },
-  "dramatic": {
-   "when": "revelations, title lines, deepest fears",
-   "ffmpeg": "[0:a]aresample=48000,asplit=3[dry][oct][hall];[oct]rubberband=pitch=0.5,lowpass=f=750,volume=0.2[octo];[hall]adelay=40|40,aecho=0.8:0.55:180|380|760:0.3|0.2|0.1,volume=0.32[hallo];[dry][octo][hallo]amix=inputs=3:normalize=0,acompressor=threshold=-16dB:ratio=3:attack=5:release=220,alimiter=limit=0.89[out]"
-  },
-  "peanut-galactus": {
-   "name": "PEANUT / GALACTUS... Deep Titan",
-   "when": "Peanut, also called Galactus in the show. Deep calm cosmic titan voice, Thanos-type direction named by owner Dec 31 2026. First line verbatim: I am Galactus.",
-   "status": "CHAIN READY, WAITING ON ACTOR RECORDING. Test files use a placeholder test voice only, not Peanut's voice. Tune pitch/sub level to the real recording when it arrives.",
-   "recipe": "pitch down 0.82 (about 3.4 semitones, tempo unchanged) + octave sub layer 0.41 lowpassed 650Hz + formant/body layer 0.78 + chest bass 110Hz +2dB@320Hz + parallel tanh gravel 250-2800Hz + short hall predelay 28ms, compressor, limiter. 1.4s tail pad so reverb is not cut.",
-   "ffmpeg": "[0:a]aresample=48000,apad=pad_dur=1.4,highpass=f=55,asplit=5[main][sub][form][sat][hall];[main]rubberband=pitch=0.82:formant=shifted:pitchq=quality,bass=g=4:f=110:w=0.7,equalizer=f=320:t=q:w=1:g=2,equalizer=f=6500:t=q:w=1:g=-2,volume=1.0[maino];[sub]rubberband=pitch=0.41:formant=shifted:pitchq=quality,lowpass=f=650,volume=0.30[subo];[form]asetrate=48000*0.78,aresample=48000,atempo=1.282,lowpass=f=3200,volume=0.28[formo];[sat]rubberband=pitch=0.82:formant=shifted:pitchq=quality,highpass=f=250,lowpass=f=2800,asoftclip=type=tanh,volume=0.16[sato];[hall]rubberband=pitch=0.82:formant=shifted:pitchq=quality,adelay=28|28,aecho=0.8:0.55:170|360|740:0.30|0.20|0.11,lowpass=f=4500,extrastereo=m=1.4,volume=0.30[hallo];[maino][subo][formo][sato][hallo]amix=inputs=5:normalize=0,acompressor=threshold=-18dB:ratio=3:attack=6:release=220,alimiter=limit=0.89,loudnorm=I=-16:TP=-1.5:LRA=11[out]"
-  },
-  "peanut-galactus-deep": {
-   "name": "PEANUT / GALACTUS DEEP... Bigger Titan",
-   "when": "Deeper alternate if the actor recording needs more size: pitch 0.74 (about 5.2 semitones), more sub, more gravel, bigger hall.",
-   "status": "CHAIN READY, WAITING ON ACTOR RECORDING. Placeholder test voice only in examples.",
-   "ffmpeg": "[0:a]aresample=48000,apad=pad_dur=1.6,highpass=f=50,asplit=5[main][sub][form][sat][hall];[main]rubberband=pitch=0.74:formant=shifted:pitchq=quality,bass=g=5:f=100:w=0.7,equalizer=f=300:t=q:w=1:g=2.5,equalizer=f=6000:t=q:w=1:g=-3,volume=1.0[maino];[sub]rubberband=pitch=0.37:formant=shifted:pitchq=quality,lowpass=f=600,volume=0.36[subo];[form]asetrate=48000*0.70,aresample=48000,atempo=1.429,lowpass=f=2800,volume=0.32[formo];[sat]rubberband=pitch=0.74:formant=shifted:pitchq=quality,highpass=f=220,lowpass=f=2400,asoftclip=type=tanh,volume=0.20[sato];[hall]rubberband=pitch=0.74:formant=shifted:pitchq=quality,adelay=34|34,aecho=0.8:0.58:190|410|860:0.32|0.22|0.12,lowpass=f=4000,extrastereo=m=1.5,volume=0.34[hallo];[maino][subo][formo][sato][hallo]amix=inputs=5:normalize=0,acompressor=threshold=-18dB:ratio=3.2:attack=6:release=240,alimiter=limit=0.89,loudnorm=I=-16:TP=-1.5:LRA=11[out]"
+  "law": "docs/VOICE_CHAINS_LAW.md",
+  "chains": {
+    "god-voice-1": {
+      "name": "GOD VOICE 1... Layers Cave Omniscient",
+      "when": "Layers speech; inside/outside the mind; echoey wet cave omniscient",
+      "source": "mars_layers_mastered.wav Dec 19 2026 (becomes_real_6_29d7.wav)",
+      "documented_chain": "pause-trim EDL -> HPF70 -> afftdn denoise -> de-ess -> EQ -> 3:1 compression -> cosmic convolution reverb 12% wet/45ms predelay (voice front) -> two-pass loudnorm -14 LUFS, limiter -1.5dBTP; layers master adds cave reverb + delay, omniscient inside/outside mind (owner direction Dec 19 15:14 CST)",
+      "note": "Exact documented settings above; original convolution IR was not saved in repo, ffmpeg graph below is the reproducible reconstruction preset.",
+      "ffmpeg": "[0:a]aresample=48000,asplit=2[dry][wet];[wet]adelay=45|45,aecho=0.8:0.55:180|360|720:0.35|0.22|0.12,lowpass=f=6500,volume=0.35[verb];[dry][verb]amix=inputs=2:normalize=0,alimiter=limit=0.89[out]"
+    },
+    "god-voice-2": {
+      "name": "GOD VOICE 2... Parallel Omniscient God",
+      "when": "Promo/episode Mars omniscient moments; godlike, atmospheric, actor tone/range preserved, effects behind dry voice, never overpowering",
+      "layers": {
+        "dry_front": 1.0,
+        "octave_down_rubberband_pitch_0.5_lowpass_900": 0.16,
+        "formant_down_pitch_0.84": 0.1,
+        "slapback_95ms": 0.12,
+        "dotted_delay_375ms_feedback": 0.1,
+        "hall_cave_multitap_reverb_predelay_55ms": 0.3,
+        "parallel_saturation_asoftclip": 0.12,
+        "stereo_widen_on_wet_only": true
+      },
+      "ffmpeg": "[0:a]aresample=48000,asplit=6[dry][oct][form][slap][hall][sat];[oct]rubberband=pitch=0.5,lowpass=f=900,volume=0.16[octo];[form]rubberband=pitch=0.84,lowpass=f=5000,volume=0.10[formo];[slap]aecho=0.85:0.5:95|375|750:0.22|0.16|0.08,lowpass=f=7000,volume=0.55[slapo];[hall]adelay=55|55,aecho=0.8:0.6:210|430|860|1400:0.32|0.24|0.15|0.08,lowpass=f=6000,extrastereo=m=1.6,volume=0.34[hallo];[sat]asoftclip=type=tanh,lowpass=f=4500,volume=0.12[sato];[dry][octo][formo][slapo][hallo][sato]amix=inputs=6:normalize=0,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=180,alimiter=limit=0.89[out]"
+    },
+    "underwater": {
+      "when": "inside fluid/brain-ocean/molecular submersion",
+      "ffmpeg": "[0:a]aresample=48000,lowpass=f=520,aphaser=type=t:delay=3:decay=0.35,aecho=0.8:0.5:140|290:0.25|0.14,volume=1.15,alimiter=limit=0.89[out]"
+    },
+    "distorted": {
+      "when": "fears entity, glitch, corrupted thought",
+      "ffmpeg": "[0:a]aresample=48000,asplit=2[dry][dist];[dist]acrusher=bits=9:mix=0.35,asoftclip=type=tanh,highpass=f=180,volume=0.35[disto];[dry][disto]amix=inputs=2:normalize=0,alimiter=limit=0.89[out]"
+    },
+    "musical": {
+      "when": "sung/chanted/mantra moments, synth-score blend",
+      "ffmpeg": "[0:a]aresample=48000,asplit=3[dry][up][down];[up]rubberband=pitch=1.006,adelay=18|18,volume=0.28[upo];[down]rubberband=pitch=0.994,adelay=27|27,volume=0.28[downo];[dry][upo][downo]amix=inputs=3:normalize=0,aecho=0.8:0.45:375|750:0.18|0.09,alimiter=limit=0.89[out]",
+      "note": "detuned double-track chorus (ffmpeg build has no achorus)"
+    },
+    "atmospheric": {
+      "when": "space void, universe narration, dream",
+      "ffmpeg": "[0:a]aresample=48000,asplit=2[dry][wet];[wet]adelay=80|80,aecho=0.85:0.65:320|640|1280|2100:0.3|0.22|0.14|0.07,lowpass=f=5200,extrastereo=m=1.8,volume=0.38[weto];[dry][weto]amix=inputs=2:normalize=0,alimiter=limit=0.89[out]"
+    },
+    "dramatic": {
+      "when": "revelations, title lines, deepest fears",
+      "ffmpeg": "[0:a]aresample=48000,asplit=3[dry][oct][hall];[oct]rubberband=pitch=0.5,lowpass=f=750,volume=0.2[octo];[hall]adelay=40|40,aecho=0.8:0.55:180|380|760:0.3|0.2|0.1,volume=0.32[hallo];[dry][octo][hallo]amix=inputs=3:normalize=0,acompressor=threshold=-16dB:ratio=3:attack=5:release=220,alimiter=limit=0.89[out]"
+    },
+    "peanut-galactus": {
+      "name": "PEANUT / GALACTUS... Deep Titan",
+      "when": "Peanut, also called Galactus in the show. Deep calm cosmic titan voice, Thanos-type direction named by owner Dec 31 2026. First line verbatim: I am Galactus.",
+      "status": "Alternate lighter chain, NOT locked. Owner picked deep as Galactus Dec 31 2026.",
+      "recipe": "pitch down 0.82 (about 3.4 semitones, tempo unchanged) + octave sub layer 0.41 lowpassed 650Hz + formant/body layer 0.78 + chest bass 110Hz +2dB@320Hz + parallel tanh gravel 250-2800Hz + short hall predelay 28ms, compressor, limiter. 1.4s tail pad so reverb is not cut.",
+      "ffmpeg": "[0:a]aresample=48000,apad=pad_dur=1.4,highpass=f=55,asplit=5[main][sub][form][sat][hall];[main]rubberband=pitch=0.82:formant=shifted:pitchq=quality,bass=g=4:f=110:w=0.7,equalizer=f=320:t=q:w=1:g=2,equalizer=f=6500:t=q:w=1:g=-2,volume=1.0[maino];[sub]rubberband=pitch=0.41:formant=shifted:pitchq=quality,lowpass=f=650,volume=0.30[subo];[form]asetrate=48000*0.78,aresample=48000,atempo=1.282,lowpass=f=3200,volume=0.28[formo];[sat]rubberband=pitch=0.82:formant=shifted:pitchq=quality,highpass=f=250,lowpass=f=2800,asoftclip=type=tanh,volume=0.16[sato];[hall]rubberband=pitch=0.82:formant=shifted:pitchq=quality,adelay=28|28,aecho=0.8:0.55:170|360|740:0.30|0.20|0.11,lowpass=f=4500,extrastereo=m=1.4,volume=0.30[hallo];[maino][subo][formo][sato][hallo]amix=inputs=5:normalize=0,acompressor=threshold=-18dB:ratio=3:attack=6:release=220,alimiter=limit=0.89,loudnorm=I=-16:TP=-1.5:LRA=11[out]"
+    },
+    "peanut-galactus-deep": {
+      "name": "PEANUT / GALACTUS DEEP... Bigger Titan",
+      "when": "Deeper alternate if the actor recording needs more size: pitch 0.74 (about 5.2 semitones), more sub, more gravel, bigger hall.",
+      "status": "Same settings as locked galactus chain Dec 31 2026.",
+      "ffmpeg": "[0:a]aresample=48000,apad=pad_dur=1.6,highpass=f=50,asplit=5[main][sub][form][sat][hall];[main]rubberband=pitch=0.74:formant=shifted:pitchq=quality,bass=g=5:f=100:w=0.7,equalizer=f=300:t=q:w=1:g=2.5,equalizer=f=6000:t=q:w=1:g=-3,volume=1.0[maino];[sub]rubberband=pitch=0.37:formant=shifted:pitchq=quality,lowpass=f=600,volume=0.36[subo];[form]asetrate=48000*0.70,aresample=48000,atempo=1.429,lowpass=f=2800,volume=0.32[formo];[sat]rubberband=pitch=0.74:formant=shifted:pitchq=quality,highpass=f=220,lowpass=f=2400,asoftclip=type=tanh,volume=0.20[sato];[hall]rubberband=pitch=0.74:formant=shifted:pitchq=quality,adelay=34|34,aecho=0.8:0.58:190|410|860:0.32|0.22|0.12,lowpass=f=4000,extrastereo=m=1.5,volume=0.34[hallo];[maino][subo][formo][sato][hallo]amix=inputs=5:normalize=0,acompressor=threshold=-18dB:ratio=3.2:attack=6:release=240,alimiter=limit=0.89,loudnorm=I=-16:TP=-1.5:LRA=11[out]"
+    },
+    "galactus": {
+      "name": "GALACTUS (Peanut) - LOCKED Dec 31 2026",
+      "when": "Deeper alternate if the actor recording needs more size: pitch 0.74 (about 5.2 semitones), more sub, more gravel, bigger hall.",
+      "status": "LOCKED by owner Dec 31 2026 on actor real recording whole line uncut: this is the Galactus vocal chain. Pitch 0.74, sub, formant, chest, gravel, hall, loudnorm -16. Run every Galactus line through galactus, whole line, breaths kept unless owner says cut.",
+      "ffmpeg": "[0:a]aresample=48000,apad=pad_dur=1.6,highpass=f=50,asplit=5[main][sub][form][sat][hall];[main]rubberband=pitch=0.74:formant=shifted:pitchq=quality,bass=g=5:f=100:w=0.7,equalizer=f=300:t=q:w=1:g=2.5,equalizer=f=6000:t=q:w=1:g=-3,volume=1.0[maino];[sub]rubberband=pitch=0.37:formant=shifted:pitchq=quality,lowpass=f=600,volume=0.36[subo];[form]asetrate=48000*0.70,aresample=48000,atempo=1.429,lowpass=f=2800,volume=0.32[formo];[sat]rubberband=pitch=0.74:formant=shifted:pitchq=quality,highpass=f=220,lowpass=f=2400,asoftclip=type=tanh,volume=0.20[sato];[hall]rubberband=pitch=0.74:formant=shifted:pitchq=quality,adelay=34|34,aecho=0.8:0.58:190|410|860:0.32|0.22|0.12,lowpass=f=4000,extrastereo=m=1.5,volume=0.34[hallo];[maino][subo][formo][sato][hallo]amix=inputs=5:normalize=0,acompressor=threshold=-18dB:ratio=3.2:attack=6:release=240,alimiter=limit=0.89,loudnorm=I=-16:TP=-1.5:LRA=11[out]"
+    }
   }
- }
 }
