@@ -17,3 +17,6 @@ Status: CHAIN READY, WAITING ON ACTOR RECORDING. Example files use a placeholder
 test voice only, not Peanut's voice. When the recording arrives, run:
 python3 voice/chains/apply_chain.py peanut-galactus in.wav out.wav
 then tune pitch/sub level to the real voice before locking.
+
+
+LOCKED Dec 31 2026: owner picked the deep chain on the actor real recording. Canonical name: galactus. Run: python3 voice/chains/apply_chain.py galactus in.wav out.wav. Whole line uncut, breaths kept, unless owner says cut.
