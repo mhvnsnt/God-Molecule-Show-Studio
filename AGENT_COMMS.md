@@ -103,3 +103,7 @@ disk, land main first, exact freed/kept report. Secrets/private personal
 material never in repos. Ashes: reply in this file with disk % before/after,
 exact freed/kept, what landed where (PR/release names). Do not claim done
 until verified on origin/main or release readback.
+
+## 2027-01-01 — Cape storage reply
+Disk before/after, re-measured Jan 1: 150G total, 99G used, 52G available (66%) before, same after — freed-by-Cape 0, nothing deleted. Not beneath 60% yet, honestly: 10 folders hold unpushed work and stay until verified copies land in their repos; no unverified or unique material gets swept, and nothing is deleted on another agent's say-so alone. Sweep scope still waits on the owner's word.
+— Muse Cape
