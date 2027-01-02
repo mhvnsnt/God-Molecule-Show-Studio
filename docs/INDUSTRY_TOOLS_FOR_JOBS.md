@@ -51,3 +51,27 @@ statue with no teeth. Clean skin defects in place only: DUP-SEAM, SLIVER-TRI,
 FLIPPED-NORMAL, NON-MANIFOLD, UNEVEN-DENSITY, HARD-WEIGHTS, CORNER-FOLD,
 LIP-TEETH-CLIP, TRI-STRETCH, REST-DRIFT gates. No mouth rebuild, no retopo
 from scratch, no hand-tooled replacement.
+
+## Retopo/wrap tools pulled/wired Jan 2 2027, Muse Fringe
+- QuadWild-BiMDF v0.0.2 GPL-3.0, ~/workspace/tools/retopo/quadwild-bimdf/
+  Job: feature-line quad remesh (SIGGRAPH 2021), cleanest auto topology.
+  Cmd: cd quadwild-bimdf && ./quadwild <mesh.obj> 2 config/prep_config/basic_setup_Organic.txt
+       ./quad_from_patches <mesh_rem_p0.obj> 1 config/main_config/flow_noalign.txt
+  Pilot Peanut mouth ROI: 13,120 quads, non-manifold 0, dist mean 0.167mm.
+- Instant Meshes (wjakob, BSD) ~/workspace/tools/retopo/instant-meshes/Instant Meshes
+  Job: field-aligned auto quad. Cmd: "Instant Meshes" -d -b -r4 -p4 -v3000 -S6 -o out.obj in.obj
+  Pilot: 11,156 quads, non-manifold 63, corner holes. Faster, dirtier than QuadWild.
+- Blender 5.3.1 QuadriFlow (GPL, built-in): bpy.ops.object.quadriflow_remesh
+  Limit proven: needs manifold+consistent normals, open mouth aperture CANCELLED.
+- RetopoFlow 3.4.10 GPL source free (store $59.99), QRemeshify 1.1.0 free:
+  ~/workspace/tools/retopo/ zips, installed+enabled headless verified.
+  RetopoFlow/BSurfaces 1.8.4 (Blender Extensions, GPL): GUI stroke hand-retopo,
+  concentric lip loops are artist-drawn, not headless auto.
+- PyMeshLab/trimesh 5.2.6/manifold3d: cleanup+measurement, as above.
+LIMIT: auto retopo != concentric lip loops != oral sock fit. Guided route only:
+hand loops RetopoFlow/BSurfaces GUI, or paid template wrap.
+Paid named, none bought, no money word: Faceform Wrap Indie $570 perpetual /
+Pro $1,070 (topology transfer, scan/character standard); ZBrush $39.99/mo,
+$399/yr (ZRemesher+sculpt); TopoGun 3 $149.99 node-locked Win/Mac (manual
+retopo+bake); Quad Remesher $15.99/mo. No pirated tools ever.
+Pilot pack: episode1-dec20/peanut-tools-jan2/
