@@ -1,0 +1,15 @@
+{
+  "verts": 15484,
+  "polys": 15334,
+  "face_degrees": {
+    "4": 15334
+  },
+  "boundary_edges": 292,
+  "nonmanifold_edges": 0,
+  "stretch_talk_p95": 1.0145237445831299,
+  "stretch_talk_max": 6.880881309509277,
+  "stretch_gt5": 3,
+  "weight_sum_min": 0.999999925494194,
+  "weight_sum_max": 1.0000001043081284,
+  "keys": 22
+}
