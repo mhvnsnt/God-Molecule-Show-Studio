@@ -1,5 +1,5 @@
 # Peanut current base, Jan 2 2027, Muse Fringe
-Owner order Jan 2 01:28 CST: go back to version before retopo finish, work getting worse.
-CURRENT BASE: collision-jaw Dec22 model/video, owner called cleanest looking so far Dec 31.
-UNUSED / REGRESSED, do not build on: peanut-retopo-finish-jan2 PR #173 (black bake artifacts, dark sock band), peanut-retopo-jan2 PR #172 as show base (corner notch, bake soft), flapweld/tearfix/cleanup patches as show base.
-No new Peanut model work until owner says route. Source detail incl mustache lines preserved.
+CURRENT BASE: sockfit PR #178 + bakefix Jan2 candidate (NOT APPROVED). Sock fit owner: looking better, bake it.
+BAKED/LOCKED til owner targets: GNM_MouthSock, teeth, gums, tongue, eyes seating/positioning hashes in episode1-dec20/peanut-bakefix-jan2/REPORT.md. Mustache/source detail preserved.
+UNUSED/REGRESSED: retopo PR172, retopo-finish PR173, flapweld/tearfix/cleanup patches, QuadWild corner patch pilot Jan2 (UV cracks), topology-ops pilot Jan2 (key corruption).
+Remaining: dent wrinkle both top-lip sides, inner lower-lip jagged, aperture sharp tris.
